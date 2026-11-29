@@ -1,0 +1,483 @@
+{
+ "date": "2026-11-29",
+ "genere": "2026-11-29T14:45+01:00",
+ "journaux": [
+  {
+   "id": "figaro",
+   "nom": "Le Figaro",
+   "couleur": "#163860",
+   "une": {
+    "fichier": "unes/figaro.jpg",
+    "date": "2026-11-28",
+    "source": "https://static.milibris.com/thumbnail/issue/93229764-a2c5-4f3b-aeeb-a971262f17e5/front/catalog-cover-large.jpeg"
+   },
+   "articles": [
+    {
+     "titre": "Banquet du «Canon français» à Biarritz : «La violence est au cœur du projet de l’ultragauche», selon Éric Delbecque",
+     "lien": "https://www.lefigaro.fr/actualite-france/eric-delbecque-la-violence-est-au-coeur-du-projet-de-l-ultragauche-20261129",
+     "resume": "ENTRETIEN - Après les violences de Biarritz contre le Canon français et celles en marge de la soirée de lancement des jeunes RN, l’expert en sécurité intérieure voit dans ces expressions de la violence une façon de s’approprier l’espace public.",
+     "date": "2026-11-29T14:27:19+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1500x844_crop/2026/11/29/ce633e85c8468cf0e8f709c383a864a9fdad78865a1efe8c89a46764221d25e8.jpg"
+    },
+    {
+     "titre": "Violences contre le banquet du «Canon français» : quatre personnes placées en garde à vue",
+     "lien": "https://www.lefigaro.fr/faits-divers/violences-contre-le-banquet-du-canon-francais-quatre-personnes-placees-en-garde-a-vue-20261129",
+     "resume": "Après des bousculades de convives par des opposants, la contre-manifestation a tourné à l’affrontement samedi entre manifestants et forces de l’ordre, lors duquel un policier a été gravement blessé à un bras avec une «arme artisanale faite de bois aiguisé»,…",
+     "date": "2026-11-29T14:32:02+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1019x573_crop/2026/11/29/9aee789108b2e7d8bc6da41368c05b0b6c37888ddd031a2d305a243cb277ebf4.jpg"
+    },
+    {
+     "titre": "EN DIRECT - Présidentielle 2027 : Sébastien Chenu dénonce «le chantage à la violence de la gauche»",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-des-militants-antifascistes-perturbent-la-soiree-de-lancement-du-mouvement-de-jeunesse-de-marine-le-pen-20261129",
+     "resume": "Le patron des députés RN Sébastien Chenu a dénoncé dimanche une gauche qui «veut effacer ceux qui célèbrent la France», après que plusieurs personnes ont été blessées par des opposants au banquet du Canon français à Biarritz.",
+     "date": "2026-11-29T14:33:03+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1999_crop/2026/11/29/cb5e691360ad58496ab9d20a41deba9351da27b18394c9f6f636af197f23d969.jpg"
+    },
+    {
+     "titre": "La convention des jeunes du RN à Paris perturbée : plusieurs blessés, 12 interpellations",
+     "lien": "https://www.lefigaro.fr/faits-divers/convention-des-jeunes-du-rn-a-paris-des-heurts-font-plusieurs-blesses-12-interpellations-20261129",
+     "resume": "Une soixantaine de personnes cagoulées ont semé le trouble autour du rassemblement des «Jeunes Bleu Marine».",
+     "date": "2026-11-29T13:29:35+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/orig/2026/11/29/483fcd7961f0cbdac4be78c4a9ada5cfbc2060012051bd5cec8e20c3e7682176.JPG"
+    },
+    {
+     "titre": "Présidentielle 2027 : Marine Le Pen demande aux jeunes RN de ne «jamais» se poser en «victimes»",
+     "lien": "https://www.lefigaro.fr/politique/presidentielle-2027-marine-le-pen-demande-aux-jeunes-rn-de-ne-jamais-se-poser-en-victimes-20261129",
+     "resume": "Le RN Jeunes a été rebaptisé pour l’occasion les «Jeunes Bleu Marine», un nouveau nom qui existera pendant toute la durée de la campagne présidentielle.",
+     "date": "2026-11-29T09:42:24+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/orig/2026/11/29/2197aa577901f88998fa0f9931cd388315e78fbfd7bef86a5f35a8f3e0fb5123.JPG"
+    },
+    {
+     "titre": "Affaire Robert Boulin : le corps de l’ancien ministre exhumé pour être autopsié, 47 ans après sa mort",
+     "lien": "https://www.lefigaro.fr/flash-actu/affaire-robert-boulin-le-corps-de-l-ancien-ministre-a-ete-exhume-pour-etre-autopsie-20261129",
+     "resume": "Le 30 octobre 1979, le corps de ce gaulliste historique avait été retrouvé dans un étang de la forêt de Rambouillet dans les Yvelines.",
+     "date": "2026-11-29T13:34:46+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/orig/2026/11/29/54fe7db7c27b3553a336c1872e8f73af5b3b68d2779165205bacd2dc92f9aca5.JPG"
+    }
+   ],
+   "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+  },
+  {
+   "id": "monde",
+   "nom": "Le Monde",
+   "couleur": "#111111",
+   "une": {
+    "fichier": "unes/monde.webp",
+    "date": "2026-11-29",
+    "source": "https://www.frontpages.com/t/2026/11/28/le-monde-233500rjx@2x.webp"
+   },
+   "articles": [
+    {
+     "titre": "EN DIRECT, élections en Espagne : 45,7 % de participation à 14 heures, selon le ministère de l’intérieur",
+     "lien": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-elections-en-espagne-45-7-de-participation-a-14-heures-selon-le-ministere-de-l-interieur_6816331_3210.html",
+     "resume": "Lors des dernières élections générales, en 2023, le taux de participation s’élevait à 40,84 % à la même heure. Il avait atteint 53,1 % à 18 heures.",
+     "date": "2026-11-29T14:28:20+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/11/29/720/0/8640/4320/644/322/60/0/f3eaa20_ftp-1-cwqxueykcajy-3cdd297428d548a0807d622ba5ad76a4-0-d74d9c2b8dae499297e78eb2b94a8d74.jpg"
+    },
+    {
+     "titre": "Affaire Robert Boulin : le corps de l’ancien ministre, mort en 1979, exhumé pour de nouvelles analyses",
+     "lien": "https://www.lemonde.fr/societe/article/2026/11/29/affaire-boulin-le-corps-de-l-ancien-ministre-mort-en-1979-exhume-pour-de-nouvelles-analyses_6816339_3224.html",
+     "resume": "Depuis quarante-sept ans, Fabienne Boulin-Burgeat tente de prouver que son père ne s’est pas suicidé mais qu’il a été victime d’un « assassinat politique ». Saisi de l’affaire depuis l’été, le pôle national des « cold cases » a fait exhumer le corps de…",
+     "date": "2026-11-29T13:22:07+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/04/21/472/0/5663/2831/644/322/60/0/8b55765_ftp-1-kofy71prg848-5828048-01-06.jpg"
+    },
+    {
+     "titre": "« Pourquoi on ne pourrait pas être de droite et aimer le punk ? » : comment David Lisnard a fait de la culture un outil de promotion politique",
+     "lien": "https://www.lemonde.fr/politique/article/2026/11/29/pourquoi-on-ne-pourrait-pas-etre-de-droite-et-aimer-le-punk-comment-david-lisnard-a-fait-de-la-culture-un-outil-de-promotion-politique_6816239_823448.html",
+     "resume": "Fils d’un footballeur et d’une danseuse reconvertis dans le commerce, le candidat à la présidentielle a été biberonné par son grand frère au rock et à la littérature. Maire de Cannes, la ville du festival de cinéma, il a fait du domaine culturel sa rampe de…",
+     "date": "2026-11-29T06:00:37+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/11/25/1074/0/8000/4000/644/322/60/0/8f6ab87_upload-1-uua96wctco4f-jmug261125007.jpg"
+    },
+    {
+     "titre": "En Israël, de « profondes divergences » persistent entre Benyamin Nétanyahou et Gadi Eisenkot sur un gouvernement d’union",
+     "lien": "https://www.lemonde.fr/international/article/2026/11/29/en-israel-de-profondes-divergences-persistent-entre-benyamin-netanyahou-et-gadi-eisenkot-sur-un-gouvernement-d-union_6816327_3211.html",
+     "resume": "Samedi soir, Benyamin Nétanyahou a proposé à Gadi Eisenkot de prendre le premier la tête d’un gouvernement d’union avant de lui céder la place. Après leur entretien dimanche, une réunion prévue entre les équipes de négociation des deux partis a été annulée,…",
+     "date": "2026-11-29T13:47:58+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/11/25/684/0/8192/4096/644/322/60/0/370e8f4_ftp-1-p2caxeq2vvd2-afp-d8ke2jj.jpg"
+    },
+    {
+     "titre": "France - Afrique du Sud : Rassie Erasmus, maître du jeu avant le jeu et grand absent de la finale du Championnat des nations",
+     "lien": "https://www.lemonde.fr/sport/article/2026/11/29/france-afrique-du-sud-rassie-erasmus-maitre-du-jeu-avant-le-jeu-et-grand-absent-de-la-finale-du-championnat-des-nations_6816337_3242.html",
+     "resume": "Le stratège sud-africain, qui a mené les Springboks à deux titres mondiaux, ne sera pas physiquement présent à Twickenham, dimanche, mais il continue d’être au centre des conversations.",
+     "date": "2026-11-29T13:00:06+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/11/17/80/0/5616/2808/644/322/60/0/28a3c12_ftp-1-u7kwkokbra4e-edf193c5051c4447a51975d5790ada9e-0-eb208197f90a4aa79c17f8415f8928de.jpg"
+    },
+    {
+     "titre": "La langue française et les charmes discrets de sa ponctuation",
+     "lien": "https://www.lemonde.fr/la-matinale/article/2026/11/29/la-langue-francaise-et-les-charmes-discrets-de-sa-ponctuation_6816221_4866763.html",
+     "resume": "Le dernier dimanche de chaque mois, le service de Correction du « Monde » propose sa sélection de curiosités, de trésors et de perles du français. Place, cette fois, à un appendice de l’écriture qui tend à disparaître des écrits électroniques, réseaux…",
+     "date": "2026-11-29T05:00:13+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2025/10/23/250/0/3000/1500/644/322/60/0/c2a2673_upload-1-ydrg0cezueyo-visuel-liste-matinale-correction.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+   "id": "croix",
+   "nom": "La Croix",
+   "couleur": "#c8102e",
+   "une": {
+    "fichier": "unes/croix.jpg",
+    "date": "2026-11-29",
+    "source": "https://img.kiosko.net/2026/11/29/fr/lacroix.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "Retour du froid : comment se chauffer en optimisant son budget, sa santé et son confort",
+     "lien": "https://www.la-croix.com/economie/retour-du-froid-comment-se-chauffer-en-optimisant-son-budget-sa-sante-et-son-confort-20261129",
+     "resume": "Le retour du froid sur une grande partie du territoire en cette fin novembre relance le dilemme du thermostat. Températures idéales, heures d’utilisation du chauffage, économies d’énergie… Voici les recommandations pour se réchauffer intelligemment.",
+     "date": "2026-11-29T14:31:24+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/11/29/2600297-baisser-le-chauffage-de-1-c-dans-son-logement-perm.jpg"
+    },
+    {
+     "titre": "Convention jeunes du RN : plusieurs blessés et des interpellations lors de heurts à Paris",
+     "lien": "https://www.la-croix.com/politique/convention-jeunes-du-rn-plusieurs-blesses-et-des-interpellations-lors-de-heurts-a-paris-20261129",
+     "resume": "Douze personnes ont été interpellées et plusieurs blessées à Paris, samedi 28 novembre dans la soirée, aux abords de la convention des jeunes du Rassemblement national. Un policier a été touché à la mâchoire et hospitalisé, indique la préfecture de police.",
+     "date": "2026-11-29T14:27:00+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/11/29/2601657-la-convention-des-jeunes-du-rassemblement-national.jpg"
+    },
+    {
+     "titre": "« Filmer après Assad » sur Arte : le passé syrien face caméra",
+     "lien": "https://www.la-croix.com/culture/filmer-apres-assad-sur-arte-le-passe-syrien-face-camera-20261129",
+     "resume": "Un documentaire de vingt-cinq minutes, disponible sur arte.tv et diffusé sur Arte samedi 5 décembre 2026 à 18 h 50, revient sur la renaissance de l’industrie audiovisuelle en Syrie, deux ans après la chute de Bachar Al Assad. Une porte d’entrée sur…",
+     "date": "2026-11-29T14:21:22+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/11/29/2600522-le-nouveau-regime-syrien-a-decide-d-augmenter-la-p.jpg"
+    },
+    {
+     "titre": "Face à l’IA, Sibyle Veil, patronne de Radio France, appelle à « sauver le soldat Réel »",
+     "lien": "https://www.la-croix.com/culture/face-a-l-ia-sibyle-veil-patronne-de-radio-france-appelle-a-sauver-le-soldat-reel-20261129",
+     "resume": "Sibyle Veil, patronne de Radio France, s’inquiète dans son livre Civilisation, pour notre souveraineté cognitive de la désagrégation de notre société. Elle plaide pour la préservation de l’audiovisuel public, outil commun vital.",
+     "date": "2026-11-29T14:17:10+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/11/29/2601603-sibyle-veil-face-a-la-commission-d-enquete-de-lass.jpg"
+    },
+    {
+     "titre": "Lycée : contrôle continu, spécialités... Les pistes des groupes de travail de l’éducation nationale",
+     "lien": "https://www.la-croix.com/societe/lycee-controle-continu-specialites-les-pistes-des-groupes-de-travail-de-l-education-nationale-20261129",
+     "resume": "Limitation des combinaisons de spécialités, diminution du contrôle continu, amélioration de l’orientation… Plusieurs propositions émergent des groupes de travail lancés par le ministère de l’éducation nationale pour répondre aux deux mois de mobilisation…",
+     "date": "2026-11-29T12:38:26+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/11/29/2601599-mardi-13-octobre-2026-des-lyceens-ont-bloque-le-ly.jpg"
+    },
+    {
+     "titre": "À Bagdad, les condamnations des djihadistes français s’accumulent",
+     "lien": "https://www.la-croix.com/international/a-bagdad-les-condamnations-des-djihadistes-francais-s-accumulent-20261129",
+     "resume": "Sept Français ont été condamnés, dimanche 30 novembre 2026, à la prison à vie en Irak pour leur appartenance à Daesh, parmi lesquels Quentin Le Brun. Ces verdicts portent à 30 le nombre de Français condamnés dans le procès des 47 djihadistes transférés de…",
+     "date": "2026-11-29T12:00:06+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/11/29/2601593-people-walk-near-a-court-building-where-six-french.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
+  },
+  {
+   "id": "equipe",
+   "nom": "L'Équipe",
+   "couleur": "#e2001a",
+   "une": {
+    "fichier": "unes/equipe.jpg",
+    "date": "2026-11-29",
+    "source": "https://img.kiosko.net/2026/11/29/fr/l_equip.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "Le résumé vidéo de France - Espagne (F)",
+     "lien": "https://www.lequipe.fr/Rugby-a-7/Video/Le-resume-de-france-espagne-f/20246610#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-11-29T14:14:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "La course parfaite pour Eric Perrot qui domine le sprint de Kontiolahti",
+     "lien": "https://www.lequipe.fr/Biathlon/Actualites/La-course-parfaite-pour-eric-perrot-qui-domine-le-sprint-de-kontiolahti/1747169#at_medium=RSS_feeds",
+     "resume": "Onzième de l'individuel jeudi, le vainqueur sortant du gros globe a signé une course parfaite ce dimanche à Kontiolahti pour remporter le sprint.",
+     "date": "2026-11-29T14:10:35+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/eric-perrot-s-boue-l-equipe/1500000002663088/0:0,2000:1333-828-552-75/2c84c.jpg"
+    },
+    {
+     "titre": "Louis Bonté et Grégory Bourdy remportent les Championnats de France de double à la Réunion",
+     "lien": "https://www.lequipe.fr/Golf/Actualites/Louis-bonte-et-gregory-bourdy-remportent-les-championnats-de-france-de-double-a-la-reunion/1747168#at_medium=RSS_feeds",
+     "resume": "Ce dimanche, Louis Bonté et Grégory Bourdy ont été sacrés champions de France de double, au bout du suspense, à l'issue du troisième et dernier tour du Mercedes Open de la Réunion, qui se disputait sur le parcours du Bassin Bleu. Ils se sont imposés devant…",
+     "date": "2026-11-29T14:09:13+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/gregory-bourdy-a-retrouve-le-gout-du-succes-j-prevost-l-equipe/1500000002663086/0:0,2000:1333-828-552-75/49b72.jpg"
+    },
+    {
+     "titre": "Wahi, ce n'est plus le même joueur",
+     "lien": "https://www.lequipe.fr/Football/Article/Ce-n-est-plus-le-meme-joueur-auteur-d-un-nouveau-triple-elye-wahi-permet-a-nice-de-rever-plus-grand/1747093#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-11-29T13:44:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Manuel Gonzalez sacré champion du monde de Moto2 pour 2,5 points dans un final fou",
+     "lien": "https://www.lequipe.fr/Moto/Actualites/Manuel-gonzalez-sacre-champion-du-monde-de-moto2-pour-2-5-points-dans-un-final-fou/1747167#at_medium=RSS_feeds",
+     "resume": "Le titre en Moto2 s'est joué dans les ultimes tours du dernier Grand Prix de la saison, ce dimanche à Valence. L'Espagnol Manuel Gonzalez (Intact) est devenu champion pour une marge infime devant son compatriote Izan Guevara (Pramac).",
+     "date": "2026-11-29T13:38:31+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Des comportements racistes susceptibles d'avoir été commis lors de PSG-AS Rome pas confirmés",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Des-comportements-racistes-susceptibles-d-avoir-ete-commis-lors-de-psg-as-rome-pas-confirmes/1747165#at_medium=RSS_feeds",
+     "resume": "En marge du match mercredi de Ligue des champions entre le PSG et l'AS Rome (2-2), des supporters romains ont été accusés d'avoir proféré des cris de singes et fait des saluts nazis. Ces faits n'ont pas encore pu être confirmés.",
+     "date": "2026-11-29T13:19:59+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/des-supporters-romains-au-parc-des-princes-p-lahalle-l-equipe/1500000002663059/0:0,1999:1333-828-552-75/33604.jpg"
+    }
+   ],
+   "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
+  }
+ ],
+ "sections": [
+  {
+   "id": "monde",
+   "titre": "Actualité principale",
+   "sous_titre": "Les informations les plus importantes, partout dans le monde",
+   "items": [
+    {
+     "titre": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+     "lien": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
+     "resume": "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est. Une nouvelle étape dans une stratégie d’endiguement…",
+     "date": "2026-11-29T05:00:09+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/11/28/154/0/3600/1800/644/322/60/0/0da7912_upload-1-prezdhuy4e3f-rea12037422.jpg",
+     "reprises": 8,
+     "score": 17.66
+    },
+    {
+     "titre": "En Israël, de « profondes divergences » persistent entre Benyamin Nétanyahou et Gadi Eisenkot sur un gouvernement d’union",
+     "lien": "https://www.lemonde.fr/international/article/2026/11/29/en-israel-de-profondes-divergences-persistent-entre-benyamin-netanyahou-et-gadi-eisenkot-sur-un-gouvernement-d-union_6816327_3211.html",
+     "resume": "Samedi soir, Benyamin Nétanyahou a proposé à Gadi Eisenkot de prendre le premier la tête d’un gouvernement d’union avant de lui céder la place. Après leur entretien dimanche, une réunion prévue entre les équipes de négociation des deux partis a été annulée,…",
+     "date": "2026-11-29T13:47:58+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/11/25/684/0/8192/4096/644/322/60/0/370e8f4_ftp-1-p2caxeq2vvd2-afp-d8ke2jj.jpg",
+     "reprises": 7,
+     "score": 17.06
+    },
+    {
+     "titre": "En Irak, sept nouveaux djihadistes français condamnés à la prison à perpétuité pour leur appartenance à l’EI",
+     "lien": "https://www.lemonde.fr/international/article/2026/11/29/en-irak-sept-nouveaux-djihadistes-francais-condamnes-a-la-prison-a-perpetuite-pour-leur-appartenance-a-l-ei_6816328_3210.html",
+     "resume": "Ces condamnations s’inscrivent dans le cadre du procès de 47 islamistes radicaux français transférés de Syrie l’an dernier, qui s’est ouvert en septembre.",
+     "date": "2026-11-29T10:21:25+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/11/18/922/0/5016/2508/644/322/60/0/90883d2_upload-1-nkypiw8ztrpz-2026-10-05t064724z-586218964-rc2uwna0rpzb-rtrmadp-3-iraq-usa-coalition.JPG",
+     "reprises": 5,
+     "score": 10.27
+    },
+    {
+     "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky propose à nouveau d’arrêter les combats sur la ligne de front actuelle pour ouvrir des négociations",
+     "lien": "https://www.lemonde.fr/international/live/2026/11/29/en-direct-guerre-en-ukraine-volodymyr-zelensky-propose-a-nouveau-d-arreter-les-combats-sur-la-ligne-de-front-actuelle-pour-ouvrir-des-negociations_6816226_3210.html",
+     "resume": "Dans un extrait diffusé dimanche 29 novembre par la chaîne Al Jazeera, le président ukrainien présente cette proposition comme un « très grand compromis » de la part de Kiev.",
+     "date": "2026-11-29T10:32:57+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/11/28/191/0/2300/1150/644/322/60/0/4f82d71_ftp-1-etzyc2bz8xzz-2026-11-28t135131z-1379606820-rc21xoaldpb7-rtrmadp-3-ukraine-crisis-holodomor.JPG",
+     "reprises": 5,
+     "score": 8.61
+    },
+    {
+     "titre": "Palestine : huit pays, dont la France et le Royaume-Uni, appellent à l’organisation d’élections présidentielle et législatives « au premier trimestre 2027 »",
+     "lien": "https://www.lemonde.fr/international/article/2026/11/28/palestine-huit-pays-dont-la-france-et-le-royaume-uni-appellent-a-l-organisation-d-elections-presidentielle-et-legislatives-au-premier-trimestre-2027_6816138_3210.html",
+     "resume": "« La tenue d’élections libres et transparentes est indispensable pour préserver les principes démocratiques », écrivent ces pays dans une déclaration conjointe. Les dernières législatives en Palestine remontent à 2006, lors desquelles le Hamas avait remporté…",
+     "date": "2026-11-28T19:04:31+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/11/28/452/0/5617/2808/644/322/60/0/2fe53bb_upload-1-snoyx2gz5wgi-2026-06-03t181825z-778153767-rc26mlaem0z0-rtrmadp-3-palestinians-politics.JPG",
+     "reprises": 5,
+     "score": 7.91
+    },
+    {
+     "titre": "Élections législatives en Espagne : les bureaux de vote ont ouvert",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261129-%C3%A9lections-l%C3%A9gislatives-en-espagne-les-bureaux-de-vote-ont-ouvert",
+     "resume": "Les bureaux de vote ont ouvert à 09h (08h GMT) en Espagne pour les élections législatives convoquées par le Premier ministre Pedro Sanchez. Près de 39 millions d'électeurs sont appelés aux urnes. Notre envoyée spéciale Pauline Godart est à Madrid, où elle…",
+     "date": "2026-11-29T13:36:57+01:00",
+     "source": "france24.com",
+     "image": "https://s.france24.com/media/display/f591dc4a-ebef-11f1-af8e-174dac1c1bf0/w:1024/p:16x9/FR-20261129-120124-120401-CS.jpg",
+     "reprises": 3,
+     "score": 7.77
+    }
+   ],
+   "a_traduire": []
+  },
+  {
+   "id": "ia",
+   "titre": "Intelligence artificielle",
+   "sous_titre": "Modèles, entreprises, régulation, recherche",
+   "items": [
+    {
+     "titre": "OpenAI veut se lancer dans le matériel, mais accuse Apple de lui barrer la route chez ses fournisseurs",
+     "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX0FEU2FnUm10bmdUUmNDUFJtQUZYMG01Wm1YLVppYXcxYlRMYmF5OFZsd2ZpSmlZSUQyYXZOTVVoMFpFaUVvdzd1aUExdmF1bTh1UmZnQVQtMzQ0bUxobU5ySTNwcUY2bVR3Yy1pY3I1ZzRvbHNLRmdmZXBQTG45aFlyTmo2QjJvRHZuTzh5ZjVpUHJ2SmpiMXFCODRHS29xemRCa2o2b3NOMGlVNDQ3TDVLZlozQTZCbmRXNEhRZEY4ek1vMFhEY3ZIdGtFampUSmQ2OHBsMTk?oc=5",
+     "resume": "",
+     "date": "2026-11-29T09:07:00+01:00",
+     "source": "MacGeneration",
+     "image": null,
+     "reprises": 9,
+     "score": 14.86
+    },
+    {
+     "titre": "Qui seront les gagnants et les perdants de l'intelligence artificielle ?",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN0duZkpQQ2s1WTU2RFROYl9IQjM1UElfX2JGMUFTSWtaMnhfXzBTVlZjc2ZNWkttSG9OT3RhX2ZOLVh6VEZvS2ZJQXVEMkhtVkY4Nnd1UWRCVHNvU0VhTm1HcEFUb1NaSFFXT1U2cV9SdGp5QjJlR1QxLVhxX2lFWWZYZE9GOXZkOU9MVHlLYTFJMFNubk5uR0h0cmJIS253WjFObko3VVNSTW0tSTNIcG1OWGZtSHN3dlFaVkJlWlVpY0VKRF82a0hn?oc=5",
+     "resume": "",
+     "date": "2026-11-29T10:15:09+01:00",
+     "source": "Les Echos",
+     "image": null,
+     "reprises": 2,
+     "score": 4.18
+    },
+    {
+     "titre": "Claude saboterait-il volontairement certaines tâches ? Anthropic répond aux accusations",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMFFIV21MY1dkNUpKQVhwTm82TkU5U195LVVKZ0lDMUpwbXo0eG51S0x3Y29FQ0t3a0p3c2VrSEdWNzR4bVJMMkZXRi1VZGJmLUhvQktEaTZyQm1vaXQ0M1NDMlpXb0ltYS1XZ2hiMy16cFBadWZwYjFsbjV0a19Kem9vU1RTNjBqWHYyMFVzZjI4bV81SGxUQ0hWNTNiRzRtM2ZoaFlLSHN0WERGSFBERXZVT0dqWHZ4a1pNUEdYbHZrNWNIajlsbC13?oc=5",
+     "resume": "",
+     "date": "2026-11-29T11:56:00+01:00",
+     "source": "Clubic.com",
+     "image": null,
+     "reprises": 2,
+     "score": 3.8
+    },
+    {
+     "titre": "Des chercheurs accusent Claude de sabotage, voici la réponse d’Anthropic",
+     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVm1aNWlGVEdXbTNNUTBESUszSFNaTThudDd2cmZyVGNhWDUwbHRNVlFWdVNYaFlIU0QyZHc4VDgtUjUtSDJpOVBubWxaMlhRSWt3RzhPQWZ2dWFrbF83MXFkbHZsUnFOa2VqazBzUzhaN01RY2hqS1lTeFlnaWJVcGNOb09kaXNOTW5TanMxR1cwSzRIZG8yWGhRQUpYeWQyak5SSkdJZGxCXzNBRmFoMndB?oc=5",
+     "resume": "",
+     "date": "2026-11-29T11:28:04+01:00",
+     "source": "Journal du Geek",
+     "image": null,
+     "reprises": 1,
+     "score": 3.38
+    },
+    {
+     "titre": "OpenAI corrige la facturation de GPT-6.2 Astra et Sol",
+     "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdjdCNmJ2T2RBSFNRejJxOG1jclJ5ZEx1T0Fvam5vZWZWZElXMk00VDVKMU54MUs0V2RYQVByZ3g2aFd4MjhjdlFnc29sZmZFdXVHb2tHM3E2OEhMTTZRbGZGUDBHR25yZjdmSkd3Qld4bUd0dTRxS0oxdEFVRkRJUFZGdnQ?oc=5",
+     "resume": "",
+     "date": "2026-11-29T09:28:20+01:00",
+     "source": "NeoTeo",
+     "image": null,
+     "reprises": 1,
+     "score": 2.83
+    }
+   ],
+   "a_traduire": [
+    {
+     "titre": "OpenAI May Not Make the “Likely Survivor List,” per Steve Jurvetson. That’s a Big Problem for Oracle",
+     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNVJsOFMtTEVCMm9lVkZpdXlvTndYa0dFVUVOckZYUTBEd0Q1N1d0MHhsUTdLMXlYRWsxSFV3Y0YxLVJlWUhvZHhUUDhTMXpXalhtWlpTT3RuQWVBcnRNekJzU2UtUk1fSDFKUXliMDVvZTNfeTItSm0yYjk5X1NCTUZlblhfSzIxYjB5Vk9iSWdTR3JrRlE3ODFPRkxwWXp4MFdCTUFuYmNnTlVfa1EyNE9lbDNRT1hzY3ZsemUyS29tSk0?oc=5",
+     "resume": "",
+     "date": "2026-11-29T13:03:05+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.57
+    },
+    {
+     "titre": "Anthropic denies that Claude is ‘trained to sabotage work’",
+     "lien": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+     "resume": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+     "date": "2026-11-28T21:45:00+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.32
+    },
+    {
+     "titre": "Bad News for Anthropic: OpenAI Nearly Matches Claude Opus 5.5 at “Under a Fifth of the Cost,” per SemiAnalysis",
+     "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV3hkRFBFNFlGaXpEWC1ycUVpT2JxWTM0c2NpNVJsazFOeG1ZeVUyMnh1aVVnbTFtejg5bkpSVFpCd3NvN0lqc1FSV2lkcXZKUDZrRTZKa2xQMTlsam80aFJQd0ZJd2hkSkI5U3FZNnM1RHBRMl9KdFZvUHR2R0NZd3hnUXA0aEtHX3BTQUV6V1VYTTVwMWEwaTZyVFF3cnZLcUg5UzhVR21pdFBpeV9YczBvWC1SVGJweEwxWEJyXzgwdFR1d0VFeGl2YVJnYS1L?oc=5",
+     "resume": "",
+     "date": "2026-11-28T20:30:00+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.17
+    }
+   ]
+  },
+  {
+   "id": "droit",
+   "titre": "Actualité juridique",
+   "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
+   "items": [
+    {
+     "titre": "La décision en bref : décision n° 2026-1238 QPC du 27 novembre 2026",
+     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRW93My1Kd0xEazVmTzhUNVlQVG1JU1otSndNcXhfZ0RhM2JsYXo0Yzg1eWVaaUxQY0N2VEpRZVFSTW5CcUFhOEtDWG1SYnQ4Tnk5aU9Ic3ZmUDE3blB3dUh6T0ZHNTBfalUxTjMxalRCeTRWVXBlTXVMc3JRQ3BxTV9fc0tfLTI2R05RRVh2c3hJT2JfcWFDeGM5S0RPRjloODFUazlBSkVzRUtWT1NLcXFYSkg?oc=5",
+     "resume": "",
+     "date": "2026-11-27T19:57:58+01:00",
+     "source": "Conseil constitutionnel",
+     "image": null,
+     "reprises": 4,
+     "score": 12.01,
+     "libertes": true
+    },
+    {
+     "titre": "Le Conseil d’État annule le permis de réaménagement de l’avenue Louis Bertrand à Schaerbeek",
+     "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZzBwYVB0ZFlWbnhJTGxCUXlZd2JSWXFvLUJYV1VtVGNlWkFBV1lMcHd5QkpSR2F2N1hmR1c4REtZZktGZ1JVR1UwSnN0RUhsMUxmSGl0MjVBNVlKX1RkYXB4eHVuVVlVcjM2YmFKdDRLYkJtcWdWbUhudmotamNCWUUzRTRtMmlPUEtObV93YS15Y2RJVlpXNW5FWGhlMUJHSklRck5QY29SLW94andJdUY4QU96MjctSkZTNkt3?oc=5",
+     "resume": "",
+     "date": "2026-11-27T14:12:00+01:00",
+     "source": "BX1",
+     "image": null,
+     "reprises": 3,
+     "score": 4.45,
+     "libertes": false
+    },
+    {
+     "titre": "Veille juridique : la Cour de cassation poursuit son renouvellement du régime juridique de la liberté d’expression du salarié",
+     "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZVBVX1Zma1A2UkIwcnp6ZFQtRkU4UGNXWnUxY1V6VExoc1MwS2s4WXpqSUNhaElicEZhTVBjalVfZzZuWlZONXVsSnJPWk1IUDh2R1VLdU1LZnhJZTNlTUQzMHVoXzFIVV9aV2owOXJaNkQ3REpIOFI3S3BSejZ4ei1hM1czb1FaTkxoNVJtNE5kZ0lKdTRkeE5UWU1zbXM3Wmd5LVd5d1ZacDVjMnJHajlDTy1YcV85VVUyYXhieTJDOXlYaTBGNjNqUUlwRU0?oc=5",
+     "resume": "",
+     "date": "2026-11-29T11:01:48+01:00",
+     "source": "Major Prépa",
+     "image": null,
+     "reprises": 1,
+     "score": 4.21,
+     "libertes": true
+    },
+    {
+     "titre": "Copie privée : pourquoi le Conseil constitutionnel impose de revoir cette loi importante pour les auteurs calédoniens",
+     "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPT2lxSjFZd0hBclNZNUlXSmNYbVdNdEFxakdKNzlabFl0NUt1a1Q0NElKUk9uN3VsTlNaYlVUdVRYU2xnV1lqZC1WLTY1TGhrSmtkN2RhRTFRZFJ6VWYtR1htMS1WTVpCdWhCdzZhMDlyclJPdF8yVlpRdXpaMHhZX3cxRUxFbTB3SjBlOHgwMlJzMGRGbEZKODBFeFUtSk1KTVcwMWozM3RWTmZFZ24zRFZXbkxwZ09DUG9qRThlbkdjOEVWbnFSMks2NF9TREk3NGlrOGhJRHNRM0VJNVlrejd2SVJZdzhsS3pydHJmQnFSbTgyTWdJYl9oTWs4VGNtMGlGTFZ3?oc=5",
+     "resume": "",
+     "date": "2026-11-28T07:01:52+01:00",
+     "source": "Outre-mer La 1ère",
+     "image": null,
+     "reprises": 2,
+     "score": 3.52,
+     "libertes": true
+    },
+    {
+     "titre": "Fonction publique : le Conseil d’État valide le tirage au sort pour remplacer les représentants du personnel en cas de sièges vacants",
+     "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOekVHN0dGSkl4U1U4Z2lzRU9RNFp5dUs1dk03TS1zbEkyaVB2SEt4VHc5T1lhck8tcmZHNk8tRTBaUDB2WDJqMG9Bb1VsQkpaTU9fSEk1b1A3NElJeTFUWlo0UEFMNkFudnh2LTF2MzVieDhyZElSWmJBMl90WlR2dlZpLWhhcDVCcUp2aVlmTXVpQl85Zkl4UVJHTnYxemVWaDJBVm1CZTNHRldoU2VmRVZNT00zT19qUWZ5X1UwcmNjS2wyR0t3SXN0Nkk3ZHVGcmRpQUk3cHVOQXNkR2g2ZVE1VXZpUVQwOWRkRlRKOUVZeXcyOHAwOUlB?oc=5",
+     "resume": "",
+     "date": "2026-11-27T10:18:58+01:00",
+     "source": "Acteurs Publics",
+     "image": null,
+     "reprises": 2,
+     "score": 3.31,
+     "libertes": false
+    },
+    {
+     "titre": "Arménie prospère saisit la Cour constitutionnelle et la CEDH pour contester les résultats des législatives",
+     "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNEFMTVZ0Y0hYVGJGVkl0Nno2TnR3ejdpNEpEdXVKdGNoMTFuX01SeHppcDJ4bHg1UVdERm5zVFgxSHRDV0JsMlBEcEJpRU5JcUtyYzJERV8tQ3lCQTM4a1dWVXVxTXoyZGdJV2xLTkliMVdCVEJzN202eU9xdWh5U1ZaeGRBeWxiUkNQY2hXc0NqVnRGYTdVb2p6bTZHYm5WRkhpWmNnN05GTnBPcHo3UE9sSFd6QXFqakdZRnNnNHhRMEdxVE9rTnczOVM?oc=5",
+     "resume": "",
+     "date": "2026-11-29T08:30:47+01:00",
+     "source": "Nouvelles d'Arménie en Ligne",
+     "image": null,
+     "reprises": 1,
+     "score": 1.55,
+     "libertes": true
+    }
+   ],
+   "a_traduire": []
+  }
+ ]
+}
