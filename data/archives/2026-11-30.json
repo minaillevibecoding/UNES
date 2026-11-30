@@ -1,0 +1,503 @@
+{
+ "date": "2026-11-30",
+ "genere": "2026-11-30T17:09+01:00",
+ "journaux": [
+  {
+   "id": "figaro",
+   "nom": "Le Figaro",
+   "couleur": "#163860",
+   "une": {
+    "fichier": "unes/figaro.jpg",
+    "date": "2026-11-30",
+    "source": "https://static.milibris.com/thumbnail/issue/a9fa5043-eb5b-4785-b561-63f862268ddb/front/catalog-cover-large.jpeg"
+   },
+   "articles": [
+    {
+     "titre": "EN DIRECT - Procès en appel de Nicolas Sarkozy dans l’affaire du «financement libyen» : l’ex-président, condamné à cinq ans de prison, se pourvoit en cassation",
+     "lien": "https://www.lefigaro.fr/actualite-france/en-direct-proces-en-appel-du-financement-libyen-l-ex-president-nicolas-sarkozy-fixe-sur-son-sort-ce-lundi-20261130",
+     "resume": "Comme en première instance, le chef d’accusation d’«association de malfaiteurs» a été retenu par la cour d’appel contre Nicolas Sarkozy. Brice Hortefeux et Claude Guéant sont aussi reconnus coupables d’association de malfaiteurs.",
+     "date": "2026-11-30T15:46:54+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/11/30/b98cc65f9d75f1f83badd10e5295cb6c78d91959a037017152edfe797f5ddbc9.jpg"
+    },
+    {
+     "titre": "Sarkozy, Hortefeux, Guéant, Woerth : ce qu’il faut retenir des peines prononcées en appel dans l’affaire du «financement libyen»",
+     "lien": "https://www.lefigaro.fr/actualite-france/sarkozy-hortefeux-gueant-woerth-ce-qu-il-faut-retenir-des-peines-prononcees-en-appel-dans-l-affaire-du-financement-libyen-20261130",
+     "resume": "Nicolas Sarkozy a été condamné ce lundi en appel à cinq ans d’emprisonnement, comme en première instance, dans l’affaire du financement libyen. Le Figaro fait le point sur les sanctions infligées aux principaux prévenus.",
+     "date": "2026-11-30T17:08:37+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/orig/2026/11/30/3e0c0b17d38b1bc7337f576bde87b592910d998c3e317eb208a841c27c3f24ad.JPG"
+    },
+    {
+     "titre": "Carla Bruni, Aurélien Enthoven, ses fils Louis et Jean Sarkozy… Le clan de Nicolas Sarkozy (presque) au complet au palais de justice de Paris",
+     "lien": "https://madame.lefigaro.fr/celebrites/actu-people/carla-bruni-ses-fils-louis-et-jean-sarkozy-aurelien-enthoven-le-clan-de-nicolas-sarkozy-presque-au-complet-au-palais-de-justice-de-paris-20261130",
+     "resume": "Ce lundi 30 novembre avait lieu le procès en appel de Nicolas Sarkozy dans le cadre de l’affaire du financement libyen. L’ancien chef d’État est arrivé au palais de justice de Paris accompagné des membres de sa famille.",
+     "date": "2026-11-30T16:24:13+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/orig/2026/11/30/e38c0da4957a7d4bde1ec66f8ebca638effc5345689e4c9076403cb76338e5ea.jpg"
+    },
+    {
+     "titre": "« C’est un homme de droite dans un territoire de droite » : sur la Côte d’Azur, aux sources de la « Lisnardmania »",
+     "lien": "https://www.lefigaro.fr/nice/c-est-un-homme-de-droite-dans-un-territoire-de-droite-sur-la-cote-d-azur-aux-sources-de-la-lisnardmania-20261130",
+     "resume": "Longtemps cantonné à son statut d’élu local, le maire de Cannes voit désormais ses ambitions nationales prises au sérieux. Dans ce bastion historique de la droite, son ascension suscite autant d’enthousiasme que de crispations.",
+     "date": "2026-11-30T11:45:09+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2002_crop/2026/11/30/be99a1f83b1c90b6f905c1c3c310a860b286b1566a58cc1d8451a501e923ecc8.jpg"
+    },
+    {
+     "titre": "EN DIRECT - Présidentielle 2027 : Lisnard prend le dessus sur Philippe en cas de candidature unique de la droite et du centre, selon un sondage",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-les-candidats-du-centre-et-de-la-droite-autour-de-gerard-larcher-pour-sortir-de-l-impasse-20261130",
+     "resume": "Le président du Sénat Gérard Larcher réunit lundi soir les quatre prétendants à l’Élysée du centre et de la droite Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau pour tenter de trouver une solution qui permettrait de présenter une…",
+     "date": "2026-11-30T16:43:03+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/11/30/02c7257195ddf00cb020cca3f3ae1f23d778f1ad9c88d684bf5059c3e32871e8.jpg"
+    },
+    {
+     "titre": "Tickets de métro, abonnements Navigo : les tarifs des transports publics franciliens vont encore augmenter en 2027",
+     "lien": "https://www.lefigaro.fr/conjoncture/tickets-de-metro-abonnements-navigo-les-tarifs-des-transports-publics-franciliens-vont-encore-augmenter-en-2027-20261130",
+     "resume": "La progression des tarifs résulte de l’indexation automatique de ces derniers à l’inflation majorée d’un point.",
+     "date": "2026-11-30T16:12:21+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/orig/2026/11/30/385f80ff39d46e5ea7f136546cb2d9d8ebc06dc88e1225d31dd41f464ffd4805.JPG"
+    }
+   ],
+   "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+  },
+  {
+   "id": "monde",
+   "nom": "Le Monde",
+   "couleur": "#111111",
+   "une": {
+    "fichier": "unes/monde.webp",
+    "date": "2026-12-01",
+    "source": "https://www.frontpages.com/t/2026/11/30/le-monde-1400369ka@2x.webp"
+   },
+   "articles": [
+    {
+     "titre": "EN DIRECT, Nicolas Sarkozy condamné à cinq ans d’emprisonnement ferme dans l’affaire du financement libyen : « Prononcée sans exécution provisoire, la peine d’emprisonnement sera suspendue si l’ancien président fait un pourvoi »",
+     "lien": "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-proces-en-appel-de-nicolas-sarkozy-dans-l-affaire-du-financement-libyen-le-president-de-la-cour-a-commence-la-lecture-de-l-arret_6816615_3224.html",
+     "resume": "Nicolas Sarkozy est, comme en première instance, reconnu coupable d’« association de malfaiteurs ». Ses avocats ont annoncé qu’il souhaitait se pourvoir en cassation. Claude Guéant, ancien secrétaire général de l’Elysée, et Brice Hortefeux, ancien ministre,…",
+     "date": "2026-11-30T13:53:13+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/11/30/515/0/6181/3090/644/322/60/0/806a6fb_ftp-1-3vhcyr8l50ql-c4bb70581258453dbec3266704b08611-1-d6b44107c5e24674a6e0b0231de318cd.jpg"
+    },
+    {
+     "titre": "Après la défaite de Pedro Sanchez en Espagne, les partis de gauche français dénoncent l’alliance entre la droite et l’extrême droite espagnoles",
+     "lien": "https://www.lemonde.fr/politique/article/2026/11/30/apres-la-defaite-de-pedro-sanchez-en-espagne-les-partis-de-gauche-francais-denoncent-l-alliance-entre-la-droite-et-l-extreme-droite-espagnoles_6816644_823448.html",
+     "resume": "Les formations de gauche, divisées en France, ont unanimement exprimé leur « tristesse », lundi, au lendemain des législatives espagnoles. Des élections qui ont abouti à la victoire du Parti populaire et à la percée historique de Vox, allié du RN au…",
+     "date": "2026-11-30T16:00:04+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/11/28/670/0/6808/3404/644/322/60/0/16d4fde_ftp-1-kpmkrgunj9tp-afp-d8w8684.jpg"
+    },
+    {
+     "titre": "« Le plus grand match disputé à Twickenham au cours de ce siècle » : la finale entre le XV de France et l’Afrique du Sud encensée par la presse internationale",
+     "lien": "https://www.lemonde.fr/sport/article/2026/11/30/le-plus-grand-match-dispute-a-twickenham-au-cours-de-ce-siecle-la-presse-etrangere-extatique-apres-la-finale-france-afrique-du-sud_6816623_3242.html",
+     "resume": "La finale du Championnat des nations, qui s’est soldée dimanche par un succès sur le fil de l’équipe de France, est décrite comme un nouvel épisode « épique » de la « rivalité phare du rugby mondial ».",
+     "date": "2026-11-30T11:48:49+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/11/30/271/0/2989/1494/644/322/60/0/9e114bd_ftp-1-fcgqyaa6mcsk-afp-d8zr2t4.jpg"
+    },
+    {
+     "titre": "Rima Hassan condamnée à six mois de prison avec sursis, sans peine d’inéligibilité, pour apologie du terrorisme",
+     "lien": "https://www.lemonde.fr/societe/article/2026/11/30/rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme_6816616_3224.html",
+     "resume": "A la fin du mois de mars, sur X, elle avait publié une citation attribuée au Japonais Kozo Okamoto, seul rescapé du commando-suicide d’un attentat meurtrier qui avait tué 26 personnes en 1972 à l’aéroport de Tel-Aviv.",
+     "date": "2026-11-30T10:57:10+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/10/19/169/0/2816/1408/644/322/60/0/762fc20_ftp-1-vasv7xixbo03-2026-10-19t072638z-902832266-rc266oaej3o2-rtrmadp-3-france-politics-hassan.JPG"
+    },
+    {
+     "titre": "La politique d’hébergement d’urgence d’Emmanuel Grégoire à Paris : trouver des places « partout où c’est possible » au prix de tensions avec riverains et ONG",
+     "lien": "https://www.lemonde.fr/politique/article/2026/11/30/hebergement-d-urgence-a-paris-la-politique-a-marche-forcee-d-emmanuel-gregoire_6816596_823448.html",
+     "resume": "Pour tenir ses promesses, le maire socialiste de Paris se targue d’avoir créé près de 2 000 places d’accueil d’urgence depuis son élection, en mars, avec des mesures à marche forcée.",
+     "date": "2026-11-30T06:00:05+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/11/28/345/0/3071/1535/644/322/60/0/8f1b50b_upload-1-b4pq7muvug1n-004-5h9a0251-millerand.jpg"
+    },
+    {
+     "titre": "Présidentielle 2027 : Bruno Retailleau, bousculé par David Lisnard dans les sondages, croit encore à une remontée",
+     "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/30/presidentielle-2027-bruno-retailleau-bouscule-par-david-lisnard-dans-les-sondages-croit-encore-a-une-remontee_6816635_6205049.html",
+     "resume": "Dépassé par le maire de Cannes dans les intentions de vote, le candidat Les Républicains se donne jusqu’en février pour faire bouger les choses. Lundi soir, lors de la réunion organisée par Gérard Larcher avec les trois autres candidats de la droite et du…",
+     "date": "2026-11-30T14:30:05+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/11/13/1000/0/6000/3000/644/322/60/0/233cf7b_upload-1-6398gn5w3vhj-cbi1356091.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+   "id": "croix",
+   "nom": "La Croix",
+   "couleur": "#c8102e",
+   "une": {
+    "fichier": "unes/croix.jpg",
+    "date": "2026-11-30",
+    "source": "https://img.kiosko.net/2026/11/30/fr/lacroix.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "« Profiter de l’Avent pour s’extraire du bruit politique et médiatique »",
+     "lien": "https://www.la-croix.com/a-vif/profiter-de-l-avent-pour-sextraire-du-bruit-politique-et-mediatique-20261130",
+     "resume": "Entre réseaux sociaux et chaînes d’information en continu, l’actualité politique sature nos esprits bien avant la présidentielle. L’Avent offrirait-il une voie pour retrouver silence et discernement face à la fatigue informationnelle, se demande le père…",
+     "date": "2026-11-30T17:05:14+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/11/30/2602122-pour-le-pere-laurent-stalla-bourdillon-la-fatigue-.jpg"
+    },
+    {
+     "titre": "Reçu au Vatican par Léon XIV, le chancelier allemand défend l’aide militaire à l’Ukraine",
+     "lien": "https://www.la-croix.com/religion/recu-au-vatican-par-leon-xiv-le-chancelier-allemand-defend-l-aide-militaire-a-lukraine-20261130",
+     "resume": "Reçu ce lundi 30 novembre 2026 par Léon XIV, le chancelier allemand Friedrich Merz dit avoir expliqué au pape que le soutien à Kiev ne visait pas à prolonger la guerre. Une insistance qui renvoie à la ligne tout en retenue du Saint-Siège sur le conflit.",
+     "date": "2026-11-30T16:56:05+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/11/30/2602288-leon-xiv-avec-le-chancelier-allemand-friedrich-mer.jpg"
+    },
+    {
+     "titre": "Législatives en Espagne : Alberto Nunez Feijoo, l’homme qui a fait tomber Pedro Sanchez",
+     "lien": "https://www.la-croix.com/international/legislatives-en-espagne-alberto-nunez-feijoo-l-homme-qui-a-fait-tomber-pedro-sanchez-20261130",
+     "resume": "Le vainqueur des élections législatives espagnoles de ce dimanche 29 novembre 2026, et qui a réalisé une bonne partie de sa carrière politique en Galice, va devoir composer avec une extrême droite pressante. Un défi politique majeur pour un homme réputé pour…",
+     "date": "2026-11-30T16:24:47+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/11/30/2602232-alberto-nunez-feijoo-leader-du-parti-populaire-esp.jpg"
+    },
+    {
+     "titre": "Crime contre l’humanité : le Liban arrête un ancien général syrien poursuivi en France",
+     "lien": "https://www.la-croix.com/international/crime-contre-l-humanite-le-liban-arrete-un-ancien-general-syrien-poursuivi-en-france-20261130",
+     "resume": "Le Liban a procédé lundi 30 novembre à l’arrestation de Bassam al Hassan, ex-général syrien visé par un mandat d’arrêt international émis par la France pour son implication présumée dans des attaques chimiques sous le régime de Bachar al-Assad.",
+     "date": "2026-11-30T16:22:43+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/11/30/2602328-damas-en-2024-le-liban-a-procede-lundi-30-novembre.jpg"
+    },
+    {
+     "titre": "Au Mali, les mercenaires russes paient un lourd tribut dans la lutte contre les djihadistes",
+     "lien": "https://www.la-croix.com/international/au-mali-les-mercenaires-russes-paient-un-lourd-tribut-dans-la-lutte-contre-les-djihadistes-20261130",
+     "resume": "Au moins 349 combattants russes ont été tués au Mali en trois ans, révèlent les données piratées de l’agence russe de statistiques, alors que Moscou ne communique pas sur ses pertes.",
+     "date": "2026-11-30T16:12:29+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/11/30/2602308-une-camionnette-de-rebelles-touaregs-du-front-de-l.jpg"
+    },
+    {
+     "titre": "Présidentielle 2027 : la prière de campagne de Gabriel Attal",
+     "lien": "https://www.la-croix.com/a-vif/presidentielle-2027-la-priere-de-campagne-de-gabriel-attal-20261130",
+     "resume": "Dans sa chronique politique hebdomadaire LE ROYAUME ET LA CITE, Loup Besmond de Senneville revient sur l’échange à fleuret moucheté entre Édouard Philippe et Gabriel Attal au sujet de leur foi personnelle.",
+     "date": "2026-11-30T16:04:39+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/10/26/2573007-loup-besmond-de-senneville-est-redacteur-en-chef-a.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
+  },
+  {
+   "id": "equipe",
+   "nom": "L'Équipe",
+   "couleur": "#e2001a",
+   "une": {
+    "fichier": "unes/equipe.jpg",
+    "date": "2026-11-30",
+    "source": "https://img.kiosko.net/2026/11/30/fr/l_equip.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "Christophe Laussucq se rapproche de Castres et devrait remplacer Xavier Sadourny",
+     "lien": "https://www.lequipe.fr/Rugby/Actualites/Christophe-laussucq-se-rapproche-de-castres-et-devrait-remplacer-xavier-sadourny/1747520#at_medium=RSS_feeds",
+     "resume": "INFO L'ÉQUIPE. Christophe Laussucq, l'ancien entraîneur de la défense de l'UBB devrait remplacer Xavier Sadourny, le manager de Castres. Le club tarnais, treizième de Top 14 a gagné un seul de ses sept derniers matches.",
+     "date": "2026-11-30T16:49:22+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/christophe-laussucq-devrait-devenir-le-nouvel-homme-fort-de-castres-r-perrocheau-l-equipe/1500000002664228/29:5,1971:1299-828-552-75/88ca1.jpg"
+    },
+    {
+     "titre": "Où et quand suivre les Mondiaux par équipes mixtes en tennis de table ?",
+     "lien": "https://www.lequipe.fr/Tennis-de-table/Actualites/Ou-et-quand-suivre-les-mondiaux-par-equipe-mixte-en-tennis-de-table/1747497#at_medium=RSS_feeds",
+     "resume": "À une semaine des WTT Finals de Hongkong, la délégation française participe aux Mondiaux de tennis de table par équipes mixtes. Retrouvez ici toutes les informations concernant le tournoi.",
+     "date": "2026-11-30T16:45:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/les-francais-n-ont-jamais-atteint-le-podium-depuis-la-creation-de-la-coupe-du-monde-par-equipes-mixtes-e-garnier-l-equipe/1500000002664193/0:0,2000:1333-828-552-75/d391a.jpg"
+    },
+    {
+     "titre": "Cristiano Ronaldo a partagé un entraînement avec son fils pour la première fois avec l'équipe première de Al-Nassr",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Cristiano-ronaldo-a-partage-un-entrainement-avec-son-fils-pour-la-premiere-fois-avec-l-equipe-premiere-de-al-nassr/1747508#at_medium=RSS_feeds",
+     "resume": "Convoqué par Ange Postecoglou pour participer à une séance de l'équipe première d'Al-Nassr, Cristiano Ronaldo Jr. a retrouvé son père sur les terrains du centre d'entraînement du club saoudien. Une première pour le jeune attaquant de 16 ans.",
+     "date": "2026-11-30T16:10:11+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "PSG : Désiré Doué est arrivé à Doha pour se faire opérer",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Psg-desire-doue-est-arrive-a-doha-pour-se-faire-operer/1747507#at_medium=RSS_feeds",
+     "resume": "Victime d'une rupture du ligament croisé antérieur du genou droit le 21 novembre lors du déplacement du PSG à Nice, Désiré Doué est arrivé dans la capitale qatarienne pour se faire opérer à la clinique Aspetar.",
+     "date": "2026-11-30T16:08:14+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/desire-doue-sous-le-maillot-du-psg-a-reau-l-equipe/1500000002664211/0:0,2000:1333-828-552-75/5512a.jpg"
+    },
+    {
+     "titre": "Le recordman du monde du marathon Sabastian Sawe toujours blessé et dans le flou pour sa reprise",
+     "lien": "https://www.lequipe.fr/Athletisme/Actualites/Le-recordman-du-monde-du-marathon-sabastian-sawe-toujours-blesse-et-dans-le-flou-pour-sa-reprise/1747501#at_medium=RSS_feeds",
+     "resume": "Blessé et forfait pour le marathon de Berlin après une fracture de fatigue aux tibias, le recordman du monde de la discipline Sabastian Sawe a expliqué ne pas savoir quand il pourrait reprendre l'entraînement.",
+     "date": "2026-11-30T15:52:15+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Les petits secrets d'un grand essai face à l'Afrique du Sud",
+     "lien": "https://www.lequipe.fr/Rugby/Article/Six-choses-que-vous-n-avez-peut-etre-pas-vues-sur-l-essai-du-titre-de-l-equipe-de-france/1747403#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-11-30T15:46:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    }
+   ],
+   "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
+  }
+ ],
+ "sections": [
+  {
+   "id": "monde",
+   "titre": "Actualité principale",
+   "sous_titre": "Les informations les plus importantes, partout dans le monde",
+   "items": [
+    {
+     "titre": "Les images de la démission de Pedro Sanchez du poste de secrétaire général du Parti socialiste espagnol",
+     "lien": "https://www.lemonde.fr/international/video/2026/11/30/les-images-de-la-demission-de-pedro-sanchez-secretaire-general-du-parti-socialiste-ouvrier-espagnol_6816631_3210.html",
+     "resume": "Le premier ministre espagnol sortant a annoncé, lors d’une réunion, lundi matin, du comité exécutif du Parti socialiste ouvrier espagnol sa démission du poste de secrétaire général du parti après la défaite de son parti.",
+     "date": "2026-11-30T13:56:46+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/11/30/307/0/3660/1830/644/322/60/0/fb815d7_ftp-1-u3rxcdau5yaj-2026-11-30t105619z-291706759-rc2ayoa62k1j-rtrmadp-3-spain-election-psoe.JPG",
+     "reprises": 13,
+     "score": 52.33
+    },
+    {
+     "titre": "Financement libyen : Sarkozy condamné en appel à cinq de prison ferme, pas de mandat de dépôt",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261130-financement-libyen-sarkozy-condamn%C3%A9-en-appel-%C3%A0-cinq-de-prison-ferme-pas-de-mandat-de-d%C3%A9p%C3%B4t",
+     "resume": "La cour ​d'appel de Paris a condamné ​lundi Nicolas Sarkozy à cinq ans de prison ferme, ​sans mandat ‌de dépôt, pour \"association ⁠de malfaiteurs\" dans l'affaire du financement ‌présumé par la Libye de ⁠sa campagne présidentielle de 2007.",
+     "date": "2026-11-30T15:58:51+01:00",
+     "source": "france24.com",
+     "image": "https://s.france24.com/media/display/ba5ecdec-ecc9-11f1-967c-f3f429403790/w:1024/p:16x9/FR-20261130-150114-151234-CS.jpg",
+     "reprises": 3,
+     "score": 19.2
+    },
+    {
+     "titre": "En Israël, les négociations pour un gouvernement d’union avec le parti de Benyamin Nétanyahou sont dans une « impasse », selon Gadi Eisenkot",
+     "lien": "https://www.lemonde.fr/international/article/2026/11/30/en-israel-les-negociations-pour-un-gouvernement-d-union-avec-le-parti-de-benyamin-netanyahou-sont-dans-une-impasse-selon-gadi-eisenkot_6816647_3210.html",
+     "resume": "Par ailleurs, l’ancien chef d’état-major de l’armée israélienne s’est engagé lundi, s’il accédait au pouvoir, à « détruire » les capacités du mouvement islamiste palestinien Hamas dans la bande de Gaza.",
+     "date": "2026-11-30T16:16:59+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/11/30/320/0/3845/1922/644/322/60/0/7cda102_ftp-1-d3vozmgtugdz-2026-11-30t135715z-1859848361-rc2cyoa2xmpp-rtrmadp-3-israel-politics.JPG",
+     "reprises": 6,
+     "score": 12.12
+    },
+    {
+     "titre": "Kim Jong-un, dirigeant nord-coréen, va réaliser sa première « visite d’Etat » en Chine",
+     "lien": "https://www.lemonde.fr/international/article/2026/11/30/le-dirigeant-nord-coreen-kim-jong-un-va-realiser-sa-premiere-visite-d-etat-en-chine_6816630_3210.html",
+     "resume": "Son homologue chinois, Xi Jinping, se prépare à le recevoir, lundi. Le niveau cérémoniel sera plus élevé que les cinq fois précédentes, les deux dirigeants prévoyant d’échanger sur les relations bilatérales et « des questions d’intérêt commun », d’après Pékin.",
+     "date": "2026-11-30T12:56:20+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/11/30/92/0/6526/3263/644/322/60/0/2ee0545_ftp-1-khsr6gvdal9p-afp-d8zn99e.jpg",
+     "reprises": 4,
+     "score": 7.1
+    },
+    {
+     "titre": "Rodrigo Duterte, l’ancien président des Philippines, plaide non coupable devant la CPI à l’ouverture de son procès pour crimes contre l’humanité",
+     "lien": "https://www.lemonde.fr/international/article/2026/11/30/rodrigo-duterte-l-ancien-president-des-philippines-plaide-non-coupable-devant-la-cpi-a-l-ouverture-de-son-proces-pour-crimes-contre-l-humanite_6816636_3210.html",
+     "resume": "Alors que la Cour pénale internationale entend des dizaines de témoins, les familles des victimes espèrent que ce procès inédit marquera un tournant dans la lutte contre l’impunité aux Philippines.",
+     "date": "2026-11-30T14:36:42+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/11/30/191/0/3875/1937/644/322/60/0/e8ad55c_ftp-1-oebtu80tch1o-2026-11-30t113010z-1104090674-rc2ayoay6bb4-rtrmadp-3-warcrimes-philippines-duterte-reax.JPG",
+     "reprises": 4,
+     "score": 6.73
+    },
+    {
+     "titre": "EN DIRECT, guerre en Ukraine : derniers passages entre l’Estonie et la Russie avant la fermeture de la frontière",
+     "lien": "https://www.lemonde.fr/international/live/2026/11/30/en-direct-guerre-en-ukraine-sous-les-bombardements-russes-la-population-subit-coupures-d-electricite-et-temperatures-negatives_6816226_3210.html",
+     "resume": "L’Estonie laisse passer lundi les derniers voyageurs vers la Russie avant la fermeture de sa frontière orientale ; celle-ci a été décidée après qu’a été déjouée, début novembre, une tentative présumée de sabotage contre une usine de drones près de Tallinn,…",
+     "date": "2026-11-30T11:28:14+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/11/30/1319/0/7895/3947/644/322/60/0/f42d06f_ftp-1-sqauksbfgil3-afp-d92a2wf.jpg",
+     "reprises": 3,
+     "score": 5.63
+    }
+   ],
+   "a_traduire": []
+  },
+  {
+   "id": "ia",
+   "titre": "Intelligence artificielle",
+   "sous_titre": "Modèles, entreprises, régulation, recherche",
+   "items": [
+    {
+     "titre": "OpenAI accuse Apple de tout faire pour empêcher le lancement de ses futurs appareils IA",
+     "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVGxWMHA1S3FBUHctM1BQb2h1S016akthalRWT1FoMl9lZ0pJQTZQeGdzai1uOHZaOU9PaS1Vel9tQVQ4UFAzU3A4V3lBLUFER1diVU1OV2JfdXBXX3gxX2dhN2xxc3UyM2VibmtjWWpTaVN4NUxZU1VxNENFZlhiTzRmdkRyS0I0TVdCT01mNUsxQXVHM29HamZXUE5mNVFmLWtaakNGYjRLOFJWQUV5eDlKS1ZCeXhNeGtmSnVCVkItZw?oc=5",
+     "resume": "",
+     "date": "2026-11-30T12:15:39+01:00",
+     "source": "Siècle Digital",
+     "image": null,
+     "reprises": 7,
+     "score": 17.39
+    },
+    {
+     "titre": "Anthropic instaure un délai de 14 jours pour encadrer l'auto-amélioration de ses modèles d'IA",
+     "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxORGdhN2RSZkN2Qk5qUU1DdnUtb1dMdW5FakV2M2VIcUtYam80ZVpSRlRuakRKQzQ1and5cEhFeTFPWnRrLTNKX01fTW9hNy1DSC1jVXo3WUplQ3pfalNsMGh6dVZfODlFUWJycGlwU3pBUC1qV2x6Sjh0elFDNmY4NFhBaHBpdTk0T0dncm11SXFycmcwU0FOWm9XR0V1ckMxZThfYUFaWnR3dWJaRjc5S3A2Y0VwazNSeHhfOFRsTzVPQkpMNXVvamVwc2ZWWkU4LTBtVk9idTVjeHpUektNck02SFRzMTVjejBTTENFVzduVVA2VUtZRG5aSVNGd0EwZXEwSzFR0gGGAkFVX3lxTE5EZ2E3ZFJmQ3ZCTmpRTUN2dS1vV0x1bkVqRXYzZUhxS1hqbzRlWlJGVG5qREpDNDVqd3lwSEV5MU9adGstM0pfTV9Nb2E3LUNILWNVejdZSmVDel9qU2wwaHp1Vl84OUVRYnJwaXBTekFQLWpXbHpKOHR6UUM2Zjg0WEFocGl1OTRPR2dybXVJcXJyZzBTQU5ab1dHRXVyQzFlOF9hQVpadHd1YlpGNzlLcDZjRXBrM1J4eF84VGxPNU9CSkw1dW9qZXBzZlZaRTgtMG1WT2J1NWN4elR6S01yTTZIVHMxNWN6MFNMQ0VXN25VUDZVS1lEblpJU0Z3QTBlcTBLMVE?oc=5",
+     "resume": "",
+     "date": "2026-11-30T15:34:00+01:00",
+     "source": "Boursorama",
+     "image": null,
+     "reprises": 3,
+     "score": 11.81
+    },
+    {
+     "titre": "Anthropic prévoierait de faire une annonce concernant la sécurité du chiffrement post-quantique",
+     "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPYVlSWFpGelpaQl9neVIxdWhyTDJTbzQ1YnlnSWR0Ym9yajlGTXUwTHA1UHJpM0tQM0RocVh0TlVnckNDUnB6bmFGXzRWYlNsNW52Ui1pZ19zbGxDTmlOR0JHT0NnaVllQnhmS0prRVQtT056R2l6Y3M2aG1PVERsTGxDVFFadzc2TGFvQ3c3WkNBcFMxaWNUSzY2X2c1cGpCdEEwSGpwZkozNG5UUmxZVUhuTVRrR3ZnVHRjVVN3RmF1enNPNlVqUjJob2kzc2EtSzRxeTh2T0ZpOUNqN3h0ZURId0FEU1pvYVBqWkpET1FXWnRWbi1RY0hFRU9uYzVrSTk40gGIAkFVX3lxTFBjWVpybUhSLThYNGlHYWx6WlBFVnY4VjZkNFJZbTNHUWVnTXp5bXY5WUtpN3NZbkwwc1hiT3A3NGVyMjVBajcwaFN1bUt3OWNCYm9DYlBnTVp4MDQ2LVBwZGdYRm9xd2tzVVpLREpCT0pZWHFHTUdzdGZuMC1jMkZ0UmxxZXhmcW1SZkdkUlNlbWc1Nlc5WlYzT3Mtb3RpcEpKNGZyYlR2ellQTjlDZFRrdjA5Q2kzek4tc3RoU2pueEc3WG1sRGRySFBjVU5Xd3N6U2I5amJ1dkR0eHhCdm5yNW1KQkJvWjVlZi1WNzdEa3pxYklIa0NvRktZTVNYWWZsN1BmZ2NuWg?oc=5",
+     "resume": "",
+     "date": "2026-11-30T16:22:22+01:00",
+     "source": "Boursorama",
+     "image": null,
+     "reprises": 2,
+     "score": 4.96
+    },
+    {
+     "titre": "Les Bourses américaines ouvrent en hausse, la reprise de l’intelligence artificielle (IA) se poursuivant après une séance mouvementée",
+     "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTHNwOHFqR01IVWMxMGZUbTBFaGEtNS16d1YyZGdNaUNyYWNKNEFSb1NJbVNnN0JuZ0dJSVE3S1hFNE9LTndmQmNGUVFrenFsZV96a2xNdEo5OURMUWFiQWVaZWFDeVhnTHJUaFczU0txMGJ5aVdyeXhGSWF6Z0ItYjZIeTM5UkdBWnh4RzdEYXhKZ3ZUN0JnMEwwN1hWUGFlc1VzOTVhUjBtbGxhSGlCY3AwcDljb0tHWS1hVDRzYUx2d0pHTGxJdkhraGE3TWRXazlya2taY0NBQ1V0eENJanJBWUtLYi1VSWtXTg?oc=5",
+     "resume": "",
+     "date": "2026-11-30T15:33:28+01:00",
+     "source": "Zonebourse Suisse",
+     "image": null,
+     "reprises": 3,
+     "score": 4.54
+    },
+    {
+     "titre": "« OpenAI et Anthropic ne sont pas nos compétiteurs » : comment Sierra veut imposer les agents IA pour la relation client",
+     "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRU5NLTZBQ1REdGFqUzVDQVRuOFJVejR2dm4zQWxnVXdla0ZrcWl4d0VzMzZLaTRXX3lJOVc4enF6TW9TVzBsekdPUVZYR2ZubHpjbEI2QnZHRmc4Ymt3Zm55b2F4dmhaQlhyRTVfWVNrdWlqTU9fdEllX09IRHZQNVU5Q0VINWpTVEZKcmE3UzA3aEZpRE1raGIxcnFXSXBzREYxUUtaSl9GMW4xWUZrZ1lraGRxUnVNM1diTXpoZ0JtaEdtWU5xNkRFQWZTUVlXYkE3ZGZKSHRUaGJJd1JOR0MzZkdPREJZZ3BRUTgxR0t1V3c?oc=5",
+     "resume": "",
+     "date": "2026-11-30T15:05:52+01:00",
+     "source": "Les Echos",
+     "image": null,
+     "reprises": 1,
+     "score": 3.51
+    }
+   ],
+   "a_traduire": [
+    {
+     "titre": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+     "lien": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+     "resume": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+     "date": "2026-11-30T16:59:45+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.6
+    },
+    {
+     "titre": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+     "resume": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI,…",
+     "date": "2026-11-30T16:10:04+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.58
+    },
+    {
+     "titre": "Musk Says Aschenbrenner Is Right About AI but Timing “Matters Immensely.” That’s the Risk in His Anthropic Bet",
+     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSndUWUFkclNhRGMzeGRiZXhiQjZjaUVFYjZtM1FxSlRXZzdFVlh2c2tINFo5aDVyOTVyTHA1cXNCZ0lseVl4ODRKa0FGYml5TXo1aTBGbHUtblJFVEhlUDU5LTRXYzRDVjBJTmRfZzBLYVF3RGY3Uy1wTFRQOERRWGJCRnlQcGpUeFl3WEJsVzhnX2F4bmpKUHFROG0xOFVqNHlHcHVUcl9QVDhMRG5MQjh4MUhXSVdGNVU3cjdzRFdlaWZsWHBvX2lkN0NldHM5Nnc?oc=5",
+     "resume": "",
+     "date": "2026-11-30T11:23:51+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.5
+    },
+    {
+     "titre": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+     "lien": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+     "resume": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
+     "date": "2026-11-30T16:45:19+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.46
+    },
+    {
+     "titre": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+     "resume": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles:…",
+     "date": "2026-11-30T16:03:11+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.45
+    }
+   ]
+  },
+  {
+   "id": "droit",
+   "titre": "Actualité juridique",
+   "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
+   "items": [
+    {
+     "titre": "Obstruction à une chasse à courre : la Cour de cassation confirme la condamnation d’une militante, ce que risque un opposant poursuivi (arrêt du 17 novembre 2026)",
+     "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPT1lUVWY5M18zZ0p1Mk81NW5lTVNVc3VzYWc1d3VVdW91SC1VMUVYSi1VNG1PZkFwa1JYTW1zMWpySzVWZWYzSmR2NG5OMlZmTnAyc3NBemY0V29NWm1WMktXeWlnLXF0Yk0yOGloWUpSRHNTQTVjMjdNdlFEeHZoeVR3b1Bxb1ltUFg4UlFVdnJINmxzY1BxMFlYNFFoVjlWSXlERUlUa2c1SllvN3B0S2pWSUUzWE1IbzhTLUFMV0Y2RmhteU1KQzQwdFpXOTA2?oc=5",
+     "resume": "",
+     "date": "2026-11-30T15:10:00+01:00",
+     "source": "Hassan KOHEN",
+     "image": null,
+     "reprises": 6,
+     "score": 18.27,
+     "libertes": false
+    },
+    {
+     "titre": "Pas ciblé mais pas épargné non plus: la Cour de cassation reconnaît le harcèlement moral au travail d'un salarié, même s'il n'était pas personnellement visé",
+     "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQMjdyeEs1YkgzcXFkT1ExYk1zMDd4a3AyU21nYTZhNVJwZ0VpYkpjQmg3cUcyWUtKelMzeS1qYmtNSE14Z2lka195LW9mYzlwRlpQTS0xRF9iTllwYmVNWlhQS2piRkNLMUItRjZ3WFpuZW5aTzRpTzhvMHRUNGRjbkl3eVZFQ0VaTHNqZXJaSkV6S2doXzRtaXlPU3BLZGhEVmxZSElKUnB4MkdLUUQwYkZpRVFNaEcyd2lZbDFYelEyNlNPeFA0X3JfdHdrLWg5SjZOWG5MeGVyVXN2ZGdGZzRVYmgyV3dlLVI1eGRnRkRiVU9lWkJuNVdHTVZqR3RxMTZJS1B1aFFITkV6dHRfQmZVYlF2aGloNzc2OEtBUmhjRFBGcHprXzFPNXhrTnhja2xVTS1WVjI?oc=5",
+     "resume": "",
+     "date": "2026-11-30T14:34:48+01:00",
+     "source": "BFM",
+     "image": null,
+     "reprises": 2,
+     "score": 5.72,
+     "libertes": false
+    },
+    {
+     "titre": "L’annulation des élections municipales de Tergnier devant le Conseil d’État",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMjEtS3dPV0tJaFJ2OUtfbERxUEJtSWpCb2VIQXRldjdzeVhpTW9zbk1iVVM2emY4S05mQXVSY1NFZzFUSmZpS1RuZkQwWGk2bWhWUTdac1BVWUpTUndtSGtHUzNxX0JKU2ttVVpyVEJJak0wTTh6VGM2dk5Oank0OFBWdmVuR3Q1N1RleHNpVzEtUmR1bzM1NVV0enRiNkJLZlZpMkdqeFlfNG1DVDI1Y1pydGszSUtCQWJrUFNoaVdGczRNSFN5TEFn?oc=5",
+     "resume": "",
+     "date": "2026-11-30T16:54:42+01:00",
+     "source": "L'Aisne nouvelle",
+     "image": null,
+     "reprises": 3,
+     "score": 5.22,
+     "libertes": false
+    },
+    {
+     "titre": "QPC : exonération du paiement de la rémunération pour copie privée en Nouvelle-Calédonie",
+     "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNnJKTzBEdU1qY2l5T3N6X1AzVVNXREtoZWo5emRsMlJnYkRNaFVxenc0UmI3ampMM1BBY01OeExybGRTRmlOTHlKR0U4SktpenAzX1ZsQ09UYXZvUXBHeFo4YXlacU1mZ3M0aVUtZTh0dFM1Ykg3RmZsUEdOTUZHeXBFblN3YlJlbjQ1VUQxVE1YU1l2OTF2a3BsM205NzAxYW5EZmlLMHIwX0JzNlR0VlVlVjVTUmJ2d0t6Z1dua0dPTWRQbU1pMVdVWjhscEk0S0VGbw?oc=5",
+     "resume": "",
+     "date": "2026-11-30T07:01:51+01:00",
+     "source": "LE MONDE DU CHIFFRE",
+     "image": null,
+     "reprises": 2,
+     "score": 4.1,
+     "libertes": true
+    },
+    {
+     "titre": "Seine-Saint-Denis. Obligé de quitter sa maison après des travaux dans sa rue, un retraité sollicite le Conseil d’État",
+     "lien": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPLU9YWUcyNUstQ3l6Tm44aURSaHpxbTZtTXJaVVdwZVNjZFo3YWpvaVZsWmRndEw3UTY2WEV4V2NaLTg4RTRlR0lrVDFudGgya3RvT280dUNyWXQzaVVXYVRTU3lVLWt2MGNkeEl5YkFrdkhyM3M0N04xWjAyU25DVHYzMmx5QkVTd2ZRVC1hVENNX09hWUtiUjZmbFl3QlRUMEs5ZHpEUFRzY20tR05Ja3BHeXNOdUNWb1NMVVphT3VXM092ZEFSNWJ3SDJjMG9IUmZBWnFoWEtQZjNGZUNTTjBwQS1PZDZKdkU2NUxDdW54Z1l0M1dOVHRCeVN1QXhsOV83bUFiTWFFWHFnUVRlVDZVYlBTaURON0Q5aWdxSVY?oc=5",
+     "resume": "",
+     "date": "2026-11-30T15:11:33+01:00",
+     "source": "Ouest-France",
+     "image": null,
+     "reprises": 2,
+     "score": 3.59,
+     "libertes": false
+    },
+    {
+     "titre": "Copie privée : pourquoi le Conseil constitutionnel impose de revoir cette loi importante pour les auteurs calédoniens",
+     "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPT2lxSjFZd0hBclNZNUlXSmNYbVdNdEFxakdKNzlabFl0NUt1a1Q0NElKUk9uN3VsTlNaYlVUdVRYU2xnV1lqZC1WLTY1TGhrSmtkN2RhRTFRZFJ6VWYtR1htMS1WTVpCdWhCdzZhMDlyclJPdF8yVlpRdXpaMHhZX3cxRUxFbTB3SjBlOHgwMlJzMGRGbEZKODBFeFUtSk1KTVcwMWozM3RWTmZFZ24zRFZXbkxwZ09DUG9qRThlbkdjOEVWbnFSMks2NF9TREk3NGlrOGhJRHNRM0VJNVlrejd2SVJZdzhsS3pydHJmQnFSbTgyTWdJYl9oTWs4VGNtMGlGTFZ3?oc=5",
+     "resume": "",
+     "date": "2026-11-28T07:01:52+01:00",
+     "source": "Outre-mer La 1ère",
+     "image": null,
+     "reprises": 2,
+     "score": 3.26,
+     "libertes": true
+    }
+   ],
+   "a_traduire": []
+  }
+ ]
+}
