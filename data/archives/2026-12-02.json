@@ -1,0 +1,503 @@
+{
+ "date": "2026-12-02",
+ "genere": "2026-12-02T00:07+01:00",
+ "journaux": [
+  {
+   "id": "figaro",
+   "nom": "Le Figaro",
+   "couleur": "#163860",
+   "une": {
+    "fichier": "unes/figaro.jpg",
+    "date": "2026-12-02",
+    "source": "https://static.milibris.com/thumbnail/issue/34446998-270a-4ff2-b616-8d344c0eb56d/front/catalog-cover-large.jpeg"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : Lisnard seul candidat de la droite et du centre donné au second tour face à Le Pen… Découvrez le sondage du Figaro",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-lisnard-seul-candidat-de-la-droite-et-du-centre-donne-au-second-tour-face-a-le-pen-decouvrez-le-sondage-du-figaro-20261201",
+     "resume": "EXCLUSIF - Au second tour, le maire de Cannes recueillerait 47% contre 53% pour la candidate du Rassemblement national, révèle le baromètre Ifop-Fiducial pour Le Figaro, LCI et Sud Radio.",
+     "date": "2026-12-01T18:59:21+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/01/0b017c611b48aeea4485d64f13536c31fb5abafb5f48b35c053fe779ce766ce5.jpg"
+    },
+    {
+     "titre": "«Je n’ai pas apprécié» : après la tribune en soutien à Lisnard, Retailleau rappelle aux députés LR l’importance de la «fidélité» en politique",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/je-n-ai-pas-apprecie-apres-la-tribune-en-soutien-a-lisnard-retailleau-rappelle-aux-deputes-lr-l-importance-de-la-fidelite-en-politique-20261201",
+     "resume": "INFO LE FIGARO - Au lendemain du dîner infructueux réunissant les candidats de la droite et du centre, organisé par Gérard Larcher, le candidat des Républicains a pointé le risque de divisions.",
+     "date": "2026-12-01T17:43:51+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/01/7ac532d9fbd0f44aa90a9c242d4a753e5890bdd34095b26d18809f1c8fe1b8bb.jpg"
+    },
+    {
+     "titre": "Dîner de la droite et du centre au Sénat : Sébastien Chenu (RN) dénonce un mélange des genres et saisit la justice",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/diner-de-la-droite-et-du-centre-au-senat-chenu-rn-denonce-un-melange-des-genres-et-envisage-de-saisir-la-justice-20261201",
+     "resume": "Le vice-président de l’Assemblée s’interroge sur une possible utilisation de l’argent public de la Chambre haute au service d’un agenda partisan en pleine campagne présidentielle. Il a signalé les faits à la procureure de la République au titre de l’article…",
+     "date": "2026-12-01T20:37:07+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2850x1604_crop/2026/12/01/0fccd7cddafe5d604a1699c628d8d782ad66c7ab2ca5fc95a43f5cdb6d5ea672.jpg"
+    },
+    {
+     "titre": "« On aura Mélenchon-Le Pen » : les électeurs de droite et du centre « déboussolés » par les divisions",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/on-aura-melenchon-le-pen-les-electeurs-de-droite-et-du-centre-deboussoles-par-les-divisions-20261201",
+     "resume": "REPORTAGE - À Châteauroux et Palaiseau, les partisans de ce camp s’inquiètent d’une dispersion de leurs candidats à l’élection présidentielle, mais ceux qui préfèrent une alliance avec le centre s’opposent aux tenants d’une « union des droites ».",
+     "date": "2026-12-01T11:43:34+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/01/c241496a9fa82693256600a81e78f0f0f698764e35f21ec6bc1b4610ced190e5.jpg"
+    },
+    {
+     "titre": "Présidentielle 2027 : la droite et le centre doivent-ils abandonner la primaire ?",
+     "lien": "https://www.lefigaro.fr/politique/presidentielle-2027-la-droite-et-le-centre-doivent-ils-abandonner-la-primaire-20261201",
+     "resume": "",
+     "date": "2026-12-01T10:26:32+01:00",
+     "source": "",
+     "image": null
+    },
+    {
+     "titre": "Présidentielle 2027 : retraités, macronistes, ruraux… Comment Édouard Philippe a perdu en deux ans plus de la moitié de ses intentions de vote",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-retraites-macronistes-ruraux-comment-edouard-philippe-a-perdu-en-deux-ans-plus-de-la-moitie-de-ses-intentions-de-vote-20261201",
+     "resume": "DÉCRYPTAGE - En vingt-quatre mois, le candidat Horizons à l’Élysée a troqué son statut de favori contre celui d’outsider, plombé par des erreurs stratégiques mais aussi par l’arrivée d’une concurrence sur sa droite, sur sa gauche et au sein même de son camp.",
+     "date": "2026-12-01T20:12:29+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2598x1462_crop/2026/12/01/9ed59f73c6d59a2d92f30989411aa41134d7d6f44ef02402c667909ebf7b753a.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+  },
+  {
+   "id": "monde",
+   "nom": "Le Monde",
+   "couleur": "#111111",
+   "une": {
+    "fichier": "unes/monde.webp",
+    "date": "2026-12-02",
+    "source": "https://www.frontpages.com/t/2026/12/01/le-monde-140042ida@2x.webp"
+   },
+   "articles": [
+    {
+     "titre": "Dans l’enfer carcéral israélien : « Les gardiens veulent briser votre âme »",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/01/dans-l-enfer-carceral-israelien-les-gardiens-veulent-briser-votre-ame_6817277_3210.html",
+     "resume": "Le pouvoir israélien assume une politique de déshumanisation des détenus palestiniens depuis le 7-Octobre. Victimes de tortures répétées, certains d’entre eux témoignent des violences physiques, psychologiques ou sexuelles qu’ils ont subies.",
+     "date": "2026-12-01T20:00:02+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/11/30/946/0/5760/2880/644/322/60/0/aa2eea7_upload-1-hos3lsgnkmpk-lgeai-prisonniers-20.jpg"
+    },
+    {
+     "titre": "Manifestations du 1ᵉʳ décembre : entre épuisement et espoir de rebond, des cortèges gagnés par l’essoufflement",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/01/mobilisations-sociales-entre-epuisement-et-espoir-de-rebond-des-corteges-gagnes-par-l-essoufflement_6817282_823448.html",
+     "resume": "Mardi 1ᵉʳ décembre, la mobilisation à l’appel de l’intersyndicale de la fonction publique, rejointe par les salariés du privé, a rassemblé 48 000 personnes, selon le ministère de l’intérieur, plus de 100 000, selon la CGT. La participation s’effondre depuis…",
+     "date": "2026-12-01T20:32:07+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/01/266/0/1620/810/644/322/60/0/99a83f2_upload-1-46fig1b6howw-5h9a2792.jpg"
+    },
+    {
+     "titre": "L’Observatoire des inégalités met en cause la responsabilité des politiques publiques dans la hausse de la pauvreté en France",
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/01/l-observatoire-des-inegalites-met-en-cause-la-responsabilite-des-politiques-publiques-dans-la-hausse-de-la-pauvrete-en-france_6817259_3224.html",
+     "resume": "Dans son rapport bisannuel qu’il publie mardi 2 décembre, l’organisme indépendant évoque plusieurs causes à l’augmentation de la part de population qui vit sous le seuil de pauvreté, dont la démographie, mais aussi la faible revalorisation des aides…",
+     "date": "2026-12-01T18:05:03+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/11/18/62/0/4500/2250/644/322/60/0/b872d09_upload-1-7oovi2fo2y92-28-17112026-1a0a6985-intersyndicale-carrot.jpg"
+    },
+    {
+     "titre": "Présidentielle 2027 : dans leur accord avec LFI, Les Ecologistes décrochent des concessions sur l’Europe mais ont dû accepter une sortie de l’OTAN",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/01/presidentielle-2027-dans-leur-accord-avec-lfi-les-verts-decrochent-des-concessions-sur-l-europe-mais-ont-du-accepter-une-sortie-de-l-otan_6817267_823448.html",
+     "resume": "L’« accord de coalition », présenté lundi 30 novembre, promet certes de maintenir l’aide à l’Ukraine et met de côté « la désobéissance » aux traités européens, mais prévoit bien une sortie de la France de l’alliance militaire.",
+     "date": "2026-12-01T18:45:38+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/08/27/200/0/5008/2504/644/322/60/0/41c3deb_ftp-1-j7sm6o0rys6u-5933617-01-06.jpg"
+    },
+    {
+     "titre": "EN DIRECT, guerre en Ukraine : l’OTAN est « plus puissante » que la Russie, affirme Mark Rutte à l’adresse du Kremlin",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-otan-est-plus-puissante-que-la-russie-affirme-mark-rutte-dans-un-message-adresse-directement-au-kremlin_6816226_3210.html",
+     "resume": "« Nous sommes plus puissants que vous, vous ne pouvez rien contre notre unité, et vous ne pouvez pas vaincre nos forces armées », a assuré le secrétaire général de l’Alliance atlantique lors d’une conférence de presse à Bruxelles, mardi.",
+     "date": "2026-12-01T22:44:20+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/01/642/0/7703/3851/644/322/60/0/1bdb2dc_ftp-1-2048f4pvlu3m-afp-d96f9cq.jpg"
+    },
+    {
+     "titre": "Géopolitique des data centers : « Les pays nordiques pourraient constituer une sorte d’“OPEP de la puissance de calcul” »",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/01/geopolitique-des-data-centers-les-pays-nordiques-pourraient-constituer-une-sorte-d-opep-de-la-puissance-de-calcul_6817204_3210.html",
+     "resume": "Dans un entretien au « Monde », le chercheur finlandais Vili Lehdonvirta dresse un état des lieux des infrastructures informatiques pour les capacités de calcul dans le monde. Les Etats-Unis concentrent actuellement 40 % de la puissance électrique…",
+     "date": "2026-12-01T14:00:03+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/11/30/266/0/1600/800/644/322/60/0/954f996_upload-1-w1tjkzfbsaj5-inter-4926-puces-ia-repartition-media-appel.png"
+    }
+   ],
+   "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+   "id": "croix",
+   "nom": "La Croix",
+   "couleur": "#c8102e",
+   "une": {
+    "fichier": "unes/croix.jpg",
+    "date": "2026-12-01",
+    "source": "https://img.kiosko.net/2026/12/01/fr/lacroix.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "Cinq Tanzaniens condamnés à mort pour le meurtre d’une fillette albinos, dont son père et un prêtre",
+     "lien": "https://www.la-croix.com/international/cinq-tanzaniens-condamnes-a-mort-pour-le-meurtre-d-une-fillette-albinos-dont-son-pere-et-un-pretre-20261201",
+     "resume": "En Tanzanie, cinq hommes, dont le père de la victime et un prêtre, ont été condamnés à mort mardi par la Haute Cour de Bukoba pour le meurtre d’Asimwe Novath, fillette albinos de 2 ans enlevée en mai 2024.",
+     "date": "2026-12-01T22:30:00+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/01/2603105-en-tanzanie-cinq-hommes-ont-ete-condamnes-mardi-1e.jpg"
+    },
+    {
+     "titre": "Guerre en Ukraine : ce qu’il faut retenir de la situation du mardi 1er décembre",
+     "lien": "https://www.la-croix.com/international/ukraine-russie-jour-1742-point-conflit-ukrainien-poutine-aujourdhui-20261201",
+     "resume": "Des frappes russes menées en plein jour dans la capitale ukrainienne ont fait au moins cinq morts selon Volodymyr Zelensky. La CEDH a condamné la Russie pour la disparition d’enfants ukrainiens après l’annexion de la Crimée. Retrouvez l’actualité de la…",
+     "date": "2026-12-01T21:34:59+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/01/2602675-le-site-d-une-frappe-aerienne-russe-dans-un-quarti.jpg"
+    },
+    {
+     "titre": "Présidentielle 2027 : candidats, déclaration... Notre direct du mardi 1er décembre 2026",
+     "lien": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+     "resume": "Sondages, déclarations… À moins de cinq mois de l’élection présidentielle de 2027, les candidats poursuivent leur campagne. Marine Tondelier fait face aux critiques après l’accord entre écologistes et LFI. Résumé de l’actualité politique française de ce…",
+     "date": "2026-12-01T21:26:39+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/01/2603007-les-candidats-a-l-election-presidentielle-2027-bru.jpg"
+    },
+    {
+     "titre": "Guerre au Moyen-Orient : deux églises attaquées par des colons israéliens… Le bilan du mardi 1er décembre",
+     "lien": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-276-moyen-orient-bilan-resume-aujourdhui-20261201",
+     "resume": "Des colons israéliens ont incendié une église et le véhicule d’un prêtre et tenté de mettre le feu à un autre lieu de culte catholique en Cisjordanie occupée. Une frappe de missiles houthistes a tué 60 soldats yéménites. Retrouvez l’actualité de la guerre au…",
+     "date": "2026-12-01T21:13:51+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/01/2602619-des-soldats-houthistes-montent-la-garde-lors-d-une.jpg"
+    },
+    {
+     "titre": "Massacre de Thiaroye : le Sénégal appelle la France à « ouvrir l’intégralité des archives »",
+     "lien": "https://www.la-croix.com/international/massacre-de-thiaroye-le-senegal-appelle-la-france-a-ouvrir-l-integralite-des-archives-20261201",
+     "resume": "82 ans après le massacre de Thiaroye, le président sénégalais Bassirou Diomaye Faye a interpellé mardi 1er décembre la France sur l’ouverture de ses archives, alors que le bilan officiel de 70 morts est jugé très largement sous-estimé par les chercheurs.",
+     "date": "2026-12-01T20:11:31+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/01/2603110-82-ans-apres-le-massacre-de-thiaroye-le-president-.jpg"
+    },
+    {
+     "titre": "Philippines : au procès de Rodrigo Duterte, les familles des victimes espèrent que « la vérité éclatera »",
+     "lien": "https://www.la-croix.com/international/philippines-au-proces-de-rodrigo-duterte-les-familles-des-victimes-esperent-que-la-verite-eclatera-20261201",
+     "resume": "L’ancien président philippin est jugé depuis lundi 30 novembre devant la Cour pénale internationale (CPI) pour « crimes contre l’humanité », après la guerre antidrogue meurtrière menée pendant son mandat. Dans une église de Manille, des familles de victimes…",
+     "date": "2026-12-01T20:03:06+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/01/2602920-des-proches-des-victimes-de-la-guerre-contre-la-dr.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
+  },
+  {
+   "id": "equipe",
+   "nom": "L'Équipe",
+   "couleur": "#e2001a",
+   "une": {
+    "fichier": "unes/equipe.jpg",
+    "date": "2026-12-01",
+    "source": "https://img.kiosko.net/2026/12/01/fr/l_equip.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "« Je ne peux pas être plus fier d'elle » : Kylian Mbappé défend sa compagne Ester Exposito, violemment critiquée par un streamer espagnol",
+     "lien": "https://www.lequipe.fr/Football/Actualites/-je-ne-peux-pas-etre-plus-fier-d-elle-kylian-mbappe-defend-sa-compagne-ester-exposito-violemment-critiquee-par-un-streamer-espagnol/1747857#at_medium=RSS_feeds",
+     "resume": "Kylian Mbappé a pris publiquement la parole, mardi soir, sur son compte X, pour soutenir sa compagne, l'actrice espagnole Ester Exposito, cible des remarques sexistes d'un streamer après la victoire de la droite et de l'extrême droite aux élections…",
+     "date": "2026-12-01T23:34:06+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Dayot Upamecano touché à une cuisse lors de la victoire du Bayern Munich contre le Hertha Berlin en Coupe d'Allemagne",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Dayot-upamecano-touche-a-une-cuisse-lors-de-la-victoire-du-bayern-munich-contre-le-hertha-berlin-en-coupe-d-allemagne/1747856#at_medium=RSS_feeds",
+     "resume": "L'international français a dû sortir en fin de rencontre ce mardi soir, en huitièmes de finale de la Coupe d'Allemagne. Le défenseur du Bayern Munich a été touché à une cuisse.",
+     "date": "2026-12-01T23:33:04+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Julian Alvarez : «Exploiter leurs points faibles du Barça»",
+     "lien": "https://www.lequipe.fr/Football/Video/Liga-atletico-de-madrid-julian-alvarez-avant-barca-atletico-exploiter-leurs-points-faibles-et-decrocher-la-victoire/20246791#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-01T23:33:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Que risquent les traileurs français détenus au Chili ?",
+     "lien": "https://www.lequipe.fr/Respire/Running/Article/Ce-que-risquent-les-traileurs-francais-detenus-au-chili-pour-etre-entres-illegalement-sur-le-geant-de-tarapaca/1747764#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-01T23:25:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "L'Inter Milan remporte son huitième de finale contre le Genoa grâce à un but de Benjamin Pavard",
+     "lien": "https://www.lequipe.fr/Football/Actualites/L-inter-milan-remporte-son-huitieme-de-finale-contre-le-genoa-grace-a-un-but-de-benjamin-pavard/1747854#at_medium=RSS_feeds",
+     "resume": "Déjà vainqueur du Genoa samedi dernier en Championnat (4-0), l'Inter Milan a de nouveau battu son adversaire ce mardi, cette fois en huitièmes de finale de la Coupe d'Italie. Les Interistes se sont imposés 1-0 grâce à un but de la tête de Benjamin Pavard et…",
+     "date": "2026-12-01T23:21:39+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Le résumé de Bayern Munich - Hertha Berlin en vidéo",
+     "lien": "https://www.lequipe.fr/Football/Video/Coupe-d-allemagne-le-resume-de-bayern-munich-hertha-berlin-en-coupe-d-allemagne/20246786#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-01T23:14:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    }
+   ],
+   "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
+  }
+ ],
+ "sections": [
+  {
+   "id": "monde",
+   "titre": "Actualité principale",
+   "sous_titre": "Les informations les plus importantes, partout dans le monde",
+   "items": [
+    {
+     "titre": "Cisjordanie occupée: des colons israéliens s'attaquent à des églises, colère de l'ambassadeur américain",
+     "lien": "https://www.rfi.fr/fr/moyen-orient/20261201-cisjordanie-occup%C3%A9e-des-colons-isra%C3%A9liens-s-attaquent-%C3%A0-des-%C3%A9glises-col%C3%A8re-de-l-ambassadeur-am%C3%A9ricain",
+     "resume": "L'ambassadeur américain en Israël a laissé éclater sa colère après les attaques perpétrées par des colons israéliens en Cisjordanie occupée, ce mardi 1er décembre 2026. Plusieurs hommes s'en sont pris à des églises catholiques et à un prêtre dans deux…",
+     "date": "2026-12-01T10:43:12+01:00",
+     "source": "© Leo Correa / AP Photo",
+     "image": "https://s.rfi.fr/media/display/80caf9a8-ed68-11f1-a3fe-f3f429403790/w:1024/p:16x9/AP26335252497404.jpg",
+     "reprises": 5,
+     "score": 13.22
+    },
+    {
+     "titre": "Kim Jong-un, reçu avec faste en Chine, joue sur la concurrence entre grandes puissances",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/01/recu-avec-faste-a-pekin-kim-jong-un-joue-sur-la-concurrence-entre-grandes-puissances_6817276_3210.html",
+     "resume": "Le dictateur nord-coréen a été accueilli le 1ᵉʳ décembre par le président chinois Xi Jinping avec les honneurs d’une visite d’Etat, alors que le président américain Donald Trump lui fait des appels du pied. Chacun des dirigeants sait que la dénucléarisation…",
+     "date": "2026-12-01T19:30:36+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/01/658/0/5417/2708/644/322/60/0/ce5cc5e_ftp-1-gg7cbpwftgiw-314d9a950c6644dd8c1d28b0a7e8c23b-0-54cbcd128b87466a9e6cf068a7a37702.jpg",
+     "reprises": 6,
+     "score": 11.46
+    },
+    {
+     "titre": "Israël: face aux avancées de Gadi Eisenkot, Benyamin Netanyahu s’active et appelle à manifester",
+     "lien": "https://www.rfi.fr/fr/moyen-orient/20261201-isra%C3%ABl-face-aux-avanc%C3%A9es-de-gadi-eisenkot-benyamin-netanyahu-s-active-et-appelle-%C3%A0-manifester",
+     "resume": "Le centriste Gadi Eisenkot a annoncé mardi 1ᵉʳ décembre être « prêt pour la prochaine étape, la plus importante, pour former le 38ᵉ gouvernement d'Israël » après avoir conclu des accords de coalition avec l'ensemble des partis de son camp. Il pourrait…",
+     "date": "2026-12-01T19:47:53+01:00",
+     "source": "© Ronen Zvulun / Reuters",
+     "image": "https://s.rfi.fr/media/display/da98c79e-edb3-11f1-acff-f9cf020caef6/w:1024/p:16x9/2026-11-30T141149Z-1124489370-RC2EYOAR0XDU-RTRMADP-3-ISRAEL-POLITICS.jpg",
+     "reprises": 4,
+     "score": 9.5
+    },
+    {
+     "titre": "Les démocrates reconduisent Chuck Schumer à leur tête au Sénat, malgré une fronde progressiste après les élections de mi-mandat",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/01/les-democrates-reconduisent-chuck-schumer-a-leur-tete-au-senat-malgre-une-fronde-progressiste-apres-les-elections-de-mi-mandat_6817266_3210.html",
+     "resume": "Chef de la majorité de 2021 à 2025, le sénateur new-yorkais de 76 ans a été réélu par ses pairs, mardi, face à son concurrent de l’aile progressiste, Chris Van Hollen.",
+     "date": "2026-12-01T18:42:55+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/11/17/542/0/6500/3250/644/322/60/0/d164076_ftp-1-yfbpvdfeb80z-2026-11-17t195151z-1036729093-rc2vpoaea7hs-rtrmadp-3-usa-congress.JPG",
+     "reprises": 5,
+     "score": 9.03
+    },
+    {
+     "titre": "Béton et barbelés : l'Estonie ferme sa frontière avec la Russie",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-b%C3%A9ton-et-barbel%C3%A9s-l-estonie-ferme-sa-fronti%C3%A8re-avec-la-russie",
+     "resume": "⁠Des soldats et des ​gardes-frontières estoniens ont installé mardi des blocs de béton et des barbelés à la frontière russe afin de bloquer complètement les points de passage ​entre les deux pays, au lendemain de la fermeture officielle de la frontière.",
+     "date": "2026-12-01T15:45:37+01:00",
+     "source": "france24.com",
+     "image": "https://s.france24.com/media/display/cc990aec-ed94-11f1-8a4c-1991d4929b54/w:1024/p:16x9/FR-20261201-150554-150729-CS.jpg",
+     "reprises": 4,
+     "score": 8.86
+    },
+    {
+     "titre": "Liban : l'ONU dénonce de probables \"crimes contre l'humanité\" commis par Israël",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-liban-l-onu-d%C3%A9nonce-de-probables-crimes-contre-l-humanit%C3%A9-commis-par-isra%C3%ABl",
+     "resume": "L'ONU a accusé Israël d'avoir probablement commis des crimes de guerre et des crimes contre l'humanité au Liban, appelant à des enquêtes et à une action internationale pour mettre fin à l'\"impunité\". \"Il existe des motifs raisonnables de croire qu'Israël a…",
+     "date": "2026-12-01T17:55:25+01:00",
+     "source": "france24.com",
+     "image": "https://s.france24.com/media/display/fd7bdb8a-eda3-11f1-9202-f9cf020caef6/w:1024/p:16x9/Liban-19.jpg",
+     "reprises": 5,
+     "score": 8.75
+    }
+   ],
+   "a_traduire": []
+  },
+  {
+   "id": "ia",
+   "titre": "Intelligence artificielle",
+   "sous_titre": "Modèles, entreprises, régulation, recherche",
+   "items": [
+    {
+     "titre": "Le géant de l'intelligence artificielle Anthropic fait état d'avancées sur la cryptographie, mais loin de la percée redoutée pour les systèmes de sécurité",
+     "lien": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQQ1l1WUFkWHZBckhUOGlBUWdaMmZUNHcyS3czc2JtVHM2TWl1VVVtUGR6YV9fUUJCMS1lRGFkSWduVC10aE1kVXJ4eEMteVB2Zjg2VnN6R0N2VjNYb0FqR2VqOGRRUXNnQ2N3ek1IbFdzZnJDcTZWY1UzUk9SNmdnaHhnZWpuNEIyOEJ2eEFsdE5NbUdmck9PQi1ZdENFcTRrdkZsSnRzZHJGNzR6SFdVYU8wRFEybkI0NVhTY0tOai1vSlJxcVFjbGRKV1lKMTJwbWtiN0JpLUJLTHI3Z0dmUzNuaEp6aU9VLU9rbUpOUC10Q1F2NElVSWk2eDhHWnBmTDJQRGhsUkxtZzBRX2V0VmRySDNHOERRWU9uZVlZcjhJczFyRFFrTkc4dHduTTNua0xBQXBza3hxN0E0dlRWV3JtRGhENExhMnA5OE9iWENwc0NKa3Brbw?oc=5",
+     "resume": "",
+     "date": "2026-12-01T09:23:52+01:00",
+     "source": "franceinfo",
+     "image": null,
+     "reprises": 6,
+     "score": 17.22
+    },
+    {
+     "titre": "Anthropic a-t-il déchiffré la cryptographie post-quantique ?",
+     "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdUkxX2Z4T1c0X0JVNWd2cENUNkpOUWhHcjI4cldCLW8wdkxNdWR4RFI3WVpjbUtzdUVoRm1KY2QwZDl5V0tocS1lSmhTU21uVTYzRG56WEI1WXNmRFpxNThYbXF2YjU3MXZtOGUzS2IxYV93T0tpNmdrVnk0TlJYSzFUU3lLUXhMX2gwbHZ5cXh5SEhOMkdidkc5M2xQazVRY1Y0?oc=5",
+     "resume": "Anthropic a publié le 30 novembre 2026 une attaque quantique, trouvée par Claude, contre les maths des nouveaux standards de chiffrement. Le même jour, un groupe de cryptographes indépendants, qui avait les résultats depuis deux semaines, a publié son…",
+     "date": "2026-12-01T19:46:35+01:00",
+     "source": "Le Grand Continent",
+     "image": null,
+     "reprises": 5,
+     "score": 11.42
+    },
+    {
+     "titre": "MILIBOO : MILIBOO DÉPLOIE SON PLAN IA AUTOUR DE MiiA, SON AGENT D'INTELLIGENCE ARTIFICIELLE SUR MESURE",
+     "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNUHEyTWNPUFlxM3N1WjRqQ1NwNnZESGlJZHcydFpzTE41elN4ZnpxUnpScG1LakxlTXpKc0R3d3RSSkN0YS0wSE9XdXA0ckVmYXNsMWV0N2p1UUFzLTR2VDVwdThoaTYxemhKRmRJa1lxOWRDSkhoYVRWVnIteTNLTElzVUxLSm04eTZiN0FGRUMzMy14RXBrWC12dkhrajZZQXNLZkcyWV9MSjhlSjFPUllIMHZ2Z3lkcmMxaTUzV19HZ0d5X3J5TmVhekc1NG5ZMUdOUFcySWdtdGcwYm9wWnFXeEFJTmN0TTJpQW5ianpyWEs4eUZUVFVwZ2MwdEMteDFRWGZ0LU9LeGhoR0HSAY4CQVVfeXFMTVBxMk1jT1BZcTNzdVo0akNTcDZ2REhpSWR3MnRac0xONXpTeGZ6cVJ6UnBtS2pMZU16SnNEd3d0UkpDdGEtMEhPV3VwNHJFZmFzbDFldDdqdVFBcy00dlQ1cHU4aGk2MXpoSkZkSWtZcTlkQ0pIaGFUVlZyLXkzS0xJc1VMS0ptOHk2YjdBRkVDMzMteEVwa1gtdnZIa2o2WUFzS2ZHMllfTEo4ZUoxT1JZSDB2dmd5ZHJjMWk1M1dfR2dHeV9yeU5lYXpHNTRuWTFHTlBXMklnbXRnMGJvcFpxV3hBSU5jdE0yaUFuYmp6clhLOHlGVFRVcGdjMHRDLXgxUVhmdC1PS3hoaEdB?oc=5",
+     "resume": "",
+     "date": "2026-12-01T18:00:00+01:00",
+     "source": "Boursorama",
+     "image": null,
+     "reprises": 3,
+     "score": 6.47
+    },
+    {
+     "titre": "Anthropic efface sa baisse post-IPO et dépasse son cours d’ouverture",
+     "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVXNFcVdGZ3VRS29ZbW5kUS04cFZyRHNjU0VaUC0zdzFsTzJXZlpmS2FCVTlkOU1DRU1nT2FwMnVUV1NrOHNxOGYtdDBkVGZ0TXpQVndUSUFjeWdDbm8xczR3Uk9ydTdsN1BZUm1PVTdwbWhxbk5ZTXhmNTVjLTFaNDNkZlZHWWhVT1JYT3BwWTRaV1U4RmhwWHQyYXVXVmoxa25NOUVDQWxYbzlDT3FVMDVua3d2QTFSdm1BRFVmazZmMm11dE5HTg?oc=5",
+     "resume": "",
+     "date": "2026-12-01T18:44:16+01:00",
+     "source": "Zonebourse Suisse",
+     "image": null,
+     "reprises": 2,
+     "score": 6.44
+    },
+    {
+     "titre": "Apple accuse OpenAI d’avoir détourné 481 secrets d’affaires. Mais que redoute vraiment le fabricant de l’iPhone ?",
+     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmM3ZEViRWR0Y29nQXRGTmV0blFVcFVHdGxSbHo5dFdXeUk4MGpKQnJOaTlaakNkMjgzLUM2ZnU0MkVQek5Fc2M4YXBRckRRMi1vLXNRUENacURUbjA2Tlo2emNmMlZqc0tocmZHbmtTZzI0QmZrNFNhd1pQaXVOV3NHaGtrTmxP?oc=5",
+     "resume": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker…",
+     "date": "2026-12-01T17:30:00+01:00",
+     "source": "InformatiqueNews",
+     "image": null,
+     "reprises": 3,
+     "score": 4.99
+    }
+   ],
+   "a_traduire": [
+    {
+     "titre": "Google will allow you to opt out of AI training without losing your search history",
+     "lien": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+     "resume": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to…",
+     "date": "2026-12-01T23:15:33+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.59
+    },
+    {
+     "titre": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+     "lien": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+     "resume": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+     "date": "2026-12-01T15:00:00+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.45
+    },
+    {
+     "titre": "Anthropic seemed poised to end privacy — then its research dropped",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+     "resume": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an…",
+     "date": "2026-12-01T22:07:43+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.44
+    },
+    {
+     "titre": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+     "lien": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+     "resume": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid…",
+     "date": "2026-12-01T21:45:10+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.33
+    },
+    {
+     "titre": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+     "lien": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+     "resume": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+     "date": "2026-12-01T09:30:00+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.23
+    }
+   ]
+  },
+  {
+   "id": "droit",
+   "titre": "Actualité juridique",
+   "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
+   "items": [
+    {
+     "titre": "La Cour de cassation confirme que le salarié dispose de dix ans pour agir en réparation du préjudice d'anxiété",
+     "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMFBzblB4MVZ4cWc4Z25zVTNPX3RwNnl6ZXF1cjNNX3pCb3dwQXlYQnk5Ri1ReDc1NzAzSzNQZ1g3OXdSV3RHUjRKQk5VYWNDclVvbjdzN0NNNEVudEpuN3Y3enhSejN3RjNfWU0wQ2doN0l5UzRhUm9jSy1kcEFNRHhCelVRcVJJVzdKNWFlM1g3eW9RTDlRR21WMTZvQWdCT2UwZGxnT0VreGR0cG9TaERITTdKTncteVRKd3pRNkwxR3RNbzVtaGhsOGkxTXEtZnVPTEpTbERWWE1PaVZiTg?oc=5",
+     "resume": "",
+     "date": "2026-12-01T12:12:00+01:00",
+     "source": "AEF info",
+     "image": null,
+     "reprises": 27,
+     "score": 57.84,
+     "libertes": false
+    },
+    {
+     "titre": "Frederic Lauze : « Le rôle des universités est de garantir la tenue du débat, et non de renoncer à la liberté d’expression par anticipation »",
+     "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQ29vd3liTlNscUUyWGNpdVA4WmtMRFFBSDRoOEk1UFFkSFIyUlZnOXlycnJ1ZUExbGYzZFBpaDlyWDhyV3VQckdkaEl1NEo4OERFTHZmTkdIQ3Bqd1ZnUDNfOFhiQy1UajhIaE8wZ0Y2d1k5RjZSSmRudVNWQXVKNG8xM2V3cEtIZVdTUDhsdUxQRlUxVFl4ck5tREV6bEpqTF9RUjFIbF9TMm9FVWZiSTE4NjdIV0VJWV8zTjg1a3d5RTdEZFRydTBhZFNWNXBxUzVwMDNqVlVmbTZjUWVUbHY0ZW5CaXZTN0N3bEkySFhxaV82Zk52Wmx6dGY?oc=5",
+     "resume": "",
+     "date": "2026-12-01T08:39:19+01:00",
+     "source": "La Nouvelle Revue Politique",
+     "image": null,
+     "reprises": 3,
+     "score": 5.01,
+     "libertes": true
+    },
+    {
+     "titre": "Obligé de quitter sa maison en Seine-Saint-Denis après des travaux dans sa rue, un retraité sollicite le Conseil d’État",
+     "lien": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPLU9YWUcyNUstQ3l6Tm44aURSaHpxbTZtTXJaVVdwZVNjZFo3YWpvaVZsWmRndEw3UTY2WEV4V2NaLTg4RTRlR0lrVDFudGgya3RvT280dUNyWXQzaVVXYVRTU3lVLWt2MGNkeEl5YkFrdkhyM3M0N04xWjAyU25DVHYzMmx5QkVTd2ZRVC1hVENNX09hWUtiUjZmbFl3QlRUMEs5ZHpEUFRzY20tR05Ja3BHeXNOdUNWb1NMVVphT3VXM092ZEFSNWJ3SDJjMG9IUmZBWnFoWEtQZjNGZUNTTjBwQS1PZDZKdkU2NUxDdW54Z1l0M1dOVHRCeVN1QXhsOV83bUFiTWFFWHFnUVRlVDZVYlBTaURON0Q5aWdxSVY?oc=5",
+     "resume": "",
+     "date": "2026-11-30T15:11:33+01:00",
+     "source": "Ouest-France",
+     "image": null,
+     "reprises": 3,
+     "score": 4.36,
+     "libertes": false
+    },
+    {
+     "titre": "\"La liberté d'expression est en danger\"",
+     "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTzBxdjNvNGxqdkpXMm5YcXFuXzF6Y2RKUGkweXFiNGZLUWRWcnZDcFZjQjlxNGpSbkIwVnFrSWdGMG9YUWFKOEs4TUJSQkdObTBhSEJ5MV9uMy1FVm1QbDc1aHdiVjBWNEJUUnVDRXlpQWgtY2F4WDFKbjdWQ2FGNTBRRnBiWkRQZHh0c3JHTW9rSUFZbDFqdFBwYklIaFJlakc3d1RxTWU4cGN3VzhkdzVVbDJsM0NSdnlqSkpWeWF1YkY2SnRV?oc=5",
+     "resume": "",
+     "date": "2026-12-01T16:08:51+01:00",
+     "source": "Sud Radio",
+     "image": null,
+     "reprises": 2,
+     "score": 3.25,
+     "libertes": true
+    },
+    {
+     "titre": "QPC : exonération du paiement de la rémunération pour copie privée en Nouvelle-Calédonie",
+     "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQMGRZSG50Nmx2Vnh5NHNsT3Y0alNuZkViTm5TWkpScjl6R0pwNllmbWlsZWJEVmlaWEYwMmZyY3AtWVVCbmM5NjFTRzNrQXZQaEZJNldiUjVhYnhVSks1c1dObldQUjBkcmRpYms0Q2JqUE1hbWxvZjVyWDZJa1JhZE9OY1NpNUZPSU1hTlJWUGVHUHJTazlwNDFRcS16X002a2RUWTBaVU8ycmkzZ09UMTROZmdScXdFNGhUbzVmZDNtaGl0T2s2ZkF3Q1plOXFyYW9xdDZ2clRFZEtrYV9CalU5aG1WVzhZMEthTmtUdkoxVkR5NVVIc3FoY01SNTRUeWpxVnBEVVQ?oc=5",
+     "resume": "",
+     "date": "2026-11-30T07:01:51+01:00",
+     "source": "LE MONDE DU DROIT",
+     "image": null,
+     "reprises": 2,
+     "score": 3.03,
+     "libertes": true
+    },
+    {
+     "titre": "Honoraires d’avocat : 6 arrêts clés de la Cour de cassation (26/11)",
+     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbUtRWDZDVmoteXU4cFdBTk9KQzEyVF92WUs2SVJUampQdVlJY3dQM1oycUxIZUNIZS1aSzJRTVdvYTRRbkRINXZNRkNMck1iWDQ0SmxQVWVOd2lXQUM5V00td2tXdkZUYU5GR3JUekdEeUplUldrUzdIN3V2eHlkdU9hTDVvR3FzYmttcmE0TTc?oc=5",
+     "resume": "",
+     "date": "2026-11-29T12:25:17+01:00",
+     "source": "L'officiel des métiers",
+     "image": null,
+     "reprises": 1,
+     "score": 2.32,
+     "libertes": false
+    }
+   ],
+   "a_traduire": []
+  }
+ ]
+}
