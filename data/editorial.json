@@ -1,102 +1,149 @@
 {
- "date": "2026-11-04",
- "edito": "Vague démocrate aux midterms : les démocrates prennent le Sénat et devraient s'emparer de la Chambre, jusque dans des bastions républicains comme le Texas. Donald Trump dit accepter les résultats sans en assumer la responsabilité. En Ukraine, au moins 33 morts dans une frappe sur un centre d'aide. Pas de grande décision juridique nouvelle ce matin.",
+ "date": "2026-12-02",
+ "edito": "Warren Buffett, l'investisseur le plus célèbre du monde, est mort à 96 ans. En Ukraine, Moscou frappe Kiev en plein jour tandis que l'OTAN affirme sa supériorité militaire. En France, la campagne présidentielle reste dominée par les divisions de la droite et l'accord entre écologistes et LFI.",
  "journaux": {
   "figaro": {
-   "resume": "Le Figaro titre sur le basculement du Congrès en faveur des démocrates.",
+   "resume": "Le Figaro ouvre sur la mort de Warren Buffett, « l'Oracle d'Omaha ». La campagne de 2027 occupe le reste de la une, avec un sondage Ifop exclusif et les divisions de la droite.",
    "points": [
-    "Les démocrates obtiennent la majorité au Sénat et visent le contrôle total du Congrès.",
-    "Trump se dit « tout à fait disposé à accepter ces résultats » mais affirme qu'il « n'était pas sur le bulletin ».",
-    "James Talarico, ancien séminariste, fait basculer le Texas.",
-    "Dans l'Ohio, Vivek Ramaswamy battu par la démocrate Amy Acton."
+    "Warren Buffett, ancien PDG de Berkshire Hathaway, est mort mardi à 96 ans.",
+    "Sondage Ifop-Fiducial : David Lisnard, seul candidat de droite et du centre qualifié au second tour, perdrait 47 % contre 53 % face à Marine Le Pen.",
+    "Bruno Retailleau recadre les députés LR après leur tribune de soutien à Lisnard.",
+    "Sébastien Chenu (RN) saisit la procureure au sujet du dîner de la droite et du centre organisé au Sénat."
    ]
   },
   "monde": {
-   "resume": "Le Monde voit Donald Trump en futur « canard boiteux » assiégé à la Maison Blanche.",
+   "resume": "Le Monde publie une enquête sur les violences subies par les détenus palestiniens dans les prisons israéliennes. Il revient aussi sur la mort de Warren Buffett et l'essoufflement des manifestations du 1er décembre.",
    "points": [
-    "Victoire sans appel des démocrates ; Jon Ossoff réélu en Géorgie.",
-    "Trump annonce que l'aide militaire à Israël sera « coupée à la fin de l'année ».",
-    "Devant la commission d'enquête sur le 17 octobre, Laurent Nuñez reconnaît « un échec ».",
-    "Ligue des champions : le PSG écrase Villarreal 6-0."
+    "Des détenus palestiniens témoignent de tortures et de violences physiques, psychologiques et sexuelles depuis le 7-Octobre.",
+    "Manifestations du 1er décembre : 48 000 personnes selon l'Intérieur, plus de 100 000 selon la CGT, une participation en net recul.",
+    "L'Observatoire des inégalités met en cause les politiques publiques, dont la faible revalorisation des aides, dans la hausse de la pauvreté.",
+    "L'accord LFI-Écologistes maintient l'aide à l'Ukraine mais prévoit une sortie de l'OTAN."
    ]
   },
   "croix": {
-   "resume": "La Croix suit en direct la défaite de Trump aux midterms.",
+   "resume": "La Croix met en avant les attaques de colons israéliens contre deux églises en Cisjordanie et la situation en Ukraine. Le journal suit aussi le procès de Rodrigo Duterte devant la CPI et l'affaire des archives de Thiaroye.",
    "points": [
-    "Résultats complets des midterms et décompte des sièges.",
-    "Les jeunes Afghans expulsés d'Iran s'obstinent sur la route de l'exil.",
-    "Le président des Entrepreneurs se dit prêt à accepter une hausse du smic.",
-    "Génocide des Rohingyas : la Cour internationale de justice se prononcera le 19 novembre."
+    "Des frappes russes en plein jour sur Kiev ont fait au moins cinq morts, selon Volodymyr Zelensky.",
+    "La CEDH a condamné la Russie pour la disparition d'enfants ukrainiens après l'annexion de la Crimée.",
+    "Le président sénégalais demande à la France d'ouvrir toutes ses archives sur le massacre de Thiaroye.",
+    "En Tanzanie, cinq hommes, dont le père et un prêtre, condamnés à mort pour le meurtre d'une fillette albinos."
    ]
   },
   "equipe": {
-   "resume": "L'Équipe revient sur la soirée européenne, entre démonstration du PSG et nul frustrant de Lille.",
+   "resume": "L'Équipe partage sa une entre la sortie de Kylian Mbappé pour défendre sa compagne et les soirées de coupe. En Allemagne, Dayot Upamecano s'est blessé à une cuisse avec le Bayern.",
    "points": [
-    "Senny Mayulu, trois buts en trois matches avec le PSG.",
-    "Lille, tenu en échec à Bodö/Glimt (0-0), au bord du précipice.",
-    "Isaac Cossier, jeune défenseur lillois solide en Ligue des champions.",
-    "Facundo Medina avant Leverkusen-OM en Ligue Europa."
+    "Kylian Mbappé défend publiquement Ester Exposito, visée par les propos sexistes d'un streamer espagnol.",
+    "Dayot Upamecano sort touché à une cuisse lors de la victoire du Bayern contre le Hertha en Coupe d'Allemagne.",
+    "Ligue Magnus : Gap fait tomber le leader Grenoble (2-3 a.p.), qui restait sur six victoires.",
+    "Julian Alvarez (Atlético) veut « exploiter les points faibles » du Barça."
    ]
   }
  },
  "sections": {
   "monde": [
    {
-    "titre": "Midterms : les démocrates remportent le Sénat, vague bleue au Congrès",
-    "lien": "https://www.lemonde.fr/international/live/2026/11/04/en-direct-midterms-2026-les-democrates-remportent-la-majorite-des-sieges-au-senat-les-republicains-en-difficulte-a-la-chambre-des-representants_6805528_3210.html",
+    "titre": "Ukraine : l'OTAN se dit « plus puissante » que la Russie, Kiev frappée en plein jour",
+    "lien": "https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-otan-est-plus-puissante-que-la-russie-affirme-mark-rutte-dans-un-message-adresse-directement-au-kremlin_6816226_3210.html",
     "source": "Le Monde",
-    "date": "2026-11-04T05:44:18+01:00",
-    "resume": "James Talarico a été élu sénateur au Texas ; au Kansas, Adam Hamilton offre aux démocrates le siège de sénateur de l'État pour la première fois depuis 1932. Les républicains sont aussi en difficulté à la Chambre.",
-    "pourquoi": "Donald Trump perd la maîtrise du Congrès pour la fin de son mandat."
+    "date": "2026-12-01T22:44:20+01:00",
+    "resume": "Mark Rutte a averti le Kremlin qu'il ne pouvait vaincre l'Alliance, le jour où des frappes russes ont tué au moins cinq personnes à Kiev.",
+    "pourquoi": "La guerre reste le premier risque sécuritaire en Europe et l'OTAN durcit son discours face à Moscou."
    },
    {
-    "titre": "Ukraine : au moins 33 morts dans une frappe russe sur un centre de distribution d'aide",
-    "lien": "https://www.lemonde.fr/international/live/2026/11/03/en-direct-guerre-en-ukraine-au-moins-33-morts-au-lendemain-d-une-attaque-russe-contre-un-centre-de-distribution-d-aide-humanitaire-dans-la-region-de-zaporijia_6803934_3210.html",
-    "source": "Le Monde",
-    "date": "2026-11-03T22:53:32+01:00",
-    "resume": "Volodymyr Zelensky estime que plus de 50 personnes pourraient encore se trouver sous les décombres ; selon la mission d'observation de l'ONU, l'attaque « semblait avoir violé » des principes fondamentaux.",
-    "pourquoi": "Une frappe meurtrière à quelques jours des négociations annoncées des 10 et 11 novembre."
+    "titre": "Mort de Warren Buffett à 96 ans",
+    "lien": "https://www.france24.com/fr/am%C3%A9riques/20261201-fortune-etats-unis-milliardaire-americain-warren-buffett-mort-berkshire-hathaway",
+    "source": "France 24",
+    "date": "2026-12-02T00:25:26+01:00",
+    "resume": "Le fondateur de Berkshire Hathaway, septième fortune mondiale selon Forbes, s'est éteint mardi, selon un communiqué de son entreprise.",
+    "pourquoi": "Disparition d'une figure qui a incarné un demi-siècle de capitalisme américain et de philanthropie à grande échelle."
    },
    {
-    "titre": "Espagne : le ministre des transports démissionne après la catastrophe ferroviaire",
-    "lien": "https://www.lemonde.fr/international/article/2026/11/03/espagne-le-ministre-des-transports-demissionne-apres-la-catastrophe-ferroviaire-meurtriere_6805667_3210.html",
+    "titre": "Israël : manifestation contre un gouvernement Eisenkot sans le Likoud",
+    "lien": "https://www.rfi.fr/fr/moyen-orient/20261201-isra%C3%ABl-manifestation-devant-la-knesset-contre-la-formation-du-gouvernement-d-eisenkot-sans-le-likoud",
+    "source": "RFI",
+    "date": "2026-12-02T00:29:38+01:00",
+    "resume": "Quelques milliers de personnes ont protesté devant la Knesset contre un gouvernement qui s'appuierait sur les partis arabes et exclurait le Likoud de Benyamin Netanyahou.",
+    "pourquoi": "Israël pourrait changer de majorité, avec des effets directs sur la guerre et la région."
+   },
+   {
+    "titre": "Cisjordanie : des colons attaquent deux églises, colère de l'ambassadeur américain",
+    "lien": "https://www.rfi.fr/fr/moyen-orient/20261201-cisjordanie-occup%C3%A9e-des-colons-isra%C3%A9liens-s-attaquent-%C3%A0-des-%C3%A9glises-col%C3%A8re-de-l-ambassadeur-am%C3%A9ricain",
+    "source": "RFI",
+    "date": "2026-12-01T10:43:12+01:00",
+    "resume": "Des colons israéliens ont incendié une église et le véhicule d'un prêtre, et tenté d'en brûler une autre ; l'ambassadeur des États-Unis a protesté.",
+    "pourquoi": "La violence des colons suscite désormais la critique ouverte de Washington, principal allié d'Israël."
+   },
+   {
+    "titre": "CPI : le procès de Rodrigo Duterte pour crimes contre l'humanité a commencé",
+    "lien": "https://www.la-croix.com/international/philippines-au-proces-de-rodrigo-duterte-les-familles-des-victimes-esperent-que-la-verite-eclatera-20261201",
+    "source": "La Croix",
+    "date": "2026-12-01T20:03:06+01:00",
+    "resume": "L'ancien président philippin est jugé depuis lundi à La Haye pour la guerre antidrogue meurtrière menée sous son mandat.",
+    "pourquoi": "Rare procès d'un ancien chef d'État devant la justice pénale internationale."
+   },
+   {
+    "titre": "Los Angeles en alerte maximale face aux inondations",
+    "lien": "https://www.lemonde.fr/international/article/2026/12/01/aux-etats-unis-los-angeles-en-alerte-maximale-face-aux-risques-d-inondations-potentiellement-mortelles_6817254_3210.html",
     "source": "Le Monde",
-    "date": "2026-11-03T21:53:30+01:00",
-    "resume": "Oscar Puente invoque « la dignité politique » et « l'empathie envers les victimes », une semaine après la collision d'Urda qui a fait au moins 69 morts.",
-    "pourquoi": "Une démission à un mois des législatives espagnoles."
+    "date": "2026-12-01T17:58:45+01:00",
+    "resume": "Les intempéries ont conduit à fermer de grands sites touristiques et de nombreuses écoles du sud de la Californie.",
+    "pourquoi": "Les autorités jugent ces inondations « potentiellement mortelles » pour une métropole de plusieurs millions d'habitants."
    }
   ],
   "ia": [
    {
-    "titre": "ChatGPT pèse désormais 20 % du volume de recherches de Google",
-    "lien": "https://www.theverge.com/ai-artificial-intelligence/1025482/openai-says-chatgpt-is-catching-up-to-google-in-search",
+    "titre": "Anthropic publie une attaque quantique contre les nouveaux standards de chiffrement",
+    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdUkxX2Z4T1c0X0JVNWd2cENUNkpOUWhHcjI4cldCLW8wdkxNdWR4RFI3WVpjbUtzdUVoRm1KY2QwZDl5V0tocS1lSmhTU21uVTYzRG56WEI1WXNmRFpxNThYbXF2YjU3MXZtOGUzS2IxYV93T0tpNmdrVnk0TlJYSzFUU3lLUXhMX2gwbHZ5cXh5SEhOMkdidkc5M2xQazVRY1Y0?oc=5",
+    "source": "Le Grand Continent",
+    "date": "2026-12-01T19:46:35+01:00",
+    "resume": "Selon Le Grand Continent, Anthropic a publié le 30 novembre une attaque trouvée par Claude ; des cryptographes indépendants ont publié leur analyse le même jour."
+   },
+   {
+    "titre": "Google permet de refuser l'entraînement de son IA sans perdre l'historique de recherche",
+    "lien": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
     "source": "The Verge",
-    "date": "2026-11-03T19:30:42+01:00",
-    "resume": "Selon OpenAI, le volume de requêtes de recherche passant par ChatGPT équivaut à un cinquième de celui de Google.",
-    "pourquoi": "Les assistants conversationnels grignotent le cœur de métier de Google."
+    "date": "2026-12-01T23:15:33+01:00",
+    "resume": "Un nouveau réglage revient sur une règle de cette année qui obligeait à couper l'historique pour exclure ses données de l'entraînement, selon The Verge."
    },
    {
-    "titre": "Anthropic travaille à un système pour prouver l'identité des modèles d'IA",
-    "lien": "https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/",
-    "source": "TechCrunch",
-    "date": "2026-11-03T23:41:03+01:00",
-    "resume": "Baptisé FlashProve, il permettrait à chacun de vérifier qu'une réponse provient bien du modèle qu'elle prétend représenter.",
-    "pourquoi": "Un outil de traçabilité face aux substitutions de modèles."
+    "titre": "Google veut transformer la recherche en agent personnel",
+    "lien": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+    "source": "The Verge",
+    "date": "2026-12-01T21:45:10+01:00",
+    "resume": "Selon Business Insider, cité par The Verge, la feuille de route de Google pour 2027 fait de la recherche un agent qui connaît l'utilisateur et agit pour lui."
    },
    {
-    "titre": "La start-up d'inférence Fal double sa valorisation à 16 milliards de dollars",
-    "lien": "https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/",
-    "source": "TechCrunch",
-    "date": "2026-11-03T20:34:43+01:00",
-    "resume": "L'entreprise, fondée il y a cinq ans, a levé 1,3 milliard de dollars dans un tour mené par Bessemer.",
-    "pourquoi": "La demande en puissance d'inférence reste forte malgré les doutes sur une bulle."
+    "titre": "OpenAI discute d'installer ses puces « Jalapeño » dans un centre de données de SB Energy",
+    "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZDdUR1plNHU5YUQtVkJOclQzQlhEbkFfRG9KdUMyV2N5M3NwQXFPTVRKbUpQZ3MxQWw1bEYybkZ2VVVTelY5Ty1UeXdRbnZRdTRKTE1hWHVwaVBST0Z0amQwbkM1MzdaWDQ3MzB3TTR4Q1NpMlJJRk5Ma084QzBpRTByQ2tJa21lRmZuVUNXTXhqeVRSUkpNZ0ItOHptckE2dmwzZXQwNGs2MmJLZHU2UVRGZnIyV1B2a3NJSkdxRnRfM3JiYjJ2YXdUOHA2cWowMjhVc0Jnb2MtSEZXUWpYTG9TTTQ5aHAwemlv?oc=5",
+    "source": "Zonebourse",
+    "date": "2026-12-02T02:07:32+01:00",
+    "resume": "Selon The Information, cité par Zonebourse, OpenAI négocie pour déployer ses propres puces d'IA dans un centre de SB Energy."
    }
   ],
-  "droit": []
+  "droit": [
+   {
+    "titre": "Préjudice d'anxiété : la Cour de cassation confirme le délai de dix ans",
+    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMFBzblB4MVZ4cWc4Z25zVTNPX3RwNnl6ZXF1cjNNX3pCb3dwQXlYQnk5Ri1ReDc1NzAzSzNQZ1g3OXdSV3RHUjRKQk5VYWNDclVvbjdzN0NNNEVudEpuN3Y3enhSejN3RjNfWU0wQ2doN0l5UzRhUm9jSy1kcEFNRHhCelVRcVJJVzdKNWFlM1g3eW9RTDlRR21WMTZvQWdCT2UwZGxnT0VreGR0cG9TaERITTdKTncteVRKd3pRNkwxR3RNbzVtaGhsOGkxTXEtZnVPTEpTbERWWE1PaVZiTg?oc=5",
+    "source": "AEF info",
+    "date": "2026-12-01T12:12:00+01:00",
+    "resume": "La Cour de cassation confirme que le salarié dispose de dix ans pour agir en réparation de son préjudice d'anxiété, selon AEF info.",
+    "libertes": false,
+    "angle_crfpa": "Suite de Cass. ch. mixte, 29 mai 2026, n° 24-17.384 : l'anxiété, conséquence d'un dommage corporel, relève de la prescription décennale de l'article 2226 du Code civil."
+   },
+   {
+    "titre": "La CEDH condamne la Russie pour la disparition d'enfants ukrainiens",
+    "lien": "https://www.la-croix.com/international/ukraine-russie-jour-1742-point-conflit-ukrainien-poutine-aujourdhui-20261201",
+    "source": "La Croix",
+    "date": "2026-12-01T21:34:59+01:00",
+    "resume": "La Cour européenne des droits de l'homme a condamné la Russie pour la disparition d'enfants ukrainiens après l'annexion de la Crimée, rapporte La Croix.",
+    "libertes": true,
+    "angle_crfpa": "La Russie, exclue du Conseil de l'Europe en 2022, reste jugée pour les faits antérieurs au 16 septembre 2022 : effectivité de la Convention face à un État sorti du système."
+   }
+  ]
  },
  "notion": {
-  "titre": "Le droit au respect de la vie privée",
-  "texte": "Le Conseil constitutionnel le rattache à la liberté proclamée par l'article 2 de la Déclaration de 1789. Il fonde notamment le contrôle des traitements de données personnelles : la collecte, la conservation et la consultation de données doivent être justifiées par un motif d'intérêt général et mises en œuvre de manière adéquate et proportionnée.",
-  "reference": "Cons. const., 23 juillet 1999, n° 99-416 DC, Couverture maladie universelle"
+  "titre": "L'arrêt Blanco",
+  "texte": "Une fillette, Agnès Blanco, est renversée par un wagonnet d'une manufacture de tabacs de l'État à Bordeaux. Le Tribunal des conflits juge que la responsabilité de l'État pour les dommages causés par ses services publics ne peut être régie par les principes du Code civil applicables entre particuliers. Cette responsabilité n'est ni générale ni absolue : elle a des règles spéciales, qui varient selon les besoins du service. L'arrêt fonde à la fois l'autonomie du droit administratif et la compétence du juge administratif pour en connaître.",
+  "reference": "TC, 8 février 1873, Blanco"
  }
 }
