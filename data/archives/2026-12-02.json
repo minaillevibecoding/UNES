@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "genere": "2026-12-02T00:07+01:00",
+ "genere": "2026-12-02T03:08+01:00",
  "journaux": [
   {
    "id": "figaro",
@@ -12,6 +12,22 @@
     "source": "https://static.milibris.com/thumbnail/issue/34446998-270a-4ff2-b616-8d344c0eb56d/front/catalog-cover-large.jpeg"
    },
    "articles": [
+    {
+     "titre": "Le milliardaire Warren Buffett, investisseur de légende, est mort à l’âge de 96 ans",
+     "lien": "https://www.lefigaro.fr/flash-eco/l-investisseur-americain-warren-buffett-est-mort-a-l-age-de-96-ans-20261202",
+     "resume": "L’ancien PDG de la holding Berkshire Hathaway, surnommé l’«Oracle d’Omaha », pour ses talents d’investisseur et son exigence morale, s’est éteint ce mardi.",
+     "date": "2026-12-02T00:39:51+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/02/3be3ef3e3dc4129767bebf0fea384423402d33e37d24d336c676a7dd7a4a4c67.jpg"
+    },
+    {
+     "titre": "Warren Buffett, l’art de bâtir une fortune avec une méthode sans faille",
+     "lien": "https://www.lefigaro.fr/finances-perso/dans-le-portefeuille-d-actions-des-geants-de-la-bourse-warren-buffett-l-art-de-batir-une-fortune-avec-une-methode-sans-faille-20260706",
+     "resume": "DANS LE PORTEFEUILLE D’ACTIONS DES GÉANTS DE LA BOURSE - Décédé mardi à l’âge de 96 ans, le «sage d’Omaha» a bâti l’un des plus puissants empires financiers de la planète. Le Figaro s’était penché cet été sur son portefeuille d’actions",
+     "date": "2026-12-02T01:02:39+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/07/03/b8c027f5f046c7f516d606a9d93aa2328cf391516ca9858426ff97b18d082602.jpg"
+    },
     {
      "titre": "Présidentielle 2027 : Lisnard seul candidat de la droite et du centre donné au second tour face à Le Pen… Découvrez le sondage du Figaro",
      "lien": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-lisnard-seul-candidat-de-la-droite-et-du-centre-donne-au-second-tour-face-a-le-pen-decouvrez-le-sondage-du-figaro-20261201",
@@ -43,22 +59,6 @@
      "date": "2026-12-01T11:43:34+01:00",
      "source": "",
      "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/01/c241496a9fa82693256600a81e78f0f0f698764e35f21ec6bc1b4610ced190e5.jpg"
-    },
-    {
-     "titre": "Présidentielle 2027 : la droite et le centre doivent-ils abandonner la primaire ?",
-     "lien": "https://www.lefigaro.fr/politique/presidentielle-2027-la-droite-et-le-centre-doivent-ils-abandonner-la-primaire-20261201",
-     "resume": "",
-     "date": "2026-12-01T10:26:32+01:00",
-     "source": "",
-     "image": null
-    },
-    {
-     "titre": "Présidentielle 2027 : retraités, macronistes, ruraux… Comment Édouard Philippe a perdu en deux ans plus de la moitié de ses intentions de vote",
-     "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-retraites-macronistes-ruraux-comment-edouard-philippe-a-perdu-en-deux-ans-plus-de-la-moitie-de-ses-intentions-de-vote-20261201",
-     "resume": "DÉCRYPTAGE - En vingt-quatre mois, le candidat Horizons à l’Élysée a troqué son statut de favori contre celui d’outsider, plombé par des erreurs stratégiques mais aussi par l’arrivée d’une concurrence sur sa droite, sur sa gauche et au sein même de son camp.",
-     "date": "2026-12-01T20:12:29+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/2598x1462_crop/2026/12/01/9ed59f73c6d59a2d92f30989411aa41134d7d6f44ef02402c667909ebf7b753a.jpg"
     }
    ],
    "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
@@ -87,7 +87,15 @@
      "resume": "Mardi 1ᵉʳ décembre, la mobilisation à l’appel de l’intersyndicale de la fonction publique, rejointe par les salariés du privé, a rassemblé 48 000 personnes, selon le ministère de l’intérieur, plus de 100 000, selon la CGT. La participation s’effondre depuis…",
      "date": "2026-12-01T20:32:07+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/01/266/0/1620/810/644/322/60/0/99a83f2_upload-1-46fig1b6howw-5h9a2792.jpg"
+     "image": "https://img.lemde.fr/2026/12/02/512/0/3071/1535/644/322/60/0/ecbf7ef_upload-1-vy7j21udi89c-044-5h9a2792-millerand.jpg"
+    },
+    {
+     "titre": "Warren Buffett, le grand oracle de la finance, est mort",
+     "lien": "https://www.lemonde.fr/disparitions/article/2026/12/02/warren-buffett-le-grand-oracle-de-la-finance-est-mort_6817310_3382.html",
+     "resume": "L’homme d’affaires, investisseur de génie, grand donateur à des œuvres philanthropiques, dont le parcours reflète l’évolution du capitalisme américain depuis plus d’un demi-siècle, s’est éteint, mardi, à l’âge de 96 ans.",
+     "date": "2026-12-02T00:35:35+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2018/07/16/47/0/3500/1750/644/322/60/0/af9d67f_TOR404_BUFFETT-CHARITIES-_0716_11.JPG"
     },
     {
      "titre": "L’Observatoire des inégalités met en cause la responsabilité des politiques publiques dans la hausse de la pauvreté en France",
@@ -112,14 +120,6 @@
      "date": "2026-12-01T22:44:20+01:00",
      "source": "",
      "image": "https://img.lemde.fr/2026/12/01/642/0/7703/3851/644/322/60/0/1bdb2dc_ftp-1-2048f4pvlu3m-afp-d96f9cq.jpg"
-    },
-    {
-     "titre": "Géopolitique des data centers : « Les pays nordiques pourraient constituer une sorte d’“OPEP de la puissance de calcul” »",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/01/geopolitique-des-data-centers-les-pays-nordiques-pourraient-constituer-une-sorte-d-opep-de-la-puissance-de-calcul_6817204_3210.html",
-     "resume": "Dans un entretien au « Monde », le chercheur finlandais Vili Lehdonvirta dresse un état des lieux des infrastructures informatiques pour les capacités de calcul dans le monde. Les Etats-Unis concentrent actuellement 40 % de la puissance électrique…",
-     "date": "2026-12-01T14:00:03+01:00",
-     "source": "",
-     "image": "https://img.lemde.fr/2026/11/30/266/0/1600/800/644/322/60/0/954f996_upload-1-w1tjkzfbsaj5-inter-4926-puces-ia-repartition-media-appel.png"
     }
    ],
    "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
@@ -129,9 +129,9 @@
    "nom": "La Croix",
    "couleur": "#c8102e",
    "une": {
-    "fichier": "unes/croix.jpg",
-    "date": "2026-12-01",
-    "source": "https://img.kiosko.net/2026/12/01/fr/lacroix.750.jpg"
+    "fichier": "unes/croix.webp",
+    "date": "2026-12-02",
+    "source": "https://www.frontpages.com/t/2026/12/02/la-croix-000031gca@2x.webp"
    },
    "articles": [
     {
@@ -190,11 +190,35 @@
    "nom": "L'Équipe",
    "couleur": "#e2001a",
    "une": {
-    "fichier": "unes/equipe.jpg",
-    "date": "2026-12-01",
-    "source": "https://img.kiosko.net/2026/12/01/fr/l_equip.750.jpg"
+    "fichier": "unes/equipe.webp",
+    "date": "2026-12-02",
+    "source": "https://www.frontpages.com/t/2026/12/02/l-equipe-001534zqz@2x.webp"
    },
    "articles": [
+    {
+     "titre": "Revivez votre année 2026 sur L’Équipe !",
+     "lien": "https://www.lequipe.fr/stories/retro/2026#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-02T00:29:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Gap surprend le leader Grenoble en Ligue Magnus, Rouen poursuit sa série et Angers monte sur le podium",
+     "lien": "https://www.lequipe.fr/Hockey-sur-glace/Actualites/Gap-surprend-le-leader-grenoble-en-ligue-magnus-rouen-poursuit-sa-serie-et-angers-monte-sur-le-podium/1747864#at_medium=RSS_feeds",
+     "resume": "Alors qu'ils restaient sur six victoires de rang en Championnat, les Brûleurs de loups de Grenoble ont été surpris à domicile par Gap (2-3 a.p.), mardi soir. Après deux défaites spectaculaires, Bordeaux a retrouvé la victoire contre Briançon (6-4). Rouen et…",
+     "date": "2026-12-02T00:07:28+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Wiegman salue la prestation de Stanway",
+     "lien": "https://www.lequipe.fr/Football/Video/Qualif-coupe-du-monde-f-on-est-vraiment-heureux-de-l-avoir-dans-l-equipe-sarina-wiegman-salue-la-performance-de-georgia-stanway-double-buteuse-avec-l-angleterre/20246800#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-02T00:01:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
     {
      "titre": "« Je ne peux pas être plus fier d'elle » : Kylian Mbappé défend sa compagne Ester Exposito, violemment critiquée par un streamer espagnol",
      "lien": "https://www.lequipe.fr/Football/Actualites/-je-ne-peux-pas-etre-plus-fier-d-elle-kylian-mbappe-defend-sa-compagne-ester-exposito-violemment-critiquee-par-un-streamer-espagnol/1747857#at_medium=RSS_feeds",
@@ -218,30 +242,6 @@
      "date": "2026-12-01T23:33:00+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
-    },
-    {
-     "titre": "Que risquent les traileurs français détenus au Chili ?",
-     "lien": "https://www.lequipe.fr/Respire/Running/Article/Ce-que-risquent-les-traileurs-francais-detenus-au-chili-pour-etre-entres-illegalement-sur-le-geant-de-tarapaca/1747764#at_medium=RSS_feeds",
-     "resume": "",
-     "date": "2026-12-01T23:25:00+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
-    },
-    {
-     "titre": "L'Inter Milan remporte son huitième de finale contre le Genoa grâce à un but de Benjamin Pavard",
-     "lien": "https://www.lequipe.fr/Football/Actualites/L-inter-milan-remporte-son-huitieme-de-finale-contre-le-genoa-grace-a-un-but-de-benjamin-pavard/1747854#at_medium=RSS_feeds",
-     "resume": "Déjà vainqueur du Genoa samedi dernier en Championnat (4-0), l'Inter Milan a de nouveau battu son adversaire ce mardi, cette fois en huitièmes de finale de la Coupe d'Italie. Les Interistes se sont imposés 1-0 grâce à un but de la tête de Benjamin Pavard et…",
-     "date": "2026-12-01T23:21:39+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
-    },
-    {
-     "titre": "Le résumé de Bayern Munich - Hertha Berlin en vidéo",
-     "lien": "https://www.lequipe.fr/Football/Video/Coupe-d-allemagne-le-resume-de-bayern-munich-hertha-berlin-en-coupe-d-allemagne/20246786#at_medium=RSS_feeds",
-     "resume": "",
-     "date": "2026-12-01T23:14:00+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     }
    ],
    "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
@@ -261,27 +261,7 @@
      "source": "© Leo Correa / AP Photo",
      "image": "https://s.rfi.fr/media/display/80caf9a8-ed68-11f1-a3fe-f3f429403790/w:1024/p:16x9/AP26335252497404.jpg",
      "reprises": 5,
-     "score": 13.22
-    },
-    {
-     "titre": "Kim Jong-un, reçu avec faste en Chine, joue sur la concurrence entre grandes puissances",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/01/recu-avec-faste-a-pekin-kim-jong-un-joue-sur-la-concurrence-entre-grandes-puissances_6817276_3210.html",
-     "resume": "Le dictateur nord-coréen a été accueilli le 1ᵉʳ décembre par le président chinois Xi Jinping avec les honneurs d’une visite d’Etat, alors que le président américain Donald Trump lui fait des appels du pied. Chacun des dirigeants sait que la dénucléarisation…",
-     "date": "2026-12-01T19:30:36+01:00",
-     "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/01/658/0/5417/2708/644/322/60/0/ce5cc5e_ftp-1-gg7cbpwftgiw-314d9a950c6644dd8c1d28b0a7e8c23b-0-54cbcd128b87466a9e6cf068a7a37702.jpg",
-     "reprises": 6,
-     "score": 11.46
-    },
-    {
-     "titre": "Israël: face aux avancées de Gadi Eisenkot, Benyamin Netanyahu s’active et appelle à manifester",
-     "lien": "https://www.rfi.fr/fr/moyen-orient/20261201-isra%C3%ABl-face-aux-avanc%C3%A9es-de-gadi-eisenkot-benyamin-netanyahu-s-active-et-appelle-%C3%A0-manifester",
-     "resume": "Le centriste Gadi Eisenkot a annoncé mardi 1ᵉʳ décembre être « prêt pour la prochaine étape, la plus importante, pour former le 38ᵉ gouvernement d'Israël » après avoir conclu des accords de coalition avec l'ensemble des partis de son camp. Il pourrait…",
-     "date": "2026-12-01T19:47:53+01:00",
-     "source": "© Ronen Zvulun / Reuters",
-     "image": "https://s.rfi.fr/media/display/da98c79e-edb3-11f1-acff-f9cf020caef6/w:1024/p:16x9/2026-11-30T141149Z-1124489370-RC2EYOAR0XDU-RTRMADP-3-ISRAEL-POLITICS.jpg",
-     "reprises": 4,
-     "score": 9.5
+     "score": 12.93
     },
     {
      "titre": "Les démocrates reconduisent Chuck Schumer à leur tête au Sénat, malgré une fronde progressiste après les élections de mi-mandat",
@@ -290,28 +270,48 @@
      "date": "2026-12-01T18:42:55+01:00",
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2026/11/17/542/0/6500/3250/644/322/60/0/d164076_ftp-1-yfbpvdfeb80z-2026-11-17t195151z-1036729093-rc2vpoaea7hs-rtrmadp-3-usa-congress.JPG",
-     "reprises": 5,
-     "score": 9.03
+     "reprises": 6,
+     "score": 10.22
     },
     {
-     "titre": "Béton et barbelés : l'Estonie ferme sa frontière avec la Russie",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-b%C3%A9ton-et-barbel%C3%A9s-l-estonie-ferme-sa-fronti%C3%A8re-avec-la-russie",
-     "resume": "⁠Des soldats et des ​gardes-frontières estoniens ont installé mardi des blocs de béton et des barbelés à la frontière russe afin de bloquer complètement les points de passage ​entre les deux pays, au lendemain de la fermeture officielle de la frontière.",
-     "date": "2026-12-01T15:45:37+01:00",
-     "source": "france24.com",
-     "image": "https://s.france24.com/media/display/cc990aec-ed94-11f1-8a4c-1991d4929b54/w:1024/p:16x9/FR-20261201-150554-150729-CS.jpg",
+     "titre": "Le milliardaire américain Warren Buffett, grand oracle de la finance, est mort",
+     "lien": "https://www.france24.com/fr/am%C3%A9riques/20261201-fortune-etats-unis-milliardaire-americain-warren-buffett-mort-berkshire-hathaway",
+     "resume": "Septième fortune mondiale selon Forbes, Warren Buffett \"s'est éteint paisiblement\" mardi à l'âge de 96 ans, selon un communiqué de son entreprise Berkshire Hathaway. Réputé pour ses investissements fructueux, il avait quitté ses fonctions de président en…",
+     "date": "2026-12-02T00:25:26+01:00",
+     "source": "© Nati Harnik, AP",
+     "image": "https://s.france24.com/media/display/51bcfc7c-eddd-11f1-9947-f3f429403790/w:1024/p:16x9/AP26320535823753.jpg",
      "reprises": 4,
-     "score": 8.86
+     "score": 8.75
     },
     {
-     "titre": "Liban : l'ONU dénonce de probables \"crimes contre l'humanité\" commis par Israël",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261201-liban-l-onu-d%C3%A9nonce-de-probables-crimes-contre-l-humanit%C3%A9-commis-par-isra%C3%ABl",
-     "resume": "L'ONU a accusé Israël d'avoir probablement commis des crimes de guerre et des crimes contre l'humanité au Liban, appelant à des enquêtes et à une action internationale pour mettre fin à l'\"impunité\". \"Il existe des motifs raisonnables de croire qu'Israël a…",
-     "date": "2026-12-01T17:55:25+01:00",
-     "source": "france24.com",
-     "image": "https://s.france24.com/media/display/fd7bdb8a-eda3-11f1-9202-f9cf020caef6/w:1024/p:16x9/Liban-19.jpg",
-     "reprises": 5,
-     "score": 8.75
+     "titre": "Israël: manifestation devant la Knesset contre la formation du gouvernement d'Eisenkot sans le Likoud",
+     "lien": "https://www.rfi.fr/fr/moyen-orient/20261201-isra%C3%ABl-manifestation-devant-la-knesset-contre-la-formation-du-gouvernement-d-eisenkot-sans-le-likoud",
+     "resume": "Quelques milliers de manifestants se sont rassemblés devant la Knesset mardi 1ᵉʳ décembre contre la formation d’un gouvernement qui s’appuierait sur les partis arabes pour obtenir son soutien et exclurait le Likoud du Premier ministre intérimaire Benyamin…",
+     "date": "2026-12-02T00:29:38+01:00",
+     "source": "AFP - AHMAD GHARABLI",
+     "image": "https://s.rfi.fr/media/display/92d9579e-edda-11f1-9aaf-f9cf020caef6/w:1024/p:16x9/AFP-20261201-D97M2T9-v2-HighRes-IsraelPalestinianConflictPoliticsDemo.jpg",
+     "reprises": 3,
+     "score": 7.91
+    },
+    {
+     "titre": "EN DIRECT, guerre en Ukraine : l’OTAN est « plus puissante » que la Russie, affirme Mark Rutte à l’adresse du Kremlin",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-l-otan-est-plus-puissante-que-la-russie-affirme-mark-rutte-dans-un-message-adresse-directement-au-kremlin_6816226_3210.html",
+     "resume": "« Nous sommes plus puissants que vous, vous ne pouvez rien contre notre unité, et vous ne pouvez pas vaincre nos forces armées », a assuré le secrétaire général de l’Alliance atlantique lors d’une conférence de presse à Bruxelles, mardi.",
+     "date": "2026-12-01T22:44:20+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/01/642/0/7703/3851/644/322/60/0/1bdb2dc_ftp-1-2048f4pvlu3m-afp-d96f9cq.jpg",
+     "reprises": 4,
+     "score": 7.66
+    },
+    {
+     "titre": "Aux Etats-Unis, Los Angeles en alerte maximale face aux risques d’inondations « potentiellement mortelles »",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/01/aux-etats-unis-los-angeles-en-alerte-maximale-face-aux-risques-d-inondations-potentiellement-mortelles_6817254_3210.html",
+     "resume": "En raison des puissantes intempéries, divers grands sites touristiques de Los Angeles ont décidé de garder portes closes. De nombreuses écoles du sud de la Californie sont également fermées.",
+     "date": "2026-12-01T17:58:45+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/11/30/316/0/4800/2400/644/322/60/0/9971f14_ftp-1-7lvwvnf4lke9-afp-d93v6t7.jpg",
+     "reprises": 4,
+     "score": 7.58
     }
    ],
    "a_traduire": []
@@ -322,14 +322,24 @@
    "sous_titre": "Modèles, entreprises, régulation, recherche",
    "items": [
     {
-     "titre": "Le géant de l'intelligence artificielle Anthropic fait état d'avancées sur la cryptographie, mais loin de la percée redoutée pour les systèmes de sécurité",
-     "lien": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQQ1l1WUFkWHZBckhUOGlBUWdaMmZUNHcyS3czc2JtVHM2TWl1VVVtUGR6YV9fUUJCMS1lRGFkSWduVC10aE1kVXJ4eEMteVB2Zjg2VnN6R0N2VjNYb0FqR2VqOGRRUXNnQ2N3ek1IbFdzZnJDcTZWY1UzUk9SNmdnaHhnZWpuNEIyOEJ2eEFsdE5NbUdmck9PQi1ZdENFcTRrdkZsSnRzZHJGNzR6SFdVYU8wRFEybkI0NVhTY0tOai1vSlJxcVFjbGRKV1lKMTJwbWtiN0JpLUJLTHI3Z0dmUzNuaEp6aU9VLU9rbUpOUC10Q1F2NElVSWk2eDhHWnBmTDJQRGhsUkxtZzBRX2V0VmRySDNHOERRWU9uZVlZcjhJczFyRFFrTkc4dHduTTNua0xBQXBza3hxN0E0dlRWV3JtRGhENExhMnA5OE9iWENwc0NKa3Brbw?oc=5",
+     "titre": "REUTERS NEXT-Veho et Yatsen affirment que l'intelligence artificielle peut contribuer à renforcer la confiance",
+     "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPeEJrQVpUWDVJWDZkWFJZMVlScDFpWWVDVDBTaGxpZTFEOHlWUWdUU1dObEphaVJIcHVzZWplMm5MZzlhZlBTYm9DVjNRa3RxdkJSbmZoOEVHNDkybjNTOWhMY3p0VXlfaG9OWVdsWTQ4WmFHQ0I5V0dtUF9VeXdXSzBoajV5TFQ1U053dk1NVWNlV1hrQ0xHXzNhUkxRV3VHMmFDekZKU29DSmNBdDNzMUVRV0E4THVoOVFSUGNjTTdvTmZRMk9fLVNDNFMzdWpUY0VDQW1sTVJlbW5YZ184WXNvemxHZUJleS1FWER1ZGVaU1FFeXpSWFYxVlkwNV9PeldXVnVxakg2c1h4a2tVdVE2dmZJNGFfQ1M0ZXpKd2dZT3FETWRDSElKVmJqMjdWMVhrU9IBtAJBVV95cUxPeEJrQVpUWDVJWDZkWFJZMVlScDFpWWVDVDBTaGxpZTFEOHlWUWdUU1dObEphaVJIcHVzZWplMm5MZzlhZlBTYm9DVjNRa3RxdkJSbmZoOEVHNDkybjNTOWhMY3p0VXlfaG9OWVdsWTQ4WmFHQ0I5V0dtUF9VeXdXSzBoajV5TFQ1U053dk1NVWNlV1hrQ0xHXzNhUkxRV3VHMmFDekZKU29DSmNBdDNzMUVRV0E4THVoOVFSUGNjTTdvTmZRMk9fLVNDNFMzdWpUY0VDQW1sTVJlbW5YZ184WXNvemxHZUJleS1FWER1ZGVaU1FFeXpSWFYxVlkwNV9PeldXVnVxakg2c1h4a2tVdVE2dmZJNGFfQ1M0ZXpKd2dZT3FETWRDSElKVmJqMjdWMVhrUw?oc=5",
      "resume": "",
-     "date": "2026-12-01T09:23:52+01:00",
-     "source": "franceinfo",
+     "date": "2026-12-01T22:44:07+01:00",
+     "source": "Boursorama",
      "image": null,
-     "reprises": 6,
-     "score": 17.22
+     "reprises": 5,
+     "score": 11.08
+    },
+    {
+     "titre": "OpenAI en discussions pour installer ses puces d’intelligence artificielle « Jalapeño » dans un centre de données de SB Energy, selon The Information",
+     "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZDdUR1plNHU5YUQtVkJOclQzQlhEbkFfRG9KdUMyV2N5M3NwQXFPTVRKbUpQZ3MxQWw1bEYybkZ2VVVTelY5Ty1UeXdRbnZRdTRKTE1hWHVwaVBST0Z0amQwbkM1MzdaWDQ3MzB3TTR4Q1NpMlJJRk5Ma084QzBpRTByQ2tJa21lRmZuVUNXTXhqeVRSUkpNZ0ItOHptckE2dmwzZXQwNGs2MmJLZHU2UVRGZnIyV1B2a3NJSkdxRnRfM3JiYjJ2YXdUOHA2cWowMjhVc0Jnb2MtSEZXUWpYTG9TTTQ5aHAwemlv?oc=5",
+     "resume": "",
+     "date": "2026-12-02T02:07:32+01:00",
+     "source": "Zonebourse Suisse",
+     "image": null,
+     "reprises": 3,
+     "score": 10.96
     },
     {
      "titre": "Anthropic a-t-il déchiffré la cryptographie post-quantique ?",
@@ -339,7 +349,17 @@
      "source": "Le Grand Continent",
      "image": null,
      "reprises": 5,
-     "score": 11.42
+     "score": 10.9
+    },
+    {
+     "titre": "On appelle tout « intelligence artificielle ».. mais dans une usine, c’est une confusion qui se paie",
+     "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMTBTNDdDRUlrN2p1dkFYYlBSYUJrY3dQUlg1VEo1ODhZODU5OGxfZGd3c1dCWVJEYTEtM0tDeEV6OEFTWWk5MENoNnZBVGxnR282SHU1RGc4NnVXcnhPYV9rNHB4TXZDWDZMM2JWVDcwbE1jSGtGRHRJdVpWeU1uMFNST1ZjTkFmbEtRRkdfSXlSelpHX2ItMlhlWUx4WkJLWDg3WUhWdEhwTUQ3ajJFMzJ1ZHlONG9FTjRxVlJ2alVZSWJNOXVEVGVtTQ?oc=5",
+     "resume": "",
+     "date": "2026-12-01T16:30:16+01:00",
+     "source": "it social",
+     "image": null,
+     "reprises": 4,
+     "score": 8.96
     },
     {
      "titre": "MILIBOO : MILIBOO DÉPLOIE SON PLAN IA AUTOUR DE MiiA, SON AGENT D'INTELLIGENCE ARTIFICIELLE SUR MESURE",
@@ -349,27 +369,7 @@
      "source": "Boursorama",
      "image": null,
      "reprises": 3,
-     "score": 6.47
-    },
-    {
-     "titre": "Anthropic efface sa baisse post-IPO et dépasse son cours d’ouverture",
-     "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVXNFcVdGZ3VRS29ZbW5kUS04cFZyRHNjU0VaUC0zdzFsTzJXZlpmS2FCVTlkOU1DRU1nT2FwMnVUV1NrOHNxOGYtdDBkVGZ0TXpQVndUSUFjeWdDbm8xczR3Uk9ydTdsN1BZUm1PVTdwbWhxbk5ZTXhmNTVjLTFaNDNkZlZHWWhVT1JYT3BwWTRaV1U4RmhwWHQyYXVXVmoxa25NOUVDQWxYbzlDT3FVMDVua3d2QTFSdm1BRFVmazZmMm11dE5HTg?oc=5",
-     "resume": "",
-     "date": "2026-12-01T18:44:16+01:00",
-     "source": "Zonebourse Suisse",
-     "image": null,
-     "reprises": 2,
-     "score": 6.44
-    },
-    {
-     "titre": "Apple accuse OpenAI d’avoir détourné 481 secrets d’affaires. Mais que redoute vraiment le fabricant de l’iPhone ?",
-     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmM3ZEViRWR0Y29nQXRGTmV0blFVcFVHdGxSbHo5dFdXeUk4MGpKQnJOaTlaakNkMjgzLUM2ZnU0MkVQek5Fc2M4YXBRckRRMi1vLXNRUENacURUbjA2Tlo2emNmMlZqc0tocmZHbmtTZzI0QmZrNFNhd1pQaXVOV3NHaGtrTmxP?oc=5",
-     "resume": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker…",
-     "date": "2026-12-01T17:30:00+01:00",
-     "source": "InformatiqueNews",
-     "image": null,
-     "reprises": 3,
-     "score": 4.99
+     "score": 6.23
     }
    ],
    "a_traduire": [
@@ -381,7 +381,7 @@
      "source": "theverge.com",
      "image": null,
      "reprises": 1,
-     "score": 1.59
+     "score": 1.54
     },
     {
      "titre": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
@@ -391,7 +391,7 @@
      "source": "techcrunch.com",
      "image": null,
      "reprises": 1,
-     "score": 1.45
+     "score": 1.4
     },
     {
      "titre": "Anthropic seemed poised to end privacy — then its research dropped",
@@ -401,7 +401,7 @@
      "source": "theverge.com",
      "image": null,
      "reprises": 1,
-     "score": 1.44
+     "score": 1.39
     },
     {
      "titre": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
@@ -411,7 +411,7 @@
      "source": "theverge.com",
      "image": null,
      "reprises": 1,
-     "score": 1.33
+     "score": 1.28
     },
     {
      "titre": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
@@ -421,7 +421,7 @@
      "source": "techcrunch.com",
      "image": null,
      "reprises": 1,
-     "score": 1.23
+     "score": 1.18
     }
    ]
   },
@@ -437,8 +437,8 @@
      "date": "2026-12-01T12:12:00+01:00",
      "source": "AEF info",
      "image": null,
-     "reprises": 27,
-     "score": 57.84,
+     "reprises": 19,
+     "score": 37.62,
      "libertes": false
     },
     {
@@ -449,7 +449,7 @@
      "source": "La Nouvelle Revue Politique",
      "image": null,
      "reprises": 3,
-     "score": 5.01,
+     "score": 4.87,
      "libertes": true
     },
     {
@@ -460,7 +460,7 @@
      "source": "Ouest-France",
      "image": null,
      "reprises": 3,
-     "score": 4.36,
+     "score": 4.74,
      "libertes": false
     },
     {
@@ -471,7 +471,7 @@
      "source": "Sud Radio",
      "image": null,
      "reprises": 2,
-     "score": 3.25,
+     "score": 3.2,
      "libertes": true
     },
     {
@@ -482,7 +482,7 @@
      "source": "LE MONDE DU DROIT",
      "image": null,
      "reprises": 2,
-     "score": 3.03,
+     "score": 3.06,
      "libertes": true
     },
     {
@@ -493,7 +493,7 @@
      "source": "L'officiel des métiers",
      "image": null,
      "reprises": 1,
-     "score": 2.32,
+     "score": 2.27,
      "libertes": false
     }
    ],
