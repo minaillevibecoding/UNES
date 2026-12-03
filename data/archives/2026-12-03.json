@@ -1,0 +1,503 @@
+{
+ "date": "2026-12-03",
+ "genere": "2026-12-03T05:17+01:00",
+ "journaux": [
+  {
+   "id": "figaro",
+   "nom": "Le Figaro",
+   "couleur": "#163860",
+   "une": {
+    "fichier": "unes/figaro.jpg",
+    "date": "2026-12-03",
+    "source": "https://static.milibris.com/thumbnail/issue/e187b1ad-5282-45b1-97d0-679b829d4a54/front/catalog-cover-large.jpeg"
+   },
+   "articles": [
+    {
+     "titre": "« Est-ce qu’on est complètement adaptés à cette campagne ? » : Édouard Philippe, l’heure des doutes",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/est-ce-qu-on-est-completement-adaptes-a-cette-campagne-edouard-philippe-l-heure-des-doutes-20261202",
+     "resume": "RÉCIT - Le candidat d’Horizons à l’élection présidentielle, qui se rêvait en représentant « naturel » de la droite et du centre à la fin de l’année, doit affronter le surgissement de son rival David Lisnard dans les sondages. Au point de voir ses soutiens…",
+     "date": "2026-12-02T19:55:47+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/02/6ab95fab45168a03743a8e3c0b6a34c58b992c99217c4d04118be0329e8164c0.jpg"
+    },
+    {
+     "titre": "Cotes d’avenir des personnalités politiques : David Lisnard confirme son incroyable percée, Édouard Philippe poursuit son décrochage",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/sondages/cotes-d-avenir-des-personnalites-politiques-david-lisnard-confirme-son-incroyable-percee-edouard-philippe-poursuit-son-decrochage-20261202",
+     "resume": "EXCLUSIF - Avec une hausse de 17 points en seulement deux mois, le score du maire de Cannes explose. Il se hisse à la troisième place du classement, derrière Marine Le Pen et Jordan Bardella.",
+     "date": "2026-12-02T18:00:00+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/02/b22e06089b124abfa040f82452a211d704bd30bf4577f6f61fddfd8654b07843.jpg"
+    },
+    {
+     "titre": "Dette : le taux d’emprunt français au plus bas depuis septembre avec la montée de David Lisnard dans les sondages",
+     "lien": "https://www.lefigaro.fr/conjoncture/dette-le-taux-d-emprunt-francais-au-plus-bas-depuis-septembre-avec-la-montee-de-david-lisnard-dans-les-sondages-20261202",
+     "resume": "Vers 17h, le rendement à échéance dix ans français reculait à 4,59 %, au plus bas depuis début septembre, soit une baisse de 0,11 point de pourcentage par rapport à la veille.",
+     "date": "2026-12-02T18:35:15+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/orig/2026/12/02/9c7a4f9b695131bbefad484f579000945e011f1faa6d5bf4af4fcb28c5b73f71.JPG"
+    },
+    {
+     "titre": "Marc Fesneau (MoDem) cible David Lisnard : «Le pays n’a pas besoin d’une purge à la Milei»",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/marc-fesneau-modem-cible-david-lisnard-le-pays-n-a-pas-besoin-d-une-purge-a-la-milei-20261202",
+     "resume": "ENTRETIEN - Le vice-président du MoDem assure que son parti ne pourrait pas soutenir David Lisnard en raison de sa ligne politique.",
+     "date": "2026-12-02T20:00:00+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/02/dfe99873b5b2a1fc4a219689dd590481c0a0ea0272b6d0fad230247f8a0a78f8.jpg"
+    },
+    {
+     "titre": "Guillaume Tabard : « Quand les Insoumis poussent les jeunes à menacer leurs aînés »",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-quand-les-insoumis-poussent-les-jeunes-a-menacer-leurs-aines-20261202",
+     "resume": "CONTRE-POINT - Couper les liens familiaux avec parents et grands-parents si ces derniers ne votent pas comme ils le souhaitent. Ce type de pression, encouragée par Mathilde Panot, fait frémir. Elle illustre à la fois la stratégie électorale et l’idéologie…",
+     "date": "2026-12-02T20:12:33+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2571x1446_crop/2026/12/02/9c13b0f213e5332a1abafc03da6c282024897802d8948d4a2fe2738dedc0d10e.jpg"
+    },
+    {
+     "titre": "La députée Mathilde Panot invite les militants à convaincre leurs proches de voter LFI sous peine de ne «plus jamais les voir»",
+     "lien": "https://www.lefigaro.fr/politique/la-deputee-mathilde-panot-invite-les-militants-a-convaincre-leurs-proches-de-voter-lfi-sous-peine-de-ne-plus-jamais-les-voir-20261202",
+     "resume": "Lors d’un meeting à Besançon ce mardi, la parlementaire a conseillé d’utiliser des menaces de rupture familiale pour encourager parents et grands-parents à voter en faveur de La France insoumise.",
+     "date": "2026-12-02T16:56:18+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/orig/2026/12/02/bbe5cfc62f3b2e78cf2d275753a98e94e758a5942e38da2538efa5e77c516fcd.JPG"
+    }
+   ],
+   "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+  },
+  {
+   "id": "monde",
+   "nom": "Le Monde",
+   "couleur": "#111111",
+   "une": {
+    "fichier": "unes/monde.webp",
+    "date": "2026-12-03",
+    "source": "https://www.frontpages.com/t/2026/12/02/le-monde-140020ozb@2x.webp"
+   },
+   "articles": [
+    {
+     "titre": "EN DIRECT, guerre en Ukraine : au moins 24 personnes tuées dans tout le pays dans des attaques russes ; la France dénonce le « choix de l’escalade » de Moscou",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-au-moins-24-personnes-tuees-dans-tout-le-pays-dans-des-attaques-russes-la-france-denonce-le-choix-de-l-escalade-de-moscou_6816226_3210.html",
+     "resume": "« La France condamne avec la plus grande fermeté les frappes russes cyniques et inacceptables qui se sont encore abattues sur Kiev cette semaine », a déclaré le Quai d’Orsay, mercredi soir, en réaction à l’offensive menée par Moscou contre plusieurs régions…",
+     "date": "2026-12-03T00:33:41+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/02/202/0/1350/675/644/322/60/0/5e0ed47_upload-1-1qlxitdtamgk-image6.jpeg"
+    },
+    {
+     "titre": "Présidentielle 2027 : Gabriel Attal tente de maintenir tant bien que mal sa campagne à flot",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-gabriel-attal-tente-de-maintenir-tant-bien-que-mal-sa-campagne-a-flot_6817611_823448.html",
+     "resume": "Face aux perspectives ténues d’une primaire de la droite et du centre et aux sondages défavorables qui posent la question de son éventuel retrait, le candidat Renaissance maintient la pression sur Edouard Philippe.",
+     "date": "2026-12-02T22:17:41+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/02/433/0/6000/3000/644/322/60/0/9149093_ftp-1-tqeulprxu2sj-afp-d99b8pp.jpg"
+    },
+    {
+     "titre": "Le Pentagone accuse la Chine d’avoir testé « une arme » dans l’espace, en plein débat sur une hausse inédite du budget de l’US Space Force",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/02/le-pentagone-accuse-la-chine-d-avoir-teste-une-arme-dans-l-espace-en-plein-debat-sur-une-hausse-inedite-du-budget-de-l-us-space-force_6817598_3210.html",
+     "resume": "Les Etats-Unis n’ont pas précisé la nature de l’arme spatiale que la Chine aurait récemment testée. Cette annonce survient alors que les Américains ont annoncé eux-mêmes il y a deux mois disposer « d’armes de contrôle spatial en orbite ».",
+     "date": "2026-12-02T19:30:08+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/11/20/0/0/4908/2454/644/322/60/0/ae24652_ftp-1-2ktdlbk19pbv-877c57030a97433884b508781ca5d6b8-0-dacff4c05e8d4395a11e47734d9ae2ba.jpg"
+    },
+    {
+     "titre": "Procès de l’explosion de la rue de Trévise : la Ville de Paris demande le bénéfice du doute",
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/02/proces-de-l-explosion-de-la-rue-de-trevise-la-ville-de-paris-demande-le-benefice-du-doute_6817601_3224.html",
+     "resume": "Dans leur plaidoirie, les avocats de la Ville de Paris ont mis en lumière les failles de l’instruction et des expertises pour tenter de démontrer que la collectivité ne pouvait être jugée responsable de manière certaine de la catastrophe du 12 janvier 2019.",
+     "date": "2026-12-02T20:00:00+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/02/101/0/2000/1000/644/322/60/0/d791dae_upload-1-dslfsaqsjq0f-ap19013561393925.jpg"
+    },
+    {
+     "titre": "Haute fonction publique : le bilan encore mitigé de la réforme de l’ENA voulue par Emmanuel Macron",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/02/haute-fonction-publique-le-bilan-encore-mitige-de-la-reforme-de-l-ena-voulue-par-emmanuel-macron_6817600_823448.html",
+     "resume": "L’objectif de « diversification sociale, géographique et académique » de l’Institut national du service public, sur lequel insistait le premier ministre Sébastien Lecornu en mai, « n’est que marginalement réalisé », explique l’universitaire Pierre Mathiot,…",
+     "date": "2026-12-02T19:54:36+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/02/500/0/6048/3024/644/322/60/0/deb3719_upload-1-0cy2fxyvnq0p-afp-20220128-9xc3ue-v1-highres-francepoliticsgovernmenteducation.jpg"
+    },
+    {
+     "titre": "Patrick Baudouin, président d’honneur de la LDH : « Personne ne pourra prétendre ne pas avoir vu venir la fin de la liberté associative »",
+     "lien": "https://www.lemonde.fr/idees/article/2026/12/02/patrick-baudouin-president-d-honneur-de-la-ldh-personne-ne-pourra-pretendre-ne-pas-avoir-vu-venir-la-fin-de-la-liberte-associative_6817599_3232.html",
+     "resume": "Après les invectives de Marine Le Pen contre la Ligue des droits de l’homme, le 16 novembre, l’avocat revient, dans une tribune au « Monde », sur sa longue expérience de la défense des droits humains et alerte sur leur fragilité face aux dérives des pouvoirs.",
+     "date": "2026-12-02T19:53:11+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/10f5d75_upload-1-vkh5yy2ntv4i-frame-835.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+   "id": "croix",
+   "nom": "La Croix",
+   "couleur": "#c8102e",
+   "une": {
+    "fichier": "unes/croix.webp",
+    "date": "2026-12-03",
+    "source": "https://www.frontpages.com/t/2026/12/03/la-croix-000042pdn@2x.webp"
+   },
+   "articles": [
+    {
+     "titre": "Témoins de l’Avent",
+     "lien": "https://www.la-croix.com/a-vif/temoins-de-l-avent-20261202",
+     "resume": "Durant la période de l’Avent, souligne Frédéric Boyer dans sa chronique hebdomadaire, « nous devenons attentifs non pas à ce qui se montre, à ce qui apparaît, mais à ce qui ne se voit pas encore, ne s’entend pas, ne se montre pas ». Une invitation à ouvrir…",
+     "date": "2026-12-03T04:00:20+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/03/12/2363995-frederic-boyer-ecrivain.jpg"
+    },
+    {
+     "titre": "Affaire Epstein : le Congrès américain adopte une loi pour forcer la publication de documents",
+     "lien": "https://www.la-croix.com/affaire-epstein-le-congres-americain-adopte-une-nouvelle-loi-pour-forcer-la-publication-de-documents-20261202",
+     "resume": "Adoptée à l’unanimité au Sénat américain mercredi 2 décembre, une loi visant à forcer la transparence sur le dossier Epstein attend désormais la signature de Donald Trump. Le ministre Todd Blanche est accusé de rétention d’informations par victimes et…",
+     "date": "2026-12-02T22:30:00+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/02/2603817-le-dome-du-capitole-de-washington-siege-du-congres.jpg"
+    },
+    {
+     "titre": "Un prêtre de Saône-et-Loire mis en examen pour viol et agression sexuelle sur mineur",
+     "lien": "https://www.la-croix.com/religion/un-pretre-de-saone-et-loire-mis-en-examen-pour-viol-et-agression-sexuelle-sur-mineur-20261202",
+     "resume": "Le diocèse d’Autun a révélé mercredi 2 décembre qu’un prêtre de Saône-et-Loire a été mis en examen fin octobre pour viol et agression sexuelle sur mineur, et placé sous contrôle judiciaire.",
+     "date": "2026-12-02T21:31:13+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/02/2603958-le-diocese-d-autun-a-revele-mercredi-2-decembre-20.jpg"
+    },
+    {
+     "titre": "Guerre au Moyen-Orient : opération contre des colons en Cisjordanie… Le bilan du mercredi 2 décembre",
+     "lien": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-277-moyen-orient-bilan-resume-aujourdhui-20261202",
+     "resume": "Au lendemain d’attaques contre trois lieux de culte chrétiens imputées à des colons, Israël a lancé une vaste opération en Cisjordanie occupée. Un accord a été trouvé avec Bagdad pour protéger les droits du peuple kurde. Retrouvez l’actualité de la guerre au…",
+     "date": "2026-12-02T21:18:20+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/02/2603331-des-palestiniens-marchent-le-long-d-un-chemin-de-t.jpg"
+    },
+    {
+     "titre": "Présidentielle 2027 : sondage Ifop, campagne… Notre direct du mercredi 2 décembre",
+     "lien": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+     "resume": "Sondages, programmes… À moins de cinq mois de la présidentielle de 2027, les candidats poursuivent leur campagne. Selon un sondage Ifop, David Lisnard serait face à Marine Le Pen, au second tour. Jean-Luc Mélenchon occuperait la 3e place. Retrouvez le résumé…",
+     "date": "2026-12-02T21:17:18+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/01/2603007-les-candidats-a-l-election-presidentielle-2027-bru.jpg"
+    },
+    {
+     "titre": "Guerre en Ukraine : ce qu’il faut retenir de la situation du mercredi 2 décembre",
+     "lien": "https://www.la-croix.com/international/ukraine-russie-jour-1743-point-conflit-ukrainien-poutine-aujourdhui-20261202",
+     "resume": "Des frappes russes à Kiev et dans sa région ont fait au moins 24 morts. Une attaque de drone a endommagé l’ambassade d’Allemagne dans la capitale ukrainienne, a annoncé Volodymyr Zelensky. Retrouvez l’actualité de la guerre en Ukraine de ce mercredi 2…",
+     "date": "2026-12-02T21:11:04+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/02/2603264-des-vehicules-touches-par-une-frappe-russe-dans-un.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
+  },
+  {
+   "id": "equipe",
+   "nom": "L'Équipe",
+   "couleur": "#e2001a",
+   "une": {
+    "fichier": "unes/equipe.webp",
+    "date": "2026-12-03",
+    "source": "https://www.frontpages.com/t/2026/12/03/l-equipe-0052417ki@2x.webp"
+   },
+   "articles": [
+    {
+     "titre": "Mourinho : «Camavinga s'est parfaitement adapté au match»",
+     "lien": "https://www.lequipe.fr/Football/Video/Liga-real-madrid-jose-mourinho-apres-la-victoire-du-real-madrid-contre-la-real-sociedad-camavinga-s-est-parfaitement-adapte-au-match/20246854#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-03T00:42:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Lamine Yamal sorti face à l'Atlético de Madrid, Hansi Flick rassurant sur l'état physique de sa star",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Malgre-sa-sortie-inquietante-face-a-l-atletico-de-madrid-hansi-flick-assure-que-lamine-yamal-n-est-pas-blesse/1748080#at_medium=RSS_feeds",
+     "resume": "Décisif une nouvelle fois cette saison, Lamine Yamal a permis au FC Barcelone de s'imposer à domicile face à l'Atlético Madrid (2-1). Le jeune joueur de 19 ans a quitté la pelouse dès la 62e minute à la suite d'une potentielle blessure. Hansi Flick a rassuré…",
+     "date": "2026-12-03T00:29:40+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Côme sorti dès les huitièmes de finale de la Coupe d'Italie par la Cremonese, pensionnaire de Serie B",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Come-sorti-des-les-huitiemes-de-finale-de-la-coupe-d-italie-par-la-cremonese-pensionnaire-de-serie-b/1748075#at_medium=RSS_feeds",
+     "resume": "Surprise en Coupe d'Italie : Côme a été battu dès les huitièmes de finale, mercredi soir. Les hommes de Cesc Fabregas se sont inclinés à domicile (0-2) face à la Cremonese, 11e de Serie B.",
+     "date": "2026-12-02T23:38:39+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Kylian Mbappé n'est pas seul : avec Arda Güler, Yan Diomandé et Vinicius brillants contre la Real Sociedad, le Real Madrid montre qu'il a les ressources pour viser haut",
+     "lien": "https://www.lequipe.fr/Football/Article/Kylian-mbappe-n-est-pas-seul-avec-arda-guler-yan-diomande-et-vinicius-brillants-contre-la-real-sociedad-le-real-madrid-montre-qu-il-a-les-ressources-pour-viser-haut/1748074#at_medium=RSS_feeds",
+     "resume": "Facile vainqueur sur le terrain de la Real Sociedad mercredi (4-0), le Real Madrid a montré des ressources profondes quatre jours après sa défaite surprise contre Alavés (1-2), samedi. Et ce grâce aux lieutenants de Kylian Mbappé, qui n'a pas marqué à Anoeta.",
+     "date": "2026-12-02T23:33:09+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Le FC Barcelone vainqueur du choc face à l'Atlético de Madrid avec un Lamine Yamal décisif, le Real relégué à six points",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Le-fc-barcelone-vainqueur-du-choc-face-a-l-atletico-de-madrid-avec-un-lamine-yamal-decisif-le-real-relegue-a-six-points/1748072#at_medium=RSS_feeds",
+     "resume": "Ce mercredi au Camp Nou, le FC Barcelone a confirmé sa supériorité face à l'Atlético de Madrid en s'imposant une deuxième fois en moins d'un mois (2-1). Portés par un Lamine Yamal étincelant et un Raphinha décisif, les Blaugranas maintiennent le Real Madrid…",
+     "date": "2026-12-02T23:28:43+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Plusieurs clubs ciblent le jeune défenseur central de Toulouse Adam Soudi",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Plusieurs-clubs-ciblent-le-jeune-defenseur-central-de-toulouse-adam-soudi/1748071#at_medium=RSS_feeds",
+     "resume": "En fin de contrat aspirant au Toulouse FC, son club formateur, le défenseur central marocain Adam Soudi est suivi de près par deux clubs français Strasbourg et Saint-Étienne, mais aussi par les Néerlandais du PSV et de Feyenoord.",
+     "date": "2026-12-02T23:28:36+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/f-lancelot-l-equipe/1500000002666039/0:0,2000:1333-828-552-75/912cc.jpg"
+    }
+   ],
+   "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
+  }
+ ],
+ "sections": [
+  {
+   "id": "monde",
+   "titre": "Actualité principale",
+   "sous_titre": "Les informations les plus importantes, partout dans le monde",
+   "items": [
+    {
+     "titre": "EN DIRECT, guerre en Ukraine : au moins 24 personnes tuées dans tout le pays dans des attaques russes ; la France dénonce le « choix de l’escalade » de Moscou",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-au-moins-24-personnes-tuees-dans-tout-le-pays-dans-des-attaques-russes-la-france-denonce-le-choix-de-l-escalade-de-moscou_6816226_3210.html",
+     "resume": "« La France condamne avec la plus grande fermeté les frappes russes cyniques et inacceptables qui se sont encore abattues sur Kiev cette semaine », a déclaré le Quai d’Orsay, mercredi soir, en réaction à l’offensive menée par Moscou contre plusieurs régions…",
+     "date": "2026-12-03T00:33:41+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/02/202/0/1350/675/644/322/60/0/5e0ed47_upload-1-1qlxitdtamgk-image6.jpeg",
+     "reprises": 5,
+     "score": 16.46
+    },
+    {
+     "titre": "Aux Etats-Unis, la justice autorise finalement l’exécution de Nidal Hasan, condamné à mort pour la tuerie de Fort Hood en 2009",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/03/aux-etats-unis-la-justice-autorise-finalement-l-execution-de-nidal-hasan-condamne-a-mort-pour-la-tuerie-de-fort-hood-en-2009_6817706_3210.html",
+     "resume": "Une cour d’appel a estimé que le juge de première instance ayant prononcé, lundi, la suspension de l’exécution avait commis une « erreur juridique ». La fusillade, commise sur une base militaire texane, s’était soldée par la mort de treize personnes.",
+     "date": "2026-12-03T01:46:40+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/11/24/0/0/4286/2143/644/322/60/0/da7fb0b_ftp-1-7gcavbgejgtp-e3b8671e53f44281b0eb589732564238-0-28e0831b285b40a1b626d8470225b909.jpg",
+     "reprises": 7,
+     "score": 15.2
+    },
+    {
+     "titre": "🔴 CAF awards 2026 : Achraf Hakimi sacré joueur africain de l'année pour la 2e année consécutive",
+     "lien": "https://www.france24.com/fr/sports/20261202-ballon-or-africain-marocain-achraf-hakimi-caf-awards",
+     "resume": "Au terme des CAF Awards 2026, c'est Achraf Hakimi qui a remporté le titre de meilleur joueur africain, comme en 2025. Une décision logique au vu de la saison XXL entre Ligue des champions avec Paris, finale de la CAN avec le Maroc et quart de finale de la…",
+     "date": "2026-12-02T22:09:56+01:00",
+     "source": "france24.com",
+     "image": null,
+     "reprises": 5,
+     "score": 11.67
+    },
+    {
+     "titre": "Affaire Nvidia : le ministre du commerce américain sera auditionné par le Congrès",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-le-ministre-du-commerce-americain-sera-auditionne-par-le-congres_6817705_3210.html",
+     "resume": "Howard Lutnick a accepté de témoigner sous serment, le 17 décembre, devant le comité des affaires bancaires du Sénat, a fait savoir mercredi son ministère. Il devrait être interrogé sur son rôle dans l’acquisition de puces du géant Nvidia par la Chine.",
+     "date": "2026-12-03T01:36:21+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/02/203/0/2433/1216/644/322/60/0/eb215a2_ftp-1-djh1qa5vvdab-2026-12-02t013920z-1828599852-rc2vnma8z9tp-rtrmadp-3-nvidia-ceo-lutnick.JPG",
+     "reprises": 5,
+     "score": 9.44
+    },
+    {
+     "titre": "Chili : les 14 Français accusés d’avoir dégradé un site archéologique lors d’une course dans le désert d’Atacama ont été relâchés",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/02/au-chili-la-justice-remet-en-liberte-les-14-francais-accuses-d-avoir-degrade-un-site-archeologique_6817582_3210.html",
+     "resume": "Les Français devront verser une indemnisation totale de 50 millions de pesos (environ 45 000 euros) au Service national du patrimoine culturel et quitter immédiatement le pays, a précisé le juge.",
+     "date": "2026-12-02T17:42:32+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/01/586/0/7035/3517/644/322/60/0/be8ffad_ftp-1-dws5mqvuprwy-afp-d97x8ke.jpg",
+     "reprises": 3,
+     "score": 9.15
+    },
+    {
+     "titre": "En Israël, Naftali Bennett complique la tâche de Gadi Eisenkot pour former un gouvernement",
+     "lien": "https://www.france24.com/fr/moyen-orient/20261202-en-isra%C3%ABl-naftali-bennett-complique-la-t%C3%A2che-de-gadi-eisenkot-pour-former-un-gouvernement",
+     "resume": "L'ex-Premier ministre israélien Naftali Bennett, dirigeant du parti de centre-droit Beyahad, a annoncé mercredi soir qu'il refuserait de soutenir un gouvernement minoritaire s'appuyant sur le soutien de principale formation arabe. Le camp de Gadi Eisenkot,…",
+     "date": "2026-12-02T17:21:35+01:00",
+     "source": "© Ilia Yefimovich, AFP",
+     "image": "https://s.france24.com/media/display/71177c3e-ee6c-11f1-8b1a-7f8fe5b7a3f8/w:1024/p:16x9/2a5b097598e4f0ae2c04326d40aa9df07314039c.jpg",
+     "reprises": 4,
+     "score": 8.12
+    }
+   ],
+   "a_traduire": []
+  },
+  {
+   "id": "ia",
+   "titre": "Intelligence artificielle",
+   "sous_titre": "Modèles, entreprises, régulation, recherche",
+   "items": [
+    {
+     "titre": "Intelligence artificielle : sept pays européens lancent le laboratoire EFAI",
+     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWDc4VVotTjk0dFhJNmF2cVR3UFJ1cWZzY2dBVEs5dnFMTkREQWZsMWRpaWFzN0l3bkMxbjV1b2MzaVhmWEtrUmlqSmlXRGZVWVVsWVF1dkZxZ2NxRDBudGZSTGNDSERpcDJxdWpuTFd2RXhrR1Q0amx1OHZFQU9MbmtEZVNHcGx3cXFrdnlJQmw4RTBMWUpHbExZWGQ?oc=5",
+     "resume": "",
+     "date": "2026-12-03T01:23:49+01:00",
+     "source": "Libnanews",
+     "image": null,
+     "reprises": 5,
+     "score": 9.73
+    },
+    {
+     "titre": "Deux modèles d'intelligence artificielle d'OpenAI réussissent un test de cybersécurité très difficile au Royaume-Uni",
+     "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSkpBYnBiNWUyMERmWmNEZFlFaU54Rzl4dFE4c1NuanQzOGhfNjM0SVpwRTVOUVhQNEJhbGREZUE1bVU1Smp1Z0U2VVdpbzlIcnFGUkRHd2NPTTBSVWdVZGl0WHJ2enBNUWxDWDdWTUhfNVdDYXRTX2thV1pubjdHZjc5STkzdmd0emNpQnBqT2RXQVk2ai0zM29PcEIzWWRTTG5NT0FVelNoOGVlbHlIZFhHd045cFRQbDRXeFp2WWI4VU9LSThJanlwN1dadEIyaDNPVkdBMlpZYVZJRWg2QTlyT3BEUWZXaFdpZ1NyNW05MFk?oc=5",
+     "resume": "",
+     "date": "2026-12-02T16:42:30+01:00",
+     "source": "franceinfo",
+     "image": null,
+     "reprises": 1,
+     "score": 2.72
+    },
+    {
+     "titre": "« Face au cancer, la bonne voix » : quelle place pour l’intelligence artificielle dans le parcours de soins ?",
+     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ0RxNlpPRlc3SVpNbk5mQlVBRWd3N05ZeFplbWdUdFdETjJvRHMyMTZ0cklEanhEY3ZTdV9yTmpfeFFfdkREdm14UndOTzFFeXFYUzNsV2FvWThkUmpLVkdvdENCcWhUaTctMFoycDVCVkJvSE1tN1FsSGU0bTVtRG1qYjZmbnZZdTZOd09LOWNHVS1LamNvU1RmUWx5S3g0SjQtYVFWMVVvdzRqMy1ZMGdWU2dfTUNxeHBnU1FOTGpEaVU?oc=5",
+     "resume": "",
+     "date": "2026-12-02T16:10:44+01:00",
+     "source": "Gustave Roussy",
+     "image": null,
+     "reprises": 2,
+     "score": 2.56
+    },
+    {
+     "titre": "Sur LCP, cette neuropsychologue nous explique qu’une réponse d’IA a « de fortes chances » d’être fausse : merci, mais on n’est plus en 2022",
+     "lien": "https://www.numerama.com/tech/2390287-sur-lcp-cette-neuropsychologue-nous-explique-quune-reponse-dia-a-de-fortes-chances-detre-fausse-merci-mais-on-nest-plus-en-2022.html",
+     "resume": "Dans un extrait publié par LCP le 1er décembre 2026, la neuropsychologue Sylvie Chokron a affirmé qu'une réponse d'IA avait « de fortes chances » d'être fausse. Les hallucinations existent bel et bien, mais cette généralisation ne tient compte ni de la…",
+     "date": "2026-12-02T21:20:38+01:00",
+     "source": "numerama.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.47
+    },
+    {
+     "titre": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+     "lien": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+     "resume": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+     "date": "2026-12-02T20:29:16+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.45
+    }
+   ],
+   "a_traduire": [
+    {
+     "titre": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+     "lien": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+     "resume": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from…",
+     "date": "2026-12-02T13:27:57+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 1,
+     "score": 3.09
+    },
+    {
+     "titre": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+     "lien": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+     "resume": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+     "date": "2026-12-03T03:10:36+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.56
+    },
+    {
+     "titre": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+     "lien": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+     "resume": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which…",
+     "date": "2026-12-02T20:01:43+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.45
+    },
+    {
+     "titre": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+     "lien": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+     "resume": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+     "date": "2026-12-02T21:46:53+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.34
+    },
+    {
+     "titre": "OpenAI just dropped the cost of Dots by $80 a month",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+     "resume": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for…",
+     "date": "2026-12-02T15:30:00+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.24
+    }
+   ]
+  },
+  {
+   "id": "droit",
+   "titre": "Actualité juridique",
+   "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
+   "items": [
+    {
+     "titre": "Nicolas Sarkozy condamné à cinq ans de prison ferme en appel : libre jusqu'à la Cour de cassation, mais privé du droit de vote dès maintenant ? Ce que dit la loi",
+     "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX0oxMDFqdHNNcWpvek4ybkV2WHdJa0tmUWJIbDRmaXk0SHVHTlpOSTNsdDJwSUlCZ2Q5ZHFXN2I2QWhaMkoyVGVvUFhRbUM1MXlGLXctTEdlNUtWS0phMFR6SW5lR1FhRW9Tal8xVlJteUhBT2ExdF85ZEQtRzQxbWhDU2xYYnhHdXZZOURxMFFEM3Q1WWNxbXpxME9UbVZrWXJoOU9fSXlJMGFxLUJCZ1ljSG5fSFJmQ2pJX1YzOW51WmpVNWFtakVhb2xfdHZtYXJGRjQtQQ?oc=5",
+     "resume": "",
+     "date": "2026-11-30T19:43:00+01:00",
+     "source": "Hassan KOHEN",
+     "image": null,
+     "reprises": 11,
+     "score": 21.47,
+     "libertes": false
+    },
+    {
+     "titre": "Séminaire à la Cour européenne des droits de l’homme",
+     "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3Y0MjN5NXRvR3NzTnBOeG9sSzJCMUxkLXRvdmt3d2Z1bXB5c2J4VU5KRUtXdzlrbFlCMzVuTXlVeUh1M1NuMjNJSk1IY28xUEREUU5hMGZldk96ZUl5UXN0UzNhWWJaOWhPelVCRFZTZFFWcHU0YjRfUVNvODE2MERLY1dpak4zMDdZZ212d0pNZkpzcGNN?oc=5",
+     "resume": "",
+     "date": "2026-11-30T17:51:59+01:00",
+     "source": "Conseil d'État",
+     "image": null,
+     "reprises": 10,
+     "score": 18.65,
+     "libertes": false
+    },
+    {
+     "titre": "Le Conseil d'État annule une décision déboutant François-Henri Pinault dans un litige avec le fisc",
+     "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ21sZjFicXV1ZHpZUjYyUWZHQ25vWE1mZ01tMGZtS05hZEFEbmxqVEoxejlUSXgxcEhDWVlDXy00cFV1WGJ3eHJSa0NpTjJIaGo1MXFubXdzSXJNbUdXWk83VWppNE5JZDlFX2EtTThYYV83Y3V0WjlPaXd0czFiRjladW5Vd2N4UURFSklFOGhOTGM0WU1Fc2dFejZzWWRHRFJjM0F0VjJwQ1pFM0NxZVVJUUMxS3VuZy1RcTNrQTBEZnl2VjFkQV9EeVh2V0t2V3F2V0xqS2NLaWNvM2xB?oc=5",
+     "resume": "",
+     "date": "2026-12-03T00:12:21+01:00",
+     "source": "FashionNetwork France",
+     "image": null,
+     "reprises": 8,
+     "score": 14.6,
+     "libertes": false
+    },
+    {
+     "titre": "Le Conseil d'Etat, une noblesse d'Ancien Régime qui bloque la République",
+     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcHpOZmxfcGxTLUdWbFBoOTVkb1ktc04ybk9Wdkx5M1dnWGtqbndnYXNSZDN5VUlMVFR4REVOUzF2eUpFNF8yNnktVUpQSDRteTBRd2tCc1JrSHdRendONkNpX0hwbHNSS2pMQmJVZXh4eFppLTd0cVJBcjJQNGFIN2cwZHJGeEFZdnUtS0l3VHRvaUxOXzA4SnBaVGxTT0R4SWtJSmFvQ21hTFJ6?oc=5",
+     "resume": "",
+     "date": "2026-12-01T16:28:40+01:00",
+     "source": "Le Courrier des Stratèges",
+     "image": null,
+     "reprises": 4,
+     "score": 8.28,
+     "libertes": false
+    },
+    {
+     "titre": "Projet Touyre / Montbel : le Conseil d’Etat est saisi",
+     "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaERmcGhva05wSE5pSkNueE9GbC1EaHI0ZUcxLWk4NmQtNjBmeUNKQ2NZZDVqUmdHNl9KaWN0RDlBaXFEM0JiaGJQSURhQ3prcWNvTVNnRExLblBuRWltOFY1Vms5TC1pc1BCcFRXWVFtcTU0UGgtZ2dCN3RYMGpwSzdBS1djQQ?oc=5",
+     "resume": "",
+     "date": "2026-12-02T17:15:49+01:00",
+     "source": "La Gazette Ariégeoise",
+     "image": null,
+     "reprises": 3,
+     "score": 5.29,
+     "libertes": false
+    },
+    {
+     "titre": "Guerre en Ukraine : la CEDH condamne la Russie pour la disparition d’enfants ukrainiens après l’annexion de la Crimée",
+     "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQMUV6dkpRZkVkakFvaDVBTDB6aW5SRno3N2xzWHlFdTNsTEpvYzZIWGVMYWJ2WExnRVFBR1N0dWEyTnhIZGtFVHktVTVzNDVUY2NpSTFCTVl3dmEyTWRYOU9fOUtqQ0FzM2lqTURfMEw0YmNueTNvSjhCZEZiNmJ3SGFJNzRUMlM5a0s3N1Q2TGplRU1QOWNMOEEzdFA0WGFLUlN2Ql9GaFUxaUZYWWxlbW1KLWtLd1VGSjNoVi1BOEhPLXNQaXNhU1FUeEVhZGsyZTN6dk9uUjJxTEs5aE40MHRNZE9sN2tISXhFWmlOX3RUellaQ2lSdWFoNzVHdlJlVzNHRG41MzZZaE1iSGo0ajBrR0dyWlFLNVJ1N1I4a1YxRTg?oc=5",
+     "resume": "",
+     "date": "2026-12-01T11:50:07+01:00",
+     "source": "Libération",
+     "image": null,
+     "reprises": 3,
+     "score": 5.17,
+     "libertes": true
+    }
+   ],
+   "a_traduire": []
+  }
+ ]
+}
