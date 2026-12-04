@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "genere": "2026-12-04T06:33+01:00",
+ "genere": "2026-12-04T06:57+01:00",
  "journaux": [
   {
    "id": "figaro",
@@ -13,30 +13,6 @@
    },
    "articles": [
     {
-     "titre": "Affaire Nvidia : Jensen Huang auditionné sans ménagement au Sénat",
-     "lien": "https://www.lefigaro.fr/international/quel-a-ete-le-premier-indice-sherlock-jensen-huang-auditionne-sans-menagement-au-senat-20261204",
-     "resume": "Le patron de Nvidia a dû répondre pendant trois heures aux questions des sénateurs sur son rôle dans un scandale devenu une affaire d’État.",
-     "date": "2026-12-04T06:18:55+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/04/d72e3f5e3bb611df20d06997aa8edfc528427b978753c852620363b4657adbf3.jpg"
-    },
-    {
-     "titre": "Nvidia : Jensen Huang «aurait dû partir», estime la DRH qui avait démissionné après avoir été filmée avec son patron à un concert de Coldplay",
-     "lien": "https://www.lefigaro.fr/secteur/high-tech/nvidia-jensen-huang-aurait-du-partir-estime-la-drh-qui-avait-demissionne-apres-avoir-ete-filmee-avec-son-patron-a-un-concert-de-coldplay-20261203",
-     "resume": "Pour Kristin Cabot, Jensen Huang aurait pu choisir de s’éloigner temporairement de l’entreprise, le temps que les enquêtes et auditions soient terminées.",
-     "date": "2026-12-03T19:23:45+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/orig/2026/12/03/6a226ef657aed130f9db40526414692bbc93c7f48db598f0a8673d54caf4ec6b.JPG"
-    },
-    {
-     "titre": "Affaire Nvidia : Jensen Huang reconnaît à son «grand regret» que des puces font l'objet d'une contrebande vers l'étranger",
-     "lien": "https://www.lefigaro.fr/conjoncture/affaire-nvidia-jensen-huang-reconnait-a-son-grand-regret-que-des-puces-font-l-objet-d-une-contrebande-vers-l-etranger-20261203",
-     "resume": "Le patron de Nvidia a précisé que, selon lui, l’entreprise Megaspeed, au cœur du scandale, n’avait elle-même pas fait passer de puces vers la Chine.",
-     "date": "2026-12-03T17:01:55+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/orig/2026/12/03/23575dcf504547ce75713d4424ddcc8760f74cc864d22537a32f8fdc438810af.JPG"
-    },
-    {
      "titre": "« Il faut parler à tout le monde, même aux méchants » : à l’international, Marine Le Pen veut renverser la table",
      "lien": "https://www.lefigaro.fr/politique/il-faut-parler-a-tout-le-monde-meme-aux-mechants-a-l-international-marine-le-pen-veut-renverser-la-table-20261204",
      "resume": "DÉCRYPTAGE - Reçue par les journalistes de la presse diplomatique, la candidate du RN veut revenir sur la reconnaissance d’un État palestinien et quitter le commandement intégré de l’Otan.",
@@ -45,12 +21,12 @@
      "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/03/1bcdf30c04a7de37a97db8d8fda7124eff6f9bb1e2f434eeed80798145214cc9.jpg"
     },
     {
-     "titre": "Présidentielle 2027 : «Ce sont eux les fascistes», David Lisnard dénonce les propos de Mathilde Panot sur les grands-parents et le vote",
-     "lien": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-teddy-riner-s-accroche-edouard-philippe-acte-sa-rupture-avec-emmanuel-macron-20261203",
-     "resume": "Le candidat de la droite libérale a lancé jeudi une «nouvelle étape» de sa campagne axée sur le terrain et un «gros travail d’explication» sur son programme à Salon-de-Provence dans les Bouches-du-Rhône.",
-     "date": "2026-12-04T06:16:23+01:00",
+     "titre": "Lisnard, Macron, Mélenchon, Le Pen : qui fait bouger les taux d’intérêt de la France sur les marchés ?",
+     "lien": "https://www.lefigaro.fr/conjoncture/lisnard-macron-melenchon-le-pen-qui-fait-bouger-les-taux-d-interet-de-la-france-sur-les-marches-20261204",
+     "resume": "ANALYSE - L’hypothèse d’une qualification de David Lisnard au second tour de la présidentielle a-t-elle joué dans la baisse, sensible, des taux d’intérêt français depuis deux jours ? Les marchés suivent de près la campagne, et les candidats cherchent à…",
+     "date": "2026-12-04T06:40:00+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/03/3ae15e57fcf9f043e938bc79a05aa09e2cbbd47d286da1075e1c2c54ffcb143c.jpg"
+     "image": "https://i.f1g.fr/media/cms/1856x1044_crop/2026/12/03/ffe86d8e5c867b055881fae37e99b1bc39baead7ef86acdda6558a2deedb82a8.jpg"
     },
     {
      "titre": "Présidentielle 2027 : ce que proposent les entrepreneurs de CroissancePlus pour « libérer » l’économie",
@@ -59,6 +35,30 @@
      "date": "2026-12-03T19:15:18+01:00",
      "source": "",
      "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/03/cd4ca96833a1bc486e186a0cb12b20b7f6f6eb104a717d2f6681ac15d43f118f.jpg"
+    },
+    {
+     "titre": "Guillaume Tabard : « Marine Le Pen, une candidate déjà la tête dans le second tour »",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-marine-le-pen-une-candidate-deja-la-tete-dans-le-second-tour-20261203",
+     "resume": "CONTRE-POINT - La candidate du RN se montre sceptique sur l’emballement autour d’un David Lisnard, dont elle ne trouve « solide » ni la personnalité, ni le programme, ni l’électorat.",
+     "date": "2026-12-03T19:15:00+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2992x1683_crop/2026/12/03/713d11c765cda6b6dc34b090bcb3c949204633ff65b2034a53ac2dea3295e04e.jpg"
+    },
+    {
+     "titre": "EN DIRECT - Présidentielle 2027 : «Jordan Bardella n’est pas le bienvenu ici», le président du RN chahuté en Guadeloupe",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-jordan-bardella-n-est-pas-le-bienvenu-ici-le-president-du-rn-chahute-en-guadeloupe-20261204",
+     "resume": "Près de cinquante personnes, dont des militants de La France insoumise, ont encerclé, jeudi, les voitures du président du Rassemblement national et de son équipe, jugeant qu’il n’était «pas le bienvenu» à Pointe-à-Pitre.",
+     "date": "2026-12-04T06:49:59+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2004_crop/2026/12/04/3c0dc18fd87cdc98ae804290764d6040d72b2042b36bb1b428c2ef1920ee4550.jpg"
+    },
+    {
+     "titre": "Deux enquêtes ouvertes contre le député RN Sébastien Chenu",
+     "lien": "https://www.lefigaro.fr/politique/deux-enquetes-ouvertes-contre-le-depute-rn-sebastien-chenu-20261204",
+     "resume": "Le parquet de Valenciennes a ouvert deux enquêtes portant notamment sur des soupçons de détournement de fonds publics et de faux et usage de faux, après les signalements d’un militant LFI.",
+     "date": "2026-12-04T06:24:51+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/orig/2026/12/04/23a0edd2f6b9bd58de7a6b1eb4a18d0a517859fd2018e3e25b41da006f2d1a40.JPG"
     }
    ],
    "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
@@ -108,7 +108,7 @@
     {
      "titre": "Guerre en Ukraine : les alliés cherchent à faire bloc avec Kiev pour asphyxier les routes maritimes russes",
      "lien": "https://www.lemonde.fr/international/article/2026/12/04/guerre-en-ukraine-les-allies-cherchent-a-faire-bloc-avec-kiev-pour-asphyxier-les-routes-maritimes-russes_6818170_3210.html",
-     "resume": "A l’initiative du Royaume-Uni et de la France, une conférence internationale sur la « flotte fantôme » russe doit avoir lieu, à Paris, vendredi 4 décembre. L’Ukraine et ses soutiens cherchent à renforcer leur coordination contre les navires sous sanction,…",
+     "resume": "A l’initiative du Royaume-Uni et de la France, une conférence internationale sur la flotte fantôme russe doit avoir lieu, à Paris, vendredi 4 décembre. L’Ukraine et ses soutiens cherchent à renforcer leur coordination contre les navires sous sanction,…",
      "date": "2026-12-04T05:00:07+01:00",
      "source": "",
      "image": "https://img.lemde.fr/2026/01/23/171/0/2048/1024/644/322/60/0/2324814_ftp-1-gkjnv4w8y5tm-5966351-01-06.jpg"
@@ -134,6 +134,14 @@
     "source": "https://www.frontpages.com/t/2026/12/04/la-croix-000033t5u@2x.webp"
    },
    "articles": [
+    {
+     "titre": "Scandale Nvidia : à Washington, une audition parlementaire douloureuse pour Jensen Huang",
+     "lien": "https://www.la-croix.com/international/scandale-nvidia-a-washington-une-audition-parlementaire-douloureuse-pour-jensen-huang-20261204",
+     "resume": "Confronté pendant plus de trois heures aux sénateurs américains jeudi 3 décembre, le patron de Nvidia a dû s’expliquer sur sa relation avec une dirigeante soupçonnée d’espionnage au profit de Pékin.",
+     "date": "2026-12-04T06:41:23+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/04/2605083-le-pdg-de-nvidia-jensen-huang-a-comparu-pendant-pl.jpg"
+    },
     {
      "titre": "Attentat raciste de Trappes : Pengo, Ramatou, Ibrahima… la nation rend hommage aux victimes ce vendredi",
      "lien": "https://www.la-croix.com/societe/attentat-raciste-de-trappes-pengo-ramatou-ibrahima-la-nation-rend-hommage-aux-victimes-ce-vendredi-20261203",
@@ -173,14 +181,6 @@
      "date": "2026-12-04T04:01:08+01:00",
      "source": "",
      "image": "https://i.la-croix.com/x/2026/11/12/2586994-alain-remond-chroniqueur-pour-la-croix.jpg"
-    },
-    {
-     "titre": "Transport aérien : Air France-KLM change de nom et devient Aravel Group",
-     "lien": "https://www.la-croix.com/transport-aerien-air-france-klm-change-de-nom-et-devient-aravel-group-20261203",
-     "resume": "Air France-KLM tourne une page de son histoire : le groupe a présenté jeudi 3 décembre à Paris sa nouvelle identité, Aravel Group, sous la houlette de Benjamin Smith, reconduit pour quatre ans à sa tête. Un changement de nom qui révèle des ambitions…",
-     "date": "2026-12-03T22:30:00+01:00",
-     "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/03/2604935-aravel-group-le-nouveau-nom-du-groupe-aerien-air-f.jpg"
     }
    ],
    "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
@@ -192,9 +192,33 @@
    "une": {
     "fichier": "unes/equipe.webp",
     "date": "2026-12-04",
-    "source": "https://www.frontpages.com/t/2026/12/04/l-equipe-0000258g4@2x.webp"
+    "source": "https://www.frontpages.com/t/2026/12/04/l-equipe-063527bdg@2x.webp"
    },
    "articles": [
+    {
+     "titre": "Quel entraîneur choisir pour succéder à Franck Haise ? L'heure de trancher pour Loïc Désiré, le directeur sportif du Stade Rennais",
+     "lien": "https://www.lequipe.fr/Football/Article/Quel-entraineur-choisir-pour-succeder-a-franck-haise-l-heure-de-trancher-pour-loic-desire-le-directeur-sportif-du-stade-rennais/1748329#at_medium=RSS_feeds",
+     "resume": "Le directeur sportif du Stade Rennais, Loïc Désiré, est en première ligne pour désigner le coach qui succédera à Franck Haise. Un choix qui ne devrait pas être arrêté avant le derby contre Brest, ce dimanche.",
+     "date": "2026-12-04T06:55:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Miami renverse Washington, Klay Thompson dépasse Ray Allen sur le podium des meilleurs tireurs à trois points",
+     "lien": "https://www.lequipe.fr/Basket/Actualites/Miami-renverse-washington-klay-thompson-depasse-ray-allen-sur-le-podium-des-meilleurs-tireurs-a-trois-points/1748354#at_medium=RSS_feeds",
+     "resume": "Miami s'est fait peur contre Washington jeudi mais a fini par mater les Wizards (125-121) pour décrocher une quatrième victoire de rang et passer deuxième de la Conférence Est. Avec trois banderilles longue distance, Klay Thompson a doublé Ray Allen pour…",
+     "date": "2026-12-04T06:44:03+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Grousset et le 4x200m assurent",
+     "lien": "https://www.lequipe.fr/Natation/Actualites/Grousset-et-le-4x200m-assurent/1748353#at_medium=RSS_feeds",
+     "resume": "Maxime Grousset disputera la demi-finale du 100m papillon (12h54), avant d'intégrer, avec Léon Marchand, le relais 4x200m qui a battu le record de France ce vendredi matin (6'49''27) pour une finale prévue à 14h19.",
+     "date": "2026-12-04T06:18:14+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/record-de-france-en-serie-du-4x200m-6-49-27-pour-yebba-devant-fuchs-ndoye-brouard-et-cristofini-dans-l-eau-f-faugere-l-equipe/1500000002667174/0:0,2000:1333-828-552-75/95fb3.jpg"
+    },
     {
      "titre": "« Mon super-héros depuis que je suis tout petit » : Cristian Casseres, le fils a dépassé son modèle de père",
      "lien": "https://www.lequipe.fr/Football/Article/-mon-super-heros-depuis-que-je-suis-tout-petit-cristian-casseres-le-fils-a-depasse-son-modele-de-pere/1748261#at_medium=RSS_feeds",
@@ -218,30 +242,6 @@
      "date": "2026-12-04T05:50:00+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-jpg/leon-marchand-se-jette-dans-les-bras-de-franck-esposito-jeudi-apres-son-sacre-sur-200-m-papillon-f-faugere-l-equipe/1500000002666953/0:0,2000:1333-828-552-75/a032c.jpg"
-    },
-    {
-     "titre": "« Il y a chez Rocky quelque chose d'avant le capitalisme » : Rocky, le plus stylé pour aller suer",
-     "lien": "https://www.lequipe.fr/Respire/Iconique/Actualites/Il-y-a-chez-rocky-quelque-chose-d-avant-le-capitalisme-rocky-le-plus-style-pour-aller-suer/1747994#at_medium=RSS_feeds",
-     "resume": "Un jogging gris, un bonnet de laine et une paire de Converse ont fait entrer Sylvester Stallone dans la légende du sportswear. Cinquante ans après la sortie de « Rocky », retour sur une tenue de prolo devenue iconique.",
-     "date": "2026-12-04T05:45:00+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/sylvester-stallone-dans-sa-tenue-de-rocky-devenue-iconique-united-artists-entertainment-pictures-zumapress-icon-sport/1500000002665863/0:0,1500:1000-828-552-75/89acd.jpg"
-    },
-    {
-     "titre": "Importance du mental, confrontations à l'entraînement : avec Siegfried Mazet, les Bleus découvrent une nouvelle méthode pour travailler le tir",
-     "lien": "https://www.lequipe.fr/Biathlon/Article/Importance-du-mental-confrontations-a-l-entrainement-avec-siegfreid-mazet-les-bleus-decouvrent-une-nouvelle-methode-pour-travailler-le-tir/1748143#at_medium=RSS_feeds",
-     "resume": "L'entraîneur de tir Siegfried Mazet a fait son retour en équipe de France, dix ans après l'avoir quittée pour le grand rival norvégien. Les Bleus ont dû se faire à sa méthode particulière, axée sur le mental.",
-     "date": "2026-12-04T05:30:00+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/siegfried-mazet-derriere-sa-lunette-pour-la-premiere-etape-de-la-coupe-du-monde-version-2027-dispute/1500000002667004/0:0,1000:667-828-552-75/db0a1.jpg"
-    },
-    {
-     "titre": "Tsukahara, mort d'un précurseur",
-     "lien": "https://www.lequipe.fr/Gymnastique/Actualites/Tsukahara-mort-d-un-precurseur/1748351#at_medium=RSS_feeds",
-     "resume": "Le Japonais Mitsuo Tsukahara est décédé à 78 ans. Quintuple champion olympique entre 1968 et 1976, il avait inventé deux éléments qui portent son nom, et était le père de Naoya, sacré aux Jeux de 2004.",
-     "date": "2026-12-04T05:21:48+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/le-japonais-mitsuo-tsukahara-quintuple-medaille-d-or-olympique-est-mort-a-78-ans-l-equipe/1500000002667107/0:0,1994:1329-828-552-75/f92cd.jpg"
     }
    ],
    "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
@@ -261,17 +261,17 @@
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2026/12/03/112/0/4476/2238/644/322/60/0/99a1225_ftp-1-o2p5u6c2qqok-afp-d9e837e.jpg",
      "reprises": 8,
-     "score": 25.64
+     "score": 25.44
     },
     {
      "titre": "Guerre en Ukraine : les alliés cherchent à faire bloc avec Kiev pour asphyxier les routes maritimes russes",
      "lien": "https://www.lemonde.fr/international/article/2026/12/04/guerre-en-ukraine-les-allies-cherchent-a-faire-bloc-avec-kiev-pour-asphyxier-les-routes-maritimes-russes_6818170_3210.html",
-     "resume": "A l’initiative du Royaume-Uni et de la France, une conférence internationale sur la « flotte fantôme » russe doit avoir lieu, à Paris, vendredi 4 décembre. L’Ukraine et ses soutiens cherchent à renforcer leur coordination contre les navires sous sanction,…",
+     "resume": "A l’initiative du Royaume-Uni et de la France, une conférence internationale sur la flotte fantôme russe doit avoir lieu, à Paris, vendredi 4 décembre. L’Ukraine et ses soutiens cherchent à renforcer leur coordination contre les navires sous sanction,…",
      "date": "2026-12-04T05:00:07+01:00",
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2026/01/23/171/0/2048/1024/644/322/60/0/2324814_ftp-1-gkjnv4w8y5tm-5966351-01-06.jpg",
      "reprises": 7,
-     "score": 19.9
+     "score": 19.6
     },
     {
      "titre": "EN DIRECT, guerre en Ukraine : Paris dénonce un « faux grossier » à l’origine de la convocation par la Russie des ambassadeurs français et britannique",
@@ -281,7 +281,7 @@
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2026/11/10/277/0/5144/2572/644/322/60/0/f38bc97_ftp-1-4xxgytwb3z12-2026-11-10t120907z-881546033-rc2zkoaj3f7e-rtrmadp-3-russia-csto.JPG",
      "reprises": 6,
-     "score": 13.51
+     "score": 13.93
     },
     {
      "titre": "Présidentielle 2027 : Marine Le Pen précise sa politique étrangère entre alignement avec Israël, timides critiques de Moscou et « minorité de blocage » à Bruxelles",
@@ -291,7 +291,7 @@
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2026/11/18/929/0/6500/3250/644/322/60/0/07d66d1_upload-1-esrys833aqxq-kzihnioglu-paris-bardella-lepen-17112026-71.jpg",
      "reprises": 4,
-     "score": 7.85
+     "score": 7.6
     },
     {
      "titre": "Au Sénégal, la colère après la disparition en mer de nombreux migrants : « Ils sont partis à 395, il y a 171 rescapés »",
@@ -301,17 +301,17 @@
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2026/12/02/0/0/4200/2100/644/322/60/0/7f590fd_ftp-1-fkp4sj3cbevx-afp-d99r6hu.jpg",
      "reprises": 3,
-     "score": 6.82
+     "score": 6.78
     },
     {
-     "titre": "Diapo: La délégation de la FIFA visite l'International Broadcast Center (IBC) de la Coupe du Monde 2030",
-     "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNR2JBbENKa2lEanE3UUJzQTVkT1RjWXRiMldMdENhd0NkMDJ0Nm5FRXVZZnQ0b180R2dpR3pOZzhwcndLMzd5UDNrbjBVQ2R2YWlqUTJqcFQwTW5RVDFqUEM1TEtOM2ZPeWJUeF9MSlExaU5NVEVMZEVmQm5hU0xhcWRsUUt5UTFFMmpIN09sem5DU0c5ZzBLYXI0NjJrOWd0UndNbENYaUdLN1JOQWJFM0xHUlZXQ1dzbUpsQnVxSGluYmxaWnU2QjduX01fZTNuTERNRFl4RExRdlFDeDRhMDZwaDBrZ3I1RHdyeEVpVVFxWkMtYm9IR1Vtdw?oc=5",
-     "resume": "",
-     "date": "2026-12-03T10:44:00+01:00",
-     "source": "Le360 Sport",
-     "image": null,
+     "titre": "L’ex-général syrien Bassam Al-Hassan mis en examen en France pour crimes contre l’humanité",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/03/l-ex-general-syrien-bassam-al-hassan-mis-en-examen-en-france-pour-crimes-contre-l-humanite_6817933_3210.html",
+     "resume": "L’ancien officier avait été arrêté le 18 novembre à Beyrouth et remis à la France mercredi soir. Les attaques au gaz sarin ont fait en août 2013 plus de 1 400 morts dans les environs de Damas.",
+     "date": "2026-12-03T18:57:06+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/08/21/426/0/5500/2750/644/322/60/0/b5bb2a8_ftp-1-0qclrodirzns-2026-08-21t092011z-2036483410-rc201nawwolc-rtrmadp-3-syria-security-museum.JPG",
      "reprises": 3,
-     "score": 6.08
+     "score": 4.68
     }
    ],
    "a_traduire": []
@@ -328,18 +328,8 @@
      "date": "2026-12-04T02:40:16+01:00",
      "source": "Boursorama",
      "image": null,
-     "reprises": 6,
-     "score": 18.99
-    },
-    {
-     "titre": "L’IA a-t-elle brisé le chiffrement bancaire ? OpenAI, Google et Microsoft tirent la sonnette d'alarme",
-     "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPM2w0aEpLanQ0ZzJXWXhMX0hVbms5NUdSQ2s0WmFTcWNTdmt3LURuak5VekJrTjgxbGhHaWZyVTVFTUVsSkc3ckZHYUV3bGFWcWdmNFlmeGFQa0xkYjRMZFMxeG5COG5TTXJUdy1FRlJOclZ2cnJINlBTekZlWVA0VzkwVExrVExpUWlkY1NKTzZGU0RQTjlHWklTRVg4Uk45QmVDeUgtWFVMUlNkb3JMMktVQUl4dDl2eVBuNURta2ZndlZOcnRucmJGNjhLckxoQmQ5YlA0QmZvTlVBT0poNVVLSzdtODR4QXV0d1ZuUHVjNFBsRFRLOHlNaHQ?oc=5",
-     "resume": "Après l'alerte lancée par Washington et les géants de la tech, la NSA a publié une liste d'actions concrètes. Des experts y lisent quels algorithmes seraient menacés, et lesquels tiennent encore.",
-     "date": "2026-12-04T00:03:55+01:00",
-     "source": "GinjFo",
-     "image": null,
      "reprises": 5,
-     "score": 12.26
+     "score": 15.24
     },
     {
      "titre": "OpenAI déploie ses agents autonomes Dots en France sur ChatGPT Plus et Enterprise",
@@ -349,7 +339,17 @@
      "source": "ZDNET",
      "image": null,
      "reprises": 4,
-     "score": 6.56
+     "score": 6.66
+    },
+    {
+     "titre": "L’IA a-t-elle brisé le chiffrement bancaire ? OpenAI, Google et Microsoft tirent la sonnette d'alarme",
+     "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPM2w0aEpLanQ0ZzJXWXhMX0hVbms5NUdSQ2s0WmFTcWNTdmt3LURuak5VekJrTjgxbGhHaWZyVTVFTUVsSkc3ckZHYUV3bGFWcWdmNFlmeGFQa0xkYjRMZFMxeG5COG5TTXJUdy1FRlJOclZ2cnJINlBTekZlWVA0VzkwVExrVExpUWlkY1NKTzZGU0RQTjlHWklTRVg4Uk45QmVDeUgtWFVMUlNkb3JMMktVQUl4dDl2eVBuNURta2ZndlZOcnRucmJGNjhLckxoQmQ5YlA0QmZvTlVBT0poNVVLSzdtODR4QXV0d1ZuUHVjNFBsRFRLOHlNaHQ?oc=5",
+     "resume": "Après l'alerte lancée par Washington et les géants de la tech, la NSA a publié une liste d'actions concrètes. Des experts y lisent quels algorithmes seraient menacés, et lesquels tiennent encore.",
+     "date": "2026-12-04T00:03:55+01:00",
+     "source": "GinjFo",
+     "image": null,
+     "reprises": 3,
+     "score": 5.21
     },
     {
      "titre": "DoorDash affirme qu'une attaque utilisant l'intelligence artificielle a permis de divulguer les coordonnées de",
@@ -359,17 +359,17 @@
      "source": "Boursorama",
      "image": null,
      "reprises": 3,
-     "score": 4.87
+     "score": 4.78
     },
     {
-     "titre": "Anthropic ouvre un laboratoire d'IA appliquée en Inde",
-     "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRmJtUTV3bGhZWWpiSVQ5dDF3SXhjUGNCMTBLS2lWU0JCajl0aVMyRjZXOHNJZTQ5aUUyUDhRX2xxVDhpNXdrTERHcHlQbDJMRGl1d0tObjRiNmdDNEF5X29OcjBGNElRZENCLWE1VXI5TEEwc1RDWnBNRVVCUFVaZkFoaGswcmI5RG1vem83Y0VvalVWQmhaekZuc2lZX3d0OTd4c0Y4NldVM2tXRV9jeHVYSzVnUWJ5TFNHSkFaaFZ6YXJxRzdHRE1aelpxZW560gHQAUFVX3lxTFBGYm1RNXdsaFlZamJJVDl0MXdJeGNQY0IxMEtLaVZTQkJqOXRpUzJGNlc4c0llNDlpRTJQOFFfbHFUOGk1d2tMREdweVBsMkxEaXV3S05uNGI2Z0M0QXlfb05yMEY0SVFkQ0ItYTVVcjlMQTBzVENacE1FVUJQVVpmQWhoazByYjlEbW96bzdjRW9qVVZCaFp6Rm5zaVlfd3Q5N3hzRjg2V1Uza1dFX2N4dVhLNWdRYnlMU0dKQVpoVnphcnFHN0dETVp6WnFlbno?oc=5",
+     "titre": "Le procès d'Apple contre OpenAI s'inscrit dans une longue série de cas de secrets commerciaux technologiques aux États-Unis.",
+     "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fN3Z0cU1Kb1ktZm9xS2hwRGFBRDE3UlYyRVdMc2hmR25GSW5nYTEzTWR4ekVHMXlhQTZzUEllaW9RN0ZwVkxKbVdBY085aEVsNzl0amVKTmdESUcyNjVyZzFfVVRfdw?oc=5",
      "resume": "",
-     "date": "2026-12-03T16:04:00+01:00",
-     "source": "Boursorama",
+     "date": "2026-12-04T06:20:51+01:00",
+     "source": "fr.qz.com",
      "image": null,
-     "reprises": 1,
-     "score": 4.11
+     "reprises": 3,
+     "score": 4.41
     }
    ],
    "a_traduire": [
@@ -381,7 +381,7 @@
      "source": "theverge.com",
      "image": null,
      "reprises": 1,
-     "score": 1.49
+     "score": 1.48
     },
     {
      "titre": "Dew’s new web browser is an Arc alternative with AI agents",
@@ -401,7 +401,7 @@
      "source": "theverge.com",
      "image": null,
      "reprises": 1,
-     "score": 1.32
+     "score": 1.31
     },
     {
      "titre": "Google has a new game-making tool for ‘co-creation’ with AI",
@@ -411,7 +411,7 @@
      "source": "theverge.com",
      "image": null,
      "reprises": 1,
-     "score": 1.18
+     "score": 1.17
     },
     {
      "titre": "LinkedIn still has a ton of AI posts",
@@ -421,7 +421,7 @@
      "source": "theverge.com",
      "image": null,
      "reprises": 1,
-     "score": 1.09
+     "score": 1.08
     }
    ]
   },
@@ -438,19 +438,19 @@
      "source": "Le Monde.fr",
      "image": null,
      "reprises": 12,
-     "score": 25.31,
+     "score": 25.25,
      "libertes": true
     },
     {
-     "titre": "La Russie condamnée par la CEDH pour l'enlèvement de 10 enfants ukrainiens de Crimée annexée",
-     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZDFIY1dvakh1YzgtbXpIXzNzVFg4NU1jbjExZkRLVnBwSkdvU2RlbzFuaDRpeVV6d3pEYlhuM1hfbU52V0prZ3lkQXJWWWN1YldzUC1pVTVaS0dIVGw4aTFKaWpUT1NYMzBWMmpXOUkzY0tSWnhVSFFlS1lzRjdMLTJ5dzNnUTFZWmc4ZHVQZ2JIZDFZNS1sd1FwV0trQnJtVzlVQm1XZDVTc1cwbFdoMHVWM3MxM095cjFXSUlhYVlXUVk?oc=5",
+     "titre": "\"L'obstruction à l'exercice de la chasse est illégale\" : la Cour de cassation confirme la condamnation d'une militante anti-chasse après avoir perturbé une chasse à courre",
+     "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQbGJEbzF2WllSUlBqbXdEXzRYbzdyVlZRU2ttdk1tVkhLM0JIM0xMU2hOUUI1aENQWVl4WVp1U3JsOUtKYThqSDBUOVdoTlVKR1hTX2tPbUVtYjhzaF9lelNSM1doaWg3UGRVaVR0X3ZBS2o5b19iQ3BKUXJOTWpjVmV2aFR1YXpfT1ZmaFVMb1I5TFNoTlV3b1lOeGIwdEZNai11enh6R0RyNVJFNXpKUmdYTlZteEVuY3hpc0ZjdGJBUllPVVhFWHFOampsRXozWjlub21vTlMybE02Q2gzcUNYMHpXR3dFMVBra01EcnV4d1NDWEwzN3Jac3RRdGJDT1BHZERMMnlqZWxoWm5Qc0MySmRhUVhUcGFncnZuT3lVUFU?oc=5",
      "resume": "",
-     "date": "2026-12-03T18:43:51+01:00",
-     "source": "Euronews.com",
+     "date": "2026-12-03T12:01:00+01:00",
+     "source": "PetitBleu.fr",
      "image": null,
      "reprises": 10,
-     "score": 16.25,
-     "libertes": true
+     "score": 16.51,
+     "libertes": false
     },
     {
      "titre": "Le Conseil d'État annule une décision déboutant François-Henri Pinault dans un litige avec le fisc",
@@ -460,8 +460,19 @@
      "source": "FashionNetwork France",
      "image": null,
      "reprises": 8,
-     "score": 14.11,
+     "score": 14.13,
      "libertes": false
+    },
+    {
+     "titre": "La Russie condamnée par la CEDH pour l'enlèvement de 10 enfants ukrainiens de Crimée annexée",
+     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZDFIY1dvakh1YzgtbXpIXzNzVFg4NU1jbjExZkRLVnBwSkdvU2RlbzFuaDRpeVV6d3pEYlhuM1hfbU52V0prZ3lkQXJWWWN1YldzUC1pVTVaS0dIVGw4aTFKaWpUT1NYMzBWMmpXOUkzY0tSWnhVSFFlS1lzRjdMLTJ5dzNnUTFZWmc4ZHVQZ2JIZDFZNS1sd1FwV0trQnJtVzlVQm1XZDVTc1cwbFdoMHVWM3MxM095cjFXSUlhYVlXUVk?oc=5",
+     "resume": "",
+     "date": "2026-12-03T18:43:51+01:00",
+     "source": "Euronews.com",
+     "image": null,
+     "reprises": 5,
+     "score": 8.44,
+     "libertes": true
     },
     {
      "titre": "Projet Touyre / Montbel : le Conseil d’Etat est saisi",
@@ -471,18 +482,7 @@
      "source": "La Gazette Ariégeoise",
      "image": null,
      "reprises": 5,
-     "score": 7.98,
-     "libertes": false
-    },
-    {
-     "titre": "Le Conseil d'Etat, une noblesse d'Ancien Régime qui bloque la République",
-     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcHpOZmxfcGxTLUdWbFBoOTVkb1ktc04ybk9Wdkx5M1dnWGtqbndnYXNSZDN5VUlMVFR4REVOUzF2eUpFNF8yNnktVUpQSDRteTBRd2tCc1JrSHdRendONkNpX0hwbHNSS2pMQmJVZXh4eFppLTd0cVJBcjJQNGFIN2cwZHJGeEFZdnUtS0l3VHRvaUxOXzA4SnBaVGxTT0R4SWtJSmFvQ21hTFJ6?oc=5",
-     "resume": "",
-     "date": "2026-12-01T16:28:40+01:00",
-     "source": "Le Courrier des Stratèges",
-     "image": null,
-     "reprises": 4,
-     "score": 6.2,
+     "score": 8.02,
      "libertes": false
     },
     {
@@ -492,8 +492,8 @@
      "date": "2026-12-03T15:03:05+01:00",
      "source": "Ouest-France",
      "image": null,
-     "reprises": 3,
-     "score": 5.61,
+     "reprises": 4,
+     "score": 7.2,
      "libertes": true
     }
    ],
