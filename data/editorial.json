@@ -1,122 +1,133 @@
 {
- "date": "2026-12-03",
- "edito": "La Russie a tué au moins 24 personnes en Ukraine et touché l'ambassade d'Allemagne à Kiev. Aux États-Unis, le Congrès impose la publication des documents de l'affaire Epstein et le Pentagone accuse la Chine d'avoir testé une arme spatiale. En France, la percée de David Lisnard bouscule la droite et fait même baisser le taux d'emprunt de l'État.",
+ "date": "2026-12-04",
+ "edito": "Auditionné au Sénat américain, le patron de Nvidia reconnaît une contrebande de ses puces vers la Chine. Paris accueille une conférence contre la « flotte fantôme » russe, tandis que Moscou accuse des Européens de préparer l'annexion de Kaliningrad. En droit, la CEDH condamne la France pour atteinte à la liberté d'expression dans une affaire liée à l'assassinat du juge Renaud.",
  "journaux": {
   "figaro": {
-   "resume": "Le Figaro consacre sa une à la percée de David Lisnard, qui gagne 17 points en deux mois dans sa cote d'avenir. Le journal raconte aussi les doutes d'Édouard Philippe face à ce rival.",
+   "resume": "Le Figaro fait sa une sur l'audition de Jensen Huang au Sénat américain, trois heures sans ménagement. Le journal décrypte aussi la politique étrangère de Marine Le Pen.",
    "points": [
-    "David Lisnard se hisse à la troisième place des cotes d'avenir, derrière Marine Le Pen et Jordan Bardella.",
-    "Le taux d'emprunt français à dix ans recule à 4,59 %, au plus bas depuis septembre, avec la montée de Lisnard dans les sondages.",
-    "Marc Fesneau (MoDem) exclut de soutenir Lisnard : « pas besoin d'une purge à la Milei ».",
-    "Mathilde Panot invite les militants LFI à menacer leurs proches de rupture s'ils ne votent pas pour son parti."
+    "Jensen Huang reconnaît « à son grand regret » une contrebande de puces Nvidia vers la Chine, mais met hors de cause l'entreprise Megaspeed.",
+    "L'ex-DRH de Nvidia estime que son patron « aurait dû partir » le temps des enquêtes.",
+    "Marine Le Pen veut revenir sur la reconnaissance de l'État palestinien et quitter le commandement intégré de l'OTAN.",
+    "CroissancePlus propose 20 milliards d'euros de baisse de fiscalité des entreprises sur cinq ans, compensée par moins d'aides publiques."
    ]
   },
   "monde": {
-   "resume": "Le Monde ouvre sur les frappes russes qui ont fait au moins 24 morts en Ukraine. Le journal suit aussi la campagne en difficulté de Gabriel Attal et l'accusation américaine d'un test d'arme chinoise dans l'espace.",
+   "resume": "Le Monde ouvre aussi sur l'audition de Jensen Huang, dans un scandale devenu affaire de sécurité nationale. Le journal traite de la conférence de Paris sur la « flotte fantôme » russe et des soupçons de surfacturation dans les frais de campagne du RN.",
    "points": [
-    "La France condamne « avec la plus grande fermeté » les frappes russes sur Kiev.",
-    "Le Pentagone accuse la Chine d'avoir testé « une arme » dans l'espace, sans en préciser la nature.",
-    "Procès de la rue de Trévise : la Ville de Paris plaide le bénéfice du doute.",
-    "Un universitaire juge « marginalement réalisé » l'objectif de diversification de l'INSP, qui a remplacé l'ENA."
+    "Frédéric Chatillon et Axel Loustau sont soupçonnés d'avoir surfacturé des impressions au RN pour gonfler le remboursement public.",
+    "Le bilan d'Aurore Bergé contre le racisme est critiqué par les acteurs du secteur.",
+    "Sarah Knafo éclipse Éric Zemmour, qui ne décolle pas dans les sondages.",
+    "La réforme du lycée de 2019 reste en toile de fond de la contestation lycéenne."
    ]
   },
   "croix": {
-   "resume": "La Croix suit l'adoption par le Congrès américain d'une loi forçant la publication des documents de l'affaire Epstein. Le journal fait aussi le point sur l'Ukraine et sur l'opération israélienne contre des colons en Cisjordanie.",
+   "resume": "La Croix consacre sa une à l'hommage national rendu aux victimes de l'attentat raciste de Trappes. Le journal dresse aussi le portrait du commandant suprême de l'OTAN en Europe et suit le changement de nom d'Air France-KLM.",
    "points": [
-    "La loi sur la transparence du dossier Epstein, adoptée à l'unanimité au Sénat, attend la signature de Donald Trump.",
-    "Des frappes russes sur Kiev et sa région ont fait au moins 24 morts ; un drone a endommagé l'ambassade d'Allemagne.",
-    "Israël lance une vaste opération en Cisjordanie après des attaques contre trois lieux de culte chrétiens imputées à des colons.",
-    "Un prêtre de Saône-et-Loire est mis en examen pour viol et agression sexuelle sur mineur."
+    "Sébastien Lecornu préside aux Invalides l'hommage à Pengo Bossio Wangi, tué le 23 octobre, et aux 29 autres victimes.",
+    "Le général américain Alexus Grynkewich multiplie les signaux de fermeté envers la Russie.",
+    "Air France-KLM devient Aravel Group ; Benjamin Smith est reconduit pour quatre ans.",
+    "Le diocèse de Tours organise des Assises de la charité du 4 au 6 décembre."
    ]
   },
   "equipe": {
-   "resume": "L'Équipe fait sa une sur la Liga : le Barça bat l'Atlético grâce à Lamine Yamal, sorti ensuite sur blessure. Le Real Madrid se reprend largement à Saint-Sébastien.",
+   "resume": "L'Équipe prépare Toulouse-PSG avec le portrait de Cristian Casseres, capitaine du Venezuela. Le journal salue aussi la mémoire du gymnaste japonais Mitsuo Tsukahara.",
    "points": [
-    "Le FC Barcelone bat l'Atlético de Madrid (2-1) ; Lamine Yamal sort à la 62e minute, Hansi Flick se veut rassurant.",
-    "Le Real Madrid s'impose 4-0 chez la Real Sociedad, porté par Arda Güler, Yan Diomandé et Vinicius.",
-    "Coupe d'Italie : le Côme de Cesc Fabregas éliminé à domicile par la Cremonese (0-2), club de Serie B.",
-    "Le défenseur toulousain Adam Soudi est suivi par Strasbourg, Saint-Étienne, le PSV et Feyenoord."
+    "Le milieu toulousain Cristian Casseres raconte sa relation avec son père avant d'affronter le PSG vendredi (20h45).",
+    "Mort à 78 ans de Mitsuo Tsukahara, quintuple champion olympique et inventeur de deux éléments à son nom.",
+    "Biathlon : l'entraîneur de tir Siegfried Mazet revient chez les Bleus, dix ans après être parti en Norvège.",
+    "Atteint d'un trouble neurologique, Jamal Musiala est mis en doute par des dirigeants du Bayern."
    ]
   }
  },
  "sections": {
   "monde": [
    {
-    "titre": "Ukraine : au moins 24 morts dans des frappes russes, l'ambassade d'Allemagne touchée",
-    "lien": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-au-moins-24-personnes-tuees-dans-tout-le-pays-dans-des-attaques-russes-la-france-denonce-le-choix-de-l-escalade-de-moscou_6816226_3210.html",
+    "titre": "Nvidia : Jensen Huang admet une contrebande de puces vers la Chine",
+    "lien": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
     "source": "Le Monde",
-    "date": "2026-12-03T00:33:41+01:00",
-    "resume": "Les attaques russes ont frappé Kiev et plusieurs régions ; Paris condamne des frappes « cyniques et inacceptables ».",
-    "pourquoi": "Moscou intensifie les frappes sur les villes, jusqu'à toucher une représentation diplomatique européenne."
+    "date": "2026-12-04T05:28:28+01:00",
+    "resume": "Devant la commission bancaire du Sénat, le PDG a reconnu l'existence d'une contrebande mais nié en avoir été informé.",
+    "pourquoi": "Le scandale devient une affaire de sécurité nationale au cœur de la rivalité technologique sino-américaine."
    },
    {
-    "titre": "Affaire Epstein : le Congrès vote la publication forcée des documents",
-    "lien": "https://www.la-croix.com/affaire-epstein-le-congres-americain-adopte-une-nouvelle-loi-pour-forcer-la-publication-de-documents-20261202",
-    "source": "La Croix",
-    "date": "2026-12-02T22:30:00+01:00",
-    "resume": "Adoptée à l'unanimité au Sénat mercredi, la loi attend la signature de Donald Trump.",
-    "pourquoi": "Un vote unanime qui met la Maison Blanche sous pression sur un dossier politiquement sensible."
-   },
-   {
-    "titre": "Le Pentagone accuse la Chine d'avoir testé une arme dans l'espace",
-    "lien": "https://www.lemonde.fr/international/article/2026/12/02/le-pentagone-accuse-la-chine-d-avoir-teste-une-arme-dans-l-espace-en-plein-debat-sur-une-hausse-inedite-du-budget-de-l-us-space-force_6817598_3210.html",
+    "titre": "Paris accueille une conférence contre la « flotte fantôme » russe",
+    "lien": "https://www.lemonde.fr/international/article/2026/12/04/guerre-en-ukraine-les-allies-cherchent-a-faire-bloc-avec-kiev-pour-asphyxier-les-routes-maritimes-russes_6818170_3210.html",
     "source": "Le Monde",
-    "date": "2026-12-02T19:30:08+01:00",
-    "resume": "Washington n'a pas précisé la nature de l'arme, deux mois après avoir revendiqué ses propres « armes de contrôle spatial en orbite ».",
-    "pourquoi": "La militarisation de l'espace devient un terrain ouvert de rivalité entre les deux puissances."
+    "date": "2026-12-04T05:00:07+01:00",
+    "resume": "À l'initiative de Londres et Paris, les alliés de Kiev veulent mieux coordonner leur action contre les navires russes sous sanctions.",
+    "pourquoi": "Ces pétroliers financent l'effort de guerre russe en contournant les sanctions."
    },
    {
-    "titre": "Israël : Naftali Bennett complique la formation d'un gouvernement Eisenkot",
-    "lien": "https://www.france24.com/fr/moyen-orient/20261202-en-isra%C3%ABl-naftali-bennett-complique-la-t%C3%A2che-de-gadi-eisenkot-pour-former-un-gouvernement",
-    "source": "France 24",
-    "date": "2026-12-02T17:21:35+01:00",
-    "resume": "L'ex-Premier ministre refuse de soutenir un gouvernement minoritaire appuyé par la principale formation arabe.",
-    "pourquoi": "L'issue décide si Israël change de majorité après l'ère Netanyahou."
+    "titre": "Kaliningrad : Paris dénonce un « faux grossier » après les accusations russes",
+    "lien": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-paris-denonce-un-faux-grossier-a-l-origine-de-la-convocation-par-la-russie-des-ambassadeurs-francais-et-britannique_6816226_3210.html",
+    "source": "Le Monde",
+    "date": "2026-12-03T23:15:07+01:00",
+    "resume": "Le Kremlin affirme que des pays européens préparent l'annexion de l'enclave russe et a convoqué des ambassadeurs.",
+    "pourquoi": "Ce type d'accusation peut servir de prétexte à une escalade autour d'une enclave voisine de la Pologne et de la Lituanie."
    },
    {
-    "titre": "Cisjordanie : Israël lance une vaste opération après les attaques de colons",
-    "lien": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-277-moyen-orient-bilan-resume-aujourdhui-20261202",
-    "source": "La Croix",
-    "date": "2026-12-02T21:18:20+01:00",
-    "resume": "L'opération suit des attaques contre trois lieux de culte chrétiens imputées à des colons.",
-    "pourquoi": "Une réaction inhabituelle de l'État israélien face aux violences de colons, critiquées jusqu'à Washington."
+    "titre": "Sénégal : colère après le naufrage d'une pirogue vers les Canaries",
+    "lien": "https://www.lemonde.fr/afrique/article/2026/12/03/au-senegal-la-colere-apres-la-disparition-en-mer-de-nombreux-migrants-ils-sont-partis-a-395-il-y-a-171-rescapes_6817920_3212.html",
+    "source": "Le Monde",
+    "date": "2026-12-03T17:50:17+01:00",
+    "resume": "Partie le 19 novembre près de Dakar avec 395 personnes, l'embarcation ne compte que 171 rescapés.",
+    "pourquoi": "La route atlantique vers les Canaries reste l'une des plus meurtrières pour les migrants."
    }
   ],
   "ia": [
    {
-    "titre": "Google lance Gemini 4 Live, une IA vocale trois fois plus rapide",
-    "lien": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "titre": "Anthropic entre dans l'indice Nasdaq 100",
+    "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWjFFcE1VcGZ5Y182SGNUUHpKbmZBMFM0UmVzclMzTlR2TFlVVDRHWVJNdGxQc2pVSVFacHJrZVBZYkJEUXltRW5DQkdybWhrV1VlZHBkVTJtSmIxN2JUTXN5TEZISjhXV21iZ0tPUEF5WHN0MG0zdzQ2MVZXWDBGWDU0Z0NNcllIQTc0S3hOdHlpU2JiTmhkVXJVNWJBY3drU2RsSXJwTmc3TUdRdUEtTndWVVRma0hzbGhYOWJiNnlIRXEzMEliaDdxTVN5ekh5UjZ0OFZra1YtNnJvcjc4ZlVfRHpnbnA3bi1OUzlvbGVXNUpZUk9XNkU4Sk8td2VsNE5QVnVaRG53VlZISnY40gGPAkFVX3lxTE9aMUVwTVVwZnljXzZIY1RQekpuZkEwUzRSZXNyUzNOVHZMWVVUNEdZUk10bFBzalVJUVpwcmtlUFliQkRReW1FbkNCR3JtaGtXVWVkcGRVMm1KYjE3YlRNc3lMRkhKOFdXbWJnS09QQXlYc3QwbTN3NDYxVldYMEZYNTRnQ01yWUhBNzRLeE50eWlTYmJOaGRVclU1YkFjd2tTZGxJcnBOZzdNR1F1QS1Od1ZVVGZrSHNsaFg5YmI2eUhFcTMwSWJoN3FNU3l6SHlSNnQ4VmtrVi02cm9yNzhmVV9EemducDduLU5TOW9sZVc1SllST1c2RThKTy13ZWw0TlBWdVpEbndWVkhKdjg?oc=5",
+    "source": "Boursorama",
+    "date": "2026-12-04T02:40:16+01:00",
+    "resume": "Selon Boursorama, Anthropic intègre l'indice après un parcours boursier mouvementé depuis son introduction en Bourse."
+   },
+   {
+    "titre": "OpenAI visé par une plainte au Conseil des droits de l'homme de l'ONU pour son impact climatique",
+    "lien": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
     "source": "The Verge",
-    "date": "2026-12-02T20:01:43+01:00",
-    "resume": "Google annonce une réponse trois fois plus rapide que la génération précédente et une option de « vidéo proactive » pour les développeurs."
+    "date": "2026-12-03T21:22:46+01:00",
+    "resume": "La plainte reproche à OpenAI de ne pas prévenir les atteintes aux droits humains liées aux centres de données énergivores, selon The Verge."
    },
    {
-    "titre": "Perplexity déjoue un pirate autonome piloté par IA",
-    "lien": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-    "source": "TechCrunch",
-    "date": "2026-12-02T20:29:16+01:00",
-    "resume": "L'attaque visait à voler des jetons et utilisait Cairn, un outil open source proche de l'outil de piratage Artex, selon TechCrunch."
+    "titre": "DoorDash dit avoir subi une fuite de coordonnées via une attaque utilisant l'IA",
+    "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNYkRmN0JOTGZVZHMxR2thZl85MkQzVU5WWEV6VWJpaTA4ZS1jNi13WUgyQnJ0MTFMYWJyWVNjc3RSQzdzM3dUTVVTeHk1amxvSjR0cXh6UmxTV3B1anRITDdOM0FBc0EwMXUzb0tMa2ltcUE4M29aaE9MS01aQXA4UGo2emZXMXpCZTVxbXZqVkVydWpRT1V5VlUxU0hpS3dhOTZXMTM0S29zeUVJX2RpaC1zd0NUcnA2XzQ0Zmc3Z2podER5VEpHUDVmQ1hPZkRqMUhDcEVZWHhMSTFwTHF3UXhnTXpWSkxtMUFwbU90cV9HWUhKS0NCSGluQ0xKYVFIM2xUNGRDenFjYjl4ZTZkVk51S3BIRzlkbkRqenRXOTM3RklseGhkRGlpTlM5Y3JBVUVB0gGzAkFVX3lxTE1iRGY3Qk5MZlVkczFHa2FmXzkyRDNVTlZYRXpVYmlpMDhlLWM2LXdZSDJCcnQxMUxhYnJZU2NzdFJDN3Mzd1RNVVN4eTVqbG9KNHRxeHpSbFNXcHVqdEhMN04zQUFzQTAxdTNvS0xraW1xQTgzb1poT0xLTVpBcDhQajZ6ZlcxekJlNXFtdmpWRXJ1alFPVXlWVTFTSGlLd2E5NlcxMzRLb3N5RUlfZGloLXN3Q1RycDZfNDRmZzdnamh0RHlUSkdQNWZDWE9mRGoxSENwRVlYeExJMXBMcXdReGdNelZKTG0xQXBtT3RxX0dZSEpLQ0JIaW5DTEphUUgzbFQ0ZEN6cWNiOXhlNmRWTnVLcEhHOWRuRGp6dFc5MzdGSWx4aGREaWlOUzljckFVRUE?oc=5",
+    "source": "Boursorama",
+    "date": "2026-12-04T00:08:36+01:00",
+    "resume": "Selon Boursorama, DoorDash affirme qu'une attaque recourant à l'intelligence artificielle a permis de divulguer des coordonnées."
    },
    {
-    "titre": "Deux modèles d'OpenAI réussissent un test de cybersécurité très difficile au Royaume-Uni",
-    "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSkpBYnBiNWUyMERmWmNEZFlFaU54Rzl4dFE4c1NuanQzOGhfNjM0SVpwRTVOUVhQNEJhbGREZUE1bVU1Smp1Z0U2VVdpbzlIcnFGUkRHd2NPTTBSVWdVZGl0WHJ2enBNUWxDWDdWTUhfNVdDYXRTX2thV1pubjdHZjc5STkzdmd0emNpQnBqT2RXQVk2ai0zM29PcEIzWWRTTG5NT0FVelNoOGVlbHlIZFhHd045cFRQbDRXeFp2WWI4VU9LSThJanlwN1dadEIyaDNPVkdBMlpZYVZJRWg2QTlyT3BEUWZXaFdpZ1NyNW05MFk?oc=5",
-    "source": "franceinfo",
-    "date": "2026-12-02T16:42:30+01:00",
-    "resume": "Selon franceinfo, deux modèles d'OpenAI ont passé une épreuve de cybersécurité réputée très difficile menée au Royaume-Uni."
-   },
-   {
-    "titre": "Bernie Sanders qualifie l'IA d'« urgence nationale »",
-    "lien": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-    "source": "TechCrunch",
-    "date": "2026-12-02T21:46:53+01:00",
-    "resume": "Le sénateur demande au Congrès d'agir pour « éviter une catastrophe pour l'humanité », alors que Jensen Huang (Nvidia) est auditionné par les parlementaires."
+    "titre": "OpenAI déploie ses agents autonomes Dots en France",
+    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa3ZkLTB5d1pSR3hYWXdkVkF3MUx6VVZjRkhCdEQxYkpoUkxhc2lDZFZNejJ6ZDRpNTY1SE5WM0NfQXFSX1B6ZFhwT1ExWmRjUW15OTkza0JheDlXcmNtWnh5bnFOZTY4RmdsYmxNRjFRY0d3YzFxc2tXQ0k4Q3dPd2RiTmpwOXVXLXdmR1I2b3J3RkZrajhKSTV3U1NKX1RwNGFqa25oeWQ0YjA4bHd5RXRDTWUyZU16cU5zTUpZUEpsZw?oc=5",
+    "source": "ZDNET",
+    "date": "2026-12-03T19:20:33+01:00",
+    "resume": "Selon ZDNET, les agents Dots arrivent en France sur ChatGPT Plus et Enterprise."
    }
   ],
-  "droit": []
+  "droit": [
+   {
+    "titre": "Assassinat du juge Renaud : la France condamnée par la CEDH pour atteinte à la liberté d'expression",
+    "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOMWhTTVU1LXppYTM3QU02bGJ5ZFJVRTI3SUU5czc5em03cWctdzY3SWc0NFEzRnJ0ZkFpVGFJWnhWM1p2aTNNd2FYSzdDYW1EQkFaSXdKdzRCTF8yTmtsbWZiVFUxRXZ1Z1FOM19lZ3NHcldyNE9YaGZzNGRMQW95V0hhMVlGZjNqOXZSdUZ3NExCYXB5OHdEOE1RZENDNm9EVjIwSk1DcGlBRFZIbDQ4NDJZQXVTQVR1M3VSNm5lRE1jZVl5dlFNeHFVVElDWmdBSVBHU2NGeEt6dWJZT2xDTHNfaDJWbVlPTUR1b1RKUjV4eWZ3eXNrYVBDem9OUmV5UWVR?oc=5",
+    "source": "Le Monde",
+    "date": "2026-12-03T05:38:39+01:00",
+    "resume": "La CEDH juge que la France a porté atteinte à la liberté d'expression dans une affaire liée à l'assassinat du juge Renaud en 1975, selon Le Monde.",
+    "libertes": true,
+    "angle_crfpa": "Article 10 de la Convention EDH : toute ingérence doit être prévue par la loi, poursuivre un but légitime et être nécessaire dans une société démocratique."
+   },
+   {
+    "titre": "La CEDH admet le « testing » pour prouver une discrimination en discothèque",
+    "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOdHJXTWJNdURiWkNaZENvVFM3dkxHdzc4V0duQVN3dkxWWVpfU1ZiRU14ZFFIdDRwelJ4dGVya3R3TVRfS1Z4TTVBVkVsWXdoQWk1Q2N3c3Z5TmVtOVJaa0RiUVNnUGlOLXRkRzU2bkY1WUhURXRSTGxuMDNHV1NQWWJxX1pFZGRLS3RZa2dacUYtYTIzWUxQUElpYXpUNXl3TUJnakwtMTRBWVJZQ08tMkN0LWR3d1lmcXlmU29ZMVN0X09WdGdkWmpCSWpPUzJFVXZXbWdJTkpNTzRQNEtsdDBUWTZSMHotZ3VDUVBYMENzajZRcVowdkdaQ1NDZms3NG1qaEcxcDZ1NFEzamZxSTFKWQ?oc=5",
+    "source": "Ouest-France",
+    "date": "2026-12-03T15:03:05+01:00",
+    "resume": "Selon Ouest-France, la Cour européenne des droits de l'homme valide le recours au testing comme preuve d'une discrimination à l'entrée d'une discothèque.",
+    "libertes": true,
+    "angle_crfpa": "En droit français, l'article 225-3-1 du Code pénal admet la preuve par testing ; à relier au principe d'égalité et à l'article 14 de la Convention EDH."
+   }
+  ]
  },
  "notion": {
-  "titre": "La dignité de la personne humaine, composante de l'ordre public",
-  "texte": "Saisi d'un arrêté municipal interdisant un spectacle de « lancer de nains », le Conseil d'État juge que le respect de la dignité de la personne humaine est une composante de l'ordre public. Le maire peut donc, au titre de ses pouvoirs de police générale, interdire une attraction qui y porte atteinte, même en l'absence de circonstances locales particulières. Le consentement de la personne concernée est indifférent. L'arrêt ajoute une dimension morale à la trilogie classique sécurité, tranquillité, salubrité publiques.",
-  "reference": "CE, Ass., 27 octobre 1995, Commune de Morsang-sur-Orge, n° 136727"
+  "titre": "L'arrêt Jand'heur et la responsabilité du fait des choses",
+  "texte": "Une enfant est renversée par un camion. Les chambres réunies de la Cour de cassation jugent que l'ancien article 1384, alinéa 1er, du Code civil pose une présomption de responsabilité contre le gardien de la chose qui a causé un dommage. Cette présomption ne cède que devant la preuve d'un cas fortuit, d'une force majeure ou d'une cause étrangère qui ne lui est pas imputable ; prouver l'absence de faute ne suffit pas. Peu importe que la chose ait été actionnée ou non par la main de l'homme. Le principe figure aujourd'hui à l'article 1242, alinéa 1er.",
+  "reference": "Cass., ch. réunies, 13 février 1930, Jand'heur"
  }
 }
