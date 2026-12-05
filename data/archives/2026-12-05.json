@@ -1,0 +1,503 @@
+{
+ "date": "2026-12-05",
+ "genere": "2026-12-05T14:43+01:00",
+ "journaux": [
+  {
+   "id": "figaro",
+   "nom": "Le Figaro",
+   "couleur": "#163860",
+   "une": {
+    "fichier": "unes/figaro.jpg",
+    "date": "2026-12-05",
+    "source": "https://static.milibris.com/thumbnail/issue/c0545498-6abf-4fa7-9e31-98e01ab8310c/front/catalog-cover-large.jpeg"
+   },
+   "articles": [
+    {
+     "titre": "Terrorisme : 15 ans après Mohammed Merah, le djihadisme demeure la menace principale",
+     "lien": "https://www.lefigaro.fr/actualite-france/terrorisme-15-ans-apres-mohammed-merah-le-djihadisme-demeure-la-menace-principale-20261205",
+     "resume": "À 5 mois de l’élection présidentielle, l’antiterrorisme est aussi en alerte sur la montée en puissance de l’ultradroite et l’émergence depuis deux ans de nouvelles formes de terreur, comme les Incels. Sans oublier les velléités insurrectionnelles de…",
+     "date": "2026-12-05T14:21:07+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/05/cc7e14371e27fa6f2dee6945b540959ec81793ab5bc5fe8b61e81b4fdf191adc.jpg"
+    },
+    {
+     "titre": "«On va parler politique Madame Martinez» : ce que l’on sait de l’agression d’une élue d’opposition PS à Clichy-la-Garenne",
+     "lien": "https://www.lefigaro.fr/faits-divers/on-va-parler-politique-madame-martinez-ce-que-l-on-sait-de-l-agression-d-une-elue-d-opposition-ps-a-clichy-la-garenne-20261205",
+     "resume": "L’élue socialiste Julie Martinez, qui a révélé des soupçons de fraude et de corruption électorales à Clichy-la-Garenne lors des municipales de mars dernier, a été violemment agressée et menacée de viol mercredi soir devant chez elle. Enceinte de six mois, la…",
+     "date": "2026-12-05T14:40:25+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1535x863_crop/2026/12/05/12e893e71214a95624c6ce966f8042bb6b8fd49a54cc677ddd3965bad8c0a519.jpg"
+    },
+    {
+     "titre": "Une élue d'opposition PS de Clichy-la-Garenne hospitalisée après une agression devant son domicile",
+     "lien": "https://www.lefigaro.fr/faits-divers/une-elue-d-opposition-ps-de-clichy-la-garenne-hospitalisee-apres-une-agression-devant-son-domicile-20261205",
+     "resume": "Le député et premier secrétaire du parti Olivier Faure a dénoncé sur X un «guet-apens d’une violence inouïe».",
+     "date": "2026-12-05T14:29:43+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/orig/2026/12/05/5c4927860b8648d04a7374738d32c62d735daf0b6c8b61a81f31a2dfad914631.JPG"
+    },
+    {
+     "titre": "Mondiaux de natation en petit bassin : revivez la passe de trois pour Léon Marchand, qui pulvérise un autre record du monde",
+     "lien": "https://www.lefigaro.fr/sports/autres-sports/en-direct-mondiaux-de-natation-en-petit-bassin-la-passe-de-trois-pour-leon-marchand-20261205",
+     "resume": "Le Français a décroché ce samedi une troisième médaille d’or à Pékin à l’occasion de la finale du 400 m 4 nages. D’autres Bleus ont aussi performé.",
+     "date": "2026-12-05T14:19:27+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2850x1604_crop/2026/12/05/e30cd3d9d09038a1a2653418495b2a0b525089e4f6020da57e29479a089f8c10.jpg"
+    },
+    {
+     "titre": "Mondiaux de natation en petit bassin : en vidéo, la démonstration de Léon Marchand sur le 400m 4 nages",
+     "lien": "https://www.lefigaro.fr/sports/autres-sports/mondiaux-de-natation-en-petit-bassin-en-video-la-demonstration-de-leon-marchand-sur-le-400m-4-nages-20261205",
+     "resume": "Ce samedi, le Français a pulvérisé le record du monde de la distance pour s’offrir une troisième médaille d’or à Pékin.",
+     "date": "2026-12-05T14:17:00+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/orig/2026/12/05/be113a0142228fb4b11807905cd436f5cbad00ac59facbcfeee446eb9ce2dec9.JPG"
+    },
+    {
+     "titre": "Mondiaux de natation en petit bassin : sur une autre planète, la fabuleuse passe de trois de Léon Marchand",
+     "lien": "https://www.lefigaro.fr/sports/autres-sports/mondiaux-de-natation-en-petit-bassin-la-fabuleuse-passe-de-trois-de-leon-marchand-20261205",
+     "resume": "De nouveau impressionnant, le Français décroche son troisième titre mondial à Pékin en dominant la finale du 400m 4 nages, avec un 4e record du monde à la clé.",
+     "date": "2026-12-05T13:55:13+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/orig/2026/12/05/da98af5fa7bc0d03ade0d4f6f2f3c71c4ce60187875909d2a45082bac83f3da8.JPG"
+    }
+   ],
+   "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+  },
+  {
+   "id": "monde",
+   "nom": "Le Monde",
+   "couleur": "#111111",
+   "une": {
+    "fichier": "unes/monde.webp",
+    "date": "2026-12-05",
+    "source": "https://www.frontpages.com/t/2026/12/04/le-monde-140028270@2x.webp"
+   },
+   "articles": [
+    {
+     "titre": "EN DIRECT, guerre en Ukraine : l’UE affirme que les attaques russes « systématiques » contre des civils pourraient constituer des « crimes de guerre »",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-une-attaque-de-grande-envergure-fait-quatre-morts-a-kiev-et-kaniv-selon-volodymyr-zelensky_6816226_3210.html",
+     "resume": "« Incapable d’atteindre ses objectifs sur le champ de bataille, la Russie cherche à terroriser les Ukrainiens », a affirmé la cheffe de la diplomatie européenne, Kaja Kallas, dans un communiqué publié au nom de l’Union européenne, samedi.",
+     "date": "2026-12-05T11:10:57+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/05/1122/0/8640/4320/644/322/60/0/dab770b_ftp-1-vw6lz5t5es1r-3bbb42f4b4f04c6abf99c361811c9ee1-0-0c516fdfa67448858ff146c4f2acfbf6.jpg"
+    },
+    {
+     "titre": "Cédric Villani, médaillé Fields : face à l’IA, « il faut retaper le grand édifice mathématique de la cave au grenier »",
+     "lien": "https://www.lemonde.fr/idees/article/2026/12/05/cedric-villani-medaille-fields-face-a-l-ia-il-faut-retaper-le-grand-edifice-mathematique-de-la-cave-au-grenier_6818512_3232.html",
+     "resume": "Depuis six mois, l’intelligence artificielle a enchaîné les conquêtes dans le domaine des mathématiques en résolvant de multiples problèmes, entraînant « un irréversible changement d’ère de la discipline », estime le professeur dans une tribune au « Monde ».",
+     "date": "2026-12-05T06:00:32+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/05/29/0/5120/2560/644/322/60/0/dc94465_upload-1-sdrhitet24mp-afp-20220327-326z7mx-v2-highres-france2022politicselectioneelv.jpg"
+    },
+    {
+     "titre": "Présidentielle 2027 : Jean-Luc Mélenchon et Raphaël Glucksmann, deux meetings, deux dynamiques, dans un match à distance",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html",
+     "resume": "Entre Le Havre, Paris et Avion, les candidats de gauche, dont le communiste Fabien Roussel, s’affrontent. Si La France insoumise affiche une forme d’assurance, le candidat du Parti socialiste et de Place publique cherche à franchir un cap pour s’imposer…",
+     "date": "2026-12-05T06:00:32+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/11/25/0/0/8000/4000/644/322/60/0/dfe2a00_upload-1-bciij0ezskso-jmug261125020.jpg"
+    },
+    {
+     "titre": "Mondiaux de natation : Léon Marchand s’impose sur 400 m 4 nages et signe un quatrième record du monde en quatre courses",
+     "lien": "https://www.lemonde.fr/sport/article/2026/12/05/mondiaux-de-natation-leon-marchand-s-impose-sur-400-m-4-nages-et-signe-un-quatrieme-record-du-monde-en-quatre-courses_6818556_3242.html",
+     "resume": "Après ses médailles d’or sur 200 m 4 nages et 200 m papillon, le Toulousain de 24 ans s’est de nouveau imposé samedi, à Pékin, en petit bassin. Une moisson à laquelle s’ajoute son record du monde du 200 m nage libre lors d’un relais que la France a terminé à…",
+     "date": "2026-12-05T13:34:24+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/05/138/0/6946/3473/644/322/60/0/830cc69_ftp-1-duyrisbmqchs-afp-d9ka7y2.jpg"
+    },
+    {
+     "titre": "Patrick Artus : « C’est une double crise financière qu’il faut aujourd’hui redouter dans les pays de l’OCDE »",
+     "lien": "https://www.lemonde.fr/idees/article/2026/12/05/patrick-artus-c-est-une-double-crise-financiere-qu-il-faut-aujourd-hui-redouter-dans-les-pays-de-l-ocde_6818537_3232.html",
+     "resume": "L’emballement des investissements dans l’IA menace de déclencher une crise financière sur le marché action et sur les dettes publiques qui se nourriraient mutuellement, constate l’économiste dans sa chronique au « Monde ».",
+     "date": "2026-12-05T10:15:06+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/02/1000/0/6000/3000/644/322/60/0/1fb1503_ftp-1-xxo7lo3yt8bg-2307860014.jpg"
+    },
+    {
+     "titre": "Quel champagne choisir pour les fêtes ? Notre sélection de bouteilles de 22 à 60 euros",
+     "lien": "https://www.lemonde.fr/m-styles/article/2026/12/05/quel-champagne-choisir-pour-les-fetes-notre-selection-de-bouteilles-de-22-a-60-euros_6818520_4497319.html",
+     "resume": "De belles cuvées non millésimées à un prix attractif, dont certaines à une vingtaine d’euros, ont été sélectionnées par les journalistes Rémi Barroux, Stéphane Davet, Laure Gasparotto et Sébastien Jenvrin.",
+     "date": "2026-12-05T07:00:11+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/02/0/0/5958/2979/644/322/60/0/957b864_upload-1-gp5cfqugczyd-champagne-le-monde0119b.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+   "id": "croix",
+   "nom": "La Croix",
+   "couleur": "#c8102e",
+   "une": {
+    "fichier": "unes/croix.jpg",
+    "date": "2026-12-05",
+    "source": "https://img.kiosko.net/2026/12/05/fr/lacroix.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "Guerre en Ukraine : la France limite les visas touristiques russes ; Kiev déplore 8 morts",
+     "lien": "https://www.la-croix.com/international/ukraine-russie-jour-1746-point-conflit-ukrainien-poutine-aujourdhui-20261205",
+     "resume": "Au moins huit personnes ont été tuées dans plusieurs régions du pays, selon les autorités ukrainiennes. Les visas touristiques délivrés par la France aux ressortissants russes vont baisser de 50 % en 2027, annonce Jean-Noël Barrot. Suivez l’actualité de la…",
+     "date": "2026-12-05T14:40:53+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/05/2606163-des-secouristes-ukrainiens-inspectent-un-site-touc.jpg"
+    },
+    {
+     "titre": "Mondiaux de natation en petit bassin : Léon Marchand pulvérise le record du monde sur le 400 m quatre nages",
+     "lien": "https://www.la-croix.com/mondiaux-petit-bassin-marchand-en-or-sur-400-m-quatre-nages-avec-un-nouveau-record-du-monde-pulverise-20261205",
+     "resume": "Léon Marchand a remporté samedi 5 décembre à Pékin le 400 m quatre nages des Mondiaux en petit bassin, en 3 minutes 52 secondes. Il bat de plus de deux secondes le record du monde et décroche son troisième titre de la semaine, le même jour que le sacre de…",
+     "date": "2026-12-05T14:24:58+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/05/2606210-leon-marchand-lors-de-sa-victoire-en-finale-du-4-x.jpg"
+    },
+    {
+     "titre": "« Les Sept Vies de saint François d’Assise » d’Alessandro Barbero ou le Poverello au miroir de l’histoire",
+     "lien": "https://www.la-croix.com/religion/les-sept-vies-de-saint-francois-d-assise-dalessandro-barbero-ou-le-poverello-au-miroir-de-lhistoire-20261205",
+     "resume": "L’historien italien Alessandro Barbero dessine à partir des sources franciscaines une galerie de portraits du saint d’Assise. Un ouvrage riche et stimulant.",
+     "date": "2026-12-05T14:18:55+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/04/2603077-saint-francois-d-assise-peint-par-neri-di-bicci.jpeg"
+    },
+    {
+     "titre": "À Noël, faut-il encore offrir des cadeaux à tout le monde ?",
+     "lien": "https://www.la-croix.com/societe/a-noel-faut-il-encore-offrir-des-cadeaux-a-tout-le-monde-20261203",
+     "resume": "À Noël, la tradition d’offrir un cadeau à chacun peut devenir une source de lassitude, de tensions familiales, de dépenses excessives et de questionnements écologiques. Peut-on retrouver la liberté et le plaisir d’offrir sans blesser ses proches ni renoncer…",
+     "date": "2026-12-05T14:06:21+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/05/2603595-peut-on-tout-en-exprimant-son-attachement-a-la-tra.jpg"
+    },
+    {
+     "titre": "Canon français à Vannes : une manifestation en cours, des tensions autour du banquet",
+     "lien": "https://www.la-croix.com/manifestation-et-banquet-du-canon-francais-samedi-sous-tension-a-vannes-20261204",
+     "resume": "Convives du Canon français d’un côté, opposants au banquet de l’autre et un important dispositif policier entre les deux : Vannes est sous haute sécurité, ce samedi 5 décembre, pour prévenir une répétition des violences qui avaient fait 12 blessés à Biarritz…",
+     "date": "2026-12-05T13:55:22+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/05/2606037-un-homme-coiffe-d-un-beret-vert-arborant-le-logo-d.jpg"
+    },
+    {
+     "titre": "DIRECT. Présidentielle 2027 : meeting de Mélenchon, Retailleau veut changer les dates de l’élection",
+     "lien": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+     "resume": "Sondages, déclarations… Les candidats poursuivent leur campagne pour l’élection présidentielle 2027. Jean-Luc Mélenchon doit prendre la parole dans l’après-midi lors d’un meeting organisé au Havre. Suivez l’actualité politique de ce samedi 5 décembre 2026.",
+     "date": "2026-12-05T13:48:42+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/05/2606153-marine-le-pen-bruno-retailleau-gabriel-attal-edoua.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
+  },
+  {
+   "id": "equipe",
+   "nom": "L'Équipe",
+   "couleur": "#e2001a",
+   "une": {
+    "fichier": "unes/equipe.jpg",
+    "date": "2026-12-05",
+    "source": "https://img.kiosko.net/2026/12/05/fr/l_equip.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "Zack Holmes s'engage à Brive jusqu'à la fin de la saison",
+     "lien": "https://www.lequipe.fr/Rugby/Actualites/Zack-holmes-s-engage-a-brive-jusqu-a-la-fin-de-la-saison/1748627#at_medium=RSS_feeds",
+     "resume": "L'ouvreur australien Zack Holmes, passé par Toulouse, La Rochelle et l'UBB, s'est engagé jusqu'à la fin de la saison avec le CA Brive, en Pro D2. Il remplace dans le club corrézien Jamie Shillcock, qui vient de partir à Bath, en Angleterre.",
+     "date": "2026-12-05T14:26:09+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/zach-holmes-sous-le-maillot-bordelais-en-2022-2023-r-perrocheau-l-equipe/1500000002668746/521:159,1883:1067-828-552-75/80663.jpg"
+    },
+    {
+     "titre": "Le grand format de la poursuite femmes d'Hochfilzen",
+     "lien": "https://www.lequipe.fr/Biathlon/Video/Coupe-du-monde-f-le-grand-format-de-la-poursuite-femmes-d-hochfilzen/20247022#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-05T14:19:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Les supporters de Manchester United bloquent le bus des joueurs avant le match contre Coventry en Premier League",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Les-supporters-de-manchester-united-bloquent-le-bus-des-joueurs-avant-le-match-contre-coventry-en-premier-league/1748626#at_medium=RSS_feeds",
+     "resume": "Des dizaines de supporters de Manchester United ont bloqué le bus des joueurs au centre d'entraînement de Carrington ce samedi avant le match contre Coventry (16 heures) en 14e journée de Premier League. L'entraîneur Mauricio Pochettino a tenté de discuter…",
+     "date": "2026-12-05T14:13:38+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Yohan Durand sur l'évolution de la course à pied : «Il y a 15 ans, c'était la préhistoire»",
+     "lien": "https://www.lequipe.fr/Athletisme/Article/Yohan-durand-sur-l-evolution-de-la-course-a-pied-il-y-a-15-ans-c-etait-la-prehistoire/1748464#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-05T14:12:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Berthel Askou : «Je n’ai jamais vu le PSG de Luis Enrique lever le pied»",
+     "lien": "https://www.lequipe.fr/Football/Video/Ligue-1-jens-berthel-askou-je-n-ai-jamais-vu-le-psg-de-luis-enrique-lever-le-pied/20247021#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-05T14:05:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Le foot espagnol se déchire après les législatives",
+     "lien": "https://www.lequipe.fr/Football/Article/Entre-conservatisme-et-multiculturalisme-le-football-espagnol-se-dechire-sur-le-terrain-politique-apres-les-elections-legislatives/1748611#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-05T14:04:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    }
+   ],
+   "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
+  }
+ ],
+ "sections": [
+  {
+   "id": "monde",
+   "titre": "Actualité principale",
+   "sous_titre": "Les informations les plus importantes, partout dans le monde",
+   "items": [
+    {
+     "titre": "L’armée iranienne affirme que le crash du F-16 américain, dont le pilote a été secouru, a été causé par le tir d’un « autre avion de chasse américain »",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/05/l-armee-iranienne-affirme-que-le-crash-du-f-16-americain-dont-le-pilote-a-ete-secouru-a-ete-cause-par-un-tir-d-un-autre-avion-de-chasse-americain_6818365_3211.html",
+     "resume": "« Personne ne sait exactement ce qui est arrivé à l’avion », affirmait quelques heures plus tôt le président américain, Donald Trump, évoquant la possibilité d’un « problème lié à l’appareil » ou l’éventualité d’un tir.",
+     "date": "2026-12-05T09:00:49+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/05/239/0/2897/1448/644/322/60/0/45d3218_ftp-1-ridfolziomvc-afp-d9kc9g3.jpg",
+     "reprises": 9,
+     "score": 23.66
+    },
+    {
+     "titre": "Au Pakistan, une prise d’otages sur un vaste projet minier menace les ambitions du pays au Balouchistan",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/05/au-pakistan-une-prise-d-otage-sur-un-vaste-projet-minier-menace-les-ambitions-du-pays-au-balouchistan_6818558_3210.html",
+     "resume": "Les autorités ont fait état, samedi dans la matinée, de 5 morts et 14 blessés et ont affirmé avoir tué trois assaillants à la suite de l’attaque qui a visé un site du géant canadien Barrick Mining Corporation dans le district de Chagai, dans l’ouest du pays.…",
+     "date": "2026-12-05T14:00:07+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/05/600/0/3445/1722/644/322/60/0/586fd8f_ftp-1-8nhalpsyp72e-2026-12-05t110407z-634651974-rc2m1pa81uf9-rtrmadp-3-pakistan-security-mine.JPG",
+     "reprises": 9,
+     "score": 22.04
+    },
+    {
+     "titre": "Donald Trump nomme Mike Waltz porte-parole de la Maison Blanche",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/05/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche_6818504_3210.html",
+     "resume": "L’actuel ambassadeur des Etats-Unis auprès des Nations unies prendra ses fonctions de porte-parole le 1ᵉʳ janvier, a annoncé le président américain, vendredi soir. Il avait quitté son poste de conseiller à la sécurité nationale en mai 2025 après avoir…",
+     "date": "2026-12-05T05:48:21+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/05/192/0/7083/3541/644/322/60/0/3d31c71_ftp-1-60xccwbgvqwa-afp-d9k476d.jpg",
+     "reprises": 9,
+     "score": 20.93
+    },
+    {
+     "titre": "Au Texas, l’armée américaine s’apprête à fusiller Nidal Hasan, une première depuis le précédent désastreux de 1945",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/05/au-texas-l-armee-americaine-s-apprete-a-fusiller-nidal-hasan-une-premiere-depuis-le-precedent-desastreux-de-1945_6818516_3210.html",
+     "resume": "L’auteur de l’attaque djihadiste meurtrière de Fort Hood, en 2009, doit être exécuté par un peloton militaire, samedi. L’armée n’y avait plus eu recours depuis la mise à mort calamiteuse d’un déserteur en France, à la fin de la seconde guerre mondiale, dont…",
+     "date": "2026-12-05T06:30:05+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/03/725/0/6500/3250/644/322/60/0/300aab0_ftp-1-23wouobg8qhc-2026-12-03t174932z-1587696211-rc2h0paorin5-rtrmadp-3-usa-military-execution.JPG",
+     "reprises": 7,
+     "score": 17.56
+    },
+    {
+     "titre": "EN DIRECT, guerre en Ukraine : l’UE affirme que les attaques russes « systématiques » contre des civils pourraient constituer des « crimes de guerre »",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-une-attaque-de-grande-envergure-fait-quatre-morts-a-kiev-et-kaniv-selon-volodymyr-zelensky_6816226_3210.html",
+     "resume": "« Incapable d’atteindre ses objectifs sur le champ de bataille, la Russie cherche à terroriser les Ukrainiens », a affirmé la cheffe de la diplomatie européenne, Kaja Kallas, dans un communiqué publié au nom de l’Union européenne, samedi.",
+     "date": "2026-12-05T11:10:57+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/05/1122/0/8640/4320/644/322/60/0/dab770b_ftp-1-vw6lz5t5es1r-3bbb42f4b4f04c6abf99c361811c9ee1-0-0c516fdfa67448858ff146c4f2acfbf6.jpg",
+     "reprises": 4,
+     "score": 10.06
+    },
+    {
+     "titre": "Au Texas, un agent de la police de l’immigration ICE blesse grièvement par balle un homme",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/05/l-ice-la-police-de-l-immigration-americaine-blesse-grievement-par-balle-un-homme-au-texas_6818431_3210.html",
+     "resume": "L’homme aurait été « transporté à l’hôpital dans un état critique » afin d’y être opéré, selon le chef de la police de San Antonio, où se sont produits les faits.",
+     "date": "2026-12-05T03:33:45+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/04/426/0/5115/2557/644/322/60/0/79d2405_ftp-1-ss40dof1zagm-4b32042558b84aeabbea459d10b7e813-0-a969f00bb8ad4f0986323a2b6fea6c0c.jpg",
+     "reprises": 5,
+     "score": 9.68
+    }
+   ],
+   "a_traduire": []
+  },
+  {
+   "id": "ia",
+   "titre": "Intelligence artificielle",
+   "sous_titre": "Modèles, entreprises, régulation, recherche",
+   "items": [
+    {
+     "titre": "OpenAI va brûler 45 milliards de dollars de trésorerie en 2026: dépassé par Anthropic, le créateur de ChatGPT presse ses salariés de faire grossir les revenus",
+     "lien": "https://news.google.com/rss/articles/CBMixAJBVV95cUxORW5YWHJPRDlRbXltQVRGT2Q3eFJpNGtCLUZ2bHMzNFhoZ2xQWFFkT2Rib0VPV2lFNkFicVNqRW5NMlJjMGRzVjk0LV9uTWxhbXNqN0dxWlJOTkhtVXUtTUpITWpYdzhINW41Q3ZoV1NKTE95NE5EaERSWThZdzFuX2RncUF3c295c0xTVjJrMTR6NHJ5aUQ5d1VmY2dQRGg1RHh0cUh3SjVHeWdvaUZvUXk1YWRRcmdUcGRCUDRPN0hwZkhqWTVFU0pVS2N2QTU0bEZfN003X1NsbjNEVW5CMVBqand2MkJsallyU19FRzluT3lweTVBR3RycUtYdi1PbEF4S21kU3ZybXRxYmxRcjhmMTVtWGI0OFpvamRiZEhNNEVWTG42VTc2dDhuWkJFQUVuclF1X1l6WW1yRGVlcXpQbEU?oc=5",
+     "resume": "D'après le New York Times de ce jeudi 3 décembre 2026, la NSA a demandé ces dernières semaines à OpenAI et Anthropic de suspendre leurs recherches en cryptographie. Elle voudrait aussi que la suite de ces travaux revienne à une petite équipe en lien étroit…",
+     "date": "2026-12-05T11:05:06+01:00",
+     "source": "BFM",
+     "image": null,
+     "reprises": 10,
+     "score": 19.18
+    },
+    {
+     "titre": "\"Agissons maintenant\": face au \"danger réel\" de l'IA, la cheffe du renseignement britannique plaide pour une ligne téléphonique d'urgence entre les États",
+     "lien": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQblk3LWF6SnNwSFFsZS05emw4MXZmYVRPM1J2Y0dhV1QzR1BjXzZlUHZzXzNsTFpVZUN1SllqQ2FUdGZmeGh5WmQ4cHNrbWt0THpRNW16YkhoWnFKazk0RFVCakctVG9RZHhrR2l4RzB1X0xBa2hTZmJTZ1hPRTJmM2laX08yR1ZPN0JqcVdHNmVpNlBVcVBlR2RMd05rNFZRTTE3ZHpBZXhSTDFtUGw0eE5pYkFUVWZ3dERYMDRfRWx2UTd0WXA3QTNxTWlZaVFGbTdLX21obWFfdEVsOHlBTUtHcW1pTzBtVUtBTU1iZXBUYWdTSzh1a0R1bEY5RW9iY3M3OEQ3WTlWblFTOThDMktyWEVPS3IyZW9SWTNUMTJPeEtzajMxWllDbG5ZTWY1TUs3NFlpVGk3QnVoN1JaWHAwZw?oc=5",
+     "resume": "",
+     "date": "2026-12-05T13:38:42+01:00",
+     "source": "BFM",
+     "image": null,
+     "reprises": 3,
+     "score": 5.49
+    },
+    {
+     "titre": "Intelligence artificielle militaire : la révolution du programme HypAIRion",
+     "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTTJQNlNjVjNsOTViaUVOQjVGVGJJZGt1N3JmQ3hhcGpXcUgtOURwLW1GNEkwcFkzLWZEd2M0cXY4aDFMYTJvcXM5ZGF3V2MwT01WcThub0hkVWkyVzkxY3pUQkltd01KRWxGQ09jbDJqXzhlS2R3WEFoeXk4NHNEa1FTaHJOYlRINHZzaktwSE9YVURvdjhVUFltM2dIWUxkY0swVVFPVkRodER1ZGE2bEdHSWZSbVNBNGxscjlWZ2s5al8tQ3ZMb2tITnRyNWFVcW1LVkZnT2VhaWZR?oc=5",
+     "resume": "",
+     "date": "2026-12-05T14:30:09+01:00",
+     "source": "Valeurs actuelles",
+     "image": null,
+     "reprises": 3,
+     "score": 5.02
+    },
+    {
+     "titre": "Faut-il craindre l’intelligence artificielle ? La cheffe du MI6 prévoit « une période de perturbations cyber importantes et complexes »",
+     "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNkxKVDMzVU1NZy14cDh4U2hTQmoxVmw0cE1EbHhRaF9GNnMtU0NpR2JrNDU2cUZ3UnJHT3hwVTdjR1c3M0FLdnp5YjVialI4cGkzZ2xXT29LUXptMi1qMkQ1V0U1dDFnNnAxdXU3bTFCZ3daV1RVbHh3Z0RMVWMweDJUdElSNXlqQ0o1UmtWNWxVSWhLTU5CZVR5ZklKdzhqYUhjSFNMX25PdDhuZ1VGdnMzYU03Sy03YmVCOHUwbnBsV29BSzBxSE91NGthTUlQU1dDbkx4T0l2OENZQWtfWnl3NG4?oc=5",
+     "resume": "",
+     "date": "2026-12-05T12:57:09+01:00",
+     "source": "RTL Info",
+     "image": null,
+     "reprises": 3,
+     "score": 4.42
+    },
+    {
+     "titre": "Anthropic publie sa courbe de perte de préentraînement, de Claude 1 à trois modèles internes non sortis",
+     "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQckxRRmt6b3hHSHdCa2dsZTRyYVd0OXZhQTQwU1B2bzRHREZlQU81emZsVWNGbjU5U2FEQ1hzQlh3THFtSTktNmxubVJteG5VanpDRVdVaTJkUl91ZUFOclFkNVY3ZXBoMHdnQTBxOG9MQWJSdlUzQTJfMi1OU2l4Qkk5aVJlRjdCZWxhaUpXS0UxdUlVTmZfTkNuOXhwZExrdmU0R3ZvNEJVSVdvaGJJUVNvaFg5d0FGQl9SckktR3BWbDRHek9yWWs2Vm5qUGlEZDdmU1Z2RGE?oc=5",
+     "resume": "",
+     "date": "2026-12-05T06:27:25+01:00",
+     "source": "lefilia.fr",
+     "image": null,
+     "reprises": 2,
+     "score": 2.98
+    }
+   ],
+   "a_traduire": [
+    {
+     "titre": "OpenAI Stalled Near $50 Billion. Anthropic’s Run Rate Was $81 Billion, and Its Stock Closed at a Post-IPO High.",
+     "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeDVtbVRVUEhNWG9lVTJkRkJ4OXV5SEJFU2poWVA4eG9aQWtjRGt1cGs2aXNzUzgtb3JIWmFNSkVYeXpXaFFnZXRFd2FmeHpjaWppbzc0TEI3dl9aeG9seHU4UVhyTDF3aUtjeXgxa3ZON3BxSkl1VnBtdFEtdEU4Y2U4YjIxQUFVQWpCallBYmxTU0YxT1NZbjB6d1haTzN1cWExLXVUUFNpQkNlSXp3OHZMRXVJYXZabHRxS05n?oc=5",
+     "resume": "",
+     "date": "2026-12-05T13:47:31+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.58
+    },
+    {
+     "titre": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+     "lien": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+     "resume": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+     "date": "2026-12-04T22:02:42+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.32
+    },
+    {
+     "titre": "OpenAI Partners With State Of California To Make AI Tools Available To Government Workforce",
+     "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbWcyMFFFMkZTUWVEWE1pZldZVFZCWjJMV05MbjljaVg0SkJDNGRLLUp5LU1lbTJ5UWxVTWRHd1N4YXpCaTNTUGo1aU8zTThoWGdaekJHSWlzUTRXYVdIbjVVZmxXUXY3R09jeGg1ZTNxQk1XamlqQVV0TUU0WXVmMW9rTWpERExpXzAtck1kT2FoLUh4RGU2MFMwbmxVSjRvRk1fN2czeFktTEhWS09UeTJ5T0ozZGNhZnVybGRvckRjTzBjM1g4UTZWMkxOMC1EdWJQeWxxNnVYc3dHRnNMdm5LalJPaGNjR2M2azhMTk9IQQ?oc=5",
+     "resume": "",
+     "date": "2026-12-04T17:06:38+01:00",
+     "source": "TradingView",
+     "image": null,
+     "reprises": 1,
+     "score": 1.11
+    },
+    {
+     "titre": "The biggest obstacle to runaway AI is paying for compute",
+     "lien": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+     "resume": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+     "date": "2026-12-04T14:00:00+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.06
+    },
+    {
+     "titre": "We’re in a ‘mind the gap’ moment in AI spending and revenue amid OpenAI concerns – strategist",
+     "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMGYtOERDQnhvMUJPLTV6V3ZzWlE5ck9xRGpqc2N1NmM0TXl6c3prQ0ZmRUtvSXA1RkJ5Y3d6Ym9CenIwQlc5SWRKMEFZSWdPOE9kYUlsaW44NUtkTi1wZmV0andRcWVXRnpBWjBELWU4SXIwRGZ2X2pNUlVlai11VnJzQlNrN004Wm5qWlg4TDJlZDU5T2llT1QyQzd6T2E4UlZBc3BvRmFpRXRoQUFPS005TG9OTXozQllqX2otQTV5N3BzeC1oLUVXeGp6eGt5eS1OS2FzZDdIMFNTci1PanU5NHVnUQ?oc=5",
+     "resume": "",
+     "date": "2026-12-04T18:06:09+01:00",
+     "source": "TradingView",
+     "image": null,
+     "reprises": 1,
+     "score": 1.03
+    }
+   ]
+  },
+  {
+   "id": "droit",
+   "titre": "Actualité juridique",
+   "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
+   "items": [
+    {
+     "titre": "Le Conseil d'État annule une décision déboutant François-Henri Pinault dans un litige avec le fisc",
+     "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ21sZjFicXV1ZHpZUjYyUWZHQ25vWE1mZ01tMGZtS05hZEFEbmxqVEoxejlUSXgxcEhDWVlDXy00cFV1WGJ3eHJSa0NpTjJIaGo1MXFubXdzSXJNbUdXWk83VWppNE5JZDlFX2EtTThYYV83Y3V0WjlPaXd0czFiRjladW5Vd2N4UURFSklFOGhOTGM0WU1Fc2dFejZzWWRHRFJjM0F0VjJwQ1pFM0NxZVVJUUMxS3VuZy1RcTNrQTBEZnl2VjFkQV9EeVh2V0t2V3F2V0xqS2NLaWNvM2xB?oc=5",
+     "resume": "",
+     "date": "2026-12-03T00:12:21+01:00",
+     "source": "FashionNetwork France",
+     "image": null,
+     "reprises": 13,
+     "score": 27.22,
+     "libertes": false
+    },
+    {
+     "titre": "Assassinat du juge Renaud en 1975 : la France condamnée par la CEDH pour atteinte à la liberté d’expression",
+     "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOMWhTTVU1LXppYTM3QU02bGJ5ZFJVRTI3SUU5czc5em03cWctdzY3SWc0NFEzRnJ0ZkFpVGFJWnhWM1p2aTNNd2FYSzdDYW1EQkFaSXdKdzRCTF8yTmtsbWZiVFUxRXZ1Z1FOM19lZ3NHcldyNE9YaGZzNGRMQW95V0hhMVlGZjNqOXZSdUZ3NExCYXB5OHdEOE1RZENDNm9EVjIwSk1DcGlBRFZIbDQ4NDJZQXVTQVR1M3VSNm5lRE1jZVl5dlFNeHFVVElDWmdBSVBHU2NGeEt6dWJZT2xDTHNfaDJWbVlPTUR1b1RKUjV4eWZ3eXNrYVBDem9OUmV5UWVR?oc=5",
+     "resume": "",
+     "date": "2026-12-03T13:04:17+01:00",
+     "source": "Le Monde.fr",
+     "image": null,
+     "reprises": 10,
+     "score": 24.77,
+     "libertes": true
+    },
+    {
+     "titre": "Bruno Retailleau saisit le Conseil constitutionnel sur les dates de la présidentielle",
+     "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUmdNUFJQNXZHblpZUHJ2aUZTWmwyazV4Q3c1SmYteDVlampqaGUwMjkzcWVScVRDUDJiTDE1VEplSllQNmhyQVJoYVF1cUtrZ0d2UThPSXh4N29qa0gzeUVsTzdfMnZreEMwbGV2LS1mY2x5NmpnLVZsR1BZLUFwMk1TNHBWbWswOExKYWdRb2ttRHl2SDdsMXFCUVBXek83MVlqOUotZnpmekdIQ1JzWGEyS0tGd3BMbWxUUzFpT1dJcnFqMjFhaV8yXzVPaDg?oc=5",
+     "resume": "",
+     "date": "2026-12-05T09:12:53+01:00",
+     "source": "franceinfo",
+     "image": null,
+     "reprises": 8,
+     "score": 18.13,
+     "libertes": true
+    },
+    {
+     "titre": "Une alerte sur les droits fondamentaux ? Le conseil de l’Europe invite les parlementaires français à réexaminer la loi « casseurs-payeurs",
+     "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPTVBhWHZCdk5TYkJmbHFTX1ozaHlJWmdLQzY1YlVCb2FUa3M3MGRfRnIwS0hXcUdVOHpkM2E3QzlIWkw4Vi1Cbm1WOVBaM0JPVktyTlQ3YkhDZENCOXMxR0tkS0Q0Mnl5YlJJMUF3TUZET3psc3NXQkJPVG1ncVZXT2dnU041SmF6LVF2Nm0tSjJEbjZZa1EwXzk2cmJhUFBJLWJHMjZMdTR1Sm1Fa2Z0U3F2bGowUXlGOGlaSk5XVUFsLXZnZXVaYTVxUWJ0TjZ2TG5VS04wcWhxVXBzVnZwd0ZkZnNpdDFzTTZlUkZGdnhLVkF0a25abS1VV1lhOHFGd3loaU5SVTdnWUYwcXREOTFYUUlfYmhNYlRyb3c2aGhnRnd5QW5ncjFaQmNBVGtDUnc?oc=5",
+     "resume": "",
+     "date": "2026-12-04T00:02:12+01:00",
+     "source": "Le Parisien",
+     "image": null,
+     "reprises": 9,
+     "score": 15.7,
+     "libertes": true
+    },
+    {
+     "titre": "Décision n° 2026-1203 QPC du 5 juin 2026",
+     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NNG5oQ0ZpM3dQQVp6Rjc3Zmp2eU42THdqTU9HMUdMdVprZ3pwUm1mdnp6Z2RtV29fb0J6bXpYcFVnTFBiYWEzdEp5d2pQUENTcldxOWJVVjlWSDl3TVN0cHdnOWpER3BhUGd0UEhuWHRGWVJaSFpr?oc=5",
+     "resume": "",
+     "date": "2026-12-04T11:34:36+01:00",
+     "source": "Conseil constitutionnel",
+     "image": null,
+     "reprises": 1,
+     "score": 3.64,
+     "libertes": true
+    },
+    {
+     "titre": "Marchés publics : le Conseil d’État juge que des simulations tarifaires non étayées ne suffisent pas à justifier le rejet d’une offre anormalement basse",
+     "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPbWg2aWtRc1ZIaDZmV2JBTU1SdXExRmo2eFU1d1UwcW1fUVU0akNaRDJEb0NUWkVlcHZESHF4ejB0cnBrOU96d1oxQ2pXVi12Um5yWU5rSHdrak9rVTBEOUxnTS15RVhSTWs3NnQzcU85dS1VdFdlVWY0TElBNklIVzY4UlFRMnZzTnp0SWI3OXFKVG85UmRwOUltcjlfdDRnd29FQ3owRWtLRVhGdkxhUTl6S2tLNnpOM2hsMkZhRklkazhqRHBIeE9GcENIOEd4Ti1OQ1NMVUhXQ3RPWjB5VnZaYXlqbVRWY2g0aG1lRmZVeWMydThZT1ZVOUtBV0J2d3kw?oc=5",
+     "resume": "",
+     "date": "2026-12-04T16:01:16+01:00",
+     "source": "economie.gouv.fr",
+     "image": null,
+     "reprises": 1,
+     "score": 3.42,
+     "libertes": false
+    }
+   ],
+   "a_traduire": []
+  }
+ ]
+}
