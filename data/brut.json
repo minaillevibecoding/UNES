@@ -1,6 +1,6 @@
 {
- "date": "2026-12-06",
- "genere": "2026-12-06T16:34+01:00",
+ "date": "2026-12-07",
+ "genere": "2026-12-07T17:13+01:00",
  "journaux": [
   {
    "id": "figaro",
@@ -8,57 +8,57 @@
    "couleur": "#163860",
    "une": {
     "fichier": "unes/figaro.jpg",
-    "date": "2026-12-05",
-    "source": "https://static.milibris.com/thumbnail/issue/c0545498-6abf-4fa7-9e31-98e01ab8310c/front/catalog-cover-large.jpeg"
+    "date": "2026-12-07",
+    "source": "https://static.milibris.com/thumbnail/issue/b416d813-6d5b-4be3-8ee3-e8c1bf270acd/front/catalog-cover-large.jpeg"
    },
    "articles": [
     {
-     "titre": "EN DIRECT - Présidentielle :«Je suis venu vous dire qui je suis», lance Raphaël Glucksmann en ouverture de son premier meeting",
-     "lien": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-marine-le-pen-va-rencontrer-giorgia-meloni-ce-dimanche-a-rome-20261206",
-     "resume": "Au lendemain du grand raout de Jean-Luc Mélenchon, le social-démocrate a donné rendez-vous à ses soutiens au «Paris Event Center» ce dimanche après-midi. Fabien Roussel tentera pendant ce temps de relancer sa candidature communiste à Avion, dans le…",
-     "date": "2026-12-06T16:30:02+01:00",
+     "titre": "Contrôle continu au lycée, 60 000 places en plus à l’université… Ce qu’il faut retenir des annonces du gouvernement pour les lycéens et étudiants",
+     "lien": "https://www.lefigaro.fr/actualite-france/enseignement-superieur-le-gouvernement-va-creer-60-000-places-supplementaires-pour-les-etudiants-annonce-sebastien-lecornu-20261207",
+     "resume": "Face aux blocages de lycées et d’universités, le premier ministre et les ministres de l’Éducation et de l’Enseignement supérieur ont dévoilé ce lundi une série de mesures destinées à répondre aux attentes des jeunes.",
+     "date": "2026-12-07T16:58:29+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/06/53dc10acd080ce9536eb33cdb4ed08aa672a88c0aa25da302148d1e031ac1171.jpg"
+     "image": "https://i.f1g.fr/media/cms/orig/2026/12/07/53f43cc4feb1cddb1c966cb8f1af42d1b32da266154df82f43305878baf75c1f.JPG"
     },
     {
-     "titre": "Présidentielle 2027 : après l’appel de 200 parlementaires, Philippe, Attal et Retailleau donnent leur accord pour un débat",
-     "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-philippe-attal-et-retailleau-d-accord-pour-debattre-20261206",
-     "resume": "Les trois candidats de la droite et du centre ont répondu favorablement à la demande de débat devant les parlementaires, pour exposer leurs projets. David Lisnard n’a pas encore réagi.",
-     "date": "2026-12-06T11:21:46+01:00",
+     "titre": "EN DIRECT - Présidentielle : l’organisation d’une primaire de la droite et du centre paraît «très compliquée», reconnaît Gabriel Attal",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207",
+     "resume": "L’ancien premier ministre espère toutefois qu’un débat avec Bruno Retailleau (LR), Édouard Philippe (Horizons) et David Lisnard (Nouvelle Énergie) puisse se tenir en janvier, comme demandé par les parlementaires de cet espace politique.",
+     "date": "2026-12-07T16:05:04+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/orig/2026/12/06/673087b47f2c66af0d332fe6d55e2e1c6a2178af836a1f558913f400fc52e0a8.JPG"
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/07/d8b35575bd477e0339dd1f816d79364dd1ad3a68a2f9f3bebe48931feee903c9.jpg"
     },
     {
-     "titre": "Marine Le Pen et Marion Maréchal en Italie pour sceller une « alliance » avec Giorgia Meloni",
-     "lien": "https://www.lefigaro.fr/elections/presidentielles/marine-le-pen-et-marion-marechal-en-italie-pour-sceller-une-alliance-avec-giorgia-meloni-20261203",
-     "resume": "DÉCRYPTAGE - Après des années à se regarder de loin, la candidate du RN à la présidentielle, accompagnée de sa nièce, va rencontrer en tête-à-tête la présidente du Conseil italien ce dimanche.",
-     "date": "2026-12-06T11:31:06+01:00",
+     "titre": "Audiovisuel public, IA, liberté d’informer… Ce qu’il faut retenir du grand oral de huit candidats à la présidentielle sur leur rapport à la presse",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/audiovisuel-public-ia-liberte-d-informer-ce-qu-il-faut-retenir-du-grand-oral-de-huit-candidats-a-la-presidentielle-sur-leur-rapport-a-la-presse-20261207",
+     "resume": "Ce lundi, huit candidats étaient interrogés par l’Association de la presse présidentielle, lors d’un grand oral qui «s’inscrit dans une réflexion plus large à l’heure où les responsables politiques sont tentés de contourner les journalistes, voire de les…",
+     "date": "2026-12-07T14:35:54+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/2994x1684_crop/2026/12/03/659bf5a6d6e4c257226ea2f3f1db9d06d09512fcecbad07fac4c696ed0502662.jpg"
+     "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/07/67eb8efd3313f1fff4a6ab2d5a24daa318360f2e6651cc69c20718aff58b7b65.jpg"
     },
     {
-     "titre": "Présidentielle : Moscovici appelle à «laisser sa chance» à Glucksmann, face au doute d’une candidature Hollande",
-     "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-moscovici-appelle-a-laisser-sa-chance-a-glucksmann-face-au-doute-d-une-candidature-hollande-20261206",
-     "resume": "L’ancien ministre socialiste Pierre Moscovici accuse le flou de François Hollande sur une éventuelle candidature de défavoriser le candidat PS.",
-     "date": "2026-12-06T11:31:51+01:00",
+     "titre": "Présidentielle 2027 : Glucksmann se défend de mettre Mélenchon et Le Pen «sur un pied d'égalité»",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-glucksmann-se-defend-de-mettre-melenchon-et-le-pen-sur-un-pied-d-egalite-20261207",
+     "resume": "Lors de son meeting de campagne à Paris dimanche, le candidat de gauche avait évoqué un «second tour suicidaire» entre Jean-Luc Mélenchon et Marine Le Pen, suscitant des critiques de la part de plusieurs élus de La France insoumise.",
+     "date": "2026-12-07T12:50:46+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/orig/2026/12/06/30a1544362c2545e463e5111f8cdf6b013c6d7a8950719550a61a1302458b219.JPG"
+     "image": "https://i.f1g.fr/media/cms/orig/2026/12/07/6a20b3ac69a57894c5f6cd409564fc71a6371a383abfc42320b4a6e4991caeb9.JPG"
     },
     {
-     "titre": "Édouard Philippe admet traverser «des sondages qui ne sont pas très bons»",
-     "lien": "https://www.lefigaro.fr/elections/presidentielles/edouard-philippe-admet-traverser-des-sondages-qui-ne-sont-pas-tres-bons-20261206",
-     "resume": "Le maire du Havre, largement devancé par David Lisnard dans les sondages, se dit favorable à un débat avec les quatre candidats de son camp.",
-     "date": "2026-12-06T16:23:49+01:00",
+     "titre": "Présidentielle 2027 : que disent les derniers sondages ?",
+     "lien": "https://www.lefigaro.fr/politique/presidentielle-2027-que-disent-les-derniers-sondages-20261207",
+     "resume": "INFOGRAPHIE – David Lisnard fait jeu égal avec Marine Le Pen dans un duel de second tour. Au premier tour, le maire de Cannes se rapproche de Jean-Luc Mélenchon. Pour suivre l’évolution des rapports de force, Le Figaro agrège tous les sondages publiés et les…",
+     "date": "2026-12-07T10:07:10+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/orig/2026/12/06/882ae678afbf131e61adb18962dcebf051b16ef8350bc938b4490e3e97a75a81.JPG"
+     "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/11/27/5eb28a05f570fe0c4fa16545189581066531389dcb03b7e317fe3b87dfcd4e20.jpg"
     },
     {
-     "titre": "«Laissez les grands-pères, laissez les grands-mères tranquilles !» : le porte-parole du gouvernement dénonce la «police de la pensée insupportable» exercée par LFI",
-     "lien": "https://www.lefigaro.fr/elections/presidentielles/laissez-les-grands-peres-laissez-les-grands-meres-tranquilles-le-porte-parole-du-gouvernement-denonce-la-police-de-la-pensee-insupportable-exercee-par-lfi-20261206",
-     "resume": "Mathieu Lefèvre s’est insurgé, ce dimanche matin, des propos de Mathilde Panot, qui suggère à ses militants de faire pression sur leur famille lors des réunions de Noël.",
-     "date": "2026-12-06T13:20:11+01:00",
+     "titre": "Feux de joie, dégradations… à Marseille, la mort d’un étudiant ravive les critiques sur la Plaine, bastion de l’ultragauche",
+     "lien": "https://www.lefigaro.fr/marseille/feux-de-joie-degradations-a-marseille-la-mort-d-un-etudiant-ravive-les-critiques-sur-la-plaine-bastion-de-l-ultragauche-20261207",
+     "resume": "RÉCIT - Cette place populaire est devenue au fil des ans l’épicentre des contestations sociales, de quoi rendre le quotidien des riverains invivable. Un étudiant britannique a perdu la vie vendredi dans une explosion provoquée par l’alimentation d’un feu de…",
+     "date": "2026-12-07T16:26:39+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/orig/2026/12/06/c91824ff2816b4694dc5b068de1f8da188705e6eeafb2468b6a65526d949569c.JPG"
+     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/07/b5573bb8c6956b1d9d0ed0f622ce25a82e92da2ed64406eeb27561c3a8839ae6.jpg"
     }
    ],
    "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
@@ -69,57 +69,57 @@
    "couleur": "#111111",
    "une": {
     "fichier": "unes/monde.webp",
-    "date": "2026-12-06",
-    "source": "https://www.frontpages.com/t/2026/12/05/le-monde-231837wjk@2x.webp"
+    "date": "2026-12-08",
+    "source": "https://www.frontpages.com/t/2026/12/07/le-monde-140028ttd@2x.webp"
    },
    "articles": [
     {
-     "titre": "EN DIRECT, présidentielle 2027 | Raphaël Glucksmann à Paris : « Si la France tombe en 2027, alors toute l’Europe tombera »",
-     "lien": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-raphael-glucksmann-ambitionne-de-dynamiser-sa-campagne-lors-d-un-meeting-a-paris-fabien-roussel-tient-un-discours-dans-le-pas-de-calais-suivez-la-campagne_6818550_823448.html",
-     "resume": "Olivier Faure, Karim Bouamrane, Yannick Jadot, Emmanuel Grégoire sont venus soutenir l’essayiste à l’occasion de son premier grand meeting. Marine Le Pen prend la parole à Rome, au festival organisé par le parti de Giorgia Meloni.",
-     "date": "2026-12-06T15:19:40+01:00",
+     "titre": "EN DIRECT, discours de Sébastien Lecornu : 800 infirmiers, assistants sociaux et psychologues supplémentaires dans les lycées à la rentrée, annonce Edouard Geffray",
+     "lien": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-discours-de-sebastien-lecornu-suivez-les-annonces-du-premier-ministre-sur-la-jeunesse_6819113_823448.html",
+     "resume": "Après plusieurs semaines de mobilisations dans les lycées, Sébastien Lecornu a annoncé la création de 60 000 places supplémentaires à l’université, dont 30 000 l’an prochain, et 100 000 nouveaux boursiers à la rentrée 2027.",
+     "date": "2026-12-07T13:50:55+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/06/121/0/2036/1018/644/322/60/0/ddebe6a_upload-1-hqom4zffh8gz-l1060122.JPG"
+     "image": "https://img.lemde.fr/2026/12/07/657/0/7887/3943/644/322/60/0/0e449a7_ftp-1-wrl5po63kwvx-afp-d9qw3qw.jpg"
     },
     {
-     "titre": "Sébastien Ledoux, historien : « Le déni des violences policières est toujours extrêmement fort, ce qui rend la mémoire de Malik Oussekine criante d’actualité »",
-     "lien": "https://www.lemonde.fr/idees/article/2026/12/06/sebastien-ledoux-historien-le-deni-des-violences-policieres-est-toujours-extremement-fort-ce-qui-rend-la-memoire-de-malik-oussekine-criante-d-actualite_6818768_3232.html",
-     "resume": "Les circonstances de la mort du jeune homme, tué par deux policiers voltigeurs dans la nuit du 5 au 6 décembre 1986, portent un très long héritage national, analyse le spécialiste des questions mémorielles, dans un entretien au « Monde ».",
-     "date": "2026-12-06T05:30:08+01:00",
+     "titre": "Déterrer de vieux tweets de candidats à la présidentielle, une guerre des archives « un peu fouille-merde, un peu barbouze »",
+     "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/07/un-cote-un-peu-fouille-merde-un-peu-barbouze-sur-les-reseaux-sociaux-la-guerre-des-archives-de-candidats-a-la-presidentielle_6819074_4355770.html",
+     "resume": "A l’image de David Lisnard, dont des tweets datant des années 2010 ont été exhumés, les candidats à l’Elysée s’attaquent par archives numériques interposées. Une pratique très répandue mais encore peu avouable.",
+     "date": "2026-12-07T06:30:07+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/02/278/0/5616/2808/644/322/60/0/b4f00fd_upload-1-ty4l24njvfyb-afp-20161205-ir5my-v1-highres-franceeducationoussekine.jpg"
+     "image": "https://img.lemde.fr/2026/11/25/317/0/8000/4000/644/322/60/0/12b29d5_upload-1-husdihnd8cmb-jmug261125006.jpg"
     },
     {
-     "titre": "Allemagne : les débuts chaotiques de l’extrême droite en Saxe-Anhalt, trois mois après sa victoire",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/06/allemagne-les-debuts-chaotiques-de-l-extreme-droite-en-saxe-anhalt-trois-mois-apres-sa-victoire_6818775_3210.html",
-     "resume": "Le très populaire candidat de l’AfD, Ulrich Siegmund, se présente, mardi 8 décembre, au poste de ministre-président, sorte de chancelier régional, lors d’un scrutin à l’issue incertaine au parlement de ce petit Land situé dans l’ex-Allemagne de l’Est.",
-     "date": "2026-12-06T06:00:13+01:00",
+     "titre": "« Bloqué dans le noir, tu ne sais jamais ce qu’il y a en face de toi » : en Ukraine, dans la région de Kharkiv, la bataille souterraine",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/07/bloque-dans-le-noir-tu-ne-sais-jamais-ce-qu-il-y-a-en-face-de-toi-en-ukraine-dans-la-region-de-kharkiv-la-bataille-souterraine_6819126_3210.html",
+     "resume": "Depuis près d’un an, une partie de la guerre contre la Russie se déroule dans un immense réseau de pipelines hérité de l’époque soviétique. Côté ukrainien, certains militaires peuvent y passer plus d’un mois.",
+     "date": "2026-12-07T15:51:56+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/05/846/0/6144/3072/644/322/60/0/b58bb97_upload-1-ubjjzicjv5pc-2026-11-19t093801z-1795081081-dpaapis261119x99x327205-rtrfipp-4-state-legislature.JPG"
+     "image": "https://img.lemde.fr/2026/12/03/335/0/4000/2000/644/322/60/0/aba8c1c_upload-1-pvriibr0mxhd-sujet-guerre-pipeline-3.jpg"
     },
     {
-     "titre": "Derrière l’affaire Nvidia, la bataille de l’espionnage s’accentue entre les Etats-Unis et la Chine",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/06/derriere-l-affaire-nvidia-la-bataille-de-l-espionnage-s-accentue-entre-les-etats-unis-et-la-chine_6818827_3210.html",
-     "resume": "CIA d’un côté, sécurité d’Etat de l’autre… Les deux premières puissances mondiales s’observent de près. Avec des priorités divergentes : l’une entend percer les mystères du Parti communiste, l’autre rattraper son retard sur le plan technologique.",
-     "date": "2026-12-06T16:06:46+01:00",
+     "titre": "Au Qatar, l’Iran affiche son assurance malgré les menaces d’une nouvelle guerre",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/07/au-qatar-l-iran-affiche-son-assurance-malgre-les-menaces-d-une-nouvelle-guerre_6819122_3210.html",
+     "resume": "Au Forum de Doha, le chef de la diplomatie iranien a assuré que son pays était prêt à faire face à une nouvelle offensive américaine, tout en plaidant pour une solution négociée. Sa visite témoigne de la place incontournable que Téhéran conserve dans les…",
+     "date": "2026-12-07T15:27:12+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/03/564/0/4989/2494/644/322/60/0/cd6b04c_ftp-1-5nddq32fgsy6-2308121151.jpg"
+     "image": "https://img.lemde.fr/2026/12/05/241/0/2891/1445/644/322/60/0/28ef84b_ftp-1-g5e6d536ykta-2026-12-05t071221z-1667245016-rc2i1paugrxn-rtrmadp-3-qatar-forum-opening.JPG"
     },
     {
-     "titre": "La face cachée des « Misérables », la comédie musicale jouée au Théâtre du Châtelet, à Paris",
-     "lien": "https://www.lemonde.fr/culture/article/2026/12/06/la-face-cachee-des-miserables-la-comedie-musicale-jouee-au-theatre-du-chatelet-a-paris_6818779_3246.html",
-     "resume": "Dans la salle parisienne où se donne la comédie musicale adaptée du roman de Victor Hugo, le public ignore qu’un ballet fou s’agite derrière les rideaux. Plongée dans les coulisses d’un spectacle qui n’existerait pas sans les équipes de la maison.",
-     "date": "2026-12-06T06:30:05+01:00",
+     "titre": "Vincent Bolloré giflé juste avant son procès pour corruption présumée du président du Togo",
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/07/vincent-bollore-gifle-juste-avant-son-proces-pour-corruption-presumee-du-president-du-togo_6819115_3224.html",
+     "resume": "« Vous êtes un voleur. Vous avez volé Michel Rocard », a déclaré, lundi 7 décembre, Michel Bosio, l’auteur de la gifle.",
+     "date": "2026-12-07T14:24:53+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/03/108/0/5500/2750/644/322/60/0/25e66a5_upload-1-jrssei1jrxxh-ad031-lesmiserables-dsc00626.jpg"
+     "image": "https://img.lemde.fr/2026/12/07/155/0/5158/2579/644/322/60/0/8be4c2b_ftp-1-0ny7z3enlpg3-afp-d9q728j.jpg"
     },
     {
-     "titre": "« Parler de ma rupture m’a permis de valider ma période d’essai » : quand la vie privée s’invite au bureau",
-     "lien": "https://www.lemonde.fr/campus/article/2026/12/06/parler-de-ma-rupture-m-a-permis-de-valider-ma-periode-d-essai-quand-la-vie-privee-s-invite-au-bureau_6818802_4401467.html",
-     "resume": "Relations familiales, santé, vie amoureuse… Au travail, les confidences peuvent rapprocher ou permettre de débloquer une situation. Si certains jeunes cadres attendent de la part de leur manageur écoute et compréhension, comment trouver la bonne distance ?",
-     "date": "2026-12-06T12:00:13+01:00",
+     "titre": "L’IA accélère la recherche dans les laboratoires pharmaceutiques, sans encore réaliser de miracles",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/07/l-ia-accelere-la-recherche-dans-les-laboratoires-pharmaceutiques-sans-encore-realiser-de-miracles_6819089_3234.html",
+     "resume": "Les industriels utilisent massivement l’intelligence artificielle à toutes les étapes de la recherche et développement, dans l’objectif de réduire les délais de mise au point de nouveaux traitements. Mais ils n’adhèrent pas aux prédictions exaltées des…",
+     "date": "2026-12-07T10:00:04+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/11/23/13/0/2126/1063/644/322/60/0/c25ca2a_upload-1-g3rwttiemelb-coutroutsios-image-3-b-261123.jpg"
+     "image": "https://img.lemde.fr/2026/12/06/585/0/3035/1517/644/322/60/0/9871ba9_upload-1-3ks9e7chyx9a-severin-millet-le-monde-1.jpg"
     }
    ],
    "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
@@ -130,57 +130,57 @@
    "couleur": "#c8102e",
    "une": {
     "fichier": "unes/croix.jpg",
-    "date": "2026-12-06",
-    "source": "https://img.kiosko.net/2026/12/06/fr/lacroix.750.jpg"
+    "date": "2026-12-07",
+    "source": "https://img.kiosko.net/2026/12/07/fr/lacroix.750.jpg"
    },
    "articles": [
     {
-     "titre": "Aux États-Unis, Nidal Hasan fusillé au Texas pour le meurtre de soldats américains",
-     "lien": "https://www.la-croix.com/international/aux-etats-unis-nidal-hasan-fusille-au-texas-pour-le-meurtre-de-soldats-americains-20261206",
-     "resume": "L’armée américaine a fusillé, samedi 5 décembre 2026, l’auteur d’un attentat mortel contre des soldats sur une base militaire au Texas en 2009, recourant pour la première fois depuis 1945 à un peloton d’exécution. Donald Trump a salué un « acte de justice ».",
-     "date": "2026-12-06T16:16:06+01:00",
+     "titre": "« Il n’y a pas de continuité entre accompagner une fin de vie et donner délibérément la mort »",
+     "lien": "https://www.la-croix.com/a-vif/il-n-y-a-pas-de-continuite-entre-accompagner-une-fin-de-vie-et-donner-deliberement-la-mort-20261207",
+     "resume": "François Meusnier, chirurgien digestif, dit avoir ressenti un grand trouble en lisant les recommandations pour les modalités de l’aide à mourir de la Haute Autorité de santé. Il récuse un texte qui considère comme un « soin » l’intervention du soignant pour…",
+     "date": "2026-12-07T17:01:54+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/06/2606732-des-manifestants-protestent-devant-la-base-de-fort.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/07/2607469-en-reaction-aux-recommandations-de-la-haute-autori.jpg"
     },
     {
-     "titre": "Venezuela : la Vierge de Coromoto, sainte patronne de la nation, au cœur des tensions politiques",
-     "lien": "https://www.la-croix.com/international/venezuela-la-vierge-de-coromoto-sainte-patronne-de-la-nation-au-cour-des-tensions-politiques-20261206",
-     "resume": "Utilisée pour fédérer les partisans, la basilique Notre-Dame de Coromoto, près de Guanare au Venezuela, est le siège de la ferveur populaire et de l’identité nationale où se rendait la dirigeante d’opposition et Prix Nobel de la paix 2025 Maria Corina…",
-     "date": "2026-12-06T16:05:57+01:00",
+     "titre": "Guyane : au cœur d’une veillée mortuaire après la restitution des ossements de 8 ancêtres autochtones",
+     "lien": "https://www.la-croix.com/culture/guyane-au-cour-d-une-veillee-mortuaire-apres-la-restitution-des-ossements-de-8-ancetres-autochtones-20261207",
+     "resume": "La Guyane a reçu, ce vendredi 4 décembre 2026, les dépouilles de huit autochtones Kali’na et Lokono décédés en 1892, à Paris, après avoir été exhibés dans un zoo humain. Après des années de combat, cette restitution panse une blessure intime et consacre une…",
+     "date": "2026-12-07T17:00:36+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/06/2606740-dans-la-basilique-de-notre-dame-de-coromoto-maria-.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/07/2607502-apres-les-rites-de-veillee-mortuaire-les-defunts-s.jpg"
     },
     {
-     "titre": "Mort de Quentin Deranque à Lyon : les appels à la démission du député Raphaël Arnault se multiplient",
-     "lien": "https://www.la-croix.com/politique/mort-de-quentin-deranque-a-lyon-les-appels-a-la-demission-du-depute-raphael-arnault-se-multiplient-20261206",
-     "resume": "Le porte-parole du gouvernement, Mathieu Lefèvre, a encouragé dimanche 6 décembre Raphaël Arnault à démissionner, après la révélation d’échanges entre le député LFI et des militants antifascistes mis en cause dans la mort de Quentin Deranque à Lyon.",
-     "date": "2026-12-06T15:46:30+01:00",
+     "titre": "Bac, effectifs, bourses… Ce qu’il faut retenir des annonces gouvernementales sur l’éducation",
+     "lien": "https://www.la-croix.com/societe/annonce-sur-l-education-lecornu-promet-60-000-places-de-plus-dans-lenseignement-superieur-20261207",
+     "resume": "Le gouvernement a dévoilé lundi 7 décembre ses réponses aux revendications des lycéens et étudiants. Le premier ministre a notamment promis 60 000 places supplémentaires dans l’enseignement supérieur et une refonte des emplois du temps au lycée.",
+     "date": "2026-12-07T16:58:05+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/06/2606729-raphael-arnault-lors-d-une-seance-de-questions-au-.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/07/2607667-le-premier-ministre-sebastien-lecornu-a-devoile-lu.jpg"
     },
     {
-     "titre": "Sur France Musique, « Tempête » et autres climats sonores",
-     "lien": "https://www.la-croix.com/culture/sur-france-musique-tempete-et-autres-climats-sonores-20261206",
-     "resume": "En ouverture de la saison 2026/2027, le théâtre lyrique genevois proposait de ranimer les flots musicaux d’un opéra du compositeur suisse Frank Martin. Alain Perroux, nouveau directeur du Grand Théâtre de Genève, avait ainsi choisi cette étrange et originale…",
-     "date": "2026-12-06T15:33:43+01:00",
+     "titre": "Présidentielle 2027 : Marine Le Pen entend remettre les anciens vitraux à Notre-Dame de Paris",
+     "lien": "https://www.la-croix.com/politique/presidentielle-2027-jour-132-candidats-programmes-propositions-election-aujourdhui-20261207",
+     "resume": "Marine Le Pen dit s’opposer aux nouveaux vitraux de Notre-Dame, qu’elle qualifie de « dérive narcissique » du président Macron. Les candidats ont multiplié les annonces lors d’un grand oral sur leur rapport à la presse. Suivez l’actualité de la campagne…",
+     "date": "2026-12-07T16:27:52+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/06/2605717-la-tempete-de-frank-martin-mise-en-scene-par-netia.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/07/2607331-gabriel-attal-lors-d-un-grand-entretien-oral-sur-l.jpg"
     },
     {
-     "titre": "En Asie, Veolia mise sur l’eau « ultra-pure » et les déchets dangereux pour croître",
-     "lien": "https://www.la-croix.com/economie/en-asie-veolia-mise-sur-l-eau-ultra-pure-et-les-dechets-dangereux-pour-croitre-20261206",
-     "resume": "Veolia accélère son développement en Asie, au travers de la réutilisation des eaux usées, transformées en eau « ultra-pure » pour répondre aux besoins de l’industrie électronique, et le traitement des déchets dangereux.",
-     "date": "2026-12-06T15:30:24+01:00",
+     "titre": "IA : les américains Palantir et Anduril parmi les principaux fabricants d’armes mondiaux",
+     "lien": "https://www.la-croix.com/international/ia-les-americains-palantir-et-anduril-parmi-les-principaux-fabricants-d-armes-mondiaux-20261207",
+     "resume": "Les ventes d’armes mondiales ont atteint un record de 706 milliards d’euros en 2025. Parmi les révélations du rapport de référence publié lundi 7 décembre : l’irruption des spécialistes de l’IA Palantir et Anduril dans le top 100 mondial.",
+     "date": "2026-12-07T16:25:01+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/06/2605668-le-rachat-de-la-start-up-chinoise-n-tech-illustre-.JPG"
+     "image": "https://i.la-croix.com/x/2026/12/07/2607600-l-entreprise-americaine-palantir-specialisee-dans-.jpg"
     },
     {
-     "titre": "Présidentielle 2027 : Philippe, Attal et Retailleau d’accord pour débattre",
-     "lien": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-     "resume": "Sondages, déclarations… Les candidats poursuivent leur campagne pour l’élection présidentielle 2027. Édouard Philippe (Horizons), Gabriel Attal (Renaissance) et Bruno Retailleau (LR) ont donné leur accord pour un débat. Suivez l’actualité politique de ce…",
-     "date": "2026-12-06T14:52:14+01:00",
+     "titre": "En Argentine, le marasme de l’industrie, symbole des limites du modèle Milei",
+     "lien": "https://www.la-croix.com/economie/en-argentine-le-marasme-de-l-industrie-symbole-des-limites-du-modele-milei-20261207",
+     "resume": "L’économie argentine est officiellement entrée fin novembre en récession. La politique d’austérité du président ultralibéral Javier Milei pèse sur la consommation et fait des ravages au sein de l’appareil industriel.",
+     "date": "2026-12-07T15:35:05+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/05/2606153-marine-le-pen-bruno-retailleau-gabriel-attal-edoua.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/07/2606798-l-usine-de-pneumatiques-fate-0-de-san-fernando-en-.jpg"
     }
    ],
    "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
@@ -191,57 +191,57 @@
    "couleur": "#e2001a",
    "une": {
     "fichier": "unes/equipe.jpg",
-    "date": "2026-12-06",
-    "source": "https://img.kiosko.net/2026/12/06/fr/l_equip.750.jpg"
+    "date": "2026-12-07",
+    "source": "https://img.kiosko.net/2026/12/07/fr/l_equip.750.jpg"
    },
    "articles": [
     {
-     "titre": "Le Roux : «Ce club et cette équipe sont attachants»",
-     "lien": "https://www.lequipe.fr/Football/Article/Christophe-le-roux-responsable-du-recrutement-du-stade-brestois-ce-club-et-cette-equipe-sont-attachants/1748660#at_medium=RSS_feeds",
-     "resume": "",
-     "date": "2026-12-06T16:02:00+01:00",
+     "titre": "Unai Emery à propos d'Ibrahim Mbaye, avant Aston Villa-PSG en Ligue des champions : « Par rapport à mes attentes, il est à 50 % »",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Unai-emery-a-propos-d-ibrahim-mbaye-avant-aston-villa-psg-en-ligue-des-champions-par-rapport-a-mes-attentes-il-est-a-50/1749109#at_medium=RSS_feeds",
+     "resume": "L'entraîneur espagnol s'est dit très satisfait des premiers mois d'Ibrahim Mbaye (18 ans) à Aston Villa, qui l'a acheté 55 millions d'euros au PSG cet été. Il distingue néanmoins une « belle marge de progression » pour le Sénégalais.",
+     "date": "2026-12-07T16:39:34+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Le Real Madrid se rend à Bilbao avec Mbappé sur le banc à cause d'une possible gêne musculaire, Bellingham-Diomandé-Vinicius en trio d'attaque",
-     "lien": "https://www.lequipe.fr/Football/Actualites/Le-real-madrid-se-rend-a-bilbao-avec-mbappe-sur-le-banc-a-cause-d-une-possible-gene-musculaire-bellingham-diomande-vinicius-en-trio-d-attaque/1748866#at_medium=RSS_feeds",
-     "resume": "Le Real Madrid devra se passer de Kylian Mbappé au coup d'envoi de la rencontre face à l'Athletic Bilbao ce dimanche à 16h15 à l'occasion de la 15e journée de la Liga. L'attaquant français commencera la rencontre sur le banc en raison d'une possible gêne…",
-     "date": "2026-12-06T16:01:49+01:00",
+     "titre": "Les Bleuets arrachent la victoire contre le Japon au terme d'un match éprouvant et se hissent en demi-finales de la Coupe du monde U17",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Les-bleuets-arrachent-la-victoire-contre-le-japon-au-terme-d-un-match-eprouvant-et-se-hissent-en-demi-finales-de-la-coupe-du-monde-u17/1749107#at_medium=RSS_feeds",
+     "resume": "Au terme d'un match éprouvant et d'un beau combat, l'équipe de France a arraché lundi sa qualification en demi-finales de la Coupe du monde U17 en écoeurant le Japon (1-0) sur le gong. Le prodige nantais Loan Merrifield a encore fait la différence pour…",
+     "date": "2026-12-07T16:24:34+01:00",
      "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/kylian-mbappe-commence-un-match-de-la-liga-sur-le-banc-pour-la-premiere-fois-de-la-saison-real-madrid-v-psv-eindhoven-anp-sport-maurice-van-steen/1500000002669649/0:0,2000:1333-828-552-75/8f8b6.jpg"
+     "image": "https://medias.lequipe.fr/img-photo-jpg/sur-un-but-de-noah-loufoundou-les-bleuets-passent-en-demi-finales-de-la-coupe-du-monde-u17-l-equipe/1500000002670530/0:0,809:539-828-552-75/dfc0b.jpg"
     },
     {
-     "titre": "Éric Perrot sur l'état d'esprit des Bleus : « Ce qui compte, c'est de ne pas se désunir »",
-     "lien": "https://www.lequipe.fr/Biathlon/Video/Coupe-du-monde-eric-perrot-sur-l-etat-d-esprit-des-bleus-ce-qui-compte-c-est-de-ne-pas-se-desunir/20247111#at_medium=RSS_feeds",
+     "titre": "Sophie Chauveau de retour pour la troisième étape de la Coupe du monde de biathlon au Grand-Bornand, Camille Bened écartée",
+     "lien": "https://www.lequipe.fr/Biathlon/Actualites/Sophie-chauveau-de-retour-pour-la-troisieme-etape-de-la-coupe-du-monde-de-biathlon-au-grand-bornand-camille-bened-ecartee/1749103#at_medium=RSS_feeds",
+     "resume": "Les noms de douze biathlètes sélectionnés pour l'étape du Grand-Bornand, de jeudi à dimanche, ont été communiqués ce lundi par la Fédération française de ski. Sophie Chauveau fait son retour alors que Camille Bened, championne olympique avec le relais…",
+     "date": "2026-12-07T16:17:05+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/sophie-chauveau-a-ete-selectionnee-pour-l-etape-de-coupe-du-monde-au-grand-bornand-e-garnier-l-equipe/1500000002670525/0:0,2000:1333-828-552-75/0c495.jpg"
+    },
+    {
+     "titre": "Maintenir Sébastien Tambouret ou recruter un entraîneur plus expérimenté : Rennes en pleine réflexion",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Maintenir-sebastien-tambouret-ou-recruter-un-entraineur-plus-experimente-rennes-en-pleine-reflexion/1749102#at_medium=RSS_feeds",
+     "resume": "Au lendemain du succès spectaculaire contre Brest (4-3), dimanche, se joue l'avenir à moyen terme sur le banc rennais, entre la confiance en Sébastien Tambouret ou l'appel à un nouveau technicien au CV plus fourni, qui n'apparaît pas imminent.",
+     "date": "2026-12-07T16:16:34+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/sebastien-tambouret-dimanche-lors-de-la-victoire-de-rennes-face-a-brest-4-3-b-papon-l-equipe/1500000002670521/133:77,1620:1068-828-552-75/faf87.jpg"
+    },
+    {
+     "titre": "Malgré la dégringolade, OKC ne semble pas prêt à surréagir",
+     "lien": "https://www.lequipe.fr/Basket/Article/Decime-et-en-pleine-degringolade-oklahoma-city-ne-semble-pas-pret-a-surreagir-en-nba/1749047#at_medium=RSS_feeds",
      "resume": "",
-     "date": "2026-12-06T15:55:00+01:00",
+     "date": "2026-12-07T16:03:00+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Les Bleus terminent à la 3e place du tournoi du Cap, les Bleues 4es",
-     "lien": "https://www.lequipe.fr/Rugby-a-7/Actualites/Les-bleus-terminent-a-la-3e-place-du-tournoi-du-cap-les-bleues-4es/1748865#at_medium=RSS_feeds",
-     "resume": "L'équipe de France masculine de rugby à 7 a obtenu son premier podium de la saison, ce dimanche au Cap. Les Bleus ont terminé 3es après leur victoire sur les Fidji lors de la petite finale. Les Bleues, elles, finissent 4es.",
-     "date": "2026-12-06T15:53:41+01:00",
+     "titre": "Le deuxième-ligne international Tyler Duguid prolonge à Montpellier jusqu'en 2030",
+     "lien": "https://www.lequipe.fr/Rugby/Actualites/Le-deuxieme-ligne-international-tyler-duguid-prolonge-a-montpellier-jusqu-en-2030/1749101#at_medium=RSS_feeds",
+     "resume": "Le deuxième-ligne international français Tyler Duguid (26 ans, 3 sélections) a prolongé son contrat jusqu'en 2030 à Montpellier.",
+     "date": "2026-12-07T16:02:33+01:00",
      "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/les-bleus-ont-ete-battus-par-l-argentine-en-demi-finales-a-ho-world-rugby/1500000002669637/0:0,2000:1333-828-552-75/a5836.jpg"
-    },
-    {
-     "titre": "L'esprit du cyclo-cross",
-     "lien": "https://www.lequipe.fr/serie/decryptages-photos-2026/#at_medium=RSS_feeds",
-     "resume": "",
-     "date": "2026-12-06T15:53:00+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
-    },
-    {
-     "titre": "La Norvège s'impose sur le relais d'Hochfilzen, la France seulement 5e",
-     "lien": "https://www.lequipe.fr/Biathlon/Actualites/La-norvege-s-impose-sur-le-relais-d-hochfilzen-la-france-seulement-5e/1748863#at_medium=RSS_feeds",
-     "resume": "Les Norvégiens ont dominé le relais masculin d'Hochfilzen, en Autriche, ce dimanche, devant l'Italie et la Suède. Très mal partie, la France a pris la 5e place, grâce à un troisième relais stratosphérique d'Éric Perrot.",
-     "date": "2026-12-06T15:44:15+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/vetle-christiansen-ici-a-kontiolahti-a-su-conclure-le-relais-norvegien-vainqueur-a-hochfilzen-s-boue-l-equipe/1500000002669630/0:0,2000:1333-828-552-75/6bb8b.jpg"
+     "image": "https://medias.lequipe.fr/img-photo-jpg/tyler-duguid-va-rester-au-mhr-p-lahalle-l-equipe/1500000002670503/0:0,1999:1332-828-552-75/e7efa.jpg"
     }
    ],
    "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
@@ -254,64 +254,64 @@
    "sous_titre": "Les informations les plus importantes, partout dans le monde",
    "items": [
     {
-     "titre": "Gaza : un bombardement israélien tue cinq Palestiniens et Nafiz Sobahe, chef militaire du Hamas",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/06/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-a-gaza_6818789_3210.html",
-     "resume": "Dans un communiqué du cabinet du premier ministre sortant, Benyamin Nétanyahou, Israël affirme qu’il s’agit du cinquième dirigeant de la branche militaire du Hamas tué depuis l’attaque du 7-Octobre.",
-     "date": "2026-12-06T08:32:57+01:00",
+     "titre": "Israël : Gadi Eisenkot soutiendrait des frappes israélo-américaines contre l’Iran, assure son parti",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/07/israel-gadi-eisenkot-soutiendrait-des-frappes-israelo-americaines-contre-l-iran-assure-son-parti_6819101_3210.html",
+     "resume": "Cette déclaration est une réponse au ministre de la défense, Israel Katz, qui l’accuse d’avoir précipité la constitution de sa coalition pour empêcher une telle opération.",
+     "date": "2026-12-07T11:45:24+01:00",
      "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/06/0/0/5500/2750/644/322/60/0/61bd1dc_ftp-1-gnsowhbzt4oz-2026-12-06t064727z-718040176-rc252pah4o63-rtrmadp-3-israel-palestinians-gaza.JPG",
+     "image": "https://img.lemde.fr/2026/12/02/394/0/4730/2365/644/322/60/0/5b747c5_ftp-1-vjqdtzlouce4-711e50f035ae4809b0d7561a2b18a24c-0-0c8fa31cc1944b2f8e6166100b8d5c84.jpg",
+     "reprises": 10,
+     "score": 23.12
+    },
+    {
+     "titre": "Etats-Unis : vif émoi après le tabassage à mort d’un immigré chinois à New York, trois adolescents arrêtés",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/07/etats-unis-vif-emoi-apres-le-tabassage-a-mort-d-un-immigre-chinois-a-new-york-trois-adolescents-arretes_6819124_3210.html",
+     "resume": "Deux garçons, de 17 et 13 ans, ont été inculpés de tentative de meurtre et une fille de 15 ans est poursuivie pour agression en bande. Le procureur de Brooklyn va demander la requalification en « meurtre » des accusations contre le plus âgé du trio.",
+     "date": "2026-12-07T15:39:38+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/05/549/0/6588/3294/644/322/60/0/44738a0_ftp-1-rwebb9vmgajt-2307850749.jpg",
      "reprises": 8,
-     "score": 15.89
+     "score": 16.93
     },
     {
-     "titre": "Les réactions à l’exécution de Nidal Hasan par peloton militaire au Texas : « Il nous a tiré dessus avec une arme, c’est comme ça qu’il est parti »",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/06/les-reactions-a-l-execution-de-nidal-hasan-par-peloton-militaire-au-texas-il-nous-a-tire-dessus-avec-une-arme-c-est-comme-ca-qu-il-est-parti_6818695_3210.html",
-     "resume": "Malgré plusieurs recours présentés devant la justice, l’auteur de l’attentat mortel sur une base militaire du Texas en 2009 a été fusillé par plusieurs soldats, samedi, devant des proches de victimes et des survivants de l’attaque.",
-     "date": "2026-12-06T02:18:23+01:00",
-     "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/05/0/0/8056/4028/644/322/60/0/12f38b9_ftp-1-zzkbgetcg9mi-ff2c75279fee45a2a719ea459aa8a6c7-0-9e63019d6be343e7bbf2970185ccf457.jpg",
-     "reprises": 7,
-     "score": 15.14
-    },
-    {
-     "titre": "En RDC, l’OMS alerte sur l’impossibilité de contenir Ebola face à l’intensification des violences armées",
-     "lien": "https://www.lemonde.fr/afrique/article/2026/12/06/en-rdc-l-oms-alerte-sur-l-impossibilite-de-contenir-ebola-face-a-l-intensification-des-violences-armees_6818805_3212.html",
-     "resume": "La recrudescence des affrontements dans l’Est « perturbe grandement la réponse à Ebola en Ituri, au Haut-Uele et au Nord-Kivu », l’épicentre de l’épidémie où plus de 95 % des nouveaux cas sont signalés, a déclaré, dimanche, le chef de l’OMS.",
-     "date": "2026-12-06T12:39:48+01:00",
-     "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/01/337/0/6240/3120/644/322/60/0/711b417_ftp-1-sj3jni4dfarp-2026-12-01t132550z-268236242-rc28uoaerd0t-rtrmadp-3-congo-security.JPG",
-     "reprises": 5,
-     "score": 12.6
-    },
-    {
-     "titre": "Mondiaux en petit bassin : Léon Marchand termine en beauté, le relais français en bronze",
-     "lien": "https://www.france24.com/fr/sports/20261206-mondiaux-natation-petit-bassin-l%C3%A9on-marchand-termine-beaut%C3%A9-relais-fran%C3%A7ais-bronze",
-     "resume": "Les Bleus ont conclu les mondiaux de natation en petit bassin par une médaille de bronze, dimanche à Pékin, grâce au relais masculin du 4x100 m quatre nages. Emmenés par Léon Marchand, auteur de quatre records du monde durant la compétition, les Français ont…",
-     "date": "2026-12-06T15:18:27+01:00",
-     "source": "© Andy Wong, AP",
-     "image": "https://s.france24.com/media/display/af9c371c-f17b-11f1-bd83-39135063a4e7/w:1024/p:16x9/AP26339694259288.jpg",
-     "reprises": 5,
-     "score": 11.96
-    },
-    {
-     "titre": "Israël : l'heure du choix pour Eisenkot, il \"pourrait présenter une coalition\"",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261206-isra%C3%ABl-l-heure-du-choix-pour-eisenkot-il-pourrait-pr%C3%A9senter-une-coalition",
-     "resume": "Ce dimanche 6 décembre, Gadi Eisenkot doit dire s'il souhaite poursuivre les tractations ou présenter un gouvernement. Notre invité, Charles Enderlin, fait le calcul : \"Eisenkot peut aujourd'hui annoncer qu'il est en mesure de présenter une coalition\",…",
-     "date": "2026-12-06T15:33:20+01:00",
+     "titre": "Bolloré giflé avant l'ouverture de son procès pour corruption en Afrique",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-bollor%C3%A9-gifl%C3%A9-avant-l-ouverture-de-son-proc%C3%A8s-pour-corruption-en-afrique",
+     "resume": "Vincent Bolloré a été giflé lundi juste avant l'ouverture de son procès au tribunal de Paris. Le milliardaire français est soupçonné d'avoir corrompu le président du Togo Faure Gnassingbé en échange de contrats portuaires il y a 15 ans.",
+     "date": "2026-12-07T16:23:24+01:00",
      "source": "france24.com",
-     "image": "https://s.france24.com/media/display/37c3861e-f171-11f1-8adb-7347ce762d59/w:1024/p:16x9/FR-20261206-130308-131932-CS.jpg",
-     "reprises": 3,
-     "score": 9.74
+     "image": "https://s.france24.com/media/display/025ca58e-f250-11f1-820a-dbc46eed09f8/w:1024/p:16x9/minibollore.jpg",
+     "reprises": 4,
+     "score": 12.52
     },
     {
-     "titre": "États-Unis: l'auteur de la tuerie de la base de Fort Hood a été exécuté par un peloton de l'armée, une première depuis 1945",
-     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261205-%C3%A9tats-unis-un-peloton-d-ex%C3%A9cution-de-l-arm%C3%A9e-a-fusill%C3%A9-l-auteur-de-la-tuerie-de-la-base-de-fort-hood",
-     "resume": "L'auteur d'un attentat mortel contre des soldats étatsuniens sur une base militaire du Texas en 2009 a été exécuté, samedi 5 décembre, par fusillade d'un peloton d'exécution, une première pour l'armée américaine depuis 1945. L'homme a été exécuté sur la même…",
-     "date": "2026-12-05T20:40:21+01:00",
-     "source": "AP Photo/Jon Cherry - Jon Cherry",
-     "image": "https://s.rfi.fr/media/display/87616d6e-f0e3-11f1-be99-39135063a4e7/w:1024/p:16x9/AP26338783065135.jpg",
-     "reprises": 4,
-     "score": 8.74
+     "titre": "Vol MH370 : la Malaisie relance les recherches plus de douze ans après la disparition du Boeing 777",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/07/vol-mh370-la-malaisie-relance-les-recherches-plus-de-douze-ans-apres-la-disparition-du-boeing-777_6819080_3210.html",
+     "resume": "Les recherches seront « menées de manière intermittente sur une période cumulée de soixante jours », a précisé le ministère des transports malaisien.",
+     "date": "2026-12-07T07:47:32+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/06/335/0/4000/2000/644/322/60/0/0576ef4_ftp-1-zbt5evvofdg8-afp-d9mc8t3.jpg",
+     "reprises": 5,
+     "score": 11.61
+    },
+    {
+     "titre": "Extrêmes droites: l'alliance défendue par Marine Le Pen à Rome pourrait bouleverser l'Union européenne",
+     "lien": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261207-extr%C3%AAmes-droites-l-alliance-d%C3%A9fendue-par-marine-le-pen-%C3%A0-rome-pourrait-bouleverser-l-union-europ%C3%A9enne",
+     "resume": "L’extrême droite européenne est désormais aux portes du pouvoir dans plusieurs pays de l’Union européenne. Une convergence souverainiste qui pourrait avoir des conséquences dévastatrices pour le projet européen.",
+     "date": "2026-12-07T13:21:14+01:00",
+     "source": "rfi.fr",
+     "image": "https://s.rfi.fr/media/display/f630241e-f198-11f1-b997-39135063a4e7/w:1024/p:16x9/2026-12-06T161106Z-1462946047-RC2G2PA0N20F-RTRMADP-3-ITALY-FRANCE-FAR-RIGHT.jpg",
+     "reprises": 3,
+     "score": 5.24
+    },
+    {
+     "titre": "Gambie, Adama Barrow réélu pour un troisième mandat",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261207-gambie-adama-barrow-r%C3%A9%C3%A9lu-pour-un-troisi%C3%A8me-mandat",
+     "resume": "Le président gambien Adama Barrow a remporté un troisième mandat lors de l'élection présidentielle de samedi. Des milliers de partisans ont célébré sa victoire malgré les inquiétudes concernant le blocage des réformes démocratiques et les difficultés…",
+     "date": "2026-12-07T16:09:16+01:00",
+     "source": "france24.com",
+     "image": "https://s.france24.com/media/display/26eda106-f24f-11f1-89cc-6f4f4903fd92/w:1024/p:16x9/Couv-GAMBIE-BARROW.jpg",
+     "reprises": 3,
+     "score": 5.04
     }
    ],
    "a_traduire": []
@@ -322,76 +322,106 @@
    "sous_titre": "Modèles, entreprises, régulation, recherche",
    "items": [
     {
-     "titre": "Ils ont trouvé des \"faiblesses\" dans la cryptographie qui sécurise Internet: OpenAI et Anthropic écartent \"une menace immédiate\" mais appellent à \"agir rapidement\"",
-     "lien": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNOHVTV2xUakVZcGNPNGZtM3lMbnp6em9BbUNtZk4wZURwNmxzQjU2Z2VYa1Z3RW1TbHpZWUJhZWpLX0dMSmZrdmF2azNyRHVBN2tBVFktQ1lzb0pmSnNLNXIzaW1KOVhrWUVpSHZqYlN3RXl2a0h5V05rNm9sWEtZb25rb3BaaXlQeVVUTnc2QzVwd3Z5T1FyajFIM2lXMC12X0xGdE5McGFDZ2Y1amJYTlFZTDJKR3BhR0ZpQURDZk5tZG9sR05LMlEtaXVaeC1WVG1JMkNqNC1nWFBadklGUUtqNWpTRU9ZaC1tdmdOaGtnck55V3lMZWNwRTBFcVJXNGhySmx6cGFFck5femMxb3lZZTZQVnNGQU1fMU0wUXBWTnJMRkhMMXBMV3c4ZmlDcWg2ajRRczB2S0gx?oc=5",
+     "titre": "Anthropic et OpenAI accélèrent leur migration post-quantique après des découvertes cryptographiques",
+     "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdVZsWXVqTllNZC10NmR0cmliOWZBenoteHg3UE9GT213ekpDUFBxUThXWWdBSUNVc0R5OTlyTFdjUXYyMFM5YmJ2WlRXNkRtSWNJdVY5OGZJRGZTSlFFS0RyTzltU3diWUt6S3FRYlg1Q0JYTTVXQ1ZQUFhGdlhJeVozQUJvUzRBd1F1U1pjMk5OVWUyRmxlbnJIXzhsUS1Mdkt4V3Y5WThaWUJvNnFsa0MweGNjcjZnMU4tVFZfaENaWlZSVm1scXZkaWZ3b2hLcmVUSUFLY1lsY3RDWVNnT3J4YlV2MTlqYllNVHZVbjM?oc=5",
+     "resume": "Les laboratoires d'IA auraient suspendu leurs travaux en cryptographie à la demande de la NSA, dès octobre 2026 pour certains. Selon Axios et Reuters, l'agence était alertée depuis l'été de leurs progrès, et voudrait désormais encadrer durablement ces…",
+     "date": "2026-12-07T09:00:00+01:00",
+     "source": "Le Monde Informatique",
+     "image": null,
+     "reprises": 13,
+     "score": 29.87
+    },
+    {
+     "titre": "Le patron d'Anthropic propose une \"pause véritablement mondiale\" de l'IA, \"incluant la Chine\", mais reconnaît qu'un tel scénario est peu probable",
+     "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPdFBfQUQ1SXdqRHFza1lWQndZMEdZUVRkLWVHS2pXT3MzSmdjMUFheGJPZXJvaUptNVRxaUZOWHRhLWgzMjFmR3Jac2dabHpoMXNlbDhsSlFRMXhSZVJLdFI5dGR2ejdUTHVQelhjWWxSR1diQzZ3Wkd1TDdtV2VtSG5XOXRXMzFIMmJVdVhUbjZxR2dHMHdMSGt0a0pkODF6eDMycTJqSU1zb0RiNXFwNHdUT0lfRTE4cnhzbEcxZEo1VWFGdktLMDFlbmNBUTZFeFAwNjF2dUpnb3luSFRsUF9NSEUzQ0FxR0VNNmpzenNEX1d2NDBRZ2pUdXJlenVEN3BJMEVQdmtpUENseF9BRXJYSDI4eDl1MHUtLTNsXzE0d3BVY1RCMkdmVEJONnNnT1RkT19obzE?oc=5",
      "resume": "",
-     "date": "2026-12-06T12:52:37+01:00",
+     "date": "2026-12-07T13:21:27+01:00",
      "source": "BFM",
      "image": null,
-     "reprises": 11,
-     "score": 25.13
+     "reprises": 10,
+     "score": 20.56
     },
     {
-     "titre": "« Nous continuerons d'investir dans nos modèles, ça ne veut pas dire que les gens n'aimeront plus Anthropic et OpenAI », raconte le patron d'Amazon Web Services",
-     "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNVGdYNzFWbEZ6RWxLM0stYlVRM1UwOEp5aGViQlNLNklFU1NXblpVel8teW9uNXJPUFgzVzkzYjhEMHp5eEtMdC0wc2d6Vjc4ZFF1eVJQVFN6UkVJREg5STczTzg4bW56MWNNQ1NSNGZRRHlpNWdhV0QwSm9LM3B1aXk2NDkta3VZNEd2eW5WQWk3cFlCQmtwQ1cwZ0J3VVBmSldKR0o4Z0xPZERIeEtjMlhjQldERktWOGZBc1ZreU5lUzZNZGd5TVU4UFhRQ3pRWmlYa2VxaC1WMlVCbzZKd2RjNDdLcU41cjU1cGdpa09fR29oaThDamNCRW9OeW9rdXBLTkdRbVFKN2VoRG1KbGF4ckNuUklhSjBkb3ZNcHp5akZlUnEzX3hJN2U?oc=5",
-     "resume": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they…",
-     "date": "2026-12-06T12:10:00+01:00",
-     "source": "Les Echos",
-     "image": null,
-     "reprises": 8,
-     "score": 20.11
-    },
-    {
-     "titre": "Livres piratés et intelligence artificielle : le procès OpenAI franchit une nouvelle étape",
-     "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYUZPdG1MNUdZdzhsWFRnWThpX3V0VWFnVGhCcVJkRkVEZkJHWmN2Y29iVUdQREJtUmwyZTFqQTRSMmF2N0dwMXREWmpxdVR2WkdNN3loUkoxeDFzdHVidGVva2ZURXU4RkJaR1p0d1NrLXp4OFVrYWd5WjhJZUtxUnpaSGJ2MThNTWdiRzJ0dFdDcjRxQlNqNUJPaEhOY0Q5ZlkxOFBKOFI4TWFzNjV1ZmhNWlQtT1lNdFRSeFczaFVGMThLQm5zWWRMdjdrTHJBNmJ5SXRKYw?oc=5",
-     "resume": "",
-     "date": "2026-12-06T13:49:00+01:00",
-     "source": "ActuaLitté.com",
+     "titre": "Meta lance son agent personnel d’intelligence artificielle Muse dans l’UE",
+     "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZUl5VjlzZHBOWUMwQWR1cHNUZUdTNThHdUNpNWlBbVlaWlpSamRMTk1FWkNXUVN6UlRTVndCNUJWUzVMVXdSd2c1bEQzWU4zYTRyWTRSNXNaT1I5TEszeDYxbmFaYUo5ZUcxYjVMSVNXanNkYTduVy1rWFZiTEJ5X1lqWEpJZEpad0hIMDdSUXpzdWdNS2tubmNRbWs5VExmc3VpNjdzUUxXaWtHNDlpaVJMSnVSazNFQmE1U2lUNVoxaWRmUXNqUFBQZG4xb0Vm?oc=5",
+     "resume": "Quelques jours après OpenAI et ses dots, Meta lance Muse en France. Le service prend la forme d'un assistant qui vous envoie des messages et utilise vos applications à votre place. Meta a plusieurs avantages sur la concurrence : un Muse peut accéder à vos…",
+     "date": "2026-12-07T15:27:29+01:00",
+     "source": "Zonebourse Suisse",
      "image": null,
      "reprises": 2,
-     "score": 5.5
+     "score": 5.47
     },
     {
-     "titre": "OpenAI et Anthropic confirment des failles secrètes dans le chiffrement, Bitcoin en danger ?",
-     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRXpLajBDUnZ3VFNULXh1MmM4bVlZN0lVYkhxSVJRMnVudDBuVzY3R2d5NDhmaDRzTGNLRnI4OGJnY0NDNEk2MTlwYkdjN00yU2lYLW43RDNDM1JNVWNSMWxTR2lPM0xmbTNNNmdnUENyNXlyb3RVU0YxUTFxX3JScEVac0E1LVBzSGhwV3EwbVpjNEV4d1ZXLU4wbjItZWlqMVU4UDJLQQ?oc=5",
-     "resume": "",
-     "date": "2026-12-06T11:52:44+01:00",
-     "source": "Yahoo Finance France",
-     "image": null,
-     "reprises": 3,
-     "score": 5.38
-    },
-    {
-     "titre": "Elle fait tourner des IA géantes sans faire exploser la facture, c'est quoi une mixture of experts",
-     "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQmpHX3JJWEVoYzQ2cExKcjdYSkwwRlBTb1plMHJ2VktxYjZWWmI4UHJvSzFPYkVsOTlMMXZva1BzSlRWRmxZbXhYdkY5NWdlTWtzNlVVYnptUVFEbk9RdDZqc3NneUxMUFdjVWtwOWs2cTZXYXd4Wnk0bko2SGlFa0hVNFJ0Mno3Q2dPRjNjN3JqeDZVUnZhdm5ERXh5RVN5VEY3MTBEODVBRmRBSVN4eXZKaElIaFlZNkFhbWZmRWFKYjYtNWppLXpTdFBzYmdDbGRSUmFB?oc=5",
-     "resume": "Elle équipe aujourd'hui la plupart des grands modèles d'IA à poids ouverts, de Mistral à DeepSeek en passant par OpenAI. L'architecture « mixture of experts » permet de faire grossir un modèle sans que son coût de calcul augmente autant.",
-     "date": "2026-12-06T14:01:00+01:00",
+     "titre": "Un théorème « un peu trop faible » au départ : OpenAI croit prouver Yang-Mills, mais les physiciens publient tout avec la mention « non évalué »",
+     "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT1FQanpoN2dqOTNCTDk1eTRkUkJJZkVBQndjZmhYM2dITXBjMXAwMUk0NDRpQnItQ2thTC1Hem1fc2k1dEVTVk5Yb214TVB3RjQzMmF1eldwUXFFbnRHY2pMZ0Z3QWJocVlVR1hCS25RbnJxajUzOEg4czhvcGdQYWhOQXY2bEstSm1ETlJoSzQ4VV9Xem5XUUMwanc3VldOZHZNNTRQZ1V2cTdLRWduZU1xSlJwY0FzRk1hTTlNTGppSkRxN3FWNk5VMXE?oc=5",
+     "resume": "Le comité de cinq physiciens chargé d'examiner la preuve d'OpenAI sur la théorie de Yang-Mills a mis en ligne tous les documents que l'entreprise lui avait confiés, sans les valider. Il reconnaît aussi que le premier théorème formel d'OpenAI était au départ…",
+     "date": "2026-12-07T13:31:00+01:00",
      "source": "Numerama",
      "image": null,
      "reprises": 2,
-     "score": 3.47
+     "score": 3.25
+    },
+    {
+     "titre": "Face à l’explosion de ses dépenses, OpenAI cherche à faire décoller son chiffre d’affaires",
+     "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVE9FaEtuUGlab3V4WHdnbGpfaDVkTmJLVnpVM2ZkNWZuZHNDU2ZwbnJpRUIweTV6bGdmZkttNk1VN1U1RlZnU1RMaHF4REg1SGN6Nm5qUkpiN1hKRHZMN3kxRlJmTFhaQmppQ0taRGtIRzJGVEYtMkZfNmgzc0hmcUkzeTB2MXRCcFBQSzBvc3dSVUxaYUk1REdFZkdRTTNYMEdfLWJ3bTI2SzdUOFBsQnNjWmwtb1dCZzFxb0ZVTjk3UQ?oc=5",
+     "resume": "",
+     "date": "2026-12-07T16:43:19+01:00",
+     "source": "Siècle Digital",
+     "image": null,
+     "reprises": 2,
+     "score": 3.21
     }
    ],
    "a_traduire": [
     {
-     "titre": "Anthropic Trained Frontier Claude Models on Under 1e26 FLOPs. Chamath Says That’s “Within Reach to Tens of Companies”",
-     "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOekhqVEhWLWtDenlfV0xad3FZUURnNjh5dFV2eUJBRkhzaEQ4Sl9hQ2xKZkpoa01Tai0xbEw5X09mRW1BTC1ZWWNMTlJjLXlMV1ljWWlfWDN5czJKVThOdHB3elNGQVFkYS1pb3llcXFlU0c4NkxyQXNCaGd5N3dBcXFXa3J3YURLd3JPQUVIYWZWSFdFaDVibGpPWlNYUk4zTUpQTS1tT3Nja1d4NEZCTFJ3RVoyZ0xhaHZ6Sk51SUlrUkQ4WWEwYmV5QkNabWNfZTdTcS1wbW5vYzA?oc=5",
+     "titre": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+     "lien": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+     "resume": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+     "date": "2026-12-07T16:47:33+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.59
+    },
+    {
+     "titre": "Welcome to the age of AI paranoia",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+     "resume": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that…",
+     "date": "2026-12-07T13:30:00+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.54
+    },
+    {
+     "titre": "Microsoft Had Its Worst Week Since March 2020. Gavin Baker Expects Hyperscalers to Become “Less Dependent” on OpenAI and Anthropic",
+     "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOa0l4bE1nQ0lDcHNUVkl1MENhVHNEb3FUR1VjOGNEWkstUk5rbktGU0czVG1sU25SOEpORDEtZ3UzR00xTlJJUlNtN0Jwdms4M1lUQl92clNtZnNOdUVYa3RjQjRPb2xDWWlOcG5SMmZIUDRGM29QTjA5YlYzR3BjazFjRlVBbnJLNXoyY2FnMFFHZXprQzRIelN1cWkwRTBmaUZjSDJkeFNKT0YycHFnLUx3RzhaUGRLQXFpSlpZY01ydkxWaXVhb1lKa0JaODdlUDdxN3VDQTJWdlY4WnlsUG5hSFFjS2dXV0J1WFVB?oc=5",
      "resume": "",
-     "date": "2026-12-06T13:31:10+01:00",
+     "date": "2026-12-07T13:25:40+01:00",
      "source": "TIKR.com",
      "image": null,
      "reprises": 1,
-     "score": 1.32
+     "score": 1.54
     },
     {
-     "titre": "Anthropic, OpenAI Fast-Track Shift to Quantum-Safe Encryption After AI Tests Uncover Flaws",
-     "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcTd6cXhmNndsVm5jS21RZ0w5Vm41ZldwT0FBS1NvOUxUTEtiWHRlZGpUajdlVlA2Wl9BcjFCdEZxN1N3OURfdFRZd1didjF1bDV4dTBaNlBXcVZEZ0t3M0xjbHctbEVYaHBrbGdQaXktWDNkbkFwcEFwS2Q0R0VFbVBmNmlHVUFCSkFhTFlfWEpZMVdkNjU0WjRTVEFTS2NxdFhuODZqaXlMaEYzbTg3a2Y4WjJULUxDNlgyTENoa2U1Nk9OVl82SjlUc0h3LWhjdEhJR0dwcF9ETW5LV1lCdg?oc=5",
+     "titre": "Nscale Is “Dead One Way or Another,” Warns Ed Zitron. Anthropic Is Counting on Its West Virginia Campus",
+     "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORGxYbVJDVDhOZTNYU014bTdzc09uUGtGMUVDbG1rWmdXUWhKRU9EV04zbDl1b0dOY09Bd3ZaYUFlWkVpRFJObkYwdDNKbzNvUGFyM1ctUEFaN2VFby1OLXZHbkpNZGpXYndKQzJETUZsaWY3ZDZzSnA0U2E3Vmc1X3NHREFYbzBuNFJaQmpwSlpTMUlwYzJKLW13blZHYlp0aDdfOTBOYllrVkdEaWRVbnFNb3B6MThTZFRHWk9DVkNnbkxidFlEMQ?oc=5",
      "resume": "",
-     "date": "2026-12-05T18:57:00+01:00",
-     "source": "TradingView",
+     "date": "2026-12-07T12:51:16+01:00",
+     "source": "TIKR.com",
      "image": null,
      "reprises": 1,
-     "score": 1.24
+     "score": 1.4
+    },
+    {
+     "titre": "Satya Nadella Says the Question Is Now “How Much Intelligence the Task Is Worth.” That’s Microsoft’s Hedge on OpenAI",
+     "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOa0hIMGF3ZUMtaHhWbElKOVFBRTdROXBtOWxHdDZrS3RrZDRNck4ybXRLNGtnRE5laFI5dzRvUjNIRUlGM1NSYUotZnJBdkxPVEFac25TSmZwblVCQWdzaUpoaVJYTGRVZE5MSEpjWDY3ZlJZdDBud2k1bHN0Q3RHMW9zOVNkOXdEcjZNcWcySXNMMUNwUlo0ZW1PdC1OaHJBMG41eVFNWHZKaWpIZ2t2MlpFUl9rWkR2TEozbXBwc1BqTV9ZYkhtdzdGcWU5bWVGQ1JKYVJNNF8?oc=5",
+     "resume": "",
+     "date": "2026-12-07T12:39:17+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.29
     }
    ]
   },
@@ -407,63 +437,63 @@
      "date": "2026-12-05T09:12:53+01:00",
      "source": "franceinfo",
      "image": null,
-     "reprises": 13,
-     "score": 26.27,
+     "reprises": 9,
+     "score": 17.05,
      "libertes": true
     },
     {
-     "titre": "Assassinat du juge Renaud : la France condamnée pour atteinte à la liberté d'expression",
-     "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxOZy1HQ1hPR3ZBdHlwNlJVLXc1azJIZDB6Z3ZHWTljMjNUaEd0LWZSYlFKWDNWejQ1dHJHY0RERkpMNUVHWmVYSEF0emtOUlE5ay1CSjhQd2hybUhvZ29LVk5sN1B5Z0VFeGhxNFlRdFpTUEdPZ293YkJHMG51QjVMU0xDNVVDUzYxZExfZ2VyX3NZSV9XOWl4T0FaS0dtUUhqMlpYNF81VnRuZzNjVXlhOFkzZU5VUWFOREViT0VVTmxCQTFrR05UODhWT2RUY0x6eGNJYkhQaDF6ampXS0stTXBUclMyZDg2YThYaFVQdkd0TVBWVk4zaHk4QkJRV3dVRnU2YTRXaDMxV1VSM3lmb1E3OThNN0VkbGdaUXRn?oc=5",
+     "titre": "Le Conseil d'État annule l'élection municipale de Vars dans les Hautes-Alpes, à cause d’un deepfake",
+     "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOelQydEhhaW5IREM4T05wWDJCNEk2a2RBdkhNQU1LbU1obVFsdF9ycDFQTnN2Qmo5ZlB4X2RkMTZLQXJ2R2tDdzRkdzIxcnpNNG9wNTQ5cTJBZzRQYWx5aVVudmRVV05ILVQ5QlhJT2ZqcU8wNW44MzFUYjB3NExMczhiWkdzYk5aeTB2eGxSLW1PU0RXRGo1Y2pqUlpvWkVDcTBLNm1pWDh1UGRhRG5TSzVKSjREbksyWE9rQjk0VjIxRkcydFZ0amhZN3RCOVk0X25OZ0RoZEZHdlB4RVpmQklSN0d3ZVdMREE1d0Mya0I?oc=5",
      "resume": "",
-     "date": "2026-12-04T22:59:00+01:00",
-     "source": "Bourse Direct",
+     "date": "2026-12-07T13:42:42+01:00",
+     "source": "franceinfo",
      "image": null,
      "reprises": 3,
-     "score": 8.43,
-     "libertes": true
-    },
-    {
-     "titre": "Décision n° 2026-1203 QPC du 5 juin 2026",
-     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NNG5oQ0ZpM3dQQVp6Rjc3Zmp2eU42THdqTU9HMUdMdVprZ3pwUm1mdnp6Z2RtV29fb0J6bXpYcFVnTFBiYWEzdEp5d2pQUENTcldxOWJVVjlWSDl3TVN0cHdnOWpER3BhUGd0UEhuWHRGWVJaSFpr?oc=5",
-     "resume": "",
-     "date": "2026-12-04T11:34:36+01:00",
-     "source": "Conseil constitutionnel",
-     "image": null,
-     "reprises": 1,
-     "score": 8.06,
-     "libertes": true
-    },
-    {
-     "titre": "Une alerte sur les droits fondamentaux ? Le conseil de l’Europe invite les parlementaires français à réexaminer la loi « casseurs-payeurs",
-     "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPTVBhWHZCdk5TYkJmbHFTX1ozaHlJWmdLQzY1YlVCb2FUa3M3MGRfRnIwS0hXcUdVOHpkM2E3QzlIWkw4Vi1Cbm1WOVBaM0JPVktyTlQ3YkhDZENCOXMxR0tkS0Q0Mnl5YlJJMUF3TUZET3psc3NXQkJPVG1ncVZXT2dnU041SmF6LVF2Nm0tSjJEbjZZa1EwXzk2cmJhUFBJLWJHMjZMdTR1Sm1Fa2Z0U3F2bGowUXlGOGlaSk5XVUFsLXZnZXVaYTVxUWJ0TjZ2TG5VS04wcWhxVXBzVnZwd0ZkZnNpdDFzTTZlUkZGdnhLVkF0a25abS1VV1lhOHFGd3loaU5SVTdnWUYwcXREOTFYUUlfYmhNYlRyb3c2aGhnRnd5QW5ncjFaQmNBVGtDUnc?oc=5",
-     "resume": "",
-     "date": "2026-12-04T00:02:12+01:00",
-     "source": "Le Parisien",
-     "image": null,
-     "reprises": 4,
-     "score": 7.85,
-     "libertes": true
-    },
-    {
-     "titre": "Marchés publics : le Conseil d’État juge que des simulations tarifaires non étayées ne suffisent pas à justifier le rejet d’une offre anormalement basse",
-     "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPbWg2aWtRc1ZIaDZmV2JBTU1SdXExRmo2eFU1d1UwcW1fUVU0akNaRDJEb0NUWkVlcHZESHF4ejB0cnBrOU96d1oxQ2pXVi12Um5yWU5rSHdrak9rVTBEOUxnTS15RVhSTWs3NnQzcU85dS1VdFdlVWY0TElBNklIVzY4UlFRMnZzTnp0SWI3OXFKVG85UmRwOUltcjlfdDRnd29FQ3owRWtLRVhGdkxhUTl6S2tLNnpOM2hsMkZhRklkazhqRHBIeE9GcENIOEd4Ti1OQ1NMVUhXQ3RPWjB5VnZaYXlqbVRWY2g0aG1lRmZVeWMydThZT1ZVOUtBV0J2d3kw?oc=5",
-     "resume": "",
-     "date": "2026-12-04T16:01:16+01:00",
-     "source": "economie.gouv.fr",
-     "image": null,
-     "reprises": 2,
-     "score": 4.77,
+     "score": 5.27,
      "libertes": false
     },
     {
-     "titre": "Charlie Hebdo, la liberté d’expression et nous",
-     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYm9jaFZtdU1Pa3F5ckthX0pwNDg1R0V6QW02Y1hmUGxhOUJ5bjR1WTFEOFRFWjlIWF9ibDJkZmNoR1E2MDRtZW13WElTczd1SE5YME10a29aYWp1VzhFM0lzX2Mta2k4WlBzWEZpbC1wVGNsV19mclpoM19DTTFFTUdoZmFvUjBaRXFBRkVPRTNPLVVIWGFxVFppU28?oc=5",
+     "titre": "« Un climat de terreur » : au Sénat, Boualem Sansal défend la liberté d’expression et s’en prend à Jean-Luc Mélenchon",
+     "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQaWFMR3BtLTFUaVJIdy0zZXlmQVFtVGE1QUhVQXB6dDZUWjhrc0NrSEtZV2g1TXBxWUdBR2FndXU1UWxuSlY1S1U4aFJLVFVrT3J3bjlNTWpWcUdncFlKWWc2bUJDMjRmR0xQN0JQc282dUtUNHRvSWpiX1JNNENpSVR4ZWNjY3YyUmdmZlNIalFWQnktb0VCMWUwU1N4cDdaN3lKcGFndVktMEJRZENWdjY4Z3d0Rk1XQkJrcjF3NjV4cXA2X2FGRTBtOVd2SjBKSWVmZ1dGZHlSMFhyNmdYY3pSVW95SEVTWVA5MUY0VUIxMnc?oc=5",
      "resume": "",
-     "date": "2026-12-04T14:23:18+01:00",
-     "source": "Finance et Investissement",
+     "date": "2026-12-04T22:02:41+01:00",
+     "source": "Valeurs actuelles",
      "image": null,
      "reprises": 3,
-     "score": 4.48,
+     "score": 4.86,
+     "libertes": true
+    },
+    {
+     "titre": "Contrefaçon de marque : poursuivre le dirigeant après l'arrêt de la Cour de cassation du 7 octobre 2026",
+     "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOV2xEVUxBOGFBNXFCVER3Y09MaEI4aGZDNnpXWlVHWnR6MjBGTXZlYzhJUUZMbDMyRW1VODB1bWVlN2tOT3hnU0RJaS03NGU3TEREX0cwcEJHQk96VXNHYldLWEtZMS00S3JOS20zcXh6bkhRTktiUEtDT29UU0UyYnFKMW13b2NhVjFhYzNueV8tQ2wxWXZSSG13YXlQQnJhNXh1N0lPemNDMTBnSXhMNGJwbTduX09Tcks0eUJraDJRTW5yNml6ODMzcUMtb3ZpZ0JNdWU5QnRKSWlaWE5jb1ZEVzYwSU1tNVNoMnM4ZDNNTXNPREtGVWRkOA?oc=5",
+     "resume": "",
+     "date": "2026-12-07T05:48:28+01:00",
+     "source": "Le Monde du Droit",
+     "image": null,
+     "reprises": 2,
+     "score": 3.57,
+     "libertes": false
+    },
+    {
+     "titre": "Mort de Nahel : la Cour de cassation annule la requalification des faits en violences, ouvrant la voie à un possible procès du policier pour meurtre",
+     "lien": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQYVFQQ1lFVkhncHNRWHJqNXhHcTRtcHhTcjduUk5ocl9vTnRvYjQwS2RBcFFJR1N1RHJiYjZ2RXYybWZEWEZDXzh0VGV6N3Jwdi1JUDNOQ2tXUjdnZ3dZbnVYMmJ2TEtpWlZ4b0VvTHdUNGlMRWRuX1NfT1duMG1oQ2hwcnF2TGJQaGJBVG1NRmR6UGJzTUI2Z3d3SGhSR1BBSVFSem1ja29lczh0NzF5YUl2REJFQXFYTUZULUNncUlyY0h6S0xJU2VXeGcyVmhvTjJYMHBPd2VmVFlZQkNSRkxxRU9mMUVLcFNiMVcwMFRJcW1lVXE3ZnMxWlJ5Qlp2NXd4bkhoSG1GV3ZYNTBUenRXQ2ZzeklaZDdiUVlScW9CUDJmODduNTVFRzNIV2RxaF9PZVI1RUN4MFdyQng0dVBESkFPWC0zdTFhVWhzdjdGRGdibFdRNDlxTQ?oc=5",
+     "resume": "",
+     "date": "2026-12-06T00:37:29+01:00",
+     "source": "franceinfo",
+     "image": null,
+     "reprises": 2,
+     "score": 3.14,
+     "libertes": false
+    },
+    {
+     "titre": "Le Parti communiste dénonce \"une atteinte à la liberté d'expression\" après l'intervention des gendarmes lors d'un tractage devant ce lycée des Pyrénées-Orientales",
+     "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOX2tOaHFZeTF6TVhnc1ZBRFU0Y2VRT1hLbF9QODBhTUp4V1VxYnBQakdXRjZDTmdDQVFnSW9XcUpmdFNkeFFPZWhjN05OQm5BSXlrZVBXVEFnQ0lzaE00dW5lby11c1RnSUFqY1F2bFI3Z1Zmd2RFdWlKTFVfbHFuU2lrQ1psQlpOUWNnaGR0cG5NdVI2WjlwM1hEVWp5VFd6SERKV1A2ZEpXd09JUE9CV1dDVjdBLXhnMDZJbEt1ZXB1QjdvbzFOSGsyUEltWGNpaVB1TlBFeDFSbFlFUU5uQjE2UF8wTWktTURpRWtISERsYXJfQ1BpamFWR2Y3RDRsVkhjdVF6TVYxZlJnbUYwNVdvNVl1VVpQZGpzcldlV045OHdT?oc=5",
+     "resume": "",
+     "date": "2026-12-07T16:28:00+01:00",
+     "source": "L'Indépendant",
+     "image": null,
+     "reprises": 1,
+     "score": 1.59,
      "libertes": true
     }
    ],
