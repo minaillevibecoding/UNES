@@ -1,0 +1,503 @@
+{
+ "date": "2026-12-08",
+ "genere": "2026-12-08T16:53+01:00",
+ "journaux": [
+  {
+   "id": "figaro",
+   "nom": "Le Figaro",
+   "couleur": "#163860",
+   "une": {
+    "fichier": "unes/figaro.jpg",
+    "date": "2026-12-08",
+    "source": "https://static.milibris.com/thumbnail/issue/02d5fff6-d3ed-4e7a-a0b4-b314614ec2b8/front/catalog-cover-large.jpeg"
+   },
+   "articles": [
+    {
+     "titre": "Budget de la Sécu : Sébastien Lecornu déclenche un premier 49-3, LFI annonce le dépôt d’une motion de censure",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/budget-de-la-secu-sebastien-lecornu-declenche-un-premier-49-3-lfi-annonce-le-depot-d-une-motion-de-censure-20261208",
+     "resume": "Le premier ministre a dégainé, ce mardi après-midi, l’article 49-3 de la Constitution pour tenter de faire adopter la partie recettes du projet de loi de financement de la Sécurité sociale (PLFSS).",
+     "date": "2026-12-08T16:51:13+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/08/1c5c6a601b8cd4b63dd57a49afff54e429afaaa228bd94e46a9e062ccdbd101e.jpg"
+    },
+    {
+     "titre": "Êtes-vous satisfait de la décision de Sébastien Lecornu de réindexer les retraites sur l'inflation ?",
+     "lien": "https://www.lefigaro.fr/economie/etes-vous-satisfait-de-la-decision-de-sebastien-lecornu-de-reindexer-les-retraites-sur-l-inflation-20261208",
+     "resume": "",
+     "date": "2026-12-08T10:28:31+01:00",
+     "source": "",
+     "image": null
+    },
+    {
+     "titre": "Chinon, Nogent-sur-Seine… Emmanuel Macron dévoile les sites choisis pour 8 réacteurs nucléaires supplémentaires",
+     "lien": "https://www.lefigaro.fr/societes/chinon-nogent-sur-seine-emmanuel-macron-devoile-les-sites-choisis-pour-8-reacteurs-nucleaires-supplementaires-20261208",
+     "resume": "À l’occasion du Conseil de politique nucléaire, le gouvernement acte la construction de 8 EPR 2 en sus des 6 déjà lancés. Il s’agit de garantir l’approvisionnement en électricité de la France pour le prochain siècle, le tout en maîtrisant les coûts de…",
+     "date": "2026-12-08T16:33:42+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/08/b852c8032fc399a5e01df2854fc0a6321cda9ab02ac29efa736cb967252f5c76.jpg"
+    },
+    {
+     "titre": "Nucléaire, solaire, éolien… Que proposent les candidats à la présidentielle en matière d’énergie ?",
+     "lien": "https://www.lefigaro.fr/conjoncture/nucleaire-solaire-eolien-que-proposent-les-candidats-a-la-presidentielle-en-matiere-d-energie-20261208",
+     "resume": "Alors qu’Emmanuel Macron a annoncé la localisation de huit nouveaux réacteurs nucléaires ce mardi, Le Figaro fait le point sur la vision du futur mix énergétique français déployée par les principaux candidats à la présidentielle.",
+     "date": "2026-12-08T15:51:54+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/08/7a536f5bb4a53bf3700a5c88fc99b8c3e99eb724753bfce6dfe09ad05ecd251e.jpg"
+    },
+    {
+     "titre": "Périscolaire à Paris : une quinzaine de plaintes, notamment pour viols, déposées dans une nouvelle école",
+     "lien": "https://www.lefigaro.fr/actualite-france/periscolaire-a-paris-une-quinzaine-de-plaintes-notamment-pour-viols-deposees-dans-une-nouvelle-ecole-20261208",
+     "resume": "Neuf agents de l’école Vandrezanne, dans le 13e arrondissement, ont été suspendus par la mairie de Paris à la suite de signalements pour suspicions de faits à caractère sexuel ou comportement inapproprié envers des enfants.",
+     "date": "2026-12-08T16:13:34+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/08/e47b02bf3c00bb2cdda115ad829804931c01a21fc22c6487d5b5c74bfb1c7fb4.jpg"
+    },
+    {
+     "titre": "Quatorze personnes arrêtées en France pour des viols d'enfants philippins commandités en ligne",
+     "lien": "https://www.lefigaro.fr/faits-divers/quatorze-personnes-arretees-en-france-pour-des-viols-d-enfants-philippins-commandites-en-ligne-20261208",
+     "resume": "Au total, huit personnes ont été mises en examen, dont sept écrouées, dans différentes informations judiciaires ouvertes en France, ajoute le communiqué.",
+     "date": "2026-12-08T16:20:23+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/orig/2026/12/08/da18df60a6f6b9a293c067f57d7e68648d5826ec6523c57e9dd92861dc57dadb.JPG"
+    }
+   ],
+   "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+  },
+  {
+   "id": "monde",
+   "nom": "Le Monde",
+   "couleur": "#111111",
+   "une": {
+    "fichier": "unes/monde.webp",
+    "date": "2026-12-09",
+    "source": "https://www.frontpages.com/t/2026/12/08/le-monde-140044u6k@2x.webp"
+   },
+   "articles": [
+    {
+     "titre": "Saxe-Anhalt : Ulrich Siegmund, candidat du parti d’extrême droite AfD, élu à la tête du Land ; une première en Allemagne depuis 1945",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/08/saxe-anhalt-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-elu-a-la-tete-du-land-une-premiere-en-allemagne-depuis-1945_6819455_3211.html",
+     "resume": "Au deuxième tour de vote, le candidat du parti d’extrême droite allemand a obtenu 44 votes, après avoir échoué de justesse au premier tour.",
+     "date": "2026-12-08T12:54:39+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/08/350/0/4199/2099/644/322/60/0/89e6e45_ftp-1-jscz47acj1zc-53f1075b98eb44609ba0815e419426b7-0-330955d7aa7f4d81822cce247d810796.jpg"
+    },
+    {
+     "titre": "Nucléaire : les sites choisis pour huit futurs chantiers d’EPR2 annoncés par Emmanuel Macron, coup d’accélérateur à la relance du secteur",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-les-sites-choisis-pour-huit-futurs-chantiers-d-epr2-annonces-par-emmanuel-macron-coup-d-accelerateur-a-la-relance-du-secteur_6819490_3234.html",
+     "resume": "Le président de la République a demandé à EDF de lancer la construction de huit réacteurs EPR2, en plus des six déjà prévus. Les quatre sites retenus sont ceux de Chinon (Indre-et-Loire), de Nogent-sur-Seine (Aube), du Blayais (Gironde) et de Creys-Malville…",
+     "date": "2026-12-08T15:06:55+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/08/984/0/5906/2953/644/322/60/0/a398430_upload-1-jekkja2ksj3y-afp-20260312-a2yw6gj-v1-highres-franceenergynuclear.jpg"
+    },
+    {
+     "titre": "EN DIRECT, budget de la Sécurité sociale 2027 : Sébastien Lecornu pourrait dégainer le premier d’une longue série de 49.3 pour faire adopter les textes budgétaires avant Noël",
+     "lien": "https://www.lemonde.fr/politique/live/2026/12/08/en-direct-budget-de-la-securite-sociale-2027-avant-un-probable-49-3-le-gouvernement-suspendu-au-soutien-du-rn-pour-eviter-la-censure_6819389_823448.html",
+     "resume": "Le recours à l’article 49.3 de la Constitution fait partie des solutions envisagées par le premier ministre pour faire adopter le PLFSS. LFI a promis de déposer une motion de censure, le PS l’envisage aussi estimant que « le compte n’y est pas » et le RN…",
+     "date": "2026-12-08T14:03:14+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/08/208/0/2500/1250/644/322/60/0/54eefcf_upload-1-yik30lfsiuxx-jmug261208002.jpg"
+    },
+    {
+     "titre": "Philip Lane, chef économiste de la BCE : « Une intervention de la Banque centrale européenne ne se justifie pas si le problème est une absence de plan budgétaire solide en France »",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/08/une-intervention-de-la-banque-centrale-europeenne-ne-se-justifie-pas-en-cas-d-absence-de-plan-budgetaire-solide-en-france-estime-philip-lane-chef-economiste-de-la-bce_6819427_3234.html",
+     "resume": "Le numéro deux de la Banque centrale européenne, et ancien gouverneur de la banque centrale d’Irlande, confirme, dans un entretien au « Monde », qu’une hausse des taux d’intérêt est presque certaine le 17 décembre et affirme que son institution ne viendra…",
+     "date": "2026-12-08T06:30:29+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/08/237/0/3000/1500/644/322/60/0/957db6d_upload-1-yznaqheobuov-39317982.jpg"
+    },
+    {
+     "titre": "En Syrie, les désillusions de la révolution économique : « Nous n’avions pas imaginé que notre situation deviendrait aussi compliquée »",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/08/en-syrie-les-desillusions-de-la-revolution-economique-nous-n-avions-pas-imagine-que-notre-situation-deviendrait-aussi-compliquee_6819483_3210.html",
+     "resume": "Deux ans après la chute de Bachar Al-Assad, l’ouverture économique de la Syrie suscite des espoirs de forte croissance. Mais la libéralisation du marché fragilise le tissu industriel, tandis que la population tarde à bénéficier de la reprise économique.",
+     "date": "2026-12-08T14:00:25+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/07/1376/0/8256/4128/644/322/60/0/5aac8e4_upload-1-6enw8apzev6c-dsc-8511.jpg"
+    },
+    {
+     "titre": "Aston Villa-PSG : face aux blessures de Doué et Kvaratskhelia, Paris s’interroge sur le recrutement d’un nouvel ailier",
+     "lien": "https://www.lemonde.fr/sport/article/2026/12/08/le-psg-doit-il-recruter-un-nouvel-ailier-le-debat-qui-anime-le-club-apres-les-blessures-de-ses-stars-kvaratskhelia-et-doue_6819501_3242.html",
+     "resume": "Le club de la capitale, qui affronte Aston Villa mardi en Ligue des champions, doit se passer de ses deux attaquants, blessés pour une longue durée. En leur absence, le Paris Saint-Germain hésite encore à recruter un remplaçant au mois de janvier.",
+     "date": "2026-12-08T16:00:10+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/11/21/218/0/3120/1560/644/322/60/0/69d8cc9_ftp-1-ojj2ja4iust1-2026-11-21t173544z-1194828524-up1embl1cvjya-rtrmadp-3-soccer-france-nic-psg.JPG"
+    }
+   ],
+   "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+   "id": "croix",
+   "nom": "La Croix",
+   "couleur": "#c8102e",
+   "une": {
+    "fichier": "unes/croix.jpg",
+    "date": "2026-12-08",
+    "source": "https://img.kiosko.net/2026/12/08/fr/lacroix.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "Royaume-Uni : les Britanniques appelés à faire des stocks de liquidités et provisions en cas de coups durs",
+     "lien": "https://www.la-croix.com/international/royaume-uni-les-britanniques-appeles-a-faire-des-stocks-de-liquidites-et-provisions-en-cas-de-coups-durs-20261208",
+     "resume": "Le gouvernement britannique veut préparer ses citoyens aux conséquences immédiates du dérèglement climatique et des cyberattaques, notamment sur la chaîne d’approvisionnement de produits alimentaires. Une recommandation devenue concrète, fin novembre 2026,…",
+     "date": "2026-12-08T16:33:01+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/08/2608554-a-londres-le-3-novembre-2026-le-gouvernement-brita.jpg"
+    },
+    {
+     "titre": "Bioéthique : la Conférence des évêques fait part de ses réserves sur l’avis du Comité d’éthique",
+     "lien": "https://www.la-croix.com/religion/bioethique-la-conference-des-eveques-de-france-met-en-garde-sur-l-avis-du-comite-dethique-20261208",
+     "resume": "La Conférence des évêques de France a réagi, mardi 8 décembre, à l’avis du Comité national d’éthique sur la bioéthique, saluant certaines orientations tout en exprimant une vigilance critique sur la GPA, les dépistages génétiques et l’assistance médicale à…",
+     "date": "2026-12-08T16:23:16+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/08/2608591-la-conference-des-eveques-de-france-a-reagi-mardi-.jpg"
+    },
+    {
+     "titre": "« Un énorme élan de solidarité » : bientôt 2 millions d’euros récoltés pour la mairie de Limoges",
+     "lien": "https://www.la-croix.com/culture/un-enorme-elan-de-solidarite-bientot-2-millions-d-euros-recoltes-pour-la-mairie-de-limoges-20261208",
+     "resume": "Engloutie par les flammes lors des manifestations du 17 octobre dernier, la mairie de Limoges subit en ce moment des travaux d’urgence, avant sa restauration prévue à l’horizon 2028. Une cagnotte ouverte à cet effet par la Fondation du patrimoine a dépassé…",
+     "date": "2026-12-08T16:21:26+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/08/2600746-l-hotel-de-ville-de-limoges-connait-une-premiere-p.jpg"
+    },
+    {
+     "titre": "Jean-François Delfraissy : « La science avance, la société évolue, la réflexion bioéthique doit en tenir compte »",
+     "lien": "https://www.la-croix.com/societe/jean-francois-delfraissy-la-science-avance-la-societe-evolue-la-reflexion-bioethique-doit-en-tenir-compte-20261208",
+     "resume": "Le président du Comité consultatif national d’éthique, Jean-François Delfraissy, défend la méthode qui a présidé à l’élaboration de l’avis 153 publié lundi 7 décembre 2026. En particulier sur les questions de procréation.",
+     "date": "2026-12-08T16:11:45+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/08/2608584-jean-francois-delfraissy-president-du-comite-consu.jpg"
+    },
+    {
+     "titre": "La Haute-Vienne supprime ses étangs pour que l’eau retrouve son cours : « Ils ralentissent et réchauffent les rivières »",
+     "lien": "https://www.la-croix.com/planete/la-haute-vienne-supprime-ses-etangs-pour-que-l-eau-retrouve-son-cours-ils-ralentissent-et-rechauffent-les-rivieres-20261208",
+     "resume": "La forte densité d’étangs dans le bassin de la Vienne pèse sur le milieu aquatique. Les suppressions de certains plans d’eau paraissent nécessaires, mais elles sont freinées par l’opposition des propriétaires, autant que par des débats scientifiques inachevés.",
+     "date": "2026-12-08T16:06:46+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/08/2607245-l-etat-de-letang-du-brudoux-a-cieux-en-haute-vienn.jpg"
+    },
+    {
+     "titre": "Présidentielle 2027 : Lisnard vainqueur dans un sondage ; Philippe se décidera « fin février »",
+     "lien": "https://www.la-croix.com/politique/presidentielle-2027-soutien-a-la-relance-du-nucleaire-debat-sur-le-logement-20261208",
+     "resume": "Un sondage donne David Lisnard vainqueur au second tour face à Marine Le Pen, avec 53 % des intentions de vote. Les candidats débattent du logement à l’invitation de la Fédération nationale de l’immobilier (Fnaim). Suivez l’actualité de la campagne…",
+     "date": "2026-12-08T15:42:55+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/08/2608040-david-lisnard-battrait-marine-le-pen-au-second-tou.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
+  },
+  {
+   "id": "equipe",
+   "nom": "L'Équipe",
+   "couleur": "#e2001a",
+   "une": {
+    "fichier": "unes/equipe.jpg",
+    "date": "2026-12-08",
+    "source": "https://img.kiosko.net/2026/12/08/fr/l_equip.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "Retour en Bretagne et à l'entraînement, quelques nouvelles de David Gaudu : « On reprend très progressivement »",
+     "lien": "https://www.lequipe.fr/Cyclisme-sur-route/Actualites/Retour-en-bretagne-et-a-l-entrainement-quelques-nouvelles-de-david-gaudu-on-reprend-tres-progressivement/1749312#at_medium=RSS_feeds",
+     "resume": "Après des examens qui avaient révélé un « état de grande fatigue », David Gaudu a observé une longue période de coupure et s'est réinstallé en Bretagne avec sa famille. En reprise progressive, il sera au stage de Groupama-FDJ United ces prochains jours.",
+     "date": "2026-12-08T16:00:16+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/david-gaudu-sera-en-stage-en-espagne-avec-son-equipe-groupama-fdj-united-a-partir-de-mercredi-mais-sa-reprise-de-l-entrainement-est-encore-progressive-b-papon-l-equipe/1500000002671181/0:0,2000:1333-828-552-75/bccdc.jpg"
+    },
+    {
+     "titre": "L'entraînement de Rocky dans une chambre froide décrypté par un boucher",
+     "lien": "https://www.lequipe.fr/Boxe/Article/-l-image-colle-a-notre-metier-avec-la-difficulte-physique-l-humilite-le-rapport-a-la-douleur-un-boucher-decrypte-la-scene-ou-rocky-s-entraine-dans-une-chambre-froide/1749115#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-08T15:44:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Les obsèques de Robert Nouzaret auront lieu le 14 décembre à Lyon",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Les-obseques-de-robert-nouzaret-auront-lieu-le-14-decembre-a-lyon/1749309#at_medium=RSS_feeds",
+     "resume": "Les obsèques de Robert Nouzaret, ancien joueur et entraîneur historique de Montpellier disparu dimanche à 83 ans, auront lieu le lundi 14 décembre à l'église Saint-Pothin de Lyon.",
+     "date": "2026-12-08T15:39:59+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/robert-nouzaret-a-g-au-cote-de-jean-michel-aulas-en-1987-lorsqu-il-etait-encore-l-entraineur-de-l-ol-d-fevre-l-equipe/1500000002671178/0:0,1987:1325-828-552-75/1d2a4.jpg"
+    },
+    {
+     "titre": "Ibrahima Konaté de retour, Kylian Mbappé bien présent : le groupe du Real Madrid pour affronter Arsenal en Ligue des champions",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Ibrahima-konate-de-retour-kylian-mbappe-bien-present-le-groupe-du-real-madrid-pour-affronter-arsenal-en-ligue-des-champions/1749307#at_medium=RSS_feeds",
+     "resume": "Les Français Kylian Mbappé, Eduardo Camavinga et Aurélien Tchouaméni, mais aussi Ibrahima Konaté, forfait pour les deux derniers matches du Real Madrid, se déplaceront à Londres pour affronter Arsenal mercredi en Ligue des champions (21 heures).",
+     "date": "2026-12-08T15:35:14+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "PSG, souviens-toi le printemps dernier",
+     "lien": "https://www.lequipe.fr/Football/Article/Le-psg-sans-doue-ni-kvaratskhelia-va-pouvoir-mesurer-sa-force-sur-la-pelouse-d-aston-villa-un-des-adversaires-qui-l-ont-le-plus-bouscule-depuis-deux-saisons/1749183#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-08T15:31:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Sorti blessé contre Castres, Gabin Lorre pourrait rejouer avec le LOU dès le 19 décembre",
+     "lien": "https://www.lequipe.fr/Rugby/Actualites/Sorti-blesse-contre-castres-gabin-lorre-pourrait-rejouer-avec-le-lou-des-le-19-decembre/1749306#at_medium=RSS_feeds",
+     "resume": "Sorti en boitant à Castres, l'arrière du LOU Gabin Lorre devrait vite être de retour, a priori pour la réception de Toulon le 19 décembre, à l'occasion de la 12e journée de Top 14.",
+     "date": "2026-12-08T15:27:04+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/gabin-lorre-ne-souffre-pas-d-une-blessure-grave-a-mounic-l-equipe/1500000002671171/0:0,1999:1332-828-552-75/5236b.jpg"
+    }
+   ],
+   "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
+  }
+ ],
+ "sections": [
+  {
+   "id": "monde",
+   "titre": "Actualité principale",
+   "sous_titre": "Les informations les plus importantes, partout dans le monde",
+   "items": [
+    {
+     "titre": "L’élection d’Ulrich Siegmund, candidat du parti d’extrême droite AfD, premier ministre-président d’un Land depuis 1945",
+     "lien": "https://www.lemonde.fr/international/video/2026/12/08/l-election-d-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-premier-ministre-president-d-un-land-depuis-1945_6819492_3210.html",
+     "resume": "Au deuxième tour de vote, le candidat du parti d’extrême droite allemand a obtenu 44 votes, après avoir échoué de justesse au premier tour.",
+     "date": "2026-12-08T15:13:50+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/08/516/0/6192/3096/644/322/60/0/3473e7c_ftp-1-xw44igpasrrx-afp-d9ur82b.jpg",
+     "reprises": 6,
+     "score": 34.22
+    },
+    {
+     "titre": "En Syrie, deux ans après Assad, la liberté célébrée malgré l’immense chantier",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261208-en-syrie-deux-ans-apr%C3%A8s-assad-la-libert%C3%A9-c%C3%A9l%C3%A9br%C3%A9e-malgr%C3%A9-l-immense-chantier",
+     "resume": "Deux ans après la chute de Bachar al-Assad et sa fuite en Russie, des célébrations ont lieu en Syrie. Ahmed al-Charaa s’est engagé à reconstruire un pays profondément marqué par des décennies de dictature et plus de treize ans de guerre. Si l’euphorie des…",
+     "date": "2026-12-08T16:15:14+01:00",
+     "source": "france24.com",
+     "image": "https://s.france24.com/media/display/98e18d62-f313-11f1-9bf3-7347ce762d59/w:1024/p:16x9/FR-20261208-151507-151640-CS.jpg",
+     "reprises": 4,
+     "score": 10.01
+    },
+    {
+     "titre": "Etats-Unis : Alexandria Ocasio-Cortez annonce sa candidature au Sénat en 2028",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/08/etats-unis-alexandria-ocasio-cortez-annonce-sa-candidature-au-senat-en-2028_6819495_3210.html",
+     "resume": "Actuel sénateur de New York, Chuck Schumer, âgé de 76 ans, a annoncé qu’il ne se représenterait pas dans deux ans.",
+     "date": "2026-12-08T15:26:28+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/08/458/0/5500/2750/644/322/60/0/ed9a985_ftp-1-7m8fbmpd8poc-2026-12-08t134903z-2032024542-rc24ljasm9f2-rtrmadp-3-usa-senate-cortez.JPG",
+     "reprises": 4,
+     "score": 8.05
+    },
+    {
+     "titre": "Israël: Gadi Eisenkot confronté à des divisions dans son camp avant le vote de confiance",
+     "lien": "https://www.rfi.fr/fr/moyen-orient/20261208-isra%C3%ABl-gadi-eisenkot-confront%C3%A9-%C3%A0-des-divisions-dans-son-camp-avant-le-vote-de-confiance",
+     "resume": "Toujours pas de date fixée pour le vote de confiance des députés israéliens. Gadi Eisenkot, qui pourrait devenir le prochain Premier ministre, a jusqu’au lundi 14 décembre pour solliciter la confiance du Parlement. Alors que les discussions se poursuivent…",
+     "date": "2026-12-08T14:17:46+01:00",
+     "source": "© Ohad Zwigenberg / AP",
+     "image": "https://s.rfi.fr/media/display/9f5b9572-dd31-11f1-93e4-3f371022a770/w:1024/p:16x9/AP26312566035248.jpg",
+     "reprises": 4,
+     "score": 7.44
+    },
+    {
+     "titre": "Aux Etats-Unis, la mort d'un chef cuisinier chinois agressé dans le métro suscite l'émoi de la communauté asiatique",
+     "lien": "https://www.franceinfo.fr/monde/usa/aux-etats-unis-la-mort-d-un-chef-cuisinier-chinois-agresse-dans-le-metro-suscite-l-emoi-de-la-communaute-asiatique_8319642.html#xtor=RSS-3-%5Bmonde%5D",
+     "resume": "Liang Jie Cai a succombé à ses blessures, dix jours après avoir été roué de coups sur le quai d'un métro new-yorkais. Les suspects, trois adolescents âgés de 13 à 17 ans, doivent comparaître devant la justice américaine.",
+     "date": "2026-12-08T15:47:14+01:00",
+     "source": "franceinfo.fr",
+     "image": "https://www.franceinfo.fr/pictures/v7DGXPbwF5xk-NT8d6fUKLypUf8/0x62:1200x737/432x243/filters:format(jpg)/2026/12/08/6b17d26f9ccb4941972456.jpg",
+     "reprises": 4,
+     "score": 7.16
+    },
+    {
+     "titre": "EN DIRECT, guerre en Ukraine : une coalition européenne débloque 100 millions d’euros pour protéger la population civile ; les Etats-Unis menacent de mettre fin à leur aide",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-une-coalition-europeenne-debloque-100-millions-d-euros-pour-proteger-la-population-civile-les-etats-unis-menacent-de-mettre-fin-a-leur-aide_6818765_3210.html",
+     "resume": "Cette somme doit servir en partie à la construction en urgence d’abris mobiles pour protéger les Ukrainiens contre les frappes aériennes et leur permettre de se réchauffer en cas de coupures d’électricité. Selon le « Wall Street Journal », le Pentagone…",
+     "date": "2026-12-08T14:29:49+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/08/448/0/5392/2696/644/322/60/0/e862b2a_ftp-1-sz6nugejisia-2026-12-08t110542z-890164388-rc2n3paitp40-rtrmadp-3-ukraine-crisis-finland.JPG",
+     "reprises": 4,
+     "score": 7.05
+    }
+   ],
+   "a_traduire": []
+  },
+  {
+   "id": "ia",
+   "titre": "Intelligence artificielle",
+   "sous_titre": "Modèles, entreprises, régulation, recherche",
+   "items": [
+    {
+     "titre": "Intelligence artificielle : le New York Times réclame des milliards à SpaceXSI",
+     "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGYtOEZ5aGZFMUFHZlJiTzB1VzIzVGFkSnNYSFNrTGttNWxldXBfY0JpckFqTWYyQTdZa1kzZWhHRE1RSmVuUG9TLTJWZXdzck9VVUNLQTNtSjFqWkhuWmRzb2JwMjFCV0dOYTE3R1ZXRFgtV3Zub0NHZk5hZXJIUGRxMExzU0Y5UHpMMzZ1bTRpUzVWbzhTYWthUmNlbUtVeWdhZGc5WWVVc3Z4UDEtZ3hib1NnY0JvcUQxSEZPUkNmRnVvR2JzSg?oc=5",
+     "resume": "",
+     "date": "2026-12-08T15:59:00+01:00",
+     "source": "Le Revenu",
+     "image": null,
+     "reprises": 5,
+     "score": 9.87
+    },
+    {
+     "titre": "Intelligence artificielle – Services publics – Numérique en santé",
+     "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc2liQkg4cUN2bXM4c0JBX3lWcGVoX2kxUFJ5cWdvVTVobU1CMDNScl80N2tkVkNMcmx4Q0RUbmNVaVpYQUZFdjM4cVROMi1YWHZHMUk2MmRIUmJ6OXd1VWJraDR2ZHRlbGhhazRnZldRNFdxc1NUbDg5REFBbENsc1VhMlk2SGFuUkRfb3BvTGRRYTdaT1o2OFJsUG5wQQ?oc=5",
+     "resume": "Les laboratoires d'IA auraient suspendu leurs travaux en cryptographie à la demande de la NSA, dès octobre 2026 pour certains. Selon Axios et Reuters, l'agence était alertée depuis l'été de leurs progrès, et voudrait désormais encadrer durablement ces…",
+     "date": "2026-12-08T13:22:37+01:00",
+     "source": "Acteurs Publics",
+     "image": null,
+     "reprises": 4,
+     "score": 9.06
+    },
+    {
+     "titre": "OpenAI, Microsoft et Nvidia veulent faciliter le passage d’un agent IA à un autre",
+     "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNzZkbXVkSkxmZE9WVW5KcHozMFgxUDJJVmhOUmFmMjhnWVYzUC00M1VfT21fajdPYzNwTFZkUGVFYUE4OVlpeEItdnM1YTZ3N1RBTktZalBuQmNqdDdTUDEwcnA1T0pVd2VkT1pycU0tTWRhS3lWblhiNTB2bWtJUVI5Rnd3TGxZbm5IZnlqdDlJVDVvZV9YRGZsZ2kyZU54Vko2Z0tsVzZHR3BQNWtseVIwVGtERE1remdMYjhYSDhoT0R5WGNWM19FbU50aVBkM3k3aw?oc=5",
+     "resume": "",
+     "date": "2026-12-08T13:14:00+01:00",
+     "source": "MacGeneration",
+     "image": null,
+     "reprises": 4,
+     "score": 7.23
+    },
+    {
+     "titre": "L'assistant d'intelligence artificielle de Meta, baptisé Muse, est désormais disponible dans l'Union européenne et en Suisse, plusieurs mois après son lancement aux Etats-Unis",
+     "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOaXg5VXQ4Qzd4VTJBczVOOGRXVnUwZ0VBSmNpeFI3NkpaVlhUV1hGbFZmMU9vOTJ0Z3NmWHVVUXBCZTI1QVVncHVyZHVJb19WaDVlekxsekg0VmJXZ2lfU3VTZzFSNUMyYU1ySGJxemJsWUFGWGJXdEgwbFBzZk9MUVE2NGpqNWREX0xGZFBzS3poMzFGS04tVkN6dWdxX1U1WmY1ejEwQ2NpZzB6ZmN5Q1JqVW5mREh2VmJ3U1NvaXhBMWFxd3hYYXdDNjluNVcyWjhVblk2UU9pRkxxUlBkckc0eTZLbVo0aFhPQ3NZXzA5bVhBVXZSaEU2MEQ3M19XVzRQaTg0N2pLMHJVZUtCZHZXTGhCcWJxNGZEdVAtOHdLWGx5RGhTNkRHUEhyQ1VaNG5yZFZ4UWhWazF0V2l0Yjc3OVAxWWhqN3c?oc=5",
+     "resume": "Quelques jours après OpenAI et ses dots, Meta lance Muse en France. Le service prend la forme d'un assistant qui vous envoie des messages et utilise vos applications à votre place. Meta a plusieurs avantages sur la concurrence : un Muse peut accéder à vos…",
+     "date": "2026-12-08T16:30:23+01:00",
+     "source": "Jean-Marc Morandini",
+     "image": null,
+     "reprises": 4,
+     "score": 6.79
+    },
+    {
+     "titre": "Intelligence artificielle, domination réelle : crises de l’IA et enjeux écosocialistes",
+     "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQkNqV0x5TDNkRUo0bnFXeW5kR0hCd0pQdk9TTXBVa0ZJV1B0S3VMY3Z6MFJWWmhHd3dNS3F3c0lSaWpfTU1Gek9MS191eEpVX2IxaTJCdmdPUlV3M0tmblNGcEdCOGxOODFxbncxNTJ5YzhUcldQWWcyQ09YNnp3SWtQZjAwNEoydDFzek9nZ01ib2l0Z1I2ajZ4MjlGQQ?oc=5",
+     "resume": "",
+     "date": "2026-12-08T13:45:37+01:00",
+     "source": "Presse-toi à gauche",
+     "image": null,
+     "reprises": 3,
+     "score": 4.68
+    }
+   ],
+   "a_traduire": [
+    {
+     "titre": "OpenAI’s “Shot Clock” Is Winding Down as Its Annualized Revenue Stalls at $50 Billion. That’s a Big Problem for Microsoft",
+     "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd1BySGZwc1hONGZfQzNlQ2NWN3VZeDkzRlFxaVB0YXpsTV9FbUQ1ZWpZbVhBbXUwbFpnMmpVNWFhSWRsMGZPUlJad3dHOXlBR0xGMEMxZm5xb3U1c0szSWtfcnlJT3pBMGVjTm00X0lEQi1wa2lzWGQ1RnFuTXNkZkxlVlY0Z0FiWG8wQWNxdk1KZE5ORnpLUnlESFlleTA4c2YtNXlfbUxsQ2YtSTVZa1B1bGg2Mm1ndldqQ3ltTWJyWWxVRUwtLTdMeXVQOEtscmozdWd0ZzJMSG1v?oc=5",
+     "resume": "",
+     "date": "2026-12-08T14:45:49+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 3.59
+    },
+    {
+     "titre": "Nvidia, Microsoft and OpenAI partner to enhance AI agents: report",
+     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTHQzQnlDbC1GUWd4cktBTDlfaGFrRUM4YjZSUWFoVnhkS1lvTTE1bmVFamd5VEoyQ3c2UGt1YUdqM0FTRFBNYjdLMXAxaUd6eXYwalFyS2NkVzV5WnFKbUtDUUduclJQWFc5UFNHZVhlU3dZN2dOeUZpVjJxVllKc3loSWo2STl4cEJmdFkzRXd2cGk0WHFzY1IxQmhKcklBUHM5VUpmZ01VWm9QWVhRUEM3WEw0dkVvYmctZC16eDBIc0U?oc=5",
+     "resume": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\"…",
+     "date": "2026-12-07T22:30:41+01:00",
+     "source": "TradingView",
+     "image": null,
+     "reprises": 2,
+     "score": 3.36
+    },
+    {
+     "titre": "Roblox brings its AI game creation tool Build to the US",
+     "lien": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+     "resume": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+     "date": "2026-12-08T16:41:08+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.6
+    },
+    {
+     "titre": "Alphabet’s 15x P/E Is Seriously Boosted by Its Anthropic and SpaceX Stakes. Here’s What the Business Actually Trades at",
+     "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVWRrWmplSldhR3huQjk5NFpuaFBIT1AxN1NJZk9MejJsZkwzWklVazFFMmNUbmNGcDBSaDNQWmxOVGV0d0EwV09IWnBwSERhY29HeWRQbzhEWVhWU0hBYXBobnhPQTlDSkdEenFyUXdTM05sZlg4emozeTFKSnRUOE51RW1OWDlnYmpVTnlhcFRraUxSdnQ3UkxnUWNyRHVib3NJMHdDUW5yank1Wjh3TTlVNTUwbjJDV1pPVzdGM0NzR1prNFRiN3pmc19KYkxDdTNHNDlNZV9ZLUdubWc?oc=5",
+     "resume": "",
+     "date": "2026-12-08T14:41:15+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.56
+    },
+    {
+     "titre": "Anthropic’s Usage Caps Are “Literally a Cell Phone Data Plan.” Is It Becoming the Verizon of AI?",
+     "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQUtXRjRUeU80eWJ3SG0teE5WbHNSaFlzMVNYN0MwWnRVMWRUemE2REd2WTVveHphbkg3TDdadkVlZnpObnotbDcxbXFmMjhoZUVHd0tWTTh0SVFqdkU5bkwyTHdUeVZmOFZndDFCcWNwVGZ6QjVicmlRTFBoVE1fZUh6aXBrSFQydjBQTlpJOE1aNEpTX3o0a0l1RlBzQnpweXNZU1hoWlo5YUZLcWpzdDFqdTJRNWQtRjNkVV9B?oc=5",
+     "resume": "",
+     "date": "2026-12-08T16:07:22+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.46
+    }
+   ]
+  },
+  {
+   "id": "droit",
+   "titre": "Actualité juridique",
+   "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
+   "items": [
+    {
+     "titre": "Cette commune de 588 habitants va devoir procéder à de nouvelles élections municipales à cause de l'IA: le Conseil d'Etat a reconnu qu'une vidéo deepfake mettait \"en cause les mœurs\" du maire sortant et a \"altéré la sincérité du scrutin\"",
+     "lien": "https://news.google.com/rss/articles/CBMitANBVV95cUxPMkRzUER3QlVVSi1pYVhyY3p4VnVRZk41aEY3YlE4dkFFbURvRDN3Y1BsNGFUV1M5NE10TU9FSUJ4N1lzWGZyc0gwTE1Qa2hIVzd5aWVRajVxTll3cUxmbWNFN2h2dDhpU0JHOVd4NnFQSklCREs2QUNYWkNQQUNMelhGdlpTWFlpQXo2Tm5Sa1lmRnZxZEhsX25sQXk5dVAyeURWY0JTZGUtY2JOcEc4OXYtNHhPTjEta3lUQXJRaWxaRWpHbHNUYkk2eWdmQnF1cEJjbUpubGRldjJuMi1pbWpySThYSGtfbENqOWZMZTJ0X29YVDhQSVduWDRoblN2YUZtbk43SGlMRTNYUTkzdFZQUm80NEhWOVdiLS1LZHNqSXFvbHRReE81MXdRUHUzMHRaWjlQT0h0QmliQW5aWFBtNzh4WFk1cURzNWlqbUpZQlFYck5ISEVCWGNrY3BEVjdCT1VKaThiSk9xZFR6WlhTb25ueGNzZWxuYmJkLVUtLVdUNFRxS1ZxX0duTUpXRVFDZ1hHdGU5Z2hmNXR1T0V2VTVSZGVfZ3pMLUdrUTVEWXI3?oc=5",
+     "resume": "",
+     "date": "2026-12-08T11:36:45+01:00",
+     "source": "BFM",
+     "image": null,
+     "reprises": 8,
+     "score": 15.29,
+     "libertes": false
+    },
+    {
+     "titre": "Des recours et des procès : le double jeu de Bruno Retailleau vis-à-vis du Conseil constitutionnel",
+     "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUXNFVTRoMVEzZnBXaC1xY0NIVFBaRS1ZQ0QwVDFwZlV0NDRBa256d0lXa3NHYmpDaWhiNWIxZTJYREIyR054SGxLUFc4bTZRYUJ3MzJOOElHSnZIZHFSLTBJeF9hZ2hxazc3Yi1JWEk2ZGZTX0xYYUhGZEotamNES0ZQbnMyQWdOanI0clB4cU9DZEw2YWtzNUtDa1RRR0pzN2FqY3BiSnZHaDZhUk5fTmFORDU0RlM4VUF0RC1CMGl3Z2l0TGFldTc5cVB1MVM2VGpzZktBRy1FdUVFc3BMVEdpS0MtbWtfcFg0eE53Mjd4eXBWRDY1dzRmWEI5UQ?oc=5",
+     "resume": "",
+     "date": "2026-12-08T15:44:41+01:00",
+     "source": "Libération",
+     "image": null,
+     "reprises": 5,
+     "score": 9.07,
+     "libertes": true
+    },
+    {
+     "titre": "Le Parti communiste dénonce \"une atteinte à la liberté d'expression\" après l'intervention des gendarmes lors d'un tractage devant ce lycée des Pyrénées-Orientales",
+     "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOX2tOaHFZeTF6TVhnc1ZBRFU0Y2VRT1hLbF9QODBhTUp4V1VxYnBQakdXRjZDTmdDQVFnSW9XcUpmdFNkeFFPZWhjN05OQm5BSXlrZVBXVEFnQ0lzaE00dW5lby11c1RnSUFqY1F2bFI3Z1Zmd2RFdWlKTFVfbHFuU2lrQ1psQlpOUWNnaGR0cG5NdVI2WjlwM1hEVWp5VFd6SERKV1A2ZEpXd09JUE9CV1dDVjdBLXhnMDZJbEt1ZXB1QjdvbzFOSGsyUEltWGNpaVB1TlBFeDFSbFlFUU5uQjE2UF8wTWktTURpRWtISERsYXJfQ1BpamFWR2Y3RDRsVkhjdVF6TVYxZlJnbUYwNVdvNVl1VVpQZGpzcldlV045OHdT?oc=5",
+     "resume": "",
+     "date": "2026-12-07T16:28:00+01:00",
+     "source": "L'Indépendant",
+     "image": null,
+     "reprises": 3,
+     "score": 5.03,
+     "libertes": true
+    },
+    {
+     "titre": "Mort de Nahel : la Cour de cassation annule la requalification des faits en violences, ouvrant la voie à un possible procès du policier pour meurtre",
+     "lien": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQYVFQQ1lFVkhncHNRWHJqNXhHcTRtcHhTcjduUk5ocl9vTnRvYjQwS2RBcFFJR1N1RHJiYjZ2RXYybWZEWEZDXzh0VGV6N3Jwdi1JUDNOQ2tXUjdnZ3dZbnVYMmJ2TEtpWlZ4b0VvTHdUNGlMRWRuX1NfT1duMG1oQ2hwcnF2TGJQaGJBVG1NRmR6UGJzTUI2Z3d3SGhSR1BBSVFSem1ja29lczh0NzF5YUl2REJFQXFYTUZULUNncUlyY0h6S0xJU2VXeGcyVmhvTjJYMHBPd2VmVFlZQkNSRkxxRU9mMUVLcFNiMVcwMFRJcW1lVXE3ZnMxWlJ5Qlp2NXd4bkhoSG1GV3ZYNTBUenRXQ2ZzeklaZDdiUVlScW9CUDJmODduNTVFRzNIV2RxaF9PZVI1RUN4MFdyQng0dVBESkFPWC0zdTFhVWhzdjdGRGdibFdRNDlxTQ?oc=5",
+     "resume": "",
+     "date": "2026-12-06T00:37:29+01:00",
+     "source": "franceinfo",
+     "image": null,
+     "reprises": 3,
+     "score": 4.45,
+     "libertes": false
+    },
+    {
+     "titre": "Pièces manquantes réclamées par simple courriel : votre permis de construire tacite est-il né ? Ce que juge le Conseil d'État le 4 décembre 2026",
+     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSTJZX3c1YTFKQmJVU0l0b3lwV3NnTkM2WlNTdF9wUFJXbDdXVEZSRW93TnpfR2NZY2hTc1Zra0FXYjFFOUV2M3FaLWxjZy1tUTRYWUNSVnNHQ3FYU0hXZ2tjVV9KMThaNkt5YWNkZVQ4ekVNbWlCUG5BelRtNWxsdmtCa2g1U1plNzZZQ3lPMjJEaVNlOFpFNlp5UnhaWFpua0FqYm9KdDZiLS1LWkYtNlphN0VEYlFTSmtF?oc=5",
+     "resume": "",
+     "date": "2026-12-07T03:16:00+01:00",
+     "source": "Reda KOHEN",
+     "image": null,
+     "reprises": 2,
+     "score": 3.16,
+     "libertes": false
+    },
+    {
+     "titre": "Il perd sa carte de résident et son droit de travailler : son affaire arrive devant le Conseil constitutionnel",
+     "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTE53SGg3dWVzT3czb05PUU44X2VpVWo5cVh1RGFrMWVtbDUzN0dhd21lS2JzcURsZDlacnkxVElERXlFcjFVdUgxcVVjaTNOemhYTDBVdDg3WU80b19RcjdIOW5ZUWdyZHJQdGtFZWxfalJ2SlNvdDFjMlR4X2VuZmJ4RXFRaG05NDVTaGR5SDBuU1dxMUlOZkJia2hUQ2ZZTmc?oc=5",
+     "resume": "",
+     "date": "2026-12-08T07:00:00+01:00",
+     "source": "Bladi.net",
+     "image": null,
+     "reprises": 1,
+     "score": 3.12,
+     "libertes": true
+    }
+   ],
+   "a_traduire": []
+  }
+ ]
+}
