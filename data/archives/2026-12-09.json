@@ -1,0 +1,503 @@
+{
+ "date": "2026-12-09",
+ "genere": "2026-12-09T19:23+01:00",
+ "journaux": [
+  {
+   "id": "figaro",
+   "nom": "Le Figaro",
+   "couleur": "#163860",
+   "une": {
+    "fichier": "unes/figaro.jpg",
+    "date": "2026-12-09",
+    "source": "https://static.milibris.com/thumbnail/issue/c5ad4a77-43c4-4f7f-84b5-754f97bc8e2c/front/catalog-cover-large.jpeg"
+   },
+   "articles": [
+    {
+     "titre": "EN DIRECT - Les sénateurs adoptent le projet de budget de l’État pour 2027, promis au 49.3",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-edouard-philippe-livre-david-lisnard-sondage-marine-le-pen-censure-20261209",
+     "resume": "Le premier ministre Sébastien Lecornu a déjà engagé mardi la responsabilité du gouvernement sur le budget de la Sécurité sociale, déclenchant le dépôt de deux motions de censure à gauche, qui seront débattues vendredi à 9 heures.",
+     "date": "2026-12-09T19:04:02+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1709_crop/2026/12/09/afefeeb1285acef6aeadff5230ffa457539a47b6ec2933dc1ada29c92e2e12a2.jpg"
+    },
+    {
+     "titre": "À l’approche de la présidentielle, le ras-le-bol fiscal des opérateurs télécoms",
+     "lien": "https://www.lefigaro.fr/secteur/high-tech/a-l-approche-de-la-presidentielle-le-ras-le-bol-fiscal-des-operateurs-telecoms-20261209",
+     "resume": "DÉCRYPTAGE - La fiscalité spécifique sur les acteurs du secteur entrave les capacités d’investissement, selon le lobby représentant Orange, Bouygues Telecom et SFR.",
+     "date": "2026-12-09T15:29:55+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2083_crop/2026/12/09/f2719af4a0c028adf3cf3e27f96e49ebcbf99f0bf9a3b2ab8622dcf52e3c8314.jpg"
+    },
+    {
+     "titre": "Luc Ferry : « David Lisnard, Marine Le Pen et l’union des droites »",
+     "lien": "https://www.lefigaro.fr/vox/politique/luc-ferry-david-lisnard-marine-le-pen-et-l-union-des-droites-20261209",
+     "resume": "CHRONIQUE - Si David Lisnard l’emportait à la présidentielle, il aurait peu de chances d’obtenir une majorité à l’Assemblée sans une union de droite. Ses partisans ne pourront pas éluder longtemps cette question.",
+     "date": "2026-12-09T14:08:51+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1918x1079_crop/2026/12/09/295f9904d4fec7131d33748909999372a6590eac6d116f8d39e887feb838eae0.jpg"
+    },
+    {
+     "titre": "Présidentielle 2027 : sur Polymarket, David Lisnard dépasse brièvement Marine Le Pen, les deux candidats au coude-à-coude",
+     "lien": "https://www.lefigaro.fr/politique/presidentielle-2027-sur-polymarket-david-lisnard-depasse-brievement-marine-le-pen-les-deux-candidats-au-coude-a-coude-20261209",
+     "resume": "Mardi, la cote du candidat Nouvelle Énergie s’affichait à 37,8% sur le célèbre marché de prédictions interdit en France, contre 37,7% pour la candidate du Rassemblement national.",
+     "date": "2026-12-09T12:08:28+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/orig/2026/12/09/9404e7875b8c9d88a2b70bd19cdd98f0d68ee6a0dc6155022859a051fcd97448.JPG"
+    },
+    {
+     "titre": "Budget : dans un courrier, les députés LR demandent à Sébastien Lecornu de revoir sa copie",
+     "lien": "https://www.lefigaro.fr/politique/budget-dans-un-courrier-les-deputes-lr-demandent-a-lecornu-de-revoir-sa-copie-20261209",
+     "resume": "INFO LE FIGARO - Au total, 43 députés Droite républicaine, dont le président du groupe Laurent Wauquiez, ont écrit au premier ministre.",
+     "date": "2026-12-09T18:21:00+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/09/82bfea96495b4667c0783935d0265ef4a3c75183acf74bc9ef8f09189eadcab9.jpg"
+    },
+    {
+     "titre": "Budget 2027 : Sébastien Lecornu exhorte le Parlement à ne pas «précipiter le pays dans le ravin et l'incertitude» en le censurant",
+     "lien": "https://www.lefigaro.fr/politique/budgets-2027-le-premier-ministre-exhorte-le-parlement-a-ne-pas-precipiter-le-pays-dans-le-ravin-et-l-incertitude-en-le-censurant-20261209",
+     "resume": "À deux jours du vote de deux motions de censure de la gauche, Sébastien Lecornu a mis en garde mercredi devant le Sénat contre le risque de «précipiter le pays dans le ravin et dans l’incertitude».",
+     "date": "2026-12-09T18:21:53+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/orig/2026/12/09/fbe3588f492ceffa320af1f0789725a7a6ba36a5fab84d34b7bf90ea99a1f481.JPG"
+    }
+   ],
+   "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+  },
+  {
+   "id": "monde",
+   "nom": "Le Monde",
+   "couleur": "#111111",
+   "une": {
+    "fichier": "unes/monde.webp",
+    "date": "2026-12-10",
+    "source": "https://www.frontpages.com/t/2026/12/09/le-monde-140027f4s@2x.webp"
+   },
+   "articles": [
+    {
+     "titre": "Dans les coulisses de l’Opéra de Kiev, le 2 décembre, à 15 h 52, au moment de l’attaque d’un drone russe",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/09/dans-les-coulisses-de-l-opera-de-kiev-le-2-decembre-a-15-h-52-au-moment-de-l-attaque-d-un-drone-russe_6819816_3210.html",
+     "resume": "Ballerines, musiciens, solistes, costumières, machinistes s’activaient dans le théâtre, en plein cœur historique de la capitale ukrainienne, quand, le 2 décembre, un drone à réaction russe s’est abattu à 15 mètres de l’édifice, tuant un musicien. « Le Monde…",
+     "date": "2026-12-09T17:29:04+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/08/703/0/2953/1476/644/322/60/0/e991719_upload-1-umrwcusgzbh5-2026-12-02-heg-ukraine-0100.JPG"
+    },
+    {
+     "titre": "EN DIRECT, budget 2027 : le Sénat a adopté le projet de loi de finances, après l’avoir profondément remanié",
+     "lien": "https://www.lemonde.fr/politique/live/2026/12/09/en-direct-budget-2027-le-senat-debute-le-vote-solennel-sur-le-projet-de-loi-de-finances_6819389_823448.html",
+     "resume": "Sébastien Lecornu a, par ailleurs, engagé mardi la responsabilité du gouvernement sur l’article liminaire de la première partie du projet de budget de la « Sécu », déclenchant le dépôt de deux motions de censure à gauche, qui seront examinées vendredi à 9…",
+     "date": "2026-12-09T17:32:37+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/08/910/0/8000/4000/644/322/60/0/fe7362e_upload-1-q9cjf4fs2uem-jmug261208030.jpg"
+    },
+    {
+     "titre": "Présidentielle 2027 : sous pression, Emmanuel Macron ouvre la porte à un changement des dates controversées du scrutin",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/09/presidentielle-2027-sous-pression-emmanuel-macron-ouvre-la-porte-a-un-changement-des-dates-controversees-du-scrutin_6819826_823448.html",
+     "resume": "Le chef de l’Etat a demandé, mercredi 9 décembre, au ministre de l’intérieur, Laurent Nuñez, de « procéder à de nouvelles consultations » sur le calendrier électoral, alors que le choix du 2 mai pour la tenue du second tour du scrutin est vivement contesté…",
+     "date": "2026-12-09T18:37:16+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/08/160/0/4724/2362/644/322/60/0/90b3c34_upload-1-p7kxrb7bpwaq-mmagnin-inauguration-vitraux-notre-dame-16.jpg"
+    },
+    {
+     "titre": "En Allemagne, Friedrich Merz exclut la levée du cordon sanitaire réclamée par l’extrême droite",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/09/en-allemagne-friedrich-mertz-exclut-la-levee-du-cordon-sanitaire-reclamee-par-l-extreme-droite_6819825_3210.html",
+     "resume": "Au lendemain de l’arrivée d’Alternative pour l’Allemagne à la tête de l’exécutif de Saxe-Anhalt, le chancelier a promis de ne pas suivre le mouvement d’extrême droite dans la voie du « nationalisme primaire ».",
+     "date": "2026-12-09T18:35:31+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/09/720/0/8640/4320/644/322/60/0/638e35a_ftp-1-d71dj2sim243-c0c7a2802ccc487eb38e734844023ad8-0-e3e7b1736b204d8e848a22ba2a6d51d7.jpg"
+    },
+    {
+     "titre": "« Doit-on se reposer sur la générosité de quelques individus pour financer l’école, l’université, l’hôpital ou la transition énergétique ? »",
+     "lien": "https://www.lemonde.fr/idees/article/2026/12/09/doit-on-se-reposer-sur-la-generosite-de-quelques-individus-pour-financer-l-ecole-l-universite-l-hopital-ou-la-transition-energetique_6819831_3232.html",
+     "resume": "Deux ans après la réouverture de Notre-Dame de Paris, l’économiste Sébastien Laffitte décrypte, dans une tribune au « Monde », le rôle des grandes fortunes et leurs arrangements fiscaux dans le financement de sa reconstruction, en insistant sur leurs…",
+     "date": "2026-12-09T19:00:25+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/40f42a0_upload-1-xucrl77vxstt-frame-844.jpg"
+    },
+    {
+     "titre": "« Mariage au goût d’orange » : les noces douces et amères de Christophe Honoré",
+     "lien": "https://www.lemonde.fr/culture/article/2026/12/08/mariage-au-gout-d-orange-les-noces-douces-et-ameres-de-christophe-honore_6819526_3246.html",
+     "resume": "Dans ce film choral situé à la fin des années 1970, le réalisateur fait le récit d’une famille minée par la violence, sans tomber dans le piège de l’idéalisation du passé.",
+     "date": "2026-12-08T18:00:00+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/03/649/0/5116/2558/644/322/60/0/63735f6_upload-1-4zmy1s4c7yxq-mariage-au-gou-t-d-orange-photo-2-le-olo-victor-pujebet.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+   "id": "croix",
+   "nom": "La Croix",
+   "couleur": "#c8102e",
+   "une": {
+    "fichier": "unes/croix.jpg",
+    "date": "2026-12-09",
+    "source": "https://img.kiosko.net/2026/12/09/fr/lacroix.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "Budget 2027 : le Sénat adopte le projet de loi de finances, après l’avoir remanié",
+     "lien": "https://www.la-croix.com/economie/budget-2027-le-senat-adopte-le-projet-de-loi-de-finances-apres-l-avoir-remanie-20261209",
+     "resume": "Le Sénat a adopté mercredi 9 décembre le budget 2027 par 188 voix contre 123, grâce à une alliance droite-centre. Le texte revient vendredi à l’Assemblée, où Sébastien Lecornu devrait recourir au 49.3 pour le faire adopter.",
+     "date": "2026-12-09T19:21:40+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/09/2609917-le-senat-a-adopte-mercredi-9-decembre-2026-en-prem.jpg"
+    },
+    {
+     "titre": "Noël 2026 : trois beaux livres pour découvrir Notre-Dame et les cathédrales autrement",
+     "lien": "https://www.la-croix.com/culture/noel-2026-trois-beaux-livres-pour-decouvrir-notre-dame-et-les-cathedrales-autrement-20261209",
+     "resume": "Trois livres, trois regards sur Notre-Dame de Paris et les cathédrales à offrir à Noël. Du monumental beau livre photographique de Patrick Zachmann aux gros plans détaillés de David Bordes, en passant par l’almanach pédestre d’Henri d’Anselme.",
+     "date": "2026-12-09T19:01:08+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/09/2607595-une-chercheuse-descend-la-facade-de-notre-dame-de-.jpg"
+    },
+    {
+     "titre": "Guerre en Ukraine : Zelensky attendu à Paris ; « attaque massive » de drones en Russie",
+     "lien": "https://www.la-croix.com/international/ukraine-russie-jour-1750-point-conflit-ukrainien-poutine-aujourdhui-20261209",
+     "resume": "L’Élysée annonce une visite demain à Paris de Volodymyr Zelensky. Au moins huit personnes ont été tuées dans une « attaque massive » de missiles et de drones en Russie. Suivez l’actualité de la guerre en Ukraine de ce mercredi 9 décembre 2026.",
+     "date": "2026-12-09T18:59:01+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/09/2609701-le-president-ukrainien-volodymyr-zelensky-devant-l.jpg"
+    },
+    {
+     "titre": "« Degemer mat ! » : les Bretons du monde entier ont désormais leur ambassade numérique",
+     "lien": "https://www.la-croix.com/societe/degemer-mat-les-bretons-du-monde-entier-ont-desormais-leur-ambassade-numerique-20261209",
+     "resume": "La région Bretagne a lancé mardi 8 décembre 2026 une plateforme numérique dédiée à ses 400 000 expatriés. En moins de vingt-quatre heures, 620 profils ont été créés aux quatre coins du monde sur ce réseau d’entraide breton à l’ambition internationale.",
+     "date": "2026-12-09T18:50:14+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/09/2609609-a-peine-vingt-quatre-heures-apres-le-lancement-de-.jpg"
+    },
+    {
+     "titre": "Au Kenya, la justice annule l’accord de santé controversé signé avec Washington",
+     "lien": "https://www.la-croix.com/international/au-kenya-la-justice-annule-l-accord-de-sante-controverse-signe-avec-washington-20261209",
+     "resume": "L’accord, signé fin 2025 entre le Kenya et les États-Unis, prévoyait entre autres le partage de données médicales du Kenya vers les États-Unis, point qui suscitait de fortes inquiétudes. La justice a finalement invalidé l’accord, dénonçant un processus…",
+     "date": "2026-12-09T18:46:36+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/09/2609375-le-secretaire-d-etat-americain-marco-rubio-a-dr-et.jpg"
+    },
+    {
+     "titre": "Choix de l’association, moyen de paiement… Comment donner en toute confiance et en sécurité",
+     "lien": "https://www.la-croix.com/societe/choix-de-l-association-moyen-de-paiement-comment-donner-en-toute-confiance-et-en-securite-20261209",
+     "resume": "Avant de donner son argent, il est important de se poser quelques questions. L’association Don en confiance, qui délivre un label à une centaine d’associations, donne ses conseils sur les éléments à prendre en compte.",
+     "date": "2026-12-09T18:30:13+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/09/2603865-generosite1jpg.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
+  },
+  {
+   "id": "equipe",
+   "nom": "L'Équipe",
+   "couleur": "#e2001a",
+   "une": {
+    "fichier": "unes/equipe.jpg",
+    "date": "2026-12-09",
+    "source": "https://img.kiosko.net/2026/12/09/fr/l_equip.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "« C'est un client » : Truls Moregard, le Suédois à la trajectoire similaire à celle de Félix Lebrun",
+     "lien": "https://www.lequipe.fr/Tennis-de-table/Actualites/-c-est-un-client-truls-moregard-le-suedois-a-la-trajectoire-similaire-a-celle-de-felix-lebrun/1749668#at_medium=RSS_feeds",
+     "resume": "Félix Lebrun affronte ce jeudi en huitièmes de finale des Finales WTT (à suivre sur la chaîne L'Équipe) le Suédois Truls Moregard, tête de série numéro 5. Un tirage compliqué pour le Français.",
+     "date": "2026-12-09T19:16:44+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/truls-moregard-en-octobre-dernier-lors-du-wtt-champions-de-montpellier-a-dimou-icon-sport/1500000002672243/0:0,2000:1333-828-552-75/30c6a.jpg"
+    },
+    {
+     "titre": "En vidéo, les images du face-off entre Tyson Fury et Anthony Joshua avant leur combat prévu le 11 décembre à Cardiff",
+     "lien": "https://www.lequipe.fr/Boxe/Actualites/En-video-les-images-du-face-off-entre-tyson-fury-et-anthony-joshua-avant-leur-combat-prevu-le-11-decembre-a-cardiff/1749667#at_medium=RSS_feeds",
+     "resume": "Un peu plus de deux jours avant leur combat, prévu dans la nuit de vendredi à samedi à Cardiff, Tyson Fury et Anthony Joshua se sont livrés au traditionnel face-off.",
+     "date": "2026-12-09T19:11:44+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Un projet de loi pour plus de parité à la tête des grandes fédérations sportives en France",
+     "lien": "https://www.lequipe.fr/Tous-sports/Actualites/Un-projet-de-loi-pour-plus-de-parite-a-la-tete-des-grandes-federations-sportives-en-france/1749664#at_medium=RSS_feeds",
+     "resume": "La présence des femmes à la tête des grandes fédérations sportives est encore trop rare en France. Véronique Riotton, députée de Haute-Savoie, propose un projet de loi pour y remédier.",
+     "date": "2026-12-09T19:03:14+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/lise-legrand-lutte-une-des-trois-femmes-presidentes-de-federation-en-france-alexis-reau-l-equipe/1500000002672234/0:0,2000:1333-828-552-75/3aefa.jpg"
+    },
+    {
+     "titre": "« On parle avec un même langage, mais sans dire les mêmes mots » : entre Laurence Fournier Beaudry et Guillaume Cizeron, l'art subtil de l'interprétation",
+     "lien": "https://www.lequipe.fr/Patinage-artistique/Article/-on-parle-avec-un-meme-langage-mais-sans-dire-les-memes-mots-entre-laurence-fournier-beaudry-et-guillaume-cizeron-l-art-subtil-de-l-interpretation/1749661#at_medium=RSS_feeds",
+     "resume": "Alors que débute ce jeudi la Finale du Grand Prix, Laurence Fournier Beaudry et Guillaume Cizeron décryptent le processus qui les amène à exprimer leurs émotions sur la glace.",
+     "date": "2026-12-09T18:53:02+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/laurence-fournier-beaudry-et-guillaume-cizeron-lors-du-grand-prix-de-france-en-octobre-j-b-autissier-l-equipe/1500000002672230/117:132,1894:1317-828-552-75/83627.jpg"
+    },
+    {
+     "titre": "Océane Michelon à l'épreuve du dossard jaune au Grand-Bornand : « Ce début de saison est fou »",
+     "lien": "https://www.lequipe.fr/Biathlon/Actualites/Oceane-michelon-a-l-epreuve-du-dossard-jaune-au-grand-bornand-ce-debut-de-saison-est-fou/1749659#at_medium=RSS_feeds",
+     "resume": "Championne olympique de la mass-start à Anterselva en février, la Savoyarde Océane Michelon a fait fructifier sa régularité et sa nouvelle mentalité pour prendre la tête du général de la Coupe du monde, alors qu'elle s'apprête à disputer le sprint du…",
+     "date": "2026-12-09T18:50:29+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/oceane-michelon-a-l-entrainement-ce-mercredi-au-grand-bornand-haute-savoie-e-garnier-l-equipe/1500000002672212/312:266,1845:1288-828-552-75/50ae3.jpg"
+    },
+    {
+     "titre": "Le DFCO lance « Footix + », un abonnement mensuel à partir de 9 euros : « Si on fait une mauvaise série, vous annulez tout »",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Le-dfco-lance-footix-un-abonnement-mensuel-a-partir-de-9-euros-si-on-fait-une-mauvaise-serie-vous-annulez-tout/1749658#at_medium=RSS_feeds",
+     "resume": "Dijon a annoncé ce mercredi l'instauration d'un nouveau système d'abonnement à Gaston-Gérard, nommé « Footix + ». Celui-ci, dont les prix fluctuent entre 9 et 51 €, est mensuel et sans engagement.",
+     "date": "2026-12-09T18:49:58+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    }
+   ],
+   "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
+  }
+ ],
+ "sections": [
+  {
+   "id": "monde",
+   "titre": "Actualité principale",
+   "sous_titre": "Les informations les plus importantes, partout dans le monde",
+   "items": [
+    {
+     "titre": "Israël : Eisenkot trouve son gouvernement",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261209-isra%C3%ABl-eisenkot-trouve-son-gouvernement",
+     "resume": "Après des semaines de tractations, Gadi Eisenkot annonce avoir réuni une coalition pour mettre fin au gouvernement de Benjamin Netanyahu. Reste à convaincre la Knesset : quels sont les rapports de force et les défis de cette coalition ?",
+     "date": "2026-12-09T18:08:58+01:00",
+     "source": "france24.com",
+     "image": "https://s.france24.com/media/display/0f10ca1a-f3f1-11f1-9506-af8654021c81/w:1024/p:16x9/Francais-2026-12-07T18-36-51-868Z-2026-12-07T18-38-54-588Z-00-02-18-12-Still001.png",
+     "reprises": 5,
+     "score": 12.61
+    },
+    {
+     "titre": "Expulsions par les Etats-Unis vers des pays tiers : l’ONU redoute de « graves violations » du droit international",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/09/expulsions-par-les-etats-unis-vers-des-pays-tiers-l-onu-redoute-de-graves-violations-du-droit-international_6819806_3210.html",
+     "resume": "Le haut-commissaire de l’ONU aux droits de l’homme, Volker Türk, a exprimé sa profonde inquiétude face à cette pratique. Son bureau avait décidé d’examiner « attentivement » la question.",
+     "date": "2026-12-09T16:04:31+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/07/436/0/5000/2500/644/322/60/0/a080c06_ftp-1-y6ha6ldnwh99-afp-d9qm9zq.jpg",
+     "reprises": 3,
+     "score": 9.85
+    },
+    {
+     "titre": "Qatar. Quatre ans après la Coupe du monde, les réformes du droit du travail continuent de priver les travailleurs·euses migrants de justice",
+     "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlhwcE9BR3hGVkN1TmtyOVdVY3FhLVZJd0x0Ym5lVEpqX3dpbkp0U2FvV0JteGtkV21MNm1zNUxXT0Z1UldUaklXWkVRcmpXaFlWUjV2SUFUV1ZLWjc4dHZOZm1IeFJBbTN5clRVVkZ1MjZXa2pSNDNiRXJXT2FGX2hFM2RCX1N3VXA3R1JlLTBMR3V0azBzUkljVFBRS0hRNTJUX19UQmlrLTB2d0FDblJQQ1Z3cGJNTG5DZElPeThrS001bndWVE82RWtWNTQ?oc=5",
+     "resume": "",
+     "date": "2026-12-09T18:18:49+01:00",
+     "source": "Amnesty International",
+     "image": null,
+     "reprises": 5,
+     "score": 9.51
+    },
+    {
+     "titre": "Liban : des partisans du Hezbollah bloquent brièvement des routes à Beyrouth pour protester contre les autorités",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/09/liban-des-partisans-du-hezbollah-bloquent-de-grands-axes-pour-protester-contre-les-autorites_6819764_3210.html",
+     "resume": "C’est la première fois que le groupe procède à des blocages d’une telle ampleur depuis le début de la confrontation avec les autorités qui veulent le désarmer.",
+     "date": "2026-12-09T10:27:28+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/09/406/0/4878/2439/644/322/60/0/0d0b5f7_ftp-1-4y4tyg7byie0-afp-d9xc4we.jpg",
+     "reprises": 4,
+     "score": 7.15
+    },
+    {
+     "titre": "En Allemagne, Friedrich Merz exclut la levée du cordon sanitaire réclamée par l’extrême droite",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/09/en-allemagne-friedrich-mertz-exclut-la-levee-du-cordon-sanitaire-reclamee-par-l-extreme-droite_6819825_3210.html",
+     "resume": "Au lendemain de l’arrivée d’Alternative pour l’Allemagne à la tête de l’exécutif de Saxe-Anhalt, le chancelier a promis de ne pas suivre le mouvement d’extrême droite dans la voie du « nationalisme primaire ».",
+     "date": "2026-12-09T18:35:31+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/09/720/0/8640/4320/644/322/60/0/638e35a_ftp-1-d71dj2sim243-c0c7a2802ccc487eb38e734844023ad8-0-e3e7b1736b204d8e848a22ba2a6d51d7.jpg",
+     "reprises": 3,
+     "score": 6.63
+    },
+    {
+     "titre": "Royaume-Uni : le masculiniste Andrew Tate inculpé pour des actes sexuels impliquant une mineure",
+     "lien": "https://www.france24.com/fr/europe/20261209-royaume-uni-l-influenceur-andrew-tate-inculpe-pour-des-actes-sexuels-impliquant-une-mineure",
+     "resume": "L'influenceur masculiniste Andrew Tate a été inculpé au Royaume-Uni pour une nouvelle affaire sexuelle, impliquant cette fois une mineure de 15 ans, a annoncé mercredi le parquet britannique. Andrew Tate, actuellement en détention aux États-Unis, fait déjà…",
+     "date": "2026-12-09T17:41:20+01:00",
+     "source": "© Eduard Vinatoru, Reuters",
+     "image": "https://s.france24.com/media/display/8d9eae20-f3eb-11f1-9636-af8654021c81/w:1024/p:16x9/2026-12-09T161131Z-1192682521-RC2G4PAEXQDA-RTRMADP-3-USA-TATE-BRITAIN.jpg",
+     "reprises": 3,
+     "score": 5.74
+    }
+   ],
+   "a_traduire": []
+  },
+  {
+   "id": "ia",
+   "titre": "Intelligence artificielle",
+   "sous_titre": "Modèles, entreprises, régulation, recherche",
+   "items": [
+    {
+     "titre": "Anthropic renforce les restrictions de Claude pour protéger les systèmes cryptographiques",
+     "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPU3F5TTN0cjBzTUJrT0dEa1ZRRFJMUFpSTWZ6V1JpZGhtUDAtZWhrNXB6WVR0eHlBR1JfZDNWR0pTWURneFR0QU91R1hNb1pTc2diWFNhVWNYWUJWbjgySFRCTlFxTmdJc2JCcmpvWmNrcEdrS3F3VTFTc1pjN2xfSGVZeTNzc2RGelVaYTljckh0cGpzcDY5RnBENFlqd3pEeHJVOUhCbkRIQVlTSlZ6T2pTbzBacF90RHhWUzRvSlNFY3hLWjBaQ3QySVEwdDVLUEZuS2ZYTXFrb3hEOE5Fa2R1aXZNUkdTRFlNN0hWZXJNNUVHOHJvTGQ5UVdZeXVIUERfeEpVY3BtYXdLNFhqRmh1UzFmdTUwZTRGX3Z3YVNDd2hrQlZmU1FURWFSRUtjb2xGYw?oc=5",
+     "resume": "Anthropic interdit désormais d'utiliser ses modèles les plus puissants pour chercher à casser la cryptographie qui protège Internet. L'annonce arrive une semaine après l'alerte de la NSA sur des failles découvertes par des IA.",
+     "date": "2026-12-09T16:53:00+01:00",
+     "source": "Bourse Direct",
+     "image": null,
+     "reprises": 14,
+     "score": 27.46
+    },
+    {
+     "titre": "OpenAI accusé d’avoir laissé ChatGPT aider l’assaillante de la tuerie de Tumbler Ridge au Canada",
+     "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQkd4ZWZ4UnFvckpsNjRNWkYwOWlmOUlpNGdXNlZVNm1TV1ZLQWpnNXVkT2szTTBOcFdPYzB4Vm1fSnc5WXBFN0dCVlZ1N3VJVU5FRXI5Wlliem5hYVN6Y0lOVXFtVm85RDVOU3lVWGwyb2VlbU84QWRiTjBCemIzSXdoR2FoNy1DekREWExKMjY5V0FkTmFRQW53QTgwdHdJU0JqS2NaQ0xwUXdQYnNjMjdVTU41U0d3c19SS3hmWHg3NGFDTHRXRjhpSQ?oc=5",
+     "resume": "",
+     "date": "2026-12-09T14:52:06+01:00",
+     "source": "L'Humanité",
+     "image": null,
+     "reprises": 5,
+     "score": 10.92
+    },
+    {
+     "titre": "Miss France 2027 déjà élue par l'intelligence artificielle",
+     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdl8ybC11Q3pwaGhqcjZYSjE4ZlJJaVZENW1lT1dXdUJKY191WXpHNkJVc0lyVEIxYWVqUUk1V1RMc3dEQzNZTmwxbGphbEh1Nm5DQnZSc0lKcXNHWUtDeUtQT2xKbkhxcnkzMTRWVkF3WDFYUWU5dFJwcXczWkduX01DbWw5YUw2OHRHUmdrYUFRUGlYczFGcm5SaUZzMWZHQ3Z5NlFlZldESExD?oc=5",
+     "resume": "",
+     "date": "2026-12-09T17:03:14+01:00",
+     "source": "BFM",
+     "image": null,
+     "reprises": 5,
+     "score": 9.98
+    },
+    {
+     "titre": "Intelligence artificielle : la CIA prête à mettre ses secrets au service des géants américains",
+     "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNN2hmZ0g4NkN4bnQwc3pCNlRCellXbHFjT0ZqOFJDZFU0TjRHTnk2WUlMVDhRRXJmV3k4c3dqR3p0amtjblJfQmdfSjB1M0NFenAwaFp2SVhXdWJqTHlsejJ4aHd1dzZjcVlvSS1GSGs3QnRhcHI2ZWJzbjlDX1A0LVF4R1hCaTBrZG5LZU94bjNQX3RJNldITTg1SkljWHNxN2JmQWNWZGV0VWRUSGt4LW5vSl9zRlhyZGp3N1l3LWhWX2RRSndMSEpzR3FUVUt0RE55Qjkzc083SlBpNEtxbFRNell5NTVzZEVwcnlSazloa3J4WFE?oc=5",
+     "resume": "",
+     "date": "2026-12-09T17:45:59+01:00",
+     "source": "L'Express",
+     "image": null,
+     "reprises": 3,
+     "score": 5.24
+    },
+    {
+     "titre": "Ces derniers modèles menacent les bases de la sécurité du net, Anthropic bride désormais son IA pour empêcher la recherche de nouvelles failles dans le chiffrement",
+     "lien": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOclY0TTlQOVExV0U2VkpLaldYM1hTM2ZUemU0U0pBUG1zenVpdjRRV09nMmFwd1Boazhadkl5amVONHhnczJ6OVNjSWV0Z3V6QkJCdGFoMXhhcTVzWUp1eXVXTnpCUXdGTC1FWHozZkRtcVoxOWxWU0YyejE3TFNNcFZfTVVWTlVlbDk1eU9DTVp0TjdXLXN0c0x0N0xDclRySmVjRjBNVVF5N1Qzdlp1NmxvZjBVM1R3UDh4WGctUlNKcDBXbXJVTkVrX0lZaV8xMEhTVUFDdmVQT2xBUEhrRGw2RUV0cWlmalRiRjRiVkV0Mmx6ZWk3RzJta0RGQjF1eWoydU0tYzl5b3JQZ0wtTW91TkpTLVVmWE5rOHRRNkJYVnVWVTF6a05tZFNCNHF6TWVMQlhybC1oQ3dqMl96Z08zemZDVXpJWjk3NjJfLUVadWprU1B3?oc=5",
+     "resume": "",
+     "date": "2026-12-09T14:27:53+01:00",
+     "source": "BFM",
+     "image": null,
+     "reprises": 3,
+     "score": 5.16
+    }
+   ],
+   "a_traduire": [
+    {
+     "titre": "Google is rolling out its Gemini AI agent for work",
+     "lien": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+     "resume": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI…",
+     "date": "2026-12-09T15:30:00+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 2,
+     "score": 6.75
+    },
+    {
+     "titre": "Musk Says He Started OpenAI Because “Google Had Almost All of the AI Research Talent.” Here’s Where Alphabet Stands Now",
+     "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVDJTYXFCeThVOHgyRHVHODd3TGR6MU9sNDBQT2FoY0VabjEwejhlMkhPMUtjNHNzU3hvek9GQmNSbzZJZVE3dlhuaEJpSlFtY08wVG4yYlE2ZWljYWIwRVNwR3NCQkl5d0QtdkdBWlZpRnRYSk1Ja2dmNUpuS3E2ZE9jcnZaR1BuSjFISEtyT3hiNXNzZktobGdHaDVqTkU1N1lOQVBoMVRNRHVUQnEwazVxaElXVmJyQkxDZXYwdWNkdC1XVWhpaDlsUVZSRGM4ZUtpV2NVZ3NnVHoxcHc?oc=5",
+     "resume": "",
+     "date": "2026-12-09T17:05:30+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.56
+    },
+    {
+     "titre": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+     "lien": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+     "resume": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+     "date": "2026-12-09T18:47:47+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.46
+    },
+    {
+     "titre": "OpenAI Reportedly Makes Its Chips Its Top Investment Priority for 2027 and Plans to Sell Them. Broadcom Reports December 9",
+     "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRWFIYl9tRFRSeGt2eVhoZjVzTnRVeEIzbVZzUWRWcWhyNkI4b29lM3lVczN0R0F5TEI0OW1FeWVVOEZ6VDRfNEN2dzV0S2F1WkJhSmRQd3NJYmFXYVhHYjBmLXpKanVuWHVCeE4zY3pBT0RvNlBVV01td3U1UXdUd1FyZlNFRV81ZHpObEgxaHJ4dGQ5Qk1xUnVYS05zR25sOGNNeHcwN1RoZVlEX1V2YlQ4WW1FdDBXa1M2Sjd4NnhFRDNkbjRkQTlEbFBBb0xPUUFMZmJwY0hHd3kyTnJtd1BQMkI2dw?oc=5",
+     "resume": "",
+     "date": "2026-12-09T17:05:30+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.43
+    },
+    {
+     "titre": "New York governor says she made ‘over 500’ reforms with the help of AI",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+     "resume": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft…",
+     "date": "2026-12-09T13:00:00+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.36
+    }
+   ]
+  },
+  {
+   "id": "droit",
+   "titre": "Actualité juridique",
+   "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
+   "items": [
+    {
+     "titre": "Huttenheim. Élections municipales : le Conseil d’État rejette le recours d’Annette Wagner, élue de l’opposition",
+     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ1FWVVJkQkZVdG5WZlRES3FmS0xzdGZBaDg0XzZNdGlnb1RRel8tS2dOYUljQzJ4bi15SFJMWmxzU1pwN3V5QzhJOE1vWl9pRnRiYjBzX01pZVM0cnd4QkxDa0VLTklYWlhYRzRFNWFkSjZGTUhja2Q2NC0zbS1pSVdhOTlwd1ZrQ3ZQbkpkaXlZM1F2UU1wclJfQlNxd2tBUnctWUd6S3M2WkJTVDQwSjZjbnJyM3RhWHVxaVc5WkpkX0xtWkwtd3c0dDlubVhpenc?oc=5",
+     "resume": "",
+     "date": "2026-12-09T18:30:10+01:00",
+     "source": "Les Dernières Nouvelles d'Alsace",
+     "image": null,
+     "reprises": 19,
+     "score": 34.68,
+     "libertes": false
+    },
+    {
+     "titre": "Analyses du Conseil d'État du 16 au 30 novembre 2026",
+     "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOQkFwWXVnMmFBdmdwUGphcWpFSllMQWVaRnRxdFhNZFZsd2czOHVtbU1aRFYydHdFa0J3OVMzYVgyU3VXVUU4TWx0OXZzWjhSZzdqTWRhZUJBRmxMYkh0MHltMTNrbHJRMDIxWmI2QTNCcGZJMkpya21vTnpNb1NRck42MzdnRzRiQlVJRW9xRGtnc2N2TlZ0M3VkYkJNcUJRTHNxWEhoTEZpcDRhNkR3TXFPUzB4eVZrNmhkM1JpNDlXZHh3Q3EwcmhQS0Z4c2czejBiSGhLRVk4ekpJQzR6MnA4WUZ3eDhzczhISDdqdTV3bm5ISjdaZTJUVVpIMXpPN1FvYUNkTXVHbk42cnlj?oc=5",
+     "resume": "",
+     "date": "2026-12-09T05:12:13+01:00",
+     "source": "Conseil d'État",
+     "image": null,
+     "reprises": 4,
+     "score": 7.34,
+     "libertes": false
+    },
+    {
+     "titre": "Décision n° 2026-1210 QPC du 25 juin 2026",
+     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Ta2x4MmZJTkJESDhndTF6d3k0MjI1bGdXU25vSjdYYjd2WGU2NGhVbmVyYjUtWUxzRGVyTFlfRjZGU29TZGhQRnptZHZwLWt3RVc2ajdNN3BVV29DU1loa2wzRE9qMlhtWi1QT3lVblZ2d0ZBSWU0?oc=5",
+     "resume": "",
+     "date": "2026-12-09T10:38:53+01:00",
+     "source": "Conseil constitutionnel",
+     "image": null,
+     "reprises": 1,
+     "score": 6.85,
+     "libertes": true
+    },
+    {
+     "titre": "CEDH : liberté d'expression d'un ex-magistrat",
+     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTQxQXRvZXNZTUVTbV9aeFU0bVdZSXM2UGM4TW1xNFpWMFNZWXdBUEJ2SVZ6X0FfUm1GV3FleFlRWmVHWmx4RE00VDVkU1FWQ0JYZnRZSklCM28tR3NKY05CZS0zRDJDbW1xNU1GNHRMbDB3MnBzdTdINnRkT0RrRl9EcFhLQWFteWNJWE5uWHMxNC00NW1VUVN1MA?oc=5",
+     "resume": "",
+     "date": "2026-12-08T07:11:12+01:00",
+     "source": "Le Monde du Droit",
+     "image": null,
+     "reprises": 2,
+     "score": 5.49,
+     "libertes": true
+    },
+    {
+     "titre": "Parents placés en détention provisoire : le Conseil constitutionnel renforce la protection des mineurs",
+     "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeGlfcWVGVkNrandtOGM4UW9sWF90bVpXUGZtY09vVnlaLUY4ejQ2WGtNTnJMV1FSanpjNVZxU05tN3BaUEM1Nmhvalh0NGxpRU5UNWJTSkkyMjJUazh1VWhhWGZsOU1zVENlcHVyNG8tYjBxMFhpOEtkNjZnRHBQcERHal82T3FEZkk0V0ltZ0dhX3hoSGNUSlU3YzFMcDRSWUFSQ2lyN1Nfa1o5QnNrS1U2LVc2dFFZTHdhMS01Vk1VZjJNLU41WThGS1RLQlcybEE4?oc=5",
+     "resume": "",
+     "date": "2026-12-08T16:59:35+01:00",
+     "source": "Enfance & Jeunesse Infos",
+     "image": null,
+     "reprises": 2,
+     "score": 5.18,
+     "libertes": true
+    },
+    {
+     "titre": "Le Parti communiste dénonce \"une atteinte à la liberté d'expression\" après l'intervention des gendarmes lors d'un tractage devant ce lycée des Pyrénées-Orientales",
+     "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOX2tOaHFZeTF6TVhnc1ZBRFU0Y2VRT1hLbF9QODBhTUp4V1VxYnBQakdXRjZDTmdDQVFnSW9XcUpmdFNkeFFPZWhjN05OQm5BSXlrZVBXVEFnQ0lzaE00dW5lby11c1RnSUFqY1F2bFI3Z1Zmd2RFdWlKTFVfbHFuU2lrQ1psQlpOUWNnaGR0cG5NdVI2WjlwM1hEVWp5VFd6SERKV1A2ZEpXd09JUE9CV1dDVjdBLXhnMDZJbEt1ZXB1QjdvbzFOSGsyUEltWGNpaVB1TlBFeDFSbFlFUU5uQjE2UF8wTWktTURpRWtISERsYXJfQ1BpamFWR2Y3RDRsVkhjdVF6TVYxZlJnbUYwNVdvNVl1VVpQZGpzcldlV045OHdT?oc=5",
+     "resume": "",
+     "date": "2026-12-07T16:28:00+01:00",
+     "source": "L'Indépendant",
+     "image": null,
+     "reprises": 3,
+     "score": 4.02,
+     "libertes": true
+    }
+   ],
+   "a_traduire": []
+  }
+ ]
+}
