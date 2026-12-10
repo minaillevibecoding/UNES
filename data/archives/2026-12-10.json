@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "genere": "2026-12-10T21:10+01:00",
+ "genere": "2026-12-10T23:29+01:00",
  "journaux": [
   {
    "id": "figaro",
@@ -8,41 +8,25 @@
    "couleur": "#163860",
    "une": {
     "fichier": "unes/figaro.jpg",
-    "date": "2026-12-10",
-    "source": "https://static.milibris.com/thumbnail/issue/d416e868-8054-4c0b-8d41-8556351ed71e/front/catalog-cover-large.jpeg"
+    "date": "2026-12-11",
+    "source": "https://static.milibris.com/thumbnail/issue/a94aad0f-baa9-43e8-9d24-2ceda4d0c89b/front/catalog-cover-large.jpeg"
    },
    "articles": [
     {
-     "titre": "Procès RN en cassation : l’examen du pourvoi de Marine Le Pen pourrait se tenir le 4 mars 2027",
-     "lien": "https://www.lefigaro.fr/actualite-france/presidentielle-2027-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-selon-la-cour-de-cassation-20261210",
-     "resume": "En revanche si une QPC est transmise, sur laquelle le Conseil constitutionnel aura trois mois pour trancher, la Cour de cassation devra attendre son retour et l’audience d’examen des pourvois «pourrait être fixée au début du mois de juin 2027», soit après la…",
-     "date": "2026-12-10T21:04:52+01:00",
+     "titre": "David Lisnard veut s’installer dans la présidentielle en candidat du réel et du bon sens",
+     "lien": "https://www.lefigaro.fr/politique/david-lisnard-veut-s-installer-dans-la-presidentielle-en-candidat-du-reel-et-du-bon-sens-20261210",
+     "resume": "Pour son premier grand oral télévisé, le maire de Cannes a fait valoir ses fondamentaux en restant fidèle à sa personnalité.",
+     "date": "2026-12-10T23:09:35+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/orig/2026/12/10/fd887762f25db9efddd56d0645bfb18156e6e87141bfbd6aa1f0d9caf3d02487.JPG"
+     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/10/5e1194a2862555fa30c0b2c4b82156a507d6b556f9b38b456a50488773cac173.jpg"
     },
     {
-     "titre": "Présidentielle 2027 : une majorité de Français ne veut pas d’un duel Le Pen-Mélenchon au second tour",
-     "lien": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-une-majorite-de-francais-ne-veut-pas-d-un-duel-le-pen-melenchon-au-second-tour-20261210",
-     "resume": "EXCLUSIF - Selon notre étude Odoxa-Backbone pour Le Figaro, David Lisnard serait le mieux placé pour éviter une confrontation entre le RN et LFI, scénario qui réhabilite le « ni-ni ».",
-     "date": "2026-12-10T19:02:25+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/2850x1604_crop/2026/12/10/107a68aa5d6c3ae7897c604e28436901e58e872eb5560292537e42a4bc234af9.jpg"
-    },
-    {
-     "titre": "« Il pourrait avoir le même accueil que Jordan Bardella » : pour Emmanuel Macron, un dernier voyage dans des Antilles sans illusions",
-     "lien": "https://www.lefigaro.fr/politique/il-pourrait-avoir-le-meme-accueil-que-jordan-bardella-pour-emmanuel-macron-un-dernier-voyage-dans-des-antilles-sans-illusions-20261210",
-     "resume": "DÉCRYPTAGE - Le chef de l’État entame ce vendredi un déplacement de trois jours en Martinique, en Guadeloupe et à Saint-Martin.",
-     "date": "2026-12-10T20:05:05+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/2984x1678_crop/2026/12/10/baddbcf5c0daecf43462dc2d994758a25dccf7b54cd1f2ac706ff46b07abbe88.jpg"
-    },
-    {
-     "titre": "EN DIRECT - Présidentielle 2027 : David Lisnard est l’invité de «L’heure de vérité» sur France 2",
+     "titre": "EN DIRECT - Présidentielle 2027 : Lisnard continue de prôner une primaire pour les candidats de la droite et du centre",
      "lien": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-le-rn-accorde-un-sursis-au-gouvernement-les-ecologistes-se-prononcent-sur-leur-alliance-avec-lfi-20261210",
-     "resume": "Le candidat Nouvelle Énergie est en pleine progression dans les sondages.",
-     "date": "2026-12-10T21:06:03+01:00",
+     "resume": "Le candidat Nouvelle Énergie, en pleine progression dans les sondages, était l’invité de «L’heure de vérité» sur France 2.",
+     "date": "2026-12-10T23:16:59+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/10/fc1b3ce256a169488c5f100d1591b41001b66291f5bfbb29a5871196ddc1a3b9.jpg"
+     "image": "https://i.f1g.fr/media/cms/2989x1681_crop/2026/12/10/8e09bfb31e00ab4870eda67e85bc981cfe48f48d9bc34cfe02d2de8004a973e3.jpg"
     },
     {
      "titre": "«Il n’y a pas de politique d’immigration en France» : dans le Pas-de-Calais, Bruno Retailleau défend son projet de «dissuasion»",
@@ -59,6 +43,22 @@
      "date": "2026-12-10T18:43:52+01:00",
      "source": "",
      "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/10/239d849e46864f49ba4a9121909e85d30ea7fd6eb8067022dd6e1621c87d80c9.jpg"
+    },
+    {
+     "titre": "Avez-vous été convaincu par David Lisnard à «L'heure de vérité» sur France 2 ?",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/avez-vous-ete-convaincu-par-david-lisnard-a-l-heure-de-verite-sur-france-2-20261210",
+     "resume": "",
+     "date": "2026-12-10T23:16:42+01:00",
+     "source": "",
+     "image": null
+    },
+    {
+     "titre": "Pourvoi de Marine Le Pen envisagé le 4 mars : «Quel que soit le scénario, elle pourra très certainement se présenter», estime Benjamin Morel",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/candidats/pourvoi-de-marine-le-pen-envisage-le-4-mars-quel-que-soit-le-scenario-elle-pourra-tres-certainement-se-presenter-estime-benjamin-morel-20261210",
+     "resume": "ENTRETIEN - La Cour de cassation pourrait examiner le recours de la candidate du RN six semaines avant le premier tour, à condition de ne pas transmettre au Conseil constitutionnel les questions de constitutionnalité soulevées par sa défense. Pour le…",
+     "date": "2026-12-10T22:51:27+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/10/8aceb7e1170dfd4021df52b9d8ce8b49d2e5ebc434f99f47a5e63ade1482380c.jpg"
     }
    ],
    "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
@@ -74,12 +74,20 @@
    },
    "articles": [
     {
-     "titre": "EN DIRECT, Israël : « Israël ne peut pas survivre s’il annexe des millions de Palestiniens », déclare Yaïr Golan, leader des Démocrates",
+     "titre": "EN DIRECT, Israël : Gadi Eisenkot officiellement investi chef du gouvernement par un vote de la Knesset",
      "lien": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-israel-le-president-palestinien-pret-a-cooperer-avec-le-nouveau-gouvernement-israelien-s-il-endigue-les-violences-des-colons_6820328_3210.html",
-     "resume": "Gadi Eisenkot, ancien chef d’état-major âgé de 66 ans, souhaite mettre en place un « gouvernement d’urgence » minoritaire pour remplacer celui du premier ministre sortant, Benyamin Nétanyahou. La session est en cours à la Knesset.",
+     "resume": "L’ancien général a obtenu jeudi la confiance du Parlement israélien et devient premier ministre, faisant de Benyamin Nétanyahou le nouveau chef de l’opposition. Lors d’un discours au Parlement, où il a été chahuté, M. Eisenkot s’est engagé à agir contre…",
      "date": "2026-12-10T18:46:27+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/10/1277/0/8051/4025/644/322/60/0/3429c18_ftp-1-2cpr3wzjgg9v-afp-e24f96c.jpg"
+     "image": "https://img.lemde.fr/2026/12/10/358/0/4299/2149/644/322/60/0/826157c_ftp-1-1x7wpdbtxb1i-afp-e26y7lc.jpg"
+    },
+    {
+     "titre": "EN DIRECT, présidentielle 2027 : David Lisnard, invité sur France 2, continue de prôner une primaire de la droite et du centre",
+     "lien": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html",
+     "resume": "Le candidat Nouvelle Energie est l’invité de « L’Heure de vérité ». Il est revenu sur son intention supprimer 400 000 postes de fonctionnaires et la moitié des agences de l’Etat ou des services décentralisés l’État. Le candidat libéral a également défendu…",
+     "date": "2026-12-10T18:35:22+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/10/338/0/4072/2036/644/322/60/0/eb91078_upload-1-l9ac8fo0i3l1-l1062265.JPG"
     },
     {
      "titre": "Procès des assistants parlementaires du FN : l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, annonce la Cour de cassation",
@@ -90,14 +98,6 @@
      "image": "https://img.lemde.fr/2026/12/10/688/0/8256/4128/644/322/60/0/db20608_upload-1-etzeag9tn4l5-afp-20260120-93cd84x-v1-highres-francepoliticsjusticetrialrn-1.jpg"
     },
     {
-     "titre": "EN DIRECT, présidentielle 2027 : David Lisnard, invité sur France 2, veut incarner « un projet qui porte la liberté comme source émancipatrice »",
-     "lien": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html",
-     "resume": "Le candidat Nouvelle Energie est l’invité de « L’Heure de vérité ». Il devrait clarifier ses intentions sur la suppression de 400 000 postes de fonctionnaires, l’augmentation de l’âge de départ à la retraite ou encore l’abrogation de la carte scolaire.",
-     "date": "2026-12-10T18:35:22+01:00",
-     "source": "",
-     "image": "https://img.lemde.fr/2026/12/10/285/0/4724/2362/644/322/60/0/24d0b44_upload-1-igywmk5tf5gb-mmagnin-lisnard-2.jpg"
-    },
-    {
      "titre": "EN DIRECT, guerre en Ukraine : un pont touché à Kiev lors d’une attaque russe",
      "lien": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-un-pont-touche-a-kiev-lors-d-une-attaque-russe_6818765_3210.html",
      "resume": "« Un impact a été signalé sur le pont du Sud. L’attaque contre la capitale se poursuit », a annoncé le maire de la ville, Vitali Klitschko.",
@@ -106,12 +106,12 @@
      "image": "https://img.lemde.fr/2026/12/10/626/0/5750/2875/644/322/60/0/d24d445_ftp-1-7u58rb2y2kjz-2026-12-10t133431z-1654994366-rc2z4pa6hhsd-rtrmadp-3-ukraine-crisis-attack-zaporizhzhia.JPG"
     },
     {
-     "titre": "En Afrique du Sud, le terrible scientifique « Dr. Death », un fantôme de l’apartheid qui ravive les blessures du passé",
-     "lien": "https://www.lemonde.fr/afrique/article/2026/12/10/en-afrique-du-sud-le-terrible-scientifique-dr-death-un-fantome-de-l-apartheid-qui-ravive-les-blessures-du-passe_6820220_3212.html",
-     "resume": "Wouter Basson, acquitté lors de la transition post-apartheid alors qu’il avait dirigé le programme secret d’armes chimiques et bactériologiques du pays, donne aujourd’hui des conférences lors desquelles il revient, sans remords, sur son rôle dans ce projet.…",
-     "date": "2026-12-10T06:00:29+01:00",
+     "titre": "Affaire Saint-Genès : pourquoi l’ex-instituteur a été condamné à vingt ans de prison",
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/10/affaire-saint-genes-pourquoi-l-ex-instituteur-a-ete-condamne-a-vingt-ans-de-prison_6820393_3224.html",
+     "resume": "Jeudi 10 décembre, la cour criminelle de Gironde a assorti la peine de Gilles Delignac, jugé pour une série de violences sexuelles, dont des viols, d’une période de sûreté des deux tiers, comme l’avait requis l’avocate générale la veille.",
+     "date": "2026-12-10T22:20:42+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/09/372/0/3397/1698/644/322/60/0/798600f_upload-1-bonniek58btn-gettyimages-141948236.jpg"
+     "image": "https://img.lemde.fr/2026/12/10/36/0/4252/2126/644/322/60/0/83ac91e_upload-1-1y43qx1rrbdv-le-monde-6.jpg"
     },
     {
      "titre": "« GTA VI », une manne financière pour la Bibliothèque nationale de France",
@@ -135,52 +135,52 @@
    },
    "articles": [
     {
-     "titre": "Comment la bouteille d’eau en plastique fait de la résistance",
-     "lien": "https://www.la-croix.com/planete/comment-la-bouteille-d-eau-en-plastique-fait-de-la-resistance-20261210",
-     "resume": "Alors qu’une stratégie nationale veut diviser par deux le nombre de bouteilles plastique d’ici à 2030, leur commercialisation a explosé de 30 % en France entre 2018 et 2025, portée par les ventes de bouteilles d’eau. Trois ONG dénoncent un échec politique et…",
-     "date": "2026-12-10T21:00:20+01:00",
+     "titre": "Nucléaire : EDF donne son feu vert financier à la construction des six premiers réacteurs EPR2",
+     "lien": "https://www.la-croix.com/economie/nucleaire-edf-donne-son-feu-vert-financier-a-la-construction-des-six-premiers-reacteurs-epr2-20261210",
+     "resume": "EDF a validé jeudi 10 décembre la décision finale d’investissement pour six réacteurs EPR2, à Penly, Gravelines et au Bugey. Un projet chiffré à 100 milliards d’euros courants, mais encore soumis à l’aval de Bruxelles et au budget 2027.",
+     "date": "2026-12-10T22:30:09+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/10/2609638-entre-janvier-et-aout-2026-257-millions-de-bouteil.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/10/2611044-edf-a-donne-jeudi-10-decembre-2026-son-feu-vert-fi.jpg"
     },
     {
-     "titre": "Présidentielle 2027 : Glucksmann n’aurait pas censuré le budget ; vote sur la candidature de Tondelier",
+     "titre": "Présidentielle 2027 : vote sur la candidature de Tondelier… Le résumé de ce jeudi 10 décembre",
      "lien": "https://www.la-croix.com/politique/presidentielle-2027-jour-129-candidats-programmes-propositions-election-aujourdhui-20261210",
-     "resume": "Sondages, programmes… Les candidats à l’élection présidentielle de 2027 poursuivent leur campagne. Raphaël Glucksmann s’est dit défavorable à la censure du gouvernement sur le budget, mais dit comprendre la position majoritaire du groupe PS. Suivez…",
-     "date": "2026-12-10T20:56:36+01:00",
+     "resume": "Sondages, programmes… Les candidats à l’élection présidentielle de 2027 poursuivent leur campagne. Raphaël Glucksmann s’est dit défavorable à la censure du gouvernement sur le budget, mais dit comprendre la position majoritaire du groupe PS. Retrouvez…",
+     "date": "2026-12-10T21:24:21+01:00",
      "source": "",
      "image": "https://i.la-croix.com/x/2026/12/10/2610373-jean-luc-melenchon-et-marine-tondelier-lors-d-un-d.jpg"
     },
     {
-     "titre": "Procès RN : l’examen du pourvoi en cassation de Marine Le Pen « devrait se tenir » le 4 mars 2027",
-     "lien": "https://www.la-croix.com/politique/proces-rn-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210",
-     "resume": "La Cour de cassation a annoncé jeudi 10 décembre que l’examen des pourvois de Marine Le Pen dans l’affaire des assistants parlementaires du RN devrait se tenir le 4 mars 2027, sous réserve du sort des questions prioritaires de constitutionnalité déposées.",
-     "date": "2026-12-10T20:51:18+01:00",
+     "titre": "En Israël, le nouveau premier ministre Gadi Eisenkot promet de « guérir » la société",
+     "lien": "https://www.la-croix.com/international/en-israel-le-nouveau-premier-ministre-gadi-eisenkot-promet-de-guerir-la-societe-20261210",
+     "resume": "L’ancien chef d’état-major Gadi Eisenkot est devenu jeudi 10 décembre le 15e premier ministre israélien, à l’issue d’un vote de confiance qui a mis fin à deux décennies de règne de Benyamin Netanyahou. Son gouvernement de coalition promet le changement «…",
+     "date": "2026-12-10T21:18:12+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/10/2611070-l-examen-des-pourvois-en-cassation-de-marine-le-pe.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/10/2610716-gadi-eisenkot-lors-d-une-seance-parlementaire-a-la.jpg"
     },
     {
-     "titre": "Guerre en Ukraine : frappes russes à Kiev ; report de la visite de Zelensky à Paris",
+     "titre": "Guerre en Ukraine : frappes russes à Kiev… Le bilan du jeudi 10 décembre",
      "lien": "https://www.la-croix.com/international/ukraine-russie-jour-1751-point-conflit-ukrainien-poutine-aujourdhui-20261210",
      "resume": "La Russie a frappé l’un des principaux ponts de Kiev lors d’une attaque qui est toujours en cours. La visite de Zelensky à Paris prévu aujourd’hui a été reportée « d’un commun accord ». Retrouvez l’actualité de la guerre en Ukraine du jeudi 10 décembre 2026.",
-     "date": "2026-12-10T20:41:26+01:00",
+     "date": "2026-12-10T21:15:50+01:00",
      "source": "",
      "image": "https://i.la-croix.com/x/2026/12/10/2610409-des-secouristes-ukrainiens-sur-les-lieux-d-une-fra.jpg"
     },
     {
-     "titre": "Mort de Ginette Kolinka : pour Annette Wieviorka, « les générations passent, l’histoire reste »",
-     "lien": "https://www.la-croix.com/culture/mort-de-ginette-kolinka-pour-annette-wieviorka-les-generations-passent-l-histoire-reste-20261210",
-     "resume": "La fin de l’ère des témoins de la Shoah, avec notamment la mort de la survivante d’Auschwitz-Birkenau Ginette Kolinka mercredi 9 décembre, n’enlève rien à la force de leurs récits. Ils appartiennent désormais au champ de l’histoire, explique l’historienne…",
-     "date": "2026-12-10T19:57:02+01:00",
+     "titre": "Pauline et Selma, deux collégiennes qui dénoncent l’inégalité d’accès à leur médiathèque",
+     "lien": "https://www.la-croix.com/culture/pauline-et-selma-deux-collegiennes-qui-denoncent-l-inegalite-dacces-a-leur-mediatheque-20261210",
+     "resume": "Deux adolescentes de Vertou, près de Nantes, ont lancé une pétition pour s’indigner d’une décision octroyant la gratuité de la médiathèque municipale aux seuls élèves titulaires d’une mention très bien au bac ou au brevet.",
+     "date": "2026-12-10T21:14:24+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/10/2610679-l-historienne-annette-wieviorka-le-17-novembre-202.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/10/2610534-deux-jeunes-filles-de-la-ville-de-vertou-en-loire-.jpg"
     },
     {
-     "titre": "Colombie : un attentat au drone aurait manqué de peu le président Abelardo de la Espriella",
-     "lien": "https://www.la-croix.com/international/colombie-un-attentat-au-drone-aurait-manque-de-peu-le-president-abelardo-de-la-espriella-20261210",
-     "resume": "Abelardo de la Espriella, le chef de l’État colombien, assure que son hélicoptère aurait été pris pour cible par un drone chargé d’explosifs, mercredi 9 décembre 2026, dans le sud du pays. Le président n’a pas été touché mais une femme et son père sont morts.",
-     "date": "2026-12-10T19:28:21+01:00",
+     "titre": "Budget : Lecornu annonce un effort supplémentaire de 4 milliards d’euros pour 2027",
+     "lien": "https://www.la-croix.com/economie/budget-lecornu-annonce-un-effort-supplementaire-de-4-milliards-d-euros-pour-2027-20261210",
+     "resume": "Sébastien Lecornu a annoncé jeudi 10 décembre un effort budgétaire supplémentaire de 4 milliards d’euros pour 2027, portant le total à 58 milliards, avant d’affronter deux motions de censure déposées par la gauche.",
+     "date": "2026-12-10T21:13:01+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/10/2610674-le-president-colombien-abelardo-de-la-espriella-ar.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/10/2611124-le-premier-ministre-sebastien-lecornu-a-annonce-je.jpg"
     }
    ],
    "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
@@ -196,52 +196,52 @@
    },
    "articles": [
     {
-     "titre": "L'OM concède son premier match nul de la saison face au Celta Vigo",
-     "lien": "https://www.lequipe.fr/Football/Actualites/L-om-concede-son-premier-match-nul-de-la-saison-face-au-celta-vigo/1749948#at_medium=RSS_feeds",
-     "resume": "Les Marseillais ont concédé leur premier nul de la saison, ce jeudi en Liga Europa contre le Celta Vigo (1-1), dans un Vélodrome vide. Ils sont désormais vingtièmes au classement.",
-     "date": "2026-12-10T20:39:55+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/igor-paixao-unique-buteur-de-l-om-sur-penalty-c-mahoudeau-l-equipe/1500000002673170/196:181,1729:1203-828-552-75/81ac2.jpg"
-    },
-    {
-     "titre": "« Quitter le navire en pleine mer, sur un claquement de doigts, ça me gêne » : à Toulouse, le probable départ d'Olivier Cloarec à Rennes ne passe pas",
-     "lien": "https://www.lequipe.fr/Football/Article/-quitter-le-navire-en-pleine-mer-sur-un-claquement-de-doigts-ca-me-gene-a-toulouse-le-probable-depart-d-olivier-cloarec-a-rennes-ne-passe-pas/1749947#at_medium=RSS_feeds",
-     "resume": "La situation d'Olivier Cloarec, le président du TFC, en partance pour Rennes, pose questions à Toulouse. Certains comprennent ce choix, d'autres moins. En attendant, le dirigeant est toujours là.",
-     "date": "2026-12-10T20:31:30+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/olivier-cloarec-est-president-de-toulouse-depuis-juillet-2025-f-lancelot-l-equipe/1500000002673164/0:0,2000:1333-828-552-75/799b6.jpg"
-    },
-    {
-     "titre": "La composition de Monaco à Brighton en Ligue Conférence : Filipe Luis fait un peu tourner, Soubeir titulaire et Sané sur le banc",
-     "lien": "https://www.lequipe.fr/Football/Actualites/La-composition-de-monaco-a-brighton-en-ligue-conference-filipe-luis-fait-un-peu-tourner-soubeir-titulaire-et-sane-sur-le-banc/1749944#at_medium=RSS_feeds",
-     "resume": "L'entraîneur brésilien aligne le jeune Anis Soubeir (19 ans) pour le déplacement à Brighton, ce jeudi soir (21h). En revanche, pour la deuxième fois de la saison seulement, Sadibou Sané va démarrer sur le banc.",
-     "date": "2026-12-10T20:11:55+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/anis-soubeir-avait-deja-ete-titularise-lors-du-match-a-strasbourg-1-1-le-12-septembre-a-utz-l-equipe/1500000002673158/253:172,1879:1257-828-552-75/843d7.jpg"
-    },
-    {
-     "titre": "Incidents OM-Levski : le supporter marseillais mis en examen placé en détention",
-     "lien": "https://www.lequipe.fr/Football/Actualites/Incidents-om-levski-le-supporter-marseillais-mis-en-examen-place-en-detention/1749942#at_medium=RSS_feeds",
-     "resume": "D'abord placé sous contrôle judiciaire, le supporter marseillais mis en examen dans le cadre de l'enquête sur les violences commises lors d'OM-Levski est désormais en détention, à Luynes.",
-     "date": "2026-12-10T20:04:23+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/le-velodrome-le-soir-du-match-le-26-novembre-dernier-p-lahalle-l-equipe/1500000002673156/0:0,2000:1333-828-552-75/58820.jpg"
-    },
-    {
-     "titre": "Cette fois, c'est la bonne : après 16 ans à se tourner autour, Tyson Fury et Anthony Joshua vont enfin s'expliquer sur le ring",
-     "lien": "https://www.lequipe.fr/Boxe/Article/Jamais-face-a-face-depuis-seize-ans-les-deux-lourds-britanniques-tyson-fury-et-anthony-joshua-s-affrontent-enfin-un-titre-mondial-a-la-cle/1749893#at_medium=RSS_feeds",
-     "resume": "Depuis 2010, les carrières des lourds anglais Tyson Fury et Anthony Joshua se croisent. Après avoir failli se rencontrer plusieurs fois, ils se retrouveront enfin pour un titre mondial WBA vacant, dans la nuit de vendredi à samedi, sur le ring du…",
-     "date": "2026-12-10T20:00:00+01:00",
+     "titre": "Grâce à un doublé d'Edan Diop, Monaco rattrape Brighton et reste leader de la Ligue Conférence",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Grace-a-un-double-d-edan-diop-monaco-rattrape-brighton-et-reste-leader-de-la-ligue-conference/1749992#at_medium=RSS_feeds",
+     "resume": "Alors qu'elle était menée 2-0 sur la pelouse de son dauphin, l'AS Monaco a arraché le nul ce jeudi sur la pelouse de Brighton (2-2) grâce à un doublé d'Edan Diop. Le club du Rocher conserve son siège de leader avant la dernière journée.",
+     "date": "2026-12-10T23:00:38+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Composition de l'OL : Rémy Descamps et Rémi Himbert titulaires contre l'Union Saint-Gilloise en Ligue Europa",
-     "lien": "https://www.lequipe.fr/Football/Actualites/Composition-de-l-ol-remy-descamps-et-remi-himbert-titulaires-contre-l-union-saint-gilloise-en-ligue-europa/1749940#at_medium=RSS_feeds",
-     "resume": "L'habituelle doublure dans le but Rémy Descamps est titulaire avec l'OL, ce jeudi au Groupama Stadium, pour affronter l'Union Saint-Gilloise (21h) en Ligue Europa. Rémi Himbert débute devant.",
-     "date": "2026-12-10T19:59:02+01:00",
+     "titre": "Lyon laisse échapper la victoire contre l'Union Saint-Gilloise et s'éloigne du top 8",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Lyon-laisse-echapper-la-victoire-contre-l-union-saint-gilloise-et-s-eloigne-du-top-8/1749990#at_medium=RSS_feeds",
+     "resume": "Après une vilaine première demi-heure, l'OL a su hausser son niveau pour prendre l'avantage, avant de concéder un nul qui hypothèque ses chances de se qualifier directement pour les huitièmes de finale.",
+     "date": "2026-12-10T22:57:34+01:00",
      "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/remi-himbert-va-connaitre-sa-troisieme-titularisation-de-la-saison-s-mantey-l-equipe/1500000002673152/0:0,2000:1333-828-552-75/874ff.jpg"
+     "image": "https://medias.lequipe.fr/img-photo-jpg/corentin-tolisso-et-kail-boudache-les-deux-buteurs-du-jour-a-martin-l-equipe/1500000002673266/0:0,2000:1333-828-552-75/e2213.jpg"
+    },
+    {
+     "titre": "Provence Rugby domine Brive avec le bonus offensif et conforte sa 2e place de Pro D2",
+     "lien": "https://www.lequipe.fr/Rugby/Actualites/Provence-rugby-domine-brive-avec-le-bonus-offensif-et-conforte-sa-2e-place-de-pro-d2/1749989#at_medium=RSS_feeds",
+     "resume": "Dans un match décousu et globalement maîtrisé, Provence Rugby a remporté le choc de la 14e journée de Pro D2 avec le bonus offensif contre Brive (48-20) ce jeudi soir, et a conforté sa 2e place du Championnat. Le CAB a été beaucoup trop indiscipliné (4…",
+     "date": "2026-12-10T22:57:25+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Orléans enchaîne face à Caen (4-2), qui enchaîne une troisième défaite en Ligue 3",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Orleans-enchaine-face-a-caen-4-2-qui-enchaine-une-troisieme-defaite-en-ligue-3/1749988#at_medium=RSS_feeds",
+     "resume": "Orléans s'est imposé ce jeudi soir face à Caen (4-2), infligeant au SMC sa troisième défaite de rang en Ligue 3, la quatrième toutes compétitions confondues.",
+     "date": "2026-12-10T22:54:33+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Philadelphie vit toujours dans la foulée de Rocky",
+     "lien": "https://www.lequipe.fr/Boxe/Article/Grand-recit--le-personnage-de-stallone-symbolise-philadelphie-une-ville-de-durs-au-travail-d-outsiders-immersion-au-coeur-de-la-rocky-run/1749131#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-10T22:50:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Lucas Pinheiro Braathen peut-il être le poil à gratter de Marco Odermatt dans la course au gros globe de cristal ?",
+     "lien": "https://www.lequipe.fr/Ski/Actualites/Lucas-pinheiro-braathen-peut-il-etre-le-poil-a-gratter-de-marco-odermatt-dans-la-course-au-gros-globe-de-cristal/1749987#at_medium=RSS_feeds",
+     "resume": "Leader du classement général de la Coupe du monde de ski alpin avant le slalom géant de Val-d'Isère disputé ce samedi, Lucas Pinheiro Braathen s'affirme comme le principal outsider à Marco Odermatt dans la course au gros globe. Jusqu'à pouvoir le battre ?",
+     "date": "2026-12-10T22:47:16+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/lucas-pinheiro-braathen-est-l-actuel-porteur-du-dossard-rouge-de-leader-du-classement-general-s-boue-l-equipe/1500000002673248/0:0,2000:1333-828-552-75/c0729.jpg"
     }
    ],
    "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
@@ -254,44 +254,24 @@
    "sous_titre": "Les informations les plus importantes, partout dans le monde",
    "items": [
     {
+     "titre": "En images, Gadi Eisenkot devient premier ministre d’Israël après avoir été officiellement investi",
+     "lien": "https://www.lemonde.fr/international/video/2026/12/10/en-images-gadi-eisenkot-devient-premier-ministre-d-israel-apres-avoir-ete-officiellement-investi_6820395_3210.html",
+     "resume": "Après un vote de confiance, Gadi Eisenkot accède au poste de premier ministre d’Israël. Il forme un « gouvernement d’urgence » pour remplacer celui du premier ministre sortant.",
+     "date": "2026-12-10T23:17:58+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/10/278/0/3337/1668/644/322/60/0/87f0cde_ftp-1-snxd8tstu2et-b26de5cda0ca44c385b80df576755657-6-5b1690b0500c4125a3a22c799e334f38.jpg",
+     "reprises": 14,
+     "score": 56.1
+    },
+    {
      "titre": "EN DIRECT, guerre en Ukraine : un pont touché à Kiev lors d’une attaque russe",
      "lien": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-un-pont-touche-a-kiev-lors-d-une-attaque-russe_6818765_3210.html",
      "resume": "« Un impact a été signalé sur le pont du Sud. L’attaque contre la capitale se poursuit », a annoncé le maire de la ville, Vitali Klitschko.",
      "date": "2026-12-10T21:00:53+01:00",
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2026/12/10/626/0/5750/2875/644/322/60/0/d24d445_ftp-1-7u58rb2y2kjz-2026-12-10t133431z-1654994366-rc2z4pa6hhsd-rtrmadp-3-ukraine-crisis-attack-zaporizhzhia.JPG",
-     "reprises": 10,
-     "score": 18.6
-    },
-    {
-     "titre": "REPLAY : Benjamin Netanyahu s'adresse à la Knesset avant le vote sur le gouvernement Eisenkot",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261210-replay-benjamin-netanyahu-s-adresse-%C3%A0-la-knesset-avant-le-vote-sur-le-gouvernement-eisenkot",
-     "resume": "Revivez la prise de parole du Premier ministre israélien Benjamin Netanyahu à la Knesset le jeudi 10 décembre 2026 alors que Gadi Eisenkot a réussi à trouver un accord de coalition pour former un gouvernement.",
-     "date": "2026-12-10T18:19:14+01:00",
-     "source": "france24.com",
-     "image": "https://s.france24.com/media/display/d9c2638a-f4ba-11f1-98b3-f11af202405b/w:1024/p:16x9/FR-20261210-170355-173622-CS.jpg",
-     "reprises": 5,
-     "score": 17.02
-    },
-    {
-     "titre": "Allemagne : l’AfD, à peine au pouvoir en Saxe-Anhalt, attaque l’audiovisuel public",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/10/allemagne-l-afd-a-peine-au-pouvoir-en-saxe-anhalt-attaque-l-audiovisuel-public_6820378_3210.html",
-     "resume": "Deux jours après son investiture à la tête du Land d’ex-RDA, le dirigeant AfD Ulrich Siegmund a annoncé que son groupe au parlement régional avait déposé une motion prévoyant la résiliation des contrats avec les médias publics, conformément à sa promesse de…",
-     "date": "2026-12-10T19:03:51+01:00",
-     "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/10/196/0/7856/3928/644/322/60/0/e4be986_ftp-1-u5bpd7krtwzl-dec0a3b516334089abeef6d0691d3d4c-0-63afa2b38b1e4e588b7c9ae07dad28ff.jpg",
-     "reprises": 5,
-     "score": 10.03
-    },
-    {
-     "titre": "La Nobel de la paix Navanethem Pillay rappelle aux chefs d’Etat qu’il n’y a pas d’immunité pour les crimes de guerre et les génocides",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/10/la-nobel-de-la-paix-navanethem-pillay-rappelle-aux-chefs-d-etats-qu-il-n-y-a-pas-d-immunite-pour-les-crimes-de-guerre-et-les-genocides_6820371_3210.html",
-     "resume": "L’avocate sud-africaine a profité de la cérémonie de remise du prix Nobel de la paix, qui s’est tenue jeudi 10 décembre à Oslo, pour dénoncer les attaques répétées contre la justice internationale et la paix.",
-     "date": "2026-12-10T18:47:56+01:00",
-     "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/10/720/0/8640/4320/644/322/60/0/7c4a377_ftp-1-4kqskk5kisqp-869dd4ee09b3418bbcbeed2d5a86cdc6-1-730ddd57ee34488389f5c4b88f3fa3f2.jpg",
-     "reprises": 4,
-     "score": 9.54
+     "reprises": 6,
+     "score": 10.58
     },
     {
      "titre": "Emmanuel Macron dresse le bilan de son action en matière de défense et appelle à un « effort de transformation existentiel de nos armées »",
@@ -300,18 +280,38 @@
      "date": "2026-12-10T16:06:05+01:00",
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2026/12/10/458/0/5501/2750/644/322/60/0/2baf222_ftp-1-cra1incb5kmt-2026-12-10t105633z-60238977-rc2y4pajzovh-rtrmadp-3-france-defence-macron.JPG",
-     "reprises": 3,
-     "score": 7.68
+     "reprises": 4,
+     "score": 8.97
     },
     {
-     "titre": "Le président colombien dénonce un attentat dirigé contre son hélicoptère",
-     "lien": "https://www.franceinfo.fr/monde/le-president-colombien-denonce-un-attentat-dirige-contre-son-helicoptere_8323881.html#xtor=RSS-3-%5Bmonde%5D",
-     "resume": "Le président colombien, Abelardo de la Espriella, a annoncé qu’une attaque au drone visant son hélicoptère avait fait un mort et un blessé grave, lors d’un déplacement dans le sud-ouest du pays, mercredi 9 décembre. L’attaque s’est produite à Pasto, près de…",
-     "date": "2026-12-10T17:15:06+01:00",
-     "source": "franceinfo.fr",
-     "image": "https://www.franceinfo.fr/pictures/t4-OZWGggVFS_-uhud-u9uKGeWU/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/10/6b1ad00829575031752111.jpg",
+     "titre": "Russie: face à la presse et aux Russes, Vladimir Poutine réaffirme ses objectifs en Ukraine",
+     "lien": "https://www.rfi.fr/fr/europe/20261210-russie-face-%C3%A0-la-presse-et-aux-russes-vladimir-poutine-r%C3%A9affirme-ses-objectifs-en-ukraine",
+     "resume": "Contrairement à 2025 et pour le 25ᵉ anniversaire de ce rendez-vous retransmis en direct où journalistes et simples citoyens sont appelés à interroger le président russe, la sobriété cette année était de mise.",
+     "date": "2026-12-10T18:27:24+01:00",
+     "source": "© AP",
+     "image": "https://s.rfi.fr/media/display/7fd14214-f4a7-11f1-b8b1-af8654021c81/w:1024/p:16x9/AP26344488096774.jpg",
+     "reprises": 3,
+     "score": 7.73
+    },
+    {
+     "titre": "Vladimir Poutine feint de répliquer à l’Europe : « Il ne faut pas nous traiter comme des citoyens de seconde zone »",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/10/vladimir-poutine-feint-de-repliquer-a-l-europe-il-ne-faut-pas-nous-traiter-comme-des-citoyens-de-seconde-zone_6820381_3210.html",
+     "resume": "Lors de sa traditionnelle mise en scène télévisée de fin d’année, le chef du Kremlin a réagi aux propos qu’auraient prétendument tenus Emmanuel Macron et Andy Burnham sur la Russie. Faisant fi des démentis de Paris et de Londres, il en a profité pour faire…",
+     "date": "2026-12-10T19:40:16+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/10/506/0/7612/3806/644/322/60/0/4909f67_ftp-1-v8yltuwakhpp-2026-12-10t144432z-1774962614-rc205paaszqd-rtrmadp-3-russia-putin.JPG",
+     "reprises": 3,
+     "score": 7.43
+    },
+    {
+     "titre": "Allemagne : l’AfD, à peine au pouvoir en Saxe-Anhalt, attaque l’audiovisuel public",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/10/allemagne-l-afd-a-peine-au-pouvoir-en-saxe-anhalt-attaque-l-audiovisuel-public_6820378_3210.html",
+     "resume": "Deux jours après son investiture à la tête du Land d’ex-RDA, le dirigeant AfD Ulrich Siegmund a annoncé que son groupe au parlement régional avait déposé une motion prévoyant la résiliation des contrats avec les médias publics, conformément à sa promesse de…",
+     "date": "2026-12-10T19:03:51+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/10/196/0/7856/3928/644/322/60/0/e4be986_ftp-1-u5bpd7krtwzl-dec0a3b516334089abeef6d0691d3d4c-0-63afa2b38b1e4e588b7c9ae07dad28ff.jpg",
      "reprises": 4,
-     "score": 6.29
+     "score": 7.37
     }
    ],
    "a_traduire": []
@@ -322,44 +322,34 @@
    "sous_titre": "Modèles, entreprises, régulation, recherche",
    "items": [
     {
-     "titre": "Après les « architectes de l’IA », le Time couronne Dario Amodei comme seul maître d’œuvre",
-     "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTzVNelhyeEFzdFczY0lVRkRWZzZNekVyR0VXNUpKeHFabm5hTUpxN1RVUWk1U3dkNEppSWRrTFVTSjBLSHhueXlEM2hEUktvQ1lrbW95R2xXWWdpUWRFeEZPUWlRV2RTdjgwYlJDWnZ0NTFCSDNkVFFmVmRSdkowUXJBTnZicjZ6QmZ2WFI1ZmZkeHhYUnRXZi1weXY1OHBsc2lWbUJmc1Q2WlpDTllWdzFuRVhrN05qYTFWbDRrX3duQ1NHS2tKR3hvcGtxd1ZmOEE4MnVwcVVOTHAzM3c?oc=5",
+     "titre": "Dario Amodei, patron d’Anthropic, nommé « personnalité de l’année » par le magazine « Time »",
+     "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTERHLXRsNFJwQ05ramJiWV93bVlDcUFPV3ZaRDVpWkRYRzRjaExzVEppd0RCQm1fX3YxaU5UUmpHMTFkVFB0TXJ1aHBXOVR3NV9oMUtITEVPLTMyRmhMUEplLVBXN0hXcXZRSHhYYWVqSW40aU10eGdwajVPNy1ZMTZJd1JEbUZ0QzJzUk0tWDBScUd3cTFzMFNBZzl4VXA1R2cteDVjQzZ2UmlmMnVVbkNOVlBDdEF6NHNBeG9DMU1jd2V5NmRKWU9qYjgxNWllNmcxTTlFSTlrc09OUzhIMFA4ejZaZlVRSVBRNg?oc=5",
      "resume": "Anthropic a lancé le 9 décembre 2026 Explore, une page qui rassemble les artefacts partagés au sein d'une entreprise, ainsi qu'une vitrine publique. Les utilisateurs peuvent y reprendre une création existante pour en faire leur propre version.",
-     "date": "2026-12-10T16:57:00+01:00",
-     "source": "MacGeneration",
+     "date": "2026-12-10T16:51:07+01:00",
+     "source": "Le Monde.fr",
      "image": null,
-     "reprises": 17,
-     "score": 36.8
+     "reprises": 15,
+     "score": 29.68
     },
     {
-     "titre": "Intelligence artificielle : Emmanuel Macron appelle l'armée à s'adapter au « cinquième âge de la guerre",
-     "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOS3dnX1lNQ25sZmc2dmtzcjRTSTJzRUFrUTFBdHYyVTJWMlp2NTd0SDBGUDdQRk1fbnJfLW5sX3VaQ1hTMVFZMGptY25zcXNvQjc0NmVDTjc0d1lOMHo3ZlNLWllaZGpOWndZTHg2UXlpdl9sSG9laVRwdjFwTVlBTlNkZHhINzlseWhGdk5JTTc4Y3VqdkdzX3dGQ3kyZzZHQk02RVh5TS1iN085UFNHNE5BVnBhcmFWZ1FSblRiNzBWc2dHVmRabG1hS2V5ZVhFTG4tTUdETWlUZw?oc=5",
+     "titre": "Drones, robots, intelligence artificielle : comment la technologie transforme la guerre en Ukraine",
+     "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOMDdLTmt2MFdzSGdxclVDSE56OF9BaUVxRXZ6Umt3cGxIVlVuWWdfbm1YeVRWTzhBd3N1d2tfTUIyVkw2aDJZTkNWa2tvOXJqRWZiUGxMYUZlMnVqQkVEVzgwdHg0NlVUQ1lnVm1MMFQzMGFiYTJvcHFYbGgyMlh6bE5aS01iQ0hYM3RSUktZUXVBTkhhNUlzQlRudkpqOHN4VEtST1d2RV9GR3o5dGwteWRIQjQ3WXVnaE9GYkxnc2NONV9FN3NRRTQ5M0kxMnJlWEt3UlAwYUhsdmo0LV9ralZRbmh4YXNacERsQ1V1Qm5IUDF6alFOSjVuMFlXcTRx?oc=5",
      "resume": "",
-     "date": "2026-12-10T18:00:02+01:00",
-     "source": "Les Echos",
+     "date": "2026-12-10T17:59:02+01:00",
+     "source": "franceinfo",
      "image": null,
-     "reprises": 10,
-     "score": 19.52
+     "reprises": 9,
+     "score": 17.34
     },
     {
      "titre": "OpenAI dévoile les consommations de ChatGPT en pleine fronde contre les datacenters…",
      "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU21iWkFWWEd3b2o1YXpYdE1Ccld1N3Z0cDlVZ3VreGJRZEdlZGp4SUo0T0d2WkZ2UmktM2lTalNpOVlrTmZpUUZ0ZUdqb2FlVVBQN1R4ZXdhQ0JGY2ZnSGF0ejl3RTlzSEhwVlN0V2g2S3VWVkdpZGlzUUt2dl9lem9lNGdYYXZLdDd3?oc=5",
-     "resume": "",
+     "resume": "OpenAI publie ses propres mesures de l'eau et de l'électricité consommées par ChatGPT et Codex. En moyenne, une requête consomme un peu moins d'un millilitre d'eau dans un data center et environ 11 mL pour produire l'électricité sur les sites américains. On…",
      "date": "2026-12-10T18:42:52+01:00",
      "source": "ITforBusiness.fr",
      "image": null,
-     "reprises": 4,
-     "score": 7.23
-    },
-    {
-     "titre": "IA : OpenAI livre des chiffres sur l’empreinte environnementale de ChatGPT",
-     "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOSnM2UERUOC13TWlFcmdfTmxJSFp5a3JHLVZZVzJXUnZkN3g4cUY4X25zaWRobUs5QXNnajhDSHU1cjJrQVMtN0hxY0N2UWFSRHpTN29MZHlrZ2RGZTRuSmpORUhFcVpHZVJ2ZmZSU2QzVV8tS0hGUEFUOUY0blFXWkZjYkVHZ0FUUkhTVlVkSmtDLWVYWGUtLU8tOGtQbHFlOURiSGpzSmd2THk3RWdnLTZRb1dBaWZFSmx6VVgtNDgzMGhHb0NHaGduTHY4TnhYUFRWenh3OVRBaElPTnpyNURnNFBsOEVWVW8wVFB5S3EzYldLeEpmSDlrdElBNHdQRkpDWA?oc=5",
-     "resume": "OpenAI publie ses propres mesures de l'eau et de l'électricité consommées par ChatGPT et Codex. En moyenne, une requête consomme un peu moins d'un millilitre d'eau dans un data center et environ 11 mL pour produire l'électricité sur les sites américains. On…",
-     "date": "2026-12-10T02:24:17+01:00",
-     "source": "Le Monde.fr",
-     "image": null,
-     "reprises": 4,
-     "score": 7.11
+     "reprises": 7,
+     "score": 12.96
     },
     {
      "titre": "Eau, électricité… OpenAI révèle ce que consomme ChatGPT pour chaque requête",
@@ -369,10 +359,30 @@
      "source": "Les Echos",
      "image": null,
      "reprises": 3,
-     "score": 5.09
+     "score": 4.96
+    },
+    {
+     "titre": "Nscale suspend un data center géant dédié à Anthropic L'arrêt du chantier révèle les difficultés de financemen",
+     "lien": "https://news.google.com/rss/articles/CBMizANBVV95cUxQaV84Z2dhVHg0bVVXV0lZSWZZbk5heFFjLTJTR0VvWkRmQnhRdWRqZFdqdVFSNUNpOXhiSWkyUlZZb1cwN0pfd25nMHEzSFRTaGROOG9FMi1aOTUxM1N4RjFaS21NV0pPLWpoQkJTUHprOFVsSXNzT2kxcGF3YzFtMUs3aWlHekluT1NyUC1sTmZCRjJKNWE2QmdMQzJ0VkpIMUZSN0dFOHlsYm4zUElOa1MydlY0WWRqdTllUzhSRHItUm9vS2NxTHpFY0lQbVR5OWhqYjFTT0hwVVh5MWswVjN2NzR3VDRta3BrRkhUdlpGMlVmcTYtXzlPSnRrR1JCS1FHTXViQWthQkpQSC1Fekw2QUlMOUVmUkZlSktzOW54d0xnWjd5TGIwTXN6Sm9ZaWFIMlhoUDlLOHl6cWl6S1pqZXZtRXBIcEllMGZhR1pyUHlwWEQyS19pZkZiX3owektmbF84am5KRGp0bkxNUDJpRHZVcS1VeGFvNkhIOTc3bk1vNnJRWnpJbWtQdnVaLTY1VXBhT1lpWEhacjNVMllHY0xuR2l0WXRISElVNDJqVmowcWVDZk9QNVhUTkhudGRzZkJZQ1dBeDI50gHSA0FVX3lxTE4tTmp1cFZ5NlRoVjFlLURucFJWZV9NQVBwMU95N2ZudzdFVW9zcXVZcUVBOGcwNjJrSVMyTEIzRXQ1VGZ1a2pYOTFfdkNpTWYwQWRCOTRaRFg1RjZZX2pLS3VLQVpBRy03OVRMM1R6eU9PTDNrUUdGamxxMXZaZUVSc0FlVGVzYlRBeUZqaEhySGxKQS1XcDM1YWRGUzB2blMwLTZCT0k3MDZuVnptRVhnMnY3VmRRbGxrY29jRmVCUW9oZV92blNsV2R3eHVtQ1kzd2hpdzFmb2t3OVVfQmdCN1Jxdjd0MlhfNDZmS3NDbFk0dTVNT3hEUFlpQUJsRTF5TXVyMVFKTFQwdGdsYVYwQVBoc0VJanppVmQzYjluSTNXejNOcWRraWE2MnF2VVNxaHl5Nm5NMThqYldsWWZtbjAtSVIzMG0tMnBzaTBDaUhaVW4zNFZqY0dTZjdCcTVlZlBrdC1sQkFXSVVndDlUWVNLd3VzQWxuemdkMGhFMlNVSmFaNWVGeVhIUEhFRE9PYTBEcFFxRUU3cGJTS2labkFqVkVPY2JTeEs3RTZnZDRqOVlHTkt6VlE1bU9TR3FaUmNMT0hHVkkwOFV5REVKS0E?oc=5",
+     "resume": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+     "date": "2026-12-10T21:22:00+01:00",
+     "source": "Boursorama",
+     "image": null,
+     "reprises": 2,
+     "score": 3.16
     }
    ],
    "a_traduire": [
+    {
+     "titre": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+     "lien": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+     "resume": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of…",
+     "date": "2026-12-10T22:28:16+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 2,
+     "score": 6.19
+    },
     {
      "titre": "Google is rolling out its Gemini AI agent for work",
      "lien": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
@@ -381,47 +391,37 @@
      "source": "theverge.com",
      "image": null,
      "reprises": 2,
-     "score": 5.5
+     "score": 5.07
     },
     {
-     "titre": "Google’s new Gemini transcription models are built right into the app",
-     "lien": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-     "resume": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000…",
-     "date": "2026-12-10T20:29:32+01:00",
+     "titre": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+     "lien": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+     "resume": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by…",
+     "date": "2026-12-10T22:59:56+01:00",
      "source": "theverge.com",
      "image": null,
      "reprises": 1,
      "score": 1.59
     },
     {
-     "titre": "Dario Amodei, CEO d'Anthropic, sacré Person of the Year 2026 par TIME",
-     "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRzNpWlFwNVFnYVhvSkotUHRuVUEtRjhpTkhFaUREVEtLNjVWcXJKZ19zMlBDUEsyMkt1Q3c0a19uUUFQMDdiUmxxUloyVFBVWE00dzFjNkdieUJkdW95S1dtM2h6RllZOHhOaS1nY1pUYl9oSXZTc1NJclFPRzZRcGVMTG1ONW1SSXdwNGhnSERSZFZySWI4VHN3cGZ5bk1TVzU0?oc=5",
-     "resume": "",
-     "date": "2026-12-10T14:25:04+01:00",
-     "source": "Euronews.com",
-     "image": null,
-     "reprises": 1,
-     "score": 1.49
-    },
-    {
-     "titre": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-     "lien": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-     "resume": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-     "date": "2026-12-10T16:20:13+01:00",
-     "source": "techcrunch.com",
-     "image": null,
-     "reprises": 1,
-     "score": 1.39
-    },
-    {
      "titre": "Opinion: “I’m Not Sure I Put OpenAI in the Likely Survivor List.” That’s a Big Problem for Microsoft",
-     "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ1J0c1V1VVlENWdReVJxSGR3N3NnZFFfcldUQ1NTekdLU2hKN3U0QndZNjhhX19tYjV5MEt6T3ZSTmpZWG13ek1jaDlSOEp1Szlja3BUZXNpU1UwLVJUbWRqNTdmSEU0emZtQ3hlTEQyRkJ0cmlfM2hZYjd3ZTl3emNsSFF3eGMzNThBMWRPSEJvWTQ?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZVN3aGFxcVNEMXVid1pFRUZ0Snpyemw0SXRPdWxodkhBXzJDRDd0QldpTnROSE0wQ0JsTm9pOTd0TUh5WWg5ck9SY3BkY1lISDI3Wmh0ZFdjbHdweS0yZ3BrWjQ1MlU5YV92WkhMZEZ3MU9Wei1XdnJhVm0tSUZ5TEE3aktSYjRPQjBERDRzVVRvdw?oc=5",
      "resume": "",
-     "date": "2026-12-10T14:57:02+01:00",
+     "date": "2026-12-10T21:48:45+01:00",
      "source": "TIKR.com",
      "image": null,
      "reprises": 1,
-     "score": 1.37
+     "score": 1.57
+    },
+    {
+     "titre": "Cerebras Sinks 13% in a Week as OpenAI Reportedly Trails Its Revenue Target. Time to Sell, or Load Up?",
+     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcWtrWVR0TXJWN0NLeThFNy1nR1Y4RWEweThGZ2Z6dkxWVUVNRTJIQlRZakxoZm5uOHI5djhoRUtoSF9MUG10Ulg3ZnQxQnIxNjVWWVBHSVMzVDBaTTF6ZlNlUTB3YThPZ1RPMFRtemRuWHJzY2RrSmRqaVhtbGptd2tWV1JUbUh6SUZwYVVkUy1VQjcyb19xcjhGYXFwQWdiVVoxZ1dxZWY3dk5QLUpCYVJabjNkOHVGQW9kUnVlMlZVQjVJY2c?oc=5",
+     "resume": "",
+     "date": "2026-12-10T21:43:59+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.44
     }
    ]
   },
@@ -437,8 +437,8 @@
      "date": "2026-12-10T16:53:52+01:00",
      "source": "Le Club des Juristes",
      "image": null,
-     "reprises": 45,
-     "score": 93.8,
+     "reprises": 46,
+     "score": 94.09,
      "libertes": true
     },
     {
@@ -446,10 +446,10 @@
      "lien": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQblpjMnVyT1VlbWl5aGlSVnFLUFF0dGZ4Wkdfa3V6UGpsdEtjNHhGNUc4SW80WktwbE9LaDRXWUxHTUQ0MDZpOGRIUWZyQTZnUWdsTDFEYkl5V05aa0syWWlLZVVISmJHd2NBR2U0SUVOaUhjdTJ5VDRrLVBZWF9sTU5PTVlZZ2RGNmZjMzlmS2hQc2VGWXduOFZOd2EyX0lCWExMd3NIcUI2bTRFZ0hWa0FUZGdPeHlyVERZekl4eGNyNVhXWHB4VTlUMi1TbGZQYjZDMDBwTU44eVZpUWFqNGptenFfSWZFWkhaOHBVZmtoNC05WW5qdzlPZGhsNTNsSkEwNGVIMWdITGRxVmI1N1JVSUJzaU9ZbURfcGxVOWhtSUp2RU54ODVDN29PWHR3d1pFTUozbnktUUdDLVVYdTlDU3NRMFdOYVB1bVRHUG1EVHRYSmhzTGJCanVscngwaUs4d1FVa19SM3YxU1libmRMWEJHLXhrd2s5UnU3c1k3THh0c202aTR5Nzd0ZW8td3RV?oc=5",
      "resume": "",
      "date": "2026-12-10T11:42:22+01:00",
-     "source": "Franceinfo",
+     "source": "franceinfo",
      "image": null,
      "reprises": 4,
-     "score": 13.23,
+     "score": 13.06,
      "libertes": true
     },
     {
@@ -460,18 +460,7 @@
      "source": "Conseil constitutionnel",
      "image": null,
      "reprises": 1,
-     "score": 5.78,
-     "libertes": true
-    },
-    {
-     "titre": "Liberté d'expression et coupures d'électricité : la Cour de cassation annule la condamnation au pénal d'un militant CGT",
-     "lien": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16TzZuR0pyM3VuSE1PQjZQOG1LNi1BRG94MnNQN0l6Y1gyUC1nTGhMcHFZRDd5aHp2MGd6dGp3NU54TEhTRmRENzlOQWZldw?oc=5",
-     "resume": "",
-     "date": "2026-12-10T18:48:00+01:00",
-     "source": "AEF info",
-     "image": null,
-     "reprises": 2,
-     "score": 4.84,
+     "score": 5.72,
      "libertes": true
     },
     {
@@ -482,7 +471,7 @@
      "source": "Académie de Nantes",
      "image": null,
      "reprises": 2,
-     "score": 3.51,
+     "score": 3.53,
      "libertes": true
     },
     {
@@ -493,7 +482,18 @@
      "source": "Les pros de la petite enfance",
      "image": null,
      "reprises": 2,
-     "score": 3.39,
+     "score": 3.22,
+     "libertes": false
+    },
+    {
+     "titre": "Indre : le Conseil d’État valide définitivement le plan social des ex-jantes Imperiales Wheels",
+     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVWpUV0NxWG1pVDMxcEhEUmJlel82ZHNsalFjNUJqdUJkZmxOaWZlckRlRFRzUzVnUGdmc0w1UEhYOUlLQmdVQmQ4amdaeXZtS3lEQnRkWnJoQ3N6MTVvbWxpdmFOdVdwdmZQVFRWMGNHSFVIdHl2dUVWVWh0LXd0RTI4NV9aejFtekUwQmVPWkpHeXlmdU9fQ0xza1JfUXJvOVZzdUZ1TWE1eFFYWWkybjJ3WVhqcjcya0UxQk5tbXozd2M?oc=5",
+     "resume": "",
+     "date": "2026-12-10T22:38:22+01:00",
+     "source": "Seven Radio",
+     "image": null,
+     "reprises": 2,
+     "score": 3.21,
      "libertes": false
     }
    ],
