@@ -1,0 +1,503 @@
+{
+ "date": "2026-12-12",
+ "genere": "2026-12-12T00:19+01:00",
+ "journaux": [
+  {
+   "id": "figaro",
+   "nom": "Le Figaro",
+   "couleur": "#163860",
+   "une": {
+    "fichier": "unes/figaro.jpg",
+    "date": "2026-12-12",
+    "source": "https://static.milibris.com/thumbnail/issue/01637e38-9d3c-4ef3-af90-d7ef4366ad51/front/catalog-cover-large.jpeg"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : Lisnard-Philippe, l’entrepreneur cannois et l’énarque normand, ou le duel de deux styles derrière la bataille des droites",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-lisnard-philippe-l-entrepreneur-cannois-et-l-enarque-normand-ou-le-duel-de-deux-styles-derriere-la-bataille-des-droites-20261211",
+     "resume": "RÉCIT - Au-delà de leurs divergences de fond, les maires du Havre et de Cannes, tous deux issus de LR, cultivent des personnalités très différentes. Souci de la nuance pour l’un, jugé trop « techno » ; franc-parler pour l’autre, accusé de verser dans la…",
+     "date": "2026-12-11T23:02:41+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1910x1075_crop/2026/12/11/c8f94cb67b678d8465f9a914b3b33407a3ad0498d998fc22eb8a85a488c5214f.jpg"
+    },
+    {
+     "titre": "Présidentielle 2027 : à Lyon, David Lisnard veut faire la démonstration de sa force militante",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-a-lyon-david-lisnard-veut-faire-la-demonstration-de-sa-force-militante-20261211",
+     "resume": "DÉCRYPTAGE - Trois jours après « L’Heure de vérité », le candidat de Nouvelle Énergie tiendra un grand meeting dans la capitale des Gaules. Une nouvelle étape alliant rencontre avec le « pays réel » et pédagogie de son projet.",
+     "date": "2026-12-11T18:52:45+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2984x1679_crop/2026/12/11/fd04dc536740e2abda89de0ce9a94547fe5a924faa2f853648d6eed9db069ca2.jpg"
+    },
+    {
+     "titre": "«Prudent», «pragmatique», «une optique de droite classique» : quelle est la position de David Lisnard sur la guerre en Ukraine ?",
+     "lien": "https://www.lefigaro.fr/politique/prudent-mainstream-une-optique-de-droite-classique-quelle-est-la-position-de-david-lisnard-sur-l-ukraine-20261211",
+     "resume": "Dans l’émission L’Heure de Vérité sur France 2, le candidat Nouvelle Énergie a estimé que la capacité de l’Ukraine à résister relevait de l’intérêt de la France.",
+     "date": "2026-12-11T20:01:08+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/11/06900b5c6050186575389d7f791ee7cbe911d46c4cbc5b218eb5a058b2b5646b.jpg"
+    },
+    {
+     "titre": "David Lisnard dans «L’Heure de vérité»: un «contrebandier du macronisme» pour le RN, l’«héritier de Madelin» pour la gauche",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/david-lisnard-dans-l-heure-de-verite-un-contrebandier-du-macronisme-pour-le-rn-l-heritier-de-madelin-pour-la-gauche-20261211",
+     "resume": "Nombreux sont les représentants politiques à avoir scruté le premier grand oral télévisé du maire de Cannes, jeudi soir, sur France 2.",
+     "date": "2026-12-11T13:07:43+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/11/d9dcb34acaf34ce794f09e19b2347b7f5fcbdb41954b1a0e324790824fa9172a.jpg"
+    },
+    {
+     "titre": "Avez-vous été convaincu par David Lisnard à «L'heure de vérité» sur France 2 ?",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/avez-vous-ete-convaincu-par-david-lisnard-a-l-heure-de-verite-sur-france-2-20261210",
+     "resume": "",
+     "date": "2026-12-10T23:16:42+01:00",
+     "source": "",
+     "image": null
+    },
+    {
+     "titre": "Macron «ne croit pas» à la victoire de Lisnard, mais… Les indiscrets du Figaro",
+     "lien": "https://www.lefigaro.fr/politique/macron-ne-croit-pas-a-la-victoire-de-lisnard-mais-les-indiscrets-du-figaro-20261211",
+     "resume": "CONFIDENTIELS - Chaque semaine, la rédaction emmène ses lecteurs dans les coulisses de la vie politique.",
+     "date": "2026-12-11T20:30:00+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2234x1256_crop/2026/12/11/e5cb14f621d13a4acb1c828558f8ca9fef183592e909cd9e7ee6dd7f36b35478.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+  },
+  {
+   "id": "monde",
+   "nom": "Le Monde",
+   "couleur": "#111111",
+   "une": {
+    "fichier": "unes/monde.webp",
+    "date": "2026-12-12",
+    "source": "https://www.frontpages.com/t/2026/12/11/le-monde-1400279sr@2x.webp"
+   },
+   "articles": [
+    {
+     "titre": "A Kiev, un attentat à la voiture piégée tue quatre militaires ukrainiens en plein centre-ville",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/11/a-kiev-un-attentat-a-la-voiture-piegee-tue-quatre-militaires-ukrainiens-en-plein-centre-ville_6820765_3210.html",
+     "resume": "Un général de brigade et deux officiers d’active figurent parmi les quatre morts de l’attentat commis vendredi 11 décembre. Le service de sécurité d’Ukraine attribue cet attentat à la Russie.",
+     "date": "2026-12-11T19:32:34+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/11/1358/0/8640/4320/644/322/60/0/fa185ff_ftp-1-71aiqmnexehj-691f24f3e1f74fff8420b3436d22e293-0-b9d2a64e0bec4724a7111338536aae1a.jpg"
+    },
+    {
+     "titre": "Budget 2027 : la copie finale de Sébastien Lecornu avant de faire adopter le texte par le biais du 49.3",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-la-copie-finale-de-sebastien-lecornu-avant-de-faire-adopter-le-texte-par-le-biais-du-49-3_6820729_823448.html",
+     "resume": "Le gouvernement a déposé 118 nouveaux amendements à son projet, sur lequel il a engagé sa responsabilité vendredi. Pour tenir le déficit, il compte relever la taxe sur les grandes entreprises et ponctionner lourdement la Caisse des dépôts. Le redressement…",
+     "date": "2026-12-11T17:21:07+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/11/308/0/2500/1250/644/322/60/0/935d47c_upload-1-voa85oscf06z-jmug261211036.jpg"
+    },
+    {
+     "titre": "« Le macronisme est un champ de ruines dont tous les héritiers essayent de s’échapper »",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/11/le-macronisme-est-un-champ-de-ruines-dont-tous-les-heritiers-essayent-de-s-echapper_6820732_823448.html",
+     "resume": "L’éclatement du macronisme et la montée du populisme placent les prétendants à l’Elysée face à un dilemme : redevenir hégémonique dans leur camp, comme Edouard Philippe et Raphaël Glucksmann, ou jouer la carte du recentrage, tel François Hollande, analyse…",
+     "date": "2026-12-11T17:32:38+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/11/1028/0/5000/2500/644/322/60/0/d6d05cc_upload-1-nbxwwgvbn3mh-kzihnioglu-elysee-macron-13062025-1.jpg"
+    },
+    {
+     "titre": "Face à la Chine, l’Europe peine à faire entendre ses doléances, malgré ses efforts diplomatiques",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/11/face-a-la-chine-l-europe-peine-a-faire-entendre-ses-doleances-malgre-ses-efforts-diplomatiques_6820753_3210.html",
+     "resume": "En une semaine, le premier ministre polonais, Donald Tusk, et les chefs de la diplomatie allemand et français se sont rendus à Pékin pour plaider la cause européenne au sujet de la menace russe et de la pression des exportations chinoises sur l’industrie du…",
+     "date": "2026-12-11T18:55:42+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/08/446/0/5354/2677/644/322/60/0/f382b57_ftp-1-o25rf4zigmkb-afp-d9uv92n.jpg"
+    },
+    {
+     "titre": "La Poste : les maires opposés à la réduction des services postaux, les négociations sont au point mort",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/11/la-poste-les-maires-opposes-a-la-reduction-des-services-postaux-les-negociations-sont-au-point-mort_6820761_3234.html",
+     "resume": "Affectée par les coupes budgétaires, l’entreprise veut moduler la subvention des agences communales en fonction de la fréquentation et réduire le droit de veto des maires. Les élus refusent de conclure la négociation en 2026 comme il était prévu.",
+     "date": "2026-12-11T19:04:55+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/11/28/0/6720/3360/644/322/60/0/93416ec_upload-1-jurqy7vovrng-vn20251114-lecornu-departements-albi-011.jpg"
+    },
+    {
+     "titre": "Un apéro avec Sheila O’Connor, de « La Boum » : « Quand tu es une fille de la rue, tu ne fais confiance à personne sauf à toi-même »",
+     "lien": "https://www.lemonde.fr/m-perso/article/2026/12/11/un-apero-avec-sheila-o-connor-de-la-boum-quand-tu-es-une-fille-de-la-rue-tu-ne-fais-confiance-a-personne-sauf-a-toi-meme_6820746_4497916.html",
+     "resume": "Chaque semaine, « L’Epoque » paie son coup. La « Poulidor du cinoche », qui incarnait la meilleure amie de Vic, incarnée par Sophie Marceau, dans le film de Claude Pinoteau, en 1980, revient sur sa drôle de vie dans la pièce de théâtre qu’elle a écrite, et…",
+     "date": "2026-12-11T18:30:06+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/11/25/288/0/5369/2684/644/322/60/0/7662fd8_upload-1-7hd2bbrpjscn-lie0002.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+   "id": "croix",
+   "nom": "La Croix",
+   "couleur": "#c8102e",
+   "une": {
+    "fichier": "unes/croix.webp",
+    "date": "2026-12-12",
+    "source": "https://www.frontpages.com/t/2026/12/12/la-croix-0000434fi@2x.webp"
+   },
+   "articles": [
+    {
+     "titre": "Art : « La Grande Vague » d’Hokusai vendue 2,7 millions d’euros aux enchères",
+     "lien": "https://www.la-croix.com/culture/art-la-grande-vague-d-hokusai-vendue-27-millions-deuros-aux-encheres-20261211",
+     "resume": "Sous la vague au large de Kanagawa, chef-d’œuvre d’Hokusai réalisé au début des années 1830, a été adjugée vendredi 11 décembre à l’hôtel Drouot à Paris par la maison Audap&Associés, pulvérisant les estimations initiales.",
+     "date": "2026-12-11T22:30:15+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/11/2611949-la-celebre-estampe-sous-la-vague-au-large-de-kanag.jpg"
+    },
+    {
+     "titre": "Présidentielle 2027 : Mélenchon aux Antilles… Le résumé de ce vendredi 11 décembre",
+     "lien": "https://www.la-croix.com/politique/presidentielle-2027-jour-128-candidats-programmes-propositions-election-aujourdhui-20261211",
+     "resume": "Sondages, programmes… Les candidats à l’élection présidentielle de 2027 poursuivent leur campagne. Jean-Luc Mélenchon entame une tournée aux Antilles. Sébastien Lecornu dénonce une « fuite en avant » de candidats sur la censure. Retrouvez l’actualité…",
+     "date": "2026-12-11T21:03:28+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/11/2611644-sebastien-lecornu-a-denonce-une-fuite-en-avant-de-.jpg"
+    },
+    {
+     "titre": "Guerre en Ukraine : Poutine propose deux cessez-le-feu… Le bilan du vendredi 11 décembre",
+     "lien": "https://www.la-croix.com/international/ukraine-russie-jour-1752-point-conflit-ukrainien-poutine-aujourdhui-20261211",
+     "resume": "Donald Trump a annoncé que Vladimir Poutine avait accepté deux trêves. L’explosion d’une voiture dans le centre de Kiev, qualifiée d’« attaque terroriste » par le parquet, a tué quatre personnes dont trois haut gradés. Retrouvez l’actualité de la guerre en…",
+     "date": "2026-12-11T20:56:44+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/11/2611391-degats-causes-par-une-frappe-aerienne-russe-sur-un.jpg"
+    },
+    {
+     "titre": "Cyberattaque : Ryanair victime d’une fuite de données touchant 500 000 voyageurs",
+     "lien": "https://www.la-croix.com/ryanair-victime-d-une-fuite-de-donnees-touchant-500-000-voyageurs-20261211",
+     "resume": "Une faille chez le prestataire de paiement APEXX a exposé les données personnelles de 500 000 passagers de Ryanair, a révélé vendredi 11 décembre la compagnie irlandaise. Noms, coordonnées et références de réservation sont concernés.",
+     "date": "2026-12-11T20:23:03+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/11/2611935-la-compagnie-aerienne-irlandaise-ryanair-annonce-q.jpg"
+    },
+    {
+     "titre": "Afghanistan : campagnes de vaccination, éducation… Comment les talibans ont effacé les femmes",
+     "lien": "https://www.la-croix.com/international/afghanistan-campagnes-de-vaccination-education-comment-les-talibans-ont-efface-les-femmes-20261211",
+     "resume": "En Afghanistan, la campagne de vaccination contre la poliomyélite est fragilisée par l’interdiction faite aux femmes d’y participer comme vaccinatrices. Depuis le retour des talibans, les Afghanes sont progressivement exclues de l’espace public, éducatif et…",
+     "date": "2026-12-11T19:51:15+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/11/2611673-un-agent-de-sante-afghan-administre-des-gouttes-de.jpg"
+    },
+    {
+     "titre": "Data centers : entre souveraineté numérique et enjeux environnementaux, comment reprendre la main ?",
+     "lien": "https://www.la-croix.com/international/entre-reindustrialisation-et-nuisances-environnementales-faut-il-reprendre-la-main-sur-les-data-centers-20261210",
+     "resume": "Les data centers s’invitent dans le débat public, entre promesse de souveraineté numérique et inquiétude des citoyens. Consommation d’électricité, artificialisation des sols, place des élus, influence des géants américains : leur essor soulève des questions…",
+     "date": "2026-12-11T19:50:51+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/11/26027972-vue-aerienne-du-paris-digital-park-le-data-center-.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
+  },
+  {
+   "id": "equipe",
+   "nom": "L'Équipe",
+   "couleur": "#e2001a",
+   "une": {
+    "fichier": "unes/equipe.jpg",
+    "date": "2026-12-11",
+    "source": "https://img.kiosko.net/2026/12/11/fr/l_equip.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "Pour Wembanyama, l'heure de ramener une première coupe à la maison",
+     "lien": "https://www.lequipe.fr/Basket/Article/Pour-wembanyama-il-est-l-heure-de-briser-la-mauvaise-serie-et-de-ramener-une-premiere-coupe-a-la-maison/1749926#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-12T00:14:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Les Français du Panathinaïkos ont le dernier mot sur l'Olympiakos d'Evan Fournier en Euroligue",
+     "lien": "https://www.lequipe.fr/Basket/Actualites/Les-francais-du-panathinaikos-ont-le-dernier-mot-sur-l-olympiakos-d-evan-fournier-en-euroligue/1750305#at_medium=RSS_feeds",
+     "resume": "Le duel grec entre le Panathinaïkos et l'Olympiakos (83-76), ce vendredi en Euroligue, a été animé par les joueurs français. Sylvain Francisco (14 points) et Guerschon Yabusele (13 pts) sont venus à bout d'Evan Fournier (21 pts).",
+     "date": "2026-12-12T00:07:37+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/sylvain-francisco-s-est-illustre-dans-la-victoire-du-panathinaikos-a-reau-l-equipe/1500000002674366/0:0,2000:1333-828-552-75/c14a8.jpg"
+    },
+    {
+     "titre": "Large vainqueur de l'OM, le Paris FC conforte sa place sur le podium d'Arkema Première Ligue",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Large-vainqueur-de-l-om-le-paris-fc-conforte-sa-place-sur-le-podium-d-arkema-premiere-ligue/1750304#at_medium=RSS_feeds",
+     "resume": "Dans le choc de la 11e journée d'Arkema Première Ligue, le Paris FC s'est largement imposé face à l'Olympique de Marseille (5-1), ce vendredi. Avec 9 points d'avance sur leurs opposantes du soir, les Parisiennes sont tranquillement installées dans le trio de…",
+     "date": "2026-12-12T00:06:16+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/clara-mateo-a-inscrit-le-deuxieme-but-du-match-du-paris-fc-face-a-l-om-a-martin-l-equipe/1500000002674363/0:0,2000:1333-828-552-75/e679e.jpg"
+    },
+    {
+     "titre": "L'OL toujours sans Loïs Openda, forfait, pour l'Olympico contre l'OM",
+     "lien": "https://www.lequipe.fr/Football/Actualites/L-ol-toujours-sans-lois-openda-forfait-pour-l-olympico-contre-l-om/1750300#at_medium=RSS_feeds",
+     "resume": "L'OL devra une nouvelle fois composer sans Loïs Openda pour l'Olympico contre l'OM, dimanche soir (20h45).",
+     "date": "2026-12-11T23:53:10+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/lois-openda-est-forfait-pour-le-match-contre-l-om-dimanche-20h45-s-mantey-l-equipe/1500000002674337/283:329,1645:1237-828-552-75/2ee3e.jpg"
+    },
+    {
+     "titre": "La société Eagle Football sommée de payer 12,7 millions d'euros à Jean-Michel Aulas",
+     "lien": "https://www.lequipe.fr/Football/Actualites/La-societe-eagle-football-sommee-de-payer-12-7-millions-d-euros-a-jean-michel-aulas/1750298#at_medium=RSS_feeds",
+     "resume": "Selon L'Informé, la société Eagle Football, qui avait racheté l'OL en 2022, n'a toujours pas payé les 12,7 millions d'euros dus à Jean-Michel Aulas pour le rachat de ses parts. Son appel contre sa condamnation a été radié par la justice française.",
+     "date": "2026-12-11T23:49:47+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/ces-12-7-millions-d-euros-correspondent-a-la-somme-qu-eagle-devait-encore-verser-a-jean-michel-aulas-pour-le-rachat-de-ses-parts-dans-le-club-a-martin-l-equipe/1500000002674334/0:0,2000:1333-828-552-75/8a9a9.jpg"
+    },
+    {
+     "titre": "Olivier Giroud, sur la retraite de son « capi » Hugo Lloris : « Un leader exemplaire, qui inspire le respect »",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Olivier-giroud-sur-la-retraite-de-son-capi-hugo-lloris-un-leader-exemplaire-qui-inspire-le-respect/1750297#at_medium=RSS_feeds",
+     "resume": "Ancien coéquipier en Bleu et ami d'Hugo Lloris, Olivier Giroud a tenu à saluer ce vendredi « l'immense carrière » du gardien international, après l'annonce de sa retraite, à 39 ans. Le défenseur Benjamin Pavard a lui félicité « un capitaine exemplaire » en…",
+     "date": "2026-12-11T23:41:55+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/olivier-giroud-et-hugo-lloris-ont-passe-beaucoup-de-temps-ensemble-sous-le-maillot-bleu-f-faugere-l-equipe/1500000002674328/365:212,1540:995-828-552-75/defea.jpg"
+    }
+   ],
+   "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
+  }
+ ],
+ "sections": [
+  {
+   "id": "monde",
+   "titre": "Actualité principale",
+   "sous_titre": "Les informations les plus importantes, partout dans le monde",
+   "items": [
+    {
+     "titre": "EN DIRECT, guerre en Ukraine : Donald Trump affirme que Vladimir Poutine a accepté des cessez-le-feu pour les fêtes",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-donald-trump-affirme-que-vladimir-poutine-a-accepte-des-cessez-le-feu-pour-les-fetes_6818765_3210.html",
+     "resume": "Deux trêves dans les combats en Ukraine auraient lieu « du 31 décembre au 2 janvier, puis du 6 au 8 janvier, chaque cessez-le-feu commençant une minute après minuit », a écrit le président américain sur Truth Social. Emmanuel Macron a affirmé que Volodymyr…",
+     "date": "2026-12-11T18:54:51+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/10/422/0/5059/2529/644/322/60/0/a416efa_ftp-1-dom8hrznlfj1-c2195ca248384f78978600278374a1e3-0-403c638486f84d1998a8c6f3172b14f9.jpg",
+     "reprises": 12,
+     "score": 25.66
+    },
+    {
+     "titre": "Coupe du monde 2027 : un groupe abordable pour les Bleues, qui affronteront l’Islande, la Jamaïque et le Cameroun",
+     "lien": "https://www.lemonde.fr/sport/article/2026/12/11/coupe-du-monde-2027-un-groupe-abordable-pour-les-bleues-qui-affronteront-l-islande-la-jamaique-et-le-cameroun_6820769_3242.html",
+     "resume": "L’équipe de France féminine de football, qui ne parvient pas à dépasser les quarts de finale depuis plusieurs éditions, a été fixée sur son sort, vendredi 11 décembre, à Rio de Janeiro. Elles seront les favorites du groupe F du Mondial, qui se déroulera à…",
+     "date": "2026-12-11T20:10:13+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/11/263/0/5736/2868/644/322/60/0/e0d347c_ftp-1-izs9hylp1cd4-2026-12-11t171958z-1796583074-up1emcb1c585f-rtrmadp-3-soccer-worldcup-draw.JPG",
+     "reprises": 6,
+     "score": 11.53
+    },
+    {
+     "titre": "A Gaza, dix morts dans des bombardements israéliens, au lendemain de l’investiture de Gadi Eisenkot",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/11/a-gaza-huit-morts-dans-des-frappes-israeliennes-au-lendemain-de-l-investiture-de-gadi-eisenkot_6820749_3210.html",
+     "resume": "Interrogée par l’Agence France-Presse, l’armée israélienne a affirmé avoir « visé un terroriste du Hamas » dans le nord du territoire palestinien ainsi que deux « combattants » plus au sud, sans préciser leur affiliation.",
+     "date": "2026-12-11T18:37:49+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/11/285/0/5079/2539/644/322/60/0/2f33e8e_ftp-1-lqglca1q9xs4-afp-e29y3hh.jpg",
+     "reprises": 4,
+     "score": 10.22
+    },
+    {
+     "titre": "« L’élection de Gadi Eisenkot représente un espoir comme le camp libéral n’en avait plus connu depuis longtemps en Israël »",
+     "lien": "https://www.lemonde.fr/idees/article/2026/12/11/israel-l-election-de-gadi-eisenkot-represente-un-espoir-comme-le-camp-liberal-n-en-avait-plus-connu-depuis-longtemps_6820736_3232.html",
+     "resume": "Dans une tribune au « Monde », un collectif de personnalités, dont Alain Finkielkraut, Eva Illouz et Ariane Mnouchkine, marque son soutien au nouveau premier ministre israélien, se réjouissant notamment de la création d’une commission d’enquête sur le…",
+     "date": "2026-12-11T18:00:02+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/11/391/0/4697/2348/644/322/60/0/f9662fe_upload-1-jlz1bxywivcg-afp-20261210-e2637ql-v5-highres-israelpoliticseizenkot.jpg",
+     "reprises": 4,
+     "score": 9.4
+    },
+    {
+     "titre": "Aux États-Unis, une fusillade mortelle dans un centre islamique de Milwaukee",
+     "lien": "https://www.france24.com/fr/am%C3%A9riques/20261211-aux-%C3%A9tats-unis-une-fusillade-fait-plusieurs-victimes-dans-un-centre-islamique-de-milwaukee",
+     "resume": "Une fusillade au Centre islamique Dawa de Milwaukee, dans le Wisconsin, a fait deux morts, dont le tireur présumé, et un blessé vendredi, selon un responsable des forces de l'ordre. La police et le FBI sont intervenus sur place.",
+     "date": "2026-12-11T21:27:13+01:00",
+     "source": "© Bryan Olin Dozier, AFP",
+     "image": "https://s.france24.com/media/display/3c1693e0-f5a0-11f1-b6ae-f7e012e49acf/w:1024/p:16x9/AFP-20240716-AA-17072024-1777632-v1-HighRes-PoliceShootingNearRncPerimeterInMil.jpg",
+     "reprises": 4,
+     "score": 8.7
+    },
+    {
+     "titre": "\"Nous devons encore économiser 20% d'énergie pour traverser la période hivernale\" : en Iran, la crise de l'énergie s'aggrave",
+     "lien": "https://www.franceinfo.fr/monde/iran/nous-devons-encore-economiser-20-d-energie-pour-traverser-la-periode-hivernale-en-iran-la-crise-de-l-energie-s-aggrave_8325600.html#xtor=RSS-3-%5Bmonde%5D",
+     "resume": "La crise de l'énergie s'aggrave en Iran. Malgré ses importantes ressources énergétiques, le pays connaît depuis longtemps des pénuries de gaz naturel. A Téhéran, le courant est coupé localement pendant deux heures certains jours de la semaine.",
+     "date": "2026-12-11T19:20:38+01:00",
+     "source": "franceinfo.fr",
+     "image": "https://www.franceinfo.fr/pictures/kzQl-qSkhsfFf40JktK8Ag6mnwI/0x53:1024x629/432x243/filters:format(jpg)/2026/12/11/6b1c30552fa98979645532.jpg",
+     "reprises": 3,
+     "score": 7.01
+    }
+   ],
+   "a_traduire": []
+  },
+  {
+   "id": "ia",
+   "titre": "Intelligence artificielle",
+   "sous_titre": "Modèles, entreprises, régulation, recherche",
+   "items": [
+    {
+     "titre": "OpenAI présente GPT-6.3 Astra, toujours plus intelligent… en principe",
+     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZVFRdFhNWDloUGgtc3pORTVNbXFzbG1ab3RzNVNiQ2daYXVVRzBkNlAzY0xYWldYX2VmOEg0UnVuVHFJY1h4cWNRVDhILVlSMTN1bVBxVXNGSnA1QmtIQWxJNmJtSE5jWFllUk1mYi1yMEhmdHdaTVZQVHBxUmJYR1dOenFIaDhyS1luN1JJaFVUUEdCSVFQcUYxelhoNUR3YlI2NUNYS0hNQnQ0ZmZ6MVI3Vm9WLS1xclBiVS1JQUZMaWVfbGc?oc=5",
+     "resume": "Après une période de test sur invitation, Anthropic lance enfin Claude Duet, son agent IA, dans plus de 150 pays. À la différence des dots (ChatGPT), de Muse (Meta) et de Grok Bot (SpaceXSI), Claude Duet passe par une application distincte de Claude. Seul…",
+     "date": "2026-12-11T21:30:00+01:00",
+     "source": "MacGeneration",
+     "image": null,
+     "reprises": 13,
+     "score": 27.78
+    },
+    {
+     "titre": "Si le développement de l'IA ne ralentit pas, l'IA a \"plus de 50% de chances\" de dépasser les capacités humaines d'ici fin 2028, met en garde Anthropic",
+     "lien": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQUzF2VVZyWGNva2lJWWY5ZWFkaWF6SS16S3hXcUt2ckhVdXgwZFdHbzZXNUFCVjdiZVJHV09IYVZOM2JFem9jcWc3WV96aVRKYVZxQUxBOVRkVGpfRFRGdTN2aTd1SWxEaVlhWEp2MEFBZmU1d28yTEVILVhBbWdrVXZiZDdCNGpEdVVFZE1nSF9XT2hRWHk4cDEwd0FhV2JJZURQMllvU0dpWC1zMHI4YjlBa0k2QWpIdkNIbjhZdkpjbzBWamlJWk15YU5UdnFqNmNnbUpjbHJSVmdpMDQ2Y1g4Qm1HT2JXZ25XRm9TWHF3cU9MaU9FOVhzZXBuMmdleDhTRkVfOEFvTW5Od2U2Ty1aZzIwRmdQWWdPWDJ5TC1pRUZPbWl3TXd5VjZaS25Va2lNMklac3FSb3dEdmRSdQ?oc=5",
+     "resume": "",
+     "date": "2026-12-11T10:17:41+01:00",
+     "source": "BFM",
+     "image": null,
+     "reprises": 8,
+     "score": 19.01
+    },
+    {
+     "titre": "Détecter les émotions grâce à l'intelligence artificielle ? C'est l'objectif de ce nouveau laboratoire toulousain",
+     "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTnQ4RUhWR3FFWTJDN2p1NXhRSVZ4UUJ6NU9ZZ2w5ZzBzX0k0c1hwbEZnZmVHSERIc0JsdHJhdHR3bkRfS0wtc3JONXB0bU4tREtORVo4MXZiNTloQ0Q2aXl5RDhYZjVhU2xCZHBVQ05UNWU1OC02SDhnbENVV0p2WnM3dE5MSHVlX0hnUUh0bGhQeU5tNjBXcVlIVDRQZWVDU3NkNXBfbkozeUhMbGJNVHpHZXRBUlJjUUhaNHNBQlhUYXQtelF4VGJuZmFrTjQ5N1diS3p30gHWAUFVX3lxTE9OdDhFSFZHcUVZMkM3anU1eFFJVnhRQno1T1lnbDlnMHNfSTRzWHBsRmdmZUdIREhzQmx0cmF0dHduRF9LTC1zck41cHRtTi1ES05FWjgxdmI1OWhDRDZpeXlEOFhmNWFTbEJkcFVDTlQ1ZTU4LTZIOGdsQ1VXSnZaczd0TkxIdWVfSGdRSHRsaFB5Tm02MFdxWUhUNFBlZUNTc2Q1cF9uSjN5SExsYk1UekdldEFSUmNRSFo0c0FCWFRhdC16UXhUYm5mYWtONDk3V2JLenc?oc=5",
+     "resume": "",
+     "date": "2026-12-11T15:11:03+01:00",
+     "source": "L'Opinion Indépendante",
+     "image": null,
+     "reprises": 5,
+     "score": 12.21
+    },
+    {
+     "titre": "L’utilisation de l’intelligence artificielle au travail peine à décoller, selon l’OCDE",
+     "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTzJEai1BVjVqOHRpV3NyY1cyQTg5VEJ3NXNHMG1qZ21ZckdaVHdic1Z6LUV1TVVaeTJXU2RMTDYwN2xTMVZVRUVVTlF0aW9CUVNRLVFqa0IweGcxYzhuaXFHcUxVbnlOaFltcy1HLUtxMXBTdmxHd0N0ZlU5QmxQVlpFMVprak8zdlRFY2tKYlAwR1dOdkpUS0FlY3dtUkxSYURxUTZZUGt2X0djUEZPOFpmQXZac2Qxb09vNDByVmhkVTNYQVZVYzNrQ3Nac3dudWNwbUxBTWVOS0o3dFZqNm9pZGY1NHNvR0E?oc=5",
+     "resume": "",
+     "date": "2026-12-11T12:30:06+01:00",
+     "source": "Le Monde.fr",
+     "image": null,
+     "reprises": 6,
+     "score": 11.31
+    },
+    {
+     "titre": "Sécurité d’internet et chiffrement: les géants de l’intelligence artificielle accusés d’un jeu dangereux",
+     "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQV3ZGd0hlSzZNU05pWEhnZ19SRDY3U2tna3dWZndIUFpKNzVQcVlSNGx2dTVxV041RXllOGNzZlpCdXg3a3V2MjQzaURrREZ1UWpmdURKTVdLSFgzVVNVNWszNHM0ekZ5YkJWU19ZOTdtczVwQWJ6ZXc3dUozX0ZFZ19Mb3dqeGhlUVJ0Tl93MTdLVGMxd2lONURiSmtYUXpiRl9EeG9rM0wtWmdrbU94ZlBjNVdiLVJ4YnRzZHMtcFFVSkRwWFpldzFJREc3RFQtWGd5WVVZNmZTek9sQTd1cVJLYnNTYzhuazBsdEZvRQ?oc=5",
+     "resume": "",
+     "date": "2026-12-11T20:39:00+01:00",
+     "source": "Le Temps",
+     "image": null,
+     "reprises": 3,
+     "score": 5.07
+    }
+   ],
+   "a_traduire": [
+    {
+     "titre": "OpenAI launches GPT-6.3 Astra after addressing feedback on the prior version",
+     "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNXVsejRnNnJ6MVlhNTcyaUpsRk8xWF9aRXJoM0t4bmxncFh4TVZpRWM3ODBUaU42TkxQd0xsbC04Uk4zVnhuXzdaTlM5Y2ZFbDZyWGI4MFN1U0lPUE50cGZsbzgxNlhSNEU2VVZXdDZ6Y2ZXZjNlQ2V2M3BDVU9pUnRJZlJLOWU5bnJWeDAyOUI2UFpkbjJqUUVHaDEwNkVlVjdkMnFzVVFlN1k0Mkx5eGNYNllIMC1UTDJTWWFYX0FwZkRkcGxRckNsYkFmby12VEs5WQ?oc=5",
+     "resume": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts…",
+     "date": "2026-12-11T20:17:12+01:00",
+     "source": "TradingView",
+     "image": null,
+     "reprises": 2,
+     "score": 4.26
+    },
+    {
+     "titre": "Even in the Worst Case, OpenAI Is a “$40 Billion Revenue Company” Doubling, per a Top VC. Microsoft Can Breathe",
+     "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORDVtaFZGcU93ZkZodzFEeEdWV2wxN21RYjczNlduTDZnN0dkTmpWandYWTQwbHAwSHlLT19kUk9tdWhwVWVIejVCWnk2QUFKSERSckF5Q0Nhb0tvbGhBN2RmTldISGlmcmkwTXNwemdZUU9HMjFBN2NYZFBMVTBtUWpTSWpJeE1EOUFpMF9rMlRUOVhURlBRelIxWGg4WlVDTDYzRG9YVmQwYkxYa0VxT2Y2WEdkdzU0QS1mN0JISXFtcXB3Q3FrQUgwVjY5TTg?oc=5",
+     "resume": "",
+     "date": "2026-12-11T18:03:45+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 3.66
+    },
+    {
+     "titre": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+     "lien": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+     "resume": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+     "date": "2026-12-11T08:41:20+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 3.19
+    },
+    {
+     "titre": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+     "lien": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+     "resume": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of…",
+     "date": "2026-12-10T22:28:16+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 2,
+     "score": 2.99
+    },
+    {
+     "titre": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+     "lien": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+     "resume": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+     "date": "2026-12-11T17:05:06+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.48
+    }
+   ]
+  },
+  {
+   "id": "droit",
+   "titre": "Actualité juridique",
+   "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
+   "items": [
+    {
+     "titre": "« Les maires ont une responsabilité particulière dans le bon déroulement » de l'élection présidentielle, rappelle le Conseil constitutionnel",
+     "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOd0NYRWRFdUdwYmVHSDN4VWtVMzhNSlc1Rjd3Y0d3cmdjRHl1czRfSmhHQkltdVoyeVFNOWN6UWFYa3gyNTRoRk1LY1VwM2MxUE5wVktVdWltblhVTUEyVmkxaXFzdkozY2FoMGxkT3MtaWs4cEdYNEYwdWtudUdzenZocWdJcDF0WjRkaUNuSFMxUS1XUkZYbGFTdkNoUVpMV2VkTEJKYk82SHpsWUt6VFQyV3hvVTM0ZmowWDZudmFPZVNaZUh3TnZaQ3Fwc3JMR202Tm5jZzNhVjlIM1BSdmJudmlUSDRKWndYM2xjZlVZVzRGVFNSVjMwY0NVVXdNT0JjN1dKR0YwamtuZEo3UDFISExMajcyUzRhVmxqaEw0NHhwRlZESFNhRnFibG8z?oc=5",
+     "resume": "",
+     "date": "2026-12-11T13:00:46+01:00",
+     "source": "Maire-info",
+     "image": null,
+     "reprises": 40,
+     "score": 106.89,
+     "libertes": true
+    },
+    {
+     "titre": "Le Conseil d’État conforte les décisions de l’Anses sur le cuivre en viticulture",
+     "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd2lDLTkwdkNUbkJPQlMzZDRwUTJ3T0N4dl9CLWRBWDRFcDNJWFdIN3RvejhESDFkSDJta0NBRzhUaktuTWtodE95WVhnVFBDejJ4NEc2c3ktZkgyVGxDZllKZ0xrZ2FhYWVEMlREbVpmM1ZNd1lOYWpkbHNWc3Vhelo3QU9RQTJzeWFZekVUU0RZcExCZG9nZnl1TEFUMTI1SjF2ek9vNDM1aXg3ZUp1M184ZjRvY2cyVGp5TWVmM2pOWUo0al9oaG1iNjVyQjNQcS1N0gHYAUFVX3lxTE9JRTdkRlBuaGdMalI3a2trR050bldPSDRUc1U4c2p6aHJudUVGZVRkR0wtZUR1NmZ5VnNoMUx1WE9sY2Q3NDYtb0hDekczWnNNUXhSWXZFdWh5Q2VBdEwtbGUxZkpIY2QyVl9FbzVQVDRoTUgwSnVRQ1hKX2ZTYmstZml6M05tQVlXVkhFcWNFcWZ2NTA4MXpOVG90N1dhV1MtRTNveGtaZGQ0eXMxeDB5S3gxMGxlN2NoY3VSWG5nd0UwcmlpRlM2ZFVWV1M3MzJLOE9GVkVCLQ?oc=5",
+     "resume": "",
+     "date": "2026-12-11T13:28:00+01:00",
+     "source": "La France Agricole",
+     "image": null,
+     "reprises": 4,
+     "score": 8.29,
+     "libertes": false
+    },
+    {
+     "titre": "Décision n° 2026-1210 QPC du 25 juin 2026",
+     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Ta2x4MmZJTkJESDhndTF6d3k0MjI1bGdXU25vSjdYYjd2WGU2NGhVbmVyYjUtWUxzRGVyTFlfRjZGU29TZGhQRnptZHZwLWt3RVc2ajdNN3BVV29DU1loa2wzRE9qMlhtWi1QT3lVblZ2d0ZBSWU0?oc=5",
+     "resume": "",
+     "date": "2026-12-09T10:38:53+01:00",
+     "source": "Conseil constitutionnel",
+     "image": null,
+     "reprises": 1,
+     "score": 5.1,
+     "libertes": true
+    },
+    {
+     "titre": "Laïcité et liberté d’expression",
+     "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16OWxWcWNUS3daOGlLeUR0dTVfWVg0SXNNdGJDdDFXYXdNQjY5OVc4RkNOazB0QVpVSUw2UUVhaHdXa2UxbWtSLW5vcmlTbFlKci1zbW95djdsQW9nLTFXY3BHZkV5VEQ3d0ZSdlpMajM?oc=5",
+     "resume": "",
+     "date": "2026-12-10T09:46:38+01:00",
+     "source": "Académie de Nantes",
+     "image": null,
+     "reprises": 3,
+     "score": 4.95,
+     "libertes": true
+    },
+    {
+     "titre": "Lanceur d’alerte dans la fonction publique : le Conseil d’État annule la sanction disciplinaire d'un contractuel jugée disproportionnée",
+     "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMmFTc2FSNTVEbXZXcC1Zaldpd1NCVG8wdl92WS1sU1VLMFVReTBFMUZNR2t0dHRnc01XdUJScEtoeHc2TEZXb0lzZWlka25ZVkpjN1N6VmNndGRYSnl1TG5jRy1BNmpPNHJnQVdWNDVJN2pSNXduQnZDRFhSMWJaR2dIdGFld3ZHUHVVWERLNlpaQkF0TXlxMzVjb1p6bnEtcnhidTBOYzE2MGFibnRfNGhXRlJMclFBYlNFQjBzdmxuSGc0ckZjdGFuZzlnXzlFejBnaVo2SWFpRFBJNDIxYWhSeVp1bHBpSndOanVmQ3hOeWtnOHNtQzRR?oc=5",
+     "resume": "",
+     "date": "2026-12-10T12:13:55+01:00",
+     "source": "Acteurs Publics",
+     "image": null,
+     "reprises": 3,
+     "score": 3.95,
+     "libertes": false
+    },
+    {
+     "titre": "Essais nucléaires en Polynésie : Sébastien Lecornu saisit le Conseil constitutionnel, la loi sur l'indemnisation des victimes encore suspendue",
+     "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQM3pZSUdoektOalQ2VEgyclo5aGs4S1lsc0lyMEdJeDg5RWR6cGNWdDRxdEZRUEZWMUJJeHo5Q3pLNkc5SHpKb3NjSWs2Mm9hRzRmUzNxT3JFNlVLSUFzV3BWTEUzbFdPU2NRNDFERm5vVGtGTUZtTXZQMF9Uenl5a28yZFlTdm4zMktCeVlBSEdZU2htNFROQ3VmWDlCaEt2bzdiNFlWUEM2VjlMdVVoUzJONmNVdGlPOWZnVEVaWTJtWWQxaVBVLVRMWHdNSDAtdnZOOTVDREhfT0VlQ3VyMUZUTENqMmZPb25ONEFvX3haSUE0WGQ4dHp1SV9Ddjg0RnE2ZkJfVWZWOVJHTGprekl1QjBvRTQ2bS1z?oc=5",
+     "resume": "",
+     "date": "2026-12-11T23:14:12+01:00",
+     "source": "Outre-mer La 1ère",
+     "image": null,
+     "reprises": 2,
+     "score": 3.64,
+     "libertes": true
+    }
+   ],
+   "a_traduire": []
+  }
+ ]
+}
