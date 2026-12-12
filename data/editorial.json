@@ -1,133 +1,133 @@
 {
- "date": "2026-12-04",
- "edito": "Auditionné au Sénat américain, le patron de Nvidia reconnaît une contrebande de ses puces vers la Chine. Paris accueille une conférence contre la « flotte fantôme » russe, tandis que Moscou accuse des Européens de préparer l'annexion de Kaliningrad. En droit, la CEDH condamne la France pour atteinte à la liberté d'expression dans une affaire liée à l'assassinat du juge Renaud.",
+ "date": "2026-12-12",
+ "edito": "Donald Trump annonce que Vladimir Poutine a accepté deux trêves en Ukraine pendant les fêtes, au lendemain d'un attentat à la voiture piégée qui a tué quatre militaires à Kiev. En Israël, le nouveau Premier ministre Gadi Eisenkot vient d'être investi. En France, Sébastien Lecornu engage le 49.3 sur le budget 2027.",
  "journaux": {
   "figaro": {
-   "resume": "Le Figaro fait sa une sur l'audition de Jensen Huang au Sénat américain, trois heures sans ménagement. Le journal décrypte aussi la politique étrangère de Marine Le Pen.",
+   "resume": "Le Figaro consacre sa une à David Lisnard après son passage dans « L'Heure de vérité » sur France 2. Le journal compare son style à celui d'Édouard Philippe et annonce son meeting à Lyon.",
    "points": [
-    "Jensen Huang reconnaît « à son grand regret » une contrebande de puces Nvidia vers la Chine, mais met hors de cause l'entreprise Megaspeed.",
-    "L'ex-DRH de Nvidia estime que son patron « aurait dû partir » le temps des enquêtes.",
-    "Marine Le Pen veut revenir sur la reconnaissance de l'État palestinien et quitter le commandement intégré de l'OTAN.",
-    "CroissancePlus propose 20 milliards d'euros de baisse de fiscalité des entreprises sur cinq ans, compensée par moins d'aides publiques."
+    "Lisnard et Philippe, deux anciens LR aux personnalités opposées : franc-parler contre souci de la nuance.",
+    "Sur l'Ukraine, Lisnard juge que la capacité de Kiev à résister relève de l'intérêt de la France.",
+    "Le RN le qualifie de « contrebandier du macronisme », d'autres d'« héritier de Madelin ».",
+    "Selon les indiscrets du Figaro, Emmanuel Macron « ne croit pas » à sa victoire."
    ]
   },
   "monde": {
-   "resume": "Le Monde ouvre aussi sur l'audition de Jensen Huang, dans un scandale devenu affaire de sécurité nationale. Le journal traite de la conférence de Paris sur la « flotte fantôme » russe et des soupçons de surfacturation dans les frais de campagne du RN.",
+   "resume": "Le Monde ouvre sur l'attentat à la voiture piégée qui a tué quatre militaires ukrainiens en plein Kiev. Le journal détaille aussi la version finale du budget 2027, que le gouvernement fait passer par le 49.3.",
    "points": [
-    "Frédéric Chatillon et Axel Loustau sont soupçonnés d'avoir surfacturé des impressions au RN pour gonfler le remboursement public.",
-    "Le bilan d'Aurore Bergé contre le racisme est critiqué par les acteurs du secteur.",
-    "Sarah Knafo éclipse Éric Zemmour, qui ne décolle pas dans les sondages.",
-    "La réforme du lycée de 2019 reste en toile de fond de la contestation lycéenne."
+    "Un général de brigade figure parmi les quatre morts de l'attentat de Kiev, attribué à la Russie par le SBU.",
+    "Budget 2027 : hausse de la taxe sur les grandes entreprises et forte ponction sur la Caisse des dépôts pour tenir le déficit.",
+    "L'Europe peine à se faire entendre de Pékin malgré les visites de Donald Tusk et des ministres allemand et français.",
+    "Les maires refusent la réduction des services postaux voulue par La Poste."
    ]
   },
   "croix": {
-   "resume": "La Croix consacre sa une à l'hommage national rendu aux victimes de l'attentat raciste de Trappes. Le journal dresse aussi le portrait du commandant suprême de l'OTAN en Europe et suit le changement de nom d'Air France-KLM.",
+   "resume": "La Croix fait le point sur l'Ukraine, entre les trêves annoncées et l'attentat de Kiev. Le journal raconte aussi l'effacement des femmes en Afghanistan et la vente record de « La Grande Vague » d'Hokusai.",
    "points": [
-    "Sébastien Lecornu préside aux Invalides l'hommage à Pengo Bossio Wangi, tué le 23 octobre, et aux 29 autres victimes.",
-    "Le général américain Alexus Grynkewich multiplie les signaux de fermeté envers la Russie.",
-    "Air France-KLM devient Aravel Group ; Benjamin Smith est reconduit pour quatre ans.",
-    "Le diocèse de Tours organise des Assises de la charité du 4 au 6 décembre."
+    "Donald Trump annonce deux trêves acceptées par Vladimir Poutine ; le parquet ukrainien qualifie l'explosion de Kiev d'« attaque terroriste ».",
+    "En Afghanistan, l'interdiction faite aux femmes de vacciner fragilise la campagne contre la poliomyélite.",
+    "Ryanair : une faille chez le prestataire de paiement APEXX expose les données de 500 000 passagers.",
+    "« La Grande Vague » d'Hokusai adjugée 2,7 millions d'euros à Drouot."
    ]
   },
   "equipe": {
-   "resume": "L'Équipe prépare Toulouse-PSG avec le portrait de Cristian Casseres, capitaine du Venezuela. Le journal salue aussi la mémoire du gymnaste japonais Mitsuo Tsukahara.",
+   "resume": "L'Équipe met en avant Victor Wembanyama, en quête d'un premier trophée avec San Antonio. Le journal salue aussi la retraite d'Hugo Lloris, à 39 ans.",
    "points": [
-    "Le milieu toulousain Cristian Casseres raconte sa relation avec son père avant d'affronter le PSG vendredi (20h45).",
-    "Mort à 78 ans de Mitsuo Tsukahara, quintuple champion olympique et inventeur de deux éléments à son nom.",
-    "Biathlon : l'entraîneur de tir Siegfried Mazet revient chez les Bleus, dix ans après être parti en Norvège.",
-    "Atteint d'un trouble neurologique, Jamal Musiala est mis en doute par des dirigeants du Bayern."
+    "Olivier Giroud rend hommage à Hugo Lloris, « un leader exemplaire », après l'annonce de sa retraite.",
+    "Euroligue : le Panathinaïkos de Francisco et Yabusele bat l'Olympiakos d'Evan Fournier (83-76).",
+    "Football féminin : le Paris FC écrase l'OM (5-1) et conforte sa place sur le podium.",
+    "Eagle Football doit toujours 12,7 millions d'euros à Jean-Michel Aulas, selon L'Informé."
    ]
   }
  },
  "sections": {
   "monde": [
    {
-    "titre": "Nvidia : Jensen Huang admet une contrebande de puces vers la Chine",
-    "lien": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
+    "titre": "Ukraine : Trump annonce deux trêves acceptées par Poutine pour les fêtes",
+    "lien": "https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-donald-trump-affirme-que-vladimir-poutine-a-accepte-des-cessez-le-feu-pour-les-fetes_6818765_3210.html",
     "source": "Le Monde",
-    "date": "2026-12-04T05:28:28+01:00",
-    "resume": "Devant la commission bancaire du Sénat, le PDG a reconnu l'existence d'une contrebande mais nié en avoir été informé.",
-    "pourquoi": "Le scandale devient une affaire de sécurité nationale au cœur de la rivalité technologique sino-américaine."
+    "date": "2026-12-11T18:54:51+01:00",
+    "resume": "Les cessez-le-feu iraient du 31 décembre au 2 janvier, puis du 6 au 8 janvier, selon le président américain.",
+    "pourquoi": "Première pause annoncée dans les combats, au lendemain d'un attentat meurtrier en plein Kiev."
    },
    {
-    "titre": "Paris accueille une conférence contre la « flotte fantôme » russe",
-    "lien": "https://www.lemonde.fr/international/article/2026/12/04/guerre-en-ukraine-les-allies-cherchent-a-faire-bloc-avec-kiev-pour-asphyxier-les-routes-maritimes-russes_6818170_3210.html",
+    "titre": "Gaza : dix morts dans des frappes israéliennes au lendemain de l'investiture d'Eisenkot",
+    "lien": "https://www.lemonde.fr/international/article/2026/12/11/a-gaza-huit-morts-dans-des-frappes-israeliennes-au-lendemain-de-l-investiture-de-gadi-eisenkot_6820749_3210.html",
     "source": "Le Monde",
-    "date": "2026-12-04T05:00:07+01:00",
-    "resume": "À l'initiative de Londres et Paris, les alliés de Kiev veulent mieux coordonner leur action contre les navires russes sous sanctions.",
-    "pourquoi": "Ces pétroliers financent l'effort de guerre russe en contournant les sanctions."
+    "date": "2026-12-11T18:37:49+01:00",
+    "resume": "L'armée israélienne dit avoir visé un membre du Hamas et deux « combattants », sans préciser leur affiliation.",
+    "pourquoi": "Les premiers jours du gouvernement Eisenkot montrent si la ligne d'Israël à Gaza change après Netanyahou."
    },
    {
-    "titre": "Kaliningrad : Paris dénonce un « faux grossier » après les accusations russes",
-    "lien": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-paris-denonce-un-faux-grossier-a-l-origine-de-la-convocation-par-la-russie-des-ambassadeurs-francais-et-britannique_6816226_3210.html",
-    "source": "Le Monde",
-    "date": "2026-12-03T23:15:07+01:00",
-    "resume": "Le Kremlin affirme que des pays européens préparent l'annexion de l'enclave russe et a convoqué des ambassadeurs.",
-    "pourquoi": "Ce type d'accusation peut servir de prétexte à une escalade autour d'une enclave voisine de la Pologne et de la Lituanie."
+    "titre": "Iran : la crise énergétique s'aggrave avant l'hiver",
+    "lien": "https://www.franceinfo.fr/monde/iran/nous-devons-encore-economiser-20-d-energie-pour-traverser-la-periode-hivernale-en-iran-la-crise-de-l-energie-s-aggrave_8325600.html#xtor=RSS-3-%5Bmonde%5D",
+    "source": "franceinfo",
+    "date": "2026-12-11T19:20:38+01:00",
+    "resume": "Malgré ses ressources, le pays manque de gaz ; à Téhéran, le courant est coupé deux heures certains jours.",
+    "pourquoi": "Les pénuries fragilisent un régime déjà sous pression économique et diplomatique."
    },
    {
-    "titre": "Sénégal : colère après le naufrage d'une pirogue vers les Canaries",
-    "lien": "https://www.lemonde.fr/afrique/article/2026/12/03/au-senegal-la-colere-apres-la-disparition-en-mer-de-nombreux-migrants-ils-sont-partis-a-395-il-y-a-171-rescapes_6817920_3212.html",
-    "source": "Le Monde",
-    "date": "2026-12-03T17:50:17+01:00",
-    "resume": "Partie le 19 novembre près de Dakar avec 395 personnes, l'embarcation ne compte que 171 rescapés.",
-    "pourquoi": "La route atlantique vers les Canaries reste l'une des plus meurtrières pour les migrants."
+    "titre": "États-Unis : fusillade mortelle dans un centre islamique de Milwaukee",
+    "lien": "https://www.france24.com/fr/am%C3%A9riques/20261211-aux-%C3%A9tats-unis-une-fusillade-fait-plusieurs-victimes-dans-un-centre-islamique-de-milwaukee",
+    "source": "France 24",
+    "date": "2026-12-11T21:27:13+01:00",
+    "resume": "L'attaque a fait deux morts, dont le tireur présumé, et un blessé ; la police et le FBI sont intervenus.",
+    "pourquoi": "Une nouvelle attaque contre un lieu de culte aux États-Unis."
    }
   ],
   "ia": [
    {
-    "titre": "Anthropic entre dans l'indice Nasdaq 100",
-    "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWjFFcE1VcGZ5Y182SGNUUHpKbmZBMFM0UmVzclMzTlR2TFlVVDRHWVJNdGxQc2pVSVFacHJrZVBZYkJEUXltRW5DQkdybWhrV1VlZHBkVTJtSmIxN2JUTXN5TEZISjhXV21iZ0tPUEF5WHN0MG0zdzQ2MVZXWDBGWDU0Z0NNcllIQTc0S3hOdHlpU2JiTmhkVXJVNWJBY3drU2RsSXJwTmc3TUdRdUEtTndWVVRma0hzbGhYOWJiNnlIRXEzMEliaDdxTVN5ekh5UjZ0OFZra1YtNnJvcjc4ZlVfRHpnbnA3bi1OUzlvbGVXNUpZUk9XNkU4Sk8td2VsNE5QVnVaRG53VlZISnY40gGPAkFVX3lxTE9aMUVwTVVwZnljXzZIY1RQekpuZkEwUzRSZXNyUzNOVHZMWVVUNEdZUk10bFBzalVJUVpwcmtlUFliQkRReW1FbkNCR3JtaGtXVWVkcGRVMm1KYjE3YlRNc3lMRkhKOFdXbWJnS09QQXlYc3QwbTN3NDYxVldYMEZYNTRnQ01yWUhBNzRLeE50eWlTYmJOaGRVclU1YkFjd2tTZGxJcnBOZzdNR1F1QS1Od1ZVVGZrSHNsaFg5YmI2eUhFcTMwSWJoN3FNU3l6SHlSNnQ4VmtrVi02cm9yNzhmVV9EemducDduLU5TOW9sZVc1SllST1c2RThKTy13ZWw0TlBWdVpEbndWVkhKdjg?oc=5",
-    "source": "Boursorama",
-    "date": "2026-12-04T02:40:16+01:00",
-    "resume": "Selon Boursorama, Anthropic intègre l'indice après un parcours boursier mouvementé depuis son introduction en Bourse."
+    "titre": "OpenAI lance GPT-6.3 Astra, qui perçoit nativement le son et la vidéo",
+    "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNXVsejRnNnJ6MVlhNTcyaUpsRk8xWF9aRXJoM0t4bmxncFh4TVZpRWM3ODBUaU42TkxQd0xsbC04Uk4zVnhuXzdaTlM5Y2ZFbDZyWGI4MFN1U0lPUE50cGZsbzgxNlhSNEU2VVZXdDZ6Y2ZXZjNlQ2V2M3BDVU9pUnRJZlJLOWU5bnJWeDAyOUI2UFpkbjJqUUVHaDEwNkVlVjdkMnFzVVFlN1k0Mkx5eGNYNllIMC1UTDJTWWFYX0FwZkRkcGxRckNsYkFmby12VEs5WQ?oc=5",
+    "source": "TradingView",
+    "date": "2026-12-11T20:17:12+01:00",
+    "resume": "Le nouveau modèle phare, plus efficace, traite pour la première fois l'audio et la vidéo directement, selon OpenAI cité par TradingView."
    },
    {
-    "titre": "OpenAI visé par une plainte au Conseil des droits de l'homme de l'ONU pour son impact climatique",
-    "lien": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "titre": "Nvidia veut rester propriétaire de ses systèmes cloud d'IA contre la contrebande de puces",
+    "lien": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
     "source": "The Verge",
-    "date": "2026-12-03T21:22:46+01:00",
-    "resume": "La plainte reproche à OpenAI de ne pas prévenir les atteintes aux droits humains liées aux centres de données énergivores, selon The Verge."
+    "date": "2026-12-10T22:28:16+01:00",
+    "resume": "Jensen Huang annonce cette règle de conformité devant la commission du renseignement de la Chambre des représentants."
    },
    {
-    "titre": "DoorDash dit avoir subi une fuite de coordonnées via une attaque utilisant l'IA",
-    "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNYkRmN0JOTGZVZHMxR2thZl85MkQzVU5WWEV6VWJpaTA4ZS1jNi13WUgyQnJ0MTFMYWJyWVNjc3RSQzdzM3dUTVVTeHk1amxvSjR0cXh6UmxTV3B1anRITDdOM0FBc0EwMXUzb0tMa2ltcUE4M29aaE9MS01aQXA4UGo2emZXMXpCZTVxbXZqVkVydWpRT1V5VlUxU0hpS3dhOTZXMTM0S29zeUVJX2RpaC1zd0NUcnA2XzQ0Zmc3Z2podER5VEpHUDVmQ1hPZkRqMUhDcEVZWHhMSTFwTHF3UXhnTXpWSkxtMUFwbU90cV9HWUhKS0NCSGluQ0xKYVFIM2xUNGRDenFjYjl4ZTZkVk51S3BIRzlkbkRqenRXOTM3RklseGhkRGlpTlM5Y3JBVUVB0gGzAkFVX3lxTE1iRGY3Qk5MZlVkczFHa2FmXzkyRDNVTlZYRXpVYmlpMDhlLWM2LXdZSDJCcnQxMUxhYnJZU2NzdFJDN3Mzd1RNVVN4eTVqbG9KNHRxeHpSbFNXcHVqdEhMN04zQUFzQTAxdTNvS0xraW1xQTgzb1poT0xLTVpBcDhQajZ6ZlcxekJlNXFtdmpWRXJ1alFPVXlWVTFTSGlLd2E5NlcxMzRLb3N5RUlfZGloLXN3Q1RycDZfNDRmZzdnamh0RHlUSkdQNWZDWE9mRGoxSENwRVlYeExJMXBMcXdReGdNelZKTG0xQXBtT3RxX0dZSEpLQ0JIaW5DTEphUUgzbFQ0ZEN6cWNiOXhlNmRWTnVLcEhHOWRuRGp6dFc5MzdGSWx4aGREaWlOUzljckFVRUE?oc=5",
-    "source": "Boursorama",
-    "date": "2026-12-04T00:08:36+01:00",
-    "resume": "Selon Boursorama, DoorDash affirme qu'une attaque recourant à l'intelligence artificielle a permis de divulguer des coordonnées."
+    "titre": "L'usage de l'IA au travail peine à décoller, selon l'OCDE",
+    "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTzJEai1BVjVqOHRpV3NyY1cyQTg5VEJ3NXNHMG1qZ21ZckdaVHdic1Z6LUV1TVVaeTJXU2RMTDYwN2xTMVZVRUVVTlF0aW9CUVNRLVFqa0IweGcxYzhuaXFHcUxVbnlOaFltcy1HLUtxMXBTdmxHd0N0ZlU5QmxQVlpFMVprak8zdlRFY2tKYlAwR1dOdkpUS0FlY3dtUkxSYURxUTZZUGt2X0djUEZPOFpmQXZac2Qxb09vNDByVmhkVTNYQVZVYzNrQ3Nac3dudWNwbUxBTWVOS0o3dFZqNm9pZGY1NHNvR0E?oc=5",
+    "source": "Le Monde",
+    "date": "2026-12-11T12:30:06+01:00",
+    "resume": "L'OCDE constate une adoption encore limitée de l'intelligence artificielle dans les entreprises, rapporte Le Monde."
    },
    {
-    "titre": "OpenAI déploie ses agents autonomes Dots en France",
-    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa3ZkLTB5d1pSR3hYWXdkVkF3MUx6VVZjRkhCdEQxYkpoUkxhc2lDZFZNejJ6ZDRpNTY1SE5WM0NfQXFSX1B6ZFhwT1ExWmRjUW15OTkza0JheDlXcmNtWnh5bnFOZTY4RmdsYmxNRjFRY0d3YzFxc2tXQ0k4Q3dPd2RiTmpwOXVXLXdmR1I2b3J3RkZrajhKSTV3U1NKX1RwNGFqa25oeWQ0YjA4bHd5RXRDTWUyZU16cU5zTUpZUEpsZw?oc=5",
-    "source": "ZDNET",
-    "date": "2026-12-03T19:20:33+01:00",
-    "resume": "Selon ZDNET, les agents Dots arrivent en France sur ChatGPT Plus et Enterprise."
+    "titre": "Washington envisage une « nationalisation douce » de l'IA",
+    "lien": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "source": "TechCrunch",
+    "date": "2026-12-11T17:05:06+01:00",
+    "resume": "Les habilitations de sécurité pourraient poser problème pour certains chercheurs, étrangers ou au mode de vie atypique, selon TechCrunch."
    }
   ],
   "droit": [
    {
-    "titre": "Assassinat du juge Renaud : la France condamnée par la CEDH pour atteinte à la liberté d'expression",
-    "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOMWhTTVU1LXppYTM3QU02bGJ5ZFJVRTI3SUU5czc5em03cWctdzY3SWc0NFEzRnJ0ZkFpVGFJWnhWM1p2aTNNd2FYSzdDYW1EQkFaSXdKdzRCTF8yTmtsbWZiVFUxRXZ1Z1FOM19lZ3NHcldyNE9YaGZzNGRMQW95V0hhMVlGZjNqOXZSdUZ3NExCYXB5OHdEOE1RZENDNm9EVjIwSk1DcGlBRFZIbDQ4NDJZQXVTQVR1M3VSNm5lRE1jZVl5dlFNeHFVVElDWmdBSVBHU2NGeEt6dWJZT2xDTHNfaDJWbVlPTUR1b1RKUjV4eWZ3eXNrYVBDem9OUmV5UWVR?oc=5",
-    "source": "Le Monde",
-    "date": "2026-12-03T05:38:39+01:00",
-    "resume": "La CEDH juge que la France a porté atteinte à la liberté d'expression dans une affaire liée à l'assassinat du juge Renaud en 1975, selon Le Monde.",
-    "libertes": true,
-    "angle_crfpa": "Article 10 de la Convention EDH : toute ingérence doit être prévue par la loi, poursuivre un but légitime et être nécessaire dans une société démocratique."
+    "titre": "Essais nucléaires : Lecornu saisit le Conseil constitutionnel sur l'indemnisation des victimes",
+    "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQM3pZSUdoektOalQ2VEgyclo5aGs4S1lsc0lyMEdJeDg5RWR6cGNWdDRxdEZRUEZWMUJJeHo5Q3pLNkc5SHpKb3NjSWs2Mm9hRzRmUzNxT3JFNlVLSUFzV3BWTEUzbFdPU2NRNDFERm5vVGtGTUZtTXZQMF9Uenl5a28yZFlTdm4zMktCeVlBSEdZU2htNFROQ3VmWDlCaEt2bzdiNFlWUEM2VjlMdVVoUzJONmNVdGlPOWZnVEVaWTJtWWQxaVBVLVRMWHdNSDAtdnZOOTVDREhfT0VlQ3VyMUZUTENqMmZPb25ONEFvX3haSUE0WGQ4dHp1SV9Ddjg0RnE2ZkJfVWZWOVJHTGprekl1QjBvRTQ2bS1z?oc=5",
+    "source": "Outre-mer La 1ère",
+    "date": "2026-12-11T23:14:12+01:00",
+    "resume": "Le Premier ministre défère au Conseil la loi sur l'indemnisation des victimes des essais en Polynésie, selon Outre-mer La 1ère.",
+    "libertes": false,
+    "angle_crfpa": "Contrôle a priori (art. 61 al. 2 C.) à l'initiative du Premier ministre, et responsabilité de l'État pour risque : régime de la loi Morin de 2010."
    },
    {
-    "titre": "La CEDH admet le « testing » pour prouver une discrimination en discothèque",
-    "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOdHJXTWJNdURiWkNaZENvVFM3dkxHdzc4V0duQVN3dkxWWVpfU1ZiRU14ZFFIdDRwelJ4dGVya3R3TVRfS1Z4TTVBVkVsWXdoQWk1Q2N3c3Z5TmVtOVJaa0RiUVNnUGlOLXRkRzU2bkY1WUhURXRSTGxuMDNHV1NQWWJxX1pFZGRLS3RZa2dacUYtYTIzWUxQUElpYXpUNXl3TUJnakwtMTRBWVJZQ08tMkN0LWR3d1lmcXlmU29ZMVN0X09WdGdkWmpCSWpPUzJFVXZXbWdJTkpNTzRQNEtsdDBUWTZSMHotZ3VDUVBYMENzajZRcVowdkdaQ1NDZms3NG1qaEcxcDZ1NFEzamZxSTFKWQ?oc=5",
-    "source": "Ouest-France",
-    "date": "2026-12-03T15:03:05+01:00",
-    "resume": "Selon Ouest-France, la Cour européenne des droits de l'homme valide le recours au testing comme preuve d'une discrimination à l'entrée d'une discothèque.",
+    "titre": "Lanceur d'alerte : le Conseil d'État annule la sanction d'un agent contractuel",
+    "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMmFTc2FSNTVEbXZXcC1Zaldpd1NCVG8wdl92WS1sU1VLMFVReTBFMUZNR2t0dHRnc01XdUJScEtoeHc2TEZXb0lzZWlka25ZVkpjN1N6VmNndGRYSnl1TG5jRy1BNmpPNHJnQVdWNDVJN2pSNXduQnZDRFhSMWJaR2dIdGFld3ZHUHVVWERLNlpaQkF0TXlxMzVjb1p6bnEtcnhidTBOYzE2MGFibnRfNGhXRlJMclFBYlNFQjBzdmxuSGc0ckZjdGFuZzlnXzlFejBnaVo2SWFpRFBJNDIxYWhSeVp1bHBpSndOanVmQ3hOeWtnOHNtQzRR?oc=5",
+    "source": "Acteurs Publics",
+    "date": "2026-12-10T12:13:55+01:00",
+    "resume": "Le Conseil d'État juge disproportionnée la sanction disciplinaire infligée à un contractuel de la fonction publique, selon Acteurs publics.",
     "libertes": true,
-    "angle_crfpa": "En droit français, l'article 225-3-1 du Code pénal admet la preuve par testing ; à relier au principe d'égalité et à l'article 14 de la Convention EDH."
+    "angle_crfpa": "Contrôle normal de proportionnalité des sanctions (CE, Ass., 2013, Dahan) et protection des lanceurs d'alerte (loi Sapin II, art. 6 et s.)."
    }
   ]
  },
  "notion": {
-  "titre": "L'arrêt Jand'heur et la responsabilité du fait des choses",
-  "texte": "Une enfant est renversée par un camion. Les chambres réunies de la Cour de cassation jugent que l'ancien article 1384, alinéa 1er, du Code civil pose une présomption de responsabilité contre le gardien de la chose qui a causé un dommage. Cette présomption ne cède que devant la preuve d'un cas fortuit, d'une force majeure ou d'une cause étrangère qui ne lui est pas imputable ; prouver l'absence de faute ne suffit pas. Peu importe que la chose ait été actionnée ou non par la main de l'homme. Le principe figure aujourd'hui à l'article 1242, alinéa 1er.",
-  "reference": "Cass., ch. réunies, 13 février 1930, Jand'heur"
+  "titre": "L'arrêt Dame Lamotte et le recours pour excès de pouvoir",
+  "texte": "Une loi de 1943 excluait tout recours contre les concessions de terres incultes. Le Conseil d'État juge pourtant que le recours pour excès de pouvoir est ouvert, même sans texte, contre tout acte administratif, car il assure le respect de la légalité conformément aux principes généraux du droit. Seule une disposition expresse peut l'écarter, et la formule générale de la loi n'y suffisait pas. L'arrêt fait du recours pour excès de pouvoir un principe général du droit, rattaché depuis au droit au recours effectif.",
+  "reference": "CE, Ass., 17 février 1950, Ministre de l'agriculture c. Dame Lamotte"
  }
 }
