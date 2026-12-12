@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "genere": "2026-12-12T21:04+01:00",
+ "genere": "2026-12-12T22:59+01:00",
  "journaux": [
   {
    "id": "figaro",
@@ -13,12 +13,44 @@
    },
    "articles": [
     {
-     "titre": "Au premier meeting de Natacha Polony, l’inattendue rencontre des déçus de la droite et de la gauche",
-     "lien": "https://www.lefigaro.fr/politique/au-premier-meeting-de-natacha-polony-l-inattendue-rencontre-des-decus-de-la-droite-et-de-la-gauche-20261212",
-     "resume": "REPORTAGE - Créditée de 1% dans les sondages, l’ancienne journaliste a fait salle comble samedi à Paris pour son premier meeting de campagne. Dans le public, anciens électeurs de François Fillon ou de Fabien Roussel, enseignants et retraités se retrouvent…",
-     "date": "2026-12-12T19:15:23+01:00",
+     "titre": "Dans les coulisses du retour de Carles Puigdemont dans une Catalogne qui a changé sans lui",
+     "lien": "https://www.lefigaro.fr/international/dans-les-coulisses-du-retour-de-carles-puigdemont-dans-une-catalogne-qui-a-change-sans-lui-20261212",
+     "resume": "REPORTAGE - Après neuf années passées en Belgique, le chef indépendantiste a orchestré son retour à Barcelone à bord d’un Airbus affrété pour l’occasion. Accueilli par ses fidèles, il retrouve une Catalogne où la question indépendantiste n’est plus au cœur…",
+     "date": "2026-12-12T20:19:54+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/1200x800_crop/2026/12/12/d69d577463ea355e758e269f51e4833965033e3082d2380ad525ebf1451821aa.jpg"
+     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/12/fa7095b9ea760c3308f920fc54d8d53c5851ea0aed6846b815dbdbb7d0cb097a.jpg"
+    },
+    {
+     "titre": "EN DIRECT - Miss France 2027 : découvrez le défilé en maillots de bain avant le Top 12",
+     "lien": "https://tvmag.lefigaro.fr/programme-tv/miss-france/en-direct-vivez-ce-soir-l-election-de-miss-france-2027-20261212",
+     "resume": "Ce samedi 12 décembre, TF1 retransmet en direct le concours de beauté depuis le Futuroscope à Poitiers. Qui va succéder à Hinaupoko Devèze, la dernière lauréate ? Le Figaro TV Magazine commente la soirée.",
+     "date": "2026-12-12T22:56:44+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1604x883_crop/2026/12/12/c61a5d035dc8951624cacc28ccdad17560978328645755728cb3bd7b0b508cc3.png"
+    },
+    {
+     "titre": "«Des accusations non étayées» : première polémique à Miss France 2027, le comité de Miss Réunion réagit",
+     "lien": "https://tvmag.lefigaro.fr/programme-tv/miss-france/des-accusations-non-etayees-premiere-polemique-a-miss-france-2027-le-comite-de-miss-reunion-reagit-20261212",
+     "resume": "Selon des rumeurs relayées par le blogueur Aqababe, Laëtitia Roguet serait accusée par plusieurs anciennes camarades de harcèlement. Le comité régional a déjà pris la défense de sa candidate.",
+     "date": "2026-12-12T20:56:23+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/12/680e92b1ded6ddc5f1592ade3d2920cd77bfb35b875c3aeb401f33f8bd274bb2.jpg"
+    },
+    {
+     "titre": "Miss France : chutes, nudité et mésaventures de Jean-Pierre Foucault... Les plus gros incidents du direct",
+     "lien": "https://tvmag.lefigaro.fr/programme-tv/miss-france/miss-france-chutes-nudite-et-mesaventures-de-jean-pierre-foucault-les-plus-gros-incidents-du-direct-20261212",
+     "resume": "VIDÉOS - Le concours de beauté n’a pas été épargné par les impondérables depuis sa première retransmission télévisée en 1986. Des couacs qui font partie du charme et de la légende de l’événement.",
+     "date": "2026-12-12T14:00:00+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/11/30/7190592fcf58bff2a55846d89688c8119fb2d5959e6c07222e976873bada9047.jpg"
+    },
+    {
+     "titre": "Présidentielle 2027 : David Lisnard en embuscade derrière Jean-Luc Mélenchon pour se qualifier au second tour, selon un sondage",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-david-lisnard-en-embuscade-derriere-jean-luc-melenchon-pour-se-qualifier-au-second-tour-selon-un-sondage-20261212",
+     "resume": "Dans le match pour la seconde place, Jean-Luc Mélenchon est menacé par la progression de David Lisnard qui le devance même dans un cas de figure, selon le dernier sondage Elabe pour BFMTV et La Tribune Dimanche.",
+     "date": "2026-12-12T22:15:10+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/12/755f0fc5b8065122e4e4c5e9f19108ffc2fcd95cd489ee2463abfdf98e0fbf6f.jpg"
     },
     {
      "titre": "Albert Zennou : «David Lisnard, le pari de la reconquête de la droite par la droite»",
@@ -27,38 +59,6 @@
      "date": "2026-12-12T12:00:00+01:00",
      "source": "",
      "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/11/26b30c59d1c71d4b77d4d9391bcb9fab73c5f9f657f898cfc685386cc9d189c6.jpg"
-    },
-    {
-     "titre": "Macron «ne croit pas» à la victoire de Lisnard, mais… Les indiscrets du Figaro",
-     "lien": "https://www.lefigaro.fr/politique/macron-ne-croit-pas-a-la-victoire-de-lisnard-mais-les-indiscrets-du-figaro-20261211",
-     "resume": "CONFIDENTIELS - Chaque semaine, la rédaction emmène ses lecteurs dans les coulisses de la vie politique.",
-     "date": "2026-12-12T09:33:49+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/2234x1256_crop/2026/12/11/e5cb14f621d13a4acb1c828558f8ca9fef183592e909cd9e7ee6dd7f36b35478.jpg"
-    },
-    {
-     "titre": "Entre refus de «compromission» et crainte de «disparaître», les adhérents écologistes se déchirent sur le projet d’une coalition avec LFI",
-     "lien": "https://www.lefigaro.fr/politique/entre-refus-de-compromission-et-crainte-de-disparaitre-les-adherents-ecologistes-se-dechirent-sur-le-projet-d-une-coalition-avec-lfi-20261212",
-     "resume": "TÉMOIGNAGES - Les quelque 12.000 adhérents écologistes doivent trancher d’ici dimanche sur la proposition d’une coalition sous la bannière Insoumise à la présidentielle.",
-     "date": "2026-12-12T14:58:33+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/11/168abc51bb1242959ebcc98d757969211348a580b2bc0c1cb439505d01a9300a.jpg"
-    },
-    {
-     "titre": "EN DIRECT - Depuis Mayotte, Marine Le Pen joue le match à distance avec Jean-Luc Mélenchon, en Martinique",
-     "lien": "https://www.lefigaro.fr/elections/presidentielles/emmanuel-macron-et-jean-luc-melenchon-aux-antilles-le-pen-a-mayotte-david-lisnard-et-natacha-polony-en-meeting-suivez-l-actualite-politique-du-week-end-20261212",
-     "resume": "À quelques mois de l’élection présidentielle de 2027, les prétendants à l’Élysée multiplient les déplacements. Des Antilles à Mayotte, en passant par Paris et Lyon, suivez les annonces, les déclarations et les réactions qui rythment l’actualité politique de…",
-     "date": "2026-12-12T20:06:56+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/1200x800_crop/2026/12/12/2366c22cade81cfb178ee8ecb6e5fa62e66c1003d834b9b123f0a0aeb3a71daa.jpg"
-    },
-    {
-     "titre": "EN DIRECT - Première polémique quelques minutes avant Miss France 2027 sur TF1",
-     "lien": "https://tvmag.lefigaro.fr/programme-tv/miss-france/en-direct-vivez-ce-soir-l-election-de-miss-france-2027-20261212",
-     "resume": "Ce samedi 12 décembre, TF1 retransmet en direct le concours de beauté depuis le Futuroscope à Poitiers. Qui va succéder à Hinaupoko Devèze, la dernière lauréate ? Le Figaro TV Magazine commente la soirée.",
-     "date": "2026-12-12T21:01:54+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/12/0e01f954ebb8267af02beed14cf6a7537354e710fab8443ce4be7ee838e60d01.jpg"
     }
    ],
    "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
@@ -98,12 +98,20 @@
      "image": "https://img.lemde.fr/2026/12/08/156/0/1500/750/644/322/60/0/87dc97c_ftp-1-ptulfm3phmft-454600-3561959.jpg"
     },
     {
-     "titre": "« Le bitcoin n’a tenu aucune de ses promesses profondes, l’effondrement ne fait que commencer »",
-     "lien": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-n-a-tenu-aucune-de-ses-promesses-profondes-l-effondrement-ne-fait-que-commencer_6821179_3232.html",
-     "resume": "L’économiste Nicolas Dufrêne estime, dans une tribune au « Monde », que, à l’image de la bulle spéculative sur les tulipes hollandaises en 1637, celle du bitcoin a éclaté, car la plus-value économique et sociale de la cryptomonnaie est demeurée nulle.",
-     "date": "2026-12-12T16:00:09+01:00",
+     "titre": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html",
+     "resume": "Tous les ministères seront concernés, a précisé le ministre au « Parisien », « à l’exception de ceux qui ont connu des crises structurelles cette année », à l’instar de l’enseignement supérieur, l’éducation nationale, et l’agriculture.",
+     "date": "2026-12-12T21:05:45+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/31ea093_upload-1-bhaleenkmisn-frame-818.jpg"
+     "image": "https://img.lemde.fr/2026/12/11/212/0/8000/4000/644/322/60/0/e916ffa_upload-1-wkyy0rxsnrs5-jmug261211091.jpg"
+    },
+    {
+     "titre": "Gérard Filoche, ancienne figure de l’aile gauche du Parti socialiste, est mort à l’âge de 80 ans",
+     "lien": "https://www.lemonde.fr/disparitions/article/2026/12/12/gerard-filoche-ancienne-figure-de-l-aile-gauche-du-parti-socialiste-est-mort-a-l-age-de-80-ans_6821205_3382.html",
+     "resume": "« C’était un militant, un dirigeant, d’une inépuisable fidélité à l’idéal révolutionnaire du socialisme, à la lutte antifasciste et antiraciste », a réagi Jean-Luc Mélenchon. Gérard Filoche avait été exclu du PS à la fin de 2017 après la publication d’un…",
+     "date": "2026-12-12T22:04:45+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2018/10/07/178/0/4566/2283/644/322/60/0/132aa94_5498099-01-06.jpg"
     },
     {
      "titre": "De retour en Catalogne, l’indépendantiste Carles Puigdemont est confronté à un avenir sombre",
@@ -112,14 +120,6 @@
      "date": "2026-12-12T19:33:34+01:00",
      "source": "",
      "image": "https://img.lemde.fr/2026/12/12/327/0/4504/2252/644/322/60/0/eb9efa4_ftp-1-8x5ycftf9ai7-afp-e2bb6xe.jpg"
-    },
-    {
-     "titre": "Le PSG s’impose facilement face au Paris FC et s’envole en tête de la Ligue 1",
-     "lien": "https://www.lemonde.fr/sport/article/2026/12/12/le-psg-s-impose-facilement-face-au-paris-fc-et-s-envole-en-tete-de-la-ligue-1_6821201_3242.html",
-     "resume": "Le double champion d’Europe a affirmé sa souveraineté face à son voisin (2-0), samedi, lors du derby de la capitale. Grâce à ce onzième succès d’affilée en championnat, il compte provisoirement 11 points d’avance sur son dauphin, l’Olympique de Marseille.",
-     "date": "2026-12-12T20:26:12+01:00",
-     "source": "",
-     "image": "https://img.lemde.fr/2026/12/12/720/0/8640/4320/644/322/60/0/c3cabb5_ftp-1-ohxwu12r3gbb-8c7b383de4cd4a77a5c41485231d4e47-0-728928f252a8401ab06029b36c679c12.jpg"
     }
    ],
    "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
@@ -196,50 +196,50 @@
    },
    "articles": [
     {
-     "titre": "À dix contre onze, le PSG s'impose à Toulouse et reprend la deuxième place d'Arkema Première Ligue",
-     "lien": "https://www.lequipe.fr/Football/Actualites/A-dix-contre-onze-le-psg-s-impose-a-toulouse-et-reprend-la-deuxieme-place-d-arkema-premiere-ligue/1750489#at_medium=RSS_feeds",
-     "resume": "Réduites à dix au bout d'un quart d'heure, les joueuses du PSG ont assuré l'essentiel à Toulouse ce samedi (1-0) pour conclure la phase aller à la deuxième place du classement. Large vainqueur à domicile face au Havre (6-2), Fleury grimpe dans le top 4.",
-     "date": "2026-12-12T20:41:54+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/l-expulsion-de-paulina-dudek-n-a-pas-empeche-le-psg-de-s-imposer-a-mounic-l-equipe/1500000002675110/0:78,1674:1194-828-552-75/b2787.jpg"
-    },
-    {
-     "titre": "Luis Enrique après la victoire du PSG dans le derby contre le Paris FC en Ligue 1 : « Le bilan est très positif »",
-     "lien": "https://www.lequipe.fr/Football/Actualites/Luis-enrique-apres-la-victoire-du-psg-dans-le-derby-contre-le-paris-fc-en-ligue-1-le-bilan-est-tres-positif/1750486#at_medium=RSS_feeds",
-     "resume": "Luis Enrique, l'entraîneur du PSG, se montrait très satisfait de ce qu'il avait vu dans le derby remporté face au Paris FC samedi (2-0) et particulièrement laudateur sur son équipe à mi-saison.",
-     "date": "2026-12-12T20:41:19+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/luis-enrique-samedi-lors-du-match-contre-le-paris-fc-p-lahalle-l-equipe/1500000002675108/338:181,1916:1233-828-552-75/a23d9.jpg"
-    },
-    {
-     "titre": "La Rochelle s'arrache pour s'imposer face aux Saracens et rejoindre Toulouse en tête de sa poule",
-     "lien": "https://www.lequipe.fr/Rugby/Actualites/La-rochelle-s-arrache-pour-s-imposer-face-aux-saracens-et-rejoindre-toulouse-en-tete-de-sa-poule/1750485#at_medium=RSS_feeds",
-     "resume": "Grosse performance des Rochelais qui sont allés gagner chez les Saracens ce samedi soir (26-29), avec notamment un très grand Theo McFarland, auteur de deux essais. Ils rejoignent Toulouse en tête de la poule 2.",
-     "date": "2026-12-12T20:37:57+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/theo-mcfarland-ici-en-octobre-face-aux-lions-a-inscrit-un-double-ce-samedi-face-aux-saracens-l-hahn-l-equipe/1500000002675081/0:0,2000:1333-828-552-75/7c0d1.jpg"
-    },
-    {
-     "titre": "Les notes de PSG-PFC",
-     "lien": "https://www.lequipe.fr/Football/Article/Les-notes-de-psg-pfc-ndjantou-fait-parler-sa-jeunesse-trapp-son-experience/1750481#at_medium=RSS_feeds",
+     "titre": "PSG-PFC : un derby, une seule équipe",
+     "lien": "https://www.lequipe.fr/Football/Article/Il-n-y-avait-qu-une-equipe-lors-du-derby-parisien-entre-le-psg-et-le-pfc-remporte-sans-forcer-par-le-double-champion-d-europe/1750526#at_medium=RSS_feeds",
      "resume": "",
-     "date": "2026-12-12T20:37:00+01:00",
+     "date": "2026-12-12T22:39:00+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Un chassé-croisé haletant et six buts : Manchester City et Chelsea se séparent sur un match nul en Premier League",
-     "lien": "https://www.lequipe.fr/Football/Actualites/Un-chasse-croise-haletant-et-six-buts-manchester-city-et-chelsea-se-separent-sur-un-match-nul-en-premier-league/1750484#at_medium=RSS_feeds",
-     "resume": "Au terme d'un match parti dans tous les sens, Manchester City et Chelsea n'ont pas réussi à se départager (3-3), ce samedi en Premier League. Ce qui pourrait surtout profiter à Arsenal qui affronte Bournemouth dimanche (15 heures).",
-     "date": "2026-12-12T20:36:35+01:00",
+     "titre": "Après sa révolte contre Bödo/Glimt, Lens enchaîne enfin à Nice et se replace dans le top 10 de Ligue 1",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Apres-sa-revolte-contre-bodo-glimt-lens-enchaine-enfin-a-nice-et-se-replace-dans-le-top-10-de-ligue-1/1750536#at_medium=RSS_feeds",
+     "resume": "Lens confirme sa belle semaine en l'emportant à Nice (2-1) malgré les assauts des Aiglons en fin de match, ce samedi soir. Didier Digard et ses hommes font leur retour dans le top 10 du classement de Ligue 1, juste devant leur adversaire du week-end.",
+     "date": "2026-12-12T22:38:00+01:00",
      "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/haaland-a-marque-simon-stacpoole-simon-stacpoole-offside/1500000002675079/0:0,2000:1333-828-552-75/9d177.jpg"
+     "image": "https://medias.lequipe.fr/img-photo-jpg/samson-baidoo-et-lens-l-ont-emporte-a-nice-2-1-ce-samedi-soir-j-b-autissier-l-equipe/1500000002675208/60:207,1591:1228-828-552-75/193a0.jpg"
     },
     {
-     "titre": "6-0 : sans Lamine Yamal, le Barça étrille Malaga et conforte sa place de leader en Liga",
-     "lien": "https://www.lequipe.fr/Football/Actualites/6-0-sans-lamine-yamal-le-barca-etrille-malaga-et-conforte-sa-place-de-leader-en-liga/1750482#at_medium=RSS_feeds",
-     "resume": "Malgré l'absence de Lamine Yamal ce samedi, le FC Barcelone n'a eu aucun mal à se défaire de Malaga, lanterne rouge de Liga (6-0). Avec ce 10e succès d'affilée toutes compétitions confondues, les Catalans prennent provisoirement onze points d'avance sur le…",
-     "date": "2026-12-12T20:30:33+01:00",
+     "titre": "Tours, Toulouse et Tourcoing cartonnent, Narbonne n'est plus dernier d'Alterna Volstar",
+     "lien": "https://www.lequipe.fr/Volley-ball/Actualites/Tours-toulouse-et-tourcoing-cartonnent-narbonne-n-est-plus-dernier-d-alterna-volstar/1750533#at_medium=RSS_feeds",
+     "resume": "Les têtes d'affiche de l'Alterna Volstar n'ont pas tremblé, ce samedi lors de la 10e journée. Tours a dominé Chaumont (3-0), Toulouse s'est imposé à Royan (3-0) et Tourcoing a assuré contre le Plessis-Robinson (3-0). Surprise de la soirée : Cannes s'est…",
+     "date": "2026-12-12T22:23:53+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/vasilii-molotkov-a-signe-la-performance-de-la-soiree-a-mounic-l-equipe/1500000002675195/0:0,1998:1332-828-552-75/2826e.jpg"
+    },
+    {
+     "titre": "Lloris par Duluc : «Il aura été l'un des grands gardiens mondiaux du XXIe siècle»",
+     "lien": "https://www.lequipe.fr/Football/Article/L-hommage-de-vincent-duluc-a-hugo-lloris-apres-l-annonce-de-sa-retraite-il-aura-ete-l-un-des-grands-gardiens-mondiaux-du-xxie-siecle/1750311#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-12T22:11:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "La Norvège toujours invaincue à l'Euro, le Danemark devra se battre pour voir les demi-finales",
+     "lien": "https://www.lequipe.fr/Handball/Actualites/La-norvege-toujours-invaincue-a-l-euro-le-danemark-devra-se-battre-pour-voir-les-demi-finales/1750522#at_medium=RSS_feeds",
+     "resume": "Favorite de l'Euro, la Norvège a battu le Danemark (34-28) ce samedi à Cluj-Napoca, en Roumanie, et reste invaincue dans le groupe 1 du tour principal. Les Danoises, elles, joueront leur place en demi-finales face à la Hongrie et au Monténégro.",
+     "date": "2026-12-12T22:06:30+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/henny-reistad-13-buts-a-encore-brille-avec-la-norvege-a-reau-l-equipe/1500000002675184/186:310,1718:1332-828-552-75/58967.jpg"
+    },
+    {
+     "titre": "Cyclisme en hiver : jusqu'à -70 % sur ces cuissards et maillots Le Col pour le Black Friday",
+     "lien": "https://www.lequipe.fr/Guide-d-achat/Equipement-velo/Actualites/Cyclisme-en-hiver-jusqu-a-70-sur-ces-cuissards-et-maillots-le-col-pour-le-black-friday/1747979#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-12T22:00:00+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     }
@@ -260,8 +260,8 @@
      "date": "2026-12-12T17:27:17+01:00",
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2026/12/12/500/0/6000/3000/644/322/60/0/f9e26e8_ftp-1-whqzinvfanyc-2026-12-12t141614z-521034113-rc276pa9roj4-rtrmadp-3-serbia-blast.JPG",
-     "reprises": 23,
-     "score": 97.78
+     "reprises": 17,
+     "score": 90.54
     },
     {
      "titre": "De retour en Catalogne, l’indépendantiste Carles Puigdemont est confronté à un avenir sombre",
@@ -270,8 +270,8 @@
      "date": "2026-12-12T19:33:34+01:00",
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2026/12/12/327/0/4504/2252/644/322/60/0/eb9efa4_ftp-1-8x5ycftf9ai7-afp-e2bb6xe.jpg",
-     "reprises": 6,
-     "score": 15.95
+     "reprises": 5,
+     "score": 13.49
     },
     {
      "titre": "Belgique : le premier ministre conservateur, Bart De Wever, démissionne, sur fond de crise budgétaire",
@@ -280,18 +280,8 @@
      "date": "2026-12-12T15:10:31+01:00",
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2026/12/12/248/0/2979/1489/644/322/60/0/3894601_ftp-1-znsber4mawvm-564d339d0bbb4167b924b89d0e469bf1-0-181e046ff4f44a5496a51f9266d7b86e.jpg",
-     "reprises": 5,
-     "score": 9.97
-    },
-    {
-     "titre": "Ukraine : Vladimir Poutine accepte deux trêves pour les fêtes, selon Donald Trump",
-     "lien": "https://www.rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump",
-     "resume": "Après un entretien téléphonique avec son homologue russe vendredi 11 décembre, Donald Trump a annoncé deux courtes trêves en Ukraine, au Nouvel An et au Noël orthodoxe, ainsi qu'un échange de 3 404 prisonniers. Une troisième trêve, autour du 25 décembre, est…",
-     "date": "2026-12-11T23:12:42+01:00",
-     "source": "AFP - MANDEL NGAN,MIKHAIL METZEL",
-     "image": "https://s.rfi.fr/media/display/5f5feb88-2beb-11f0-b4fd-005056bfb2b6/w:1024/p:16x9/000_33979Q9.jpg",
-     "reprises": 5,
-     "score": 8.97
+     "reprises": 6,
+     "score": 12.05
     },
     {
      "titre": "En Allemagne, des dizaines de milliers de personnes manifestent contre l’arrivée au pouvoir de l’AfD en Saxe-Anhalt",
@@ -301,7 +291,17 @@
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2026/12/12/837/0/6811/3405/644/322/60/0/ba140e3_ftp-1-w3wtwqdljamb-21b54e329fb74156ac88fda2af58050c-0-ce4341ac60e24310b1300924d27478cf.jpg",
      "reprises": 3,
-     "score": 8.23
+     "score": 7.6
+    },
+    {
+     "titre": "Ukraine : Vladimir Poutine accepte deux trêves pour les fêtes, selon Donald Trump",
+     "lien": "https://www.rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump",
+     "resume": "Après un entretien téléphonique avec son homologue russe vendredi 11 décembre, Donald Trump a annoncé deux courtes trêves en Ukraine, au Nouvel An et au Noël orthodoxe, ainsi qu'un échange de 3 404 prisonniers. Une troisième trêve, autour du 25 décembre, est…",
+     "date": "2026-12-11T23:12:42+01:00",
+     "source": "AFP - MANDEL NGAN,MIKHAIL METZEL",
+     "image": "https://s.rfi.fr/media/display/5f5feb88-2beb-11f0-b4fd-005056bfb2b6/w:1024/p:16x9/000_33979Q9.jpg",
+     "reprises": 4,
+     "score": 6.52
     },
     {
      "titre": "Décès à 117 ans de la Britannique Ethel Caterham, doyenne de l'humanité (organisations spécialisées)",
@@ -311,7 +311,7 @@
      "source": "Ahraminfo",
      "image": null,
      "reprises": 3,
-     "score": 5.42
+     "score": 5.07
     }
    ],
    "a_traduire": []
@@ -322,24 +322,34 @@
    "sous_titre": "Modèles, entreprises, régulation, recherche",
    "items": [
     {
-     "titre": "Model 7 : Anthropic n'arrive plus à évaluer correctement sa propre IA et repousse son prochain modèle",
-     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1I1QzIxMzJBcElfdjlPSmhFZ2FtdVJSN09BaXl5OHk3RnNFdkJwbTN2TmRRSlU5XzgwdnZxSUJvMWY0WkFWOW16ZkRzYnJUWkt3eVVjYnpBQkx6OGNsZmNGMi1JOUtRWWJsUl9KRkNjbUR1ZHU2YTA3QWMwYnhWb1lyN0p1Z3NPbTVabm4zUjNKNXRBVmlmRmltNGNXOEFIMFVUSTRLeDJRc1JVb1NWXzdzZw?oc=5",
-     "resume": "Anthropic a confirmé avoir repoussé à janvier 2027 l'entraînement de son prochain grand modèle d'IA, au moins six semaines plus tard que prévu. L'entreprise relève dans le même temps deux de ses propres évaluations du risque catastrophique.",
-     "date": "2026-12-12T11:00:00+01:00",
-     "source": "Frandroid",
-     "image": null,
-     "reprises": 6,
-     "score": 10.79
-    },
-    {
      "titre": "OpenAI dévoile GPT-6.3 Astra : pour la première fois, il comprend nativement le son et la vidéo",
      "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaUxndGRSQUN6NGliamswc3BKM0JTUm9nb0IxYkVXUkI1b08xUWVoWjFHbWNfcV9HUFd1TFdyTGtPa1lTbF9lUHlMYmJUN1lVS053TlduQ3ZGMVpjOEdGdkE4QkduV1Jac3kzQjU1TXhZWU5jS2hib1Robmx0VkFTODBydUFaakVMb3NkcklLZDViSVFEalhGdEtodzhYZTZ6czNYdEJRRWppNGhodzJfcjUzaXcxbnJSQlBJeVU4ZWJaY1JKR2FKRTR5alZPeU5J?oc=5",
      "resume": "Avec GPT-6.3 Astra, OpenAI revendique de nouveau le meilleur modèle du marché. La plupart des démonstrations montrent un modèle capable de générer des vidéos avec des logiciels d'animation dans une qualité inédite. Jusqu'ici, les modèles d'OpenAI regardaient…",
      "date": "2026-12-12T09:49:05+01:00",
      "source": "Numerama",
      "image": null,
-     "reprises": 6,
-     "score": 10.78
+     "reprises": 5,
+     "score": 8.18
+    },
+    {
+     "titre": "OpenAI, Google et Anthropic s'appuient sur le même petit groupe de fournisseurs de données, selon une étude",
+     "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUmlYVWRsek9qRWg0YjZhUWdTQmlVX1A4d0JrMklnN1RYUTI3cFpZVlVwR091dmdWLUp1aW8wNGJQTU85bXg3Q2RKSjl2S3ByS2dtNHk1NzVVYlhjbEk1dmd6TS00S0lfbHQwaVlGRHQxZFFKN0k2Ym1ydTZDSm5RWHRJcUpGX1VxUUNOTVB4REZHTWh5ZHFaaHppY1JxM2Q5YVhsR0FieWdEM3BrdkswT283Zm9ZSnFycWpJOWc1UWg5RjhBaDFaT3UtR3NJTkU4ZFVkZWF1YTVsUl85?oc=5",
+     "resume": "",
+     "date": "2026-12-12T15:27:20+01:00",
+     "source": "lefilia.fr",
+     "image": null,
+     "reprises": 4,
+     "score": 6.57
+    },
+    {
+     "titre": "OpenAI aurait manqué presque tous ses objectifs de novembre, mais vise toujours une introduction en Bourse en 2027",
+     "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQ3dxd2VYMXN1blQ5UmFWamFUa0RsTDhrWWtuektzNzA5c3Z0MnJjY1lPNmZSOXJjOG55SFF1bFBTX05UalVES0phQnh1ZHlva2dhTFF2UzgxdFFnQ1F2Um41OXVFU29YZHNCTXpMWUlEd2w1eERBejJrclVna01zU1RNUm1CRWdzWGdFZFJuUElRM1psaU5vU1Rrb3lnTUNGdmZ3YW04TUl2bC1TaktVS2Vsc1dnbmIwZlNMcEw4cHFpTWZNZ2hfQWlqT2RFQnZIR2IzWW1yRlA2Y09OU0pFQWZBdllaQWc?oc=5",
+     "resume": "",
+     "date": "2026-12-12T12:28:26+01:00",
+     "source": "lefilia.fr",
+     "image": null,
+     "reprises": 4,
+     "score": 6.26
     },
     {
      "titre": "Miss France 2027 : l'Intelligence Artificielle présage la future gagnante, qui portera la couronne ?",
@@ -348,28 +358,18 @@
      "date": "2026-12-12T12:00:31+01:00",
      "source": "France 3 Régions",
      "image": null,
-     "reprises": 4,
-     "score": 6.45
+     "reprises": 3,
+     "score": 4.85
     },
     {
-     "titre": "Résistance aux machines : «Sans AI», une police de caractères illisible par l’intelligence artificielle créée en Australie",
-     "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNcTIzSUJBU3lpY2drV2R4STh4bTlBTjd3UjlCNWdnZGp0WWJkRnYzZ2ZDTDlERkhzQVNoQXFpbGtrcE9qX05PU2FJRUxFTVJXT2xNNk9KRWx0NzQ5TU94WnJfeVZCSThfT2FYZUF2RzVxWEFQZi1fQVc3NmlmOUswcXl6a3l3NTUwV1pmTXdIOC1lWmJYMjBjM1FyTEtXQUQ4a2ZVQlNaRGdyZGJKTVA0ZW1URjdHcjdaRFRHQU5scEJhbFRpRTFCU09fV2dMX29ULWJ5bU4wY0VqWnVIcTFKRXBRTDdKdnUzQXlHbHdlcTR1c2hKSzZmSkNOaVFwT0xwanZWTzRfd2NRdVZWc083cGpURFV5ZTlscnNtVElfbUFWLUhNZWhRc25FbUdMQ1ZXd3c?oc=5",
+     "titre": "Google invite les IA d’OpenAI et d’Anthropic dans son agent Gemini",
+     "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYklpYjFHNV9IRGUtSFp1aW5YemxBNHFjNG5EOVNTN0tMTUZIa2x0bHd1WkNBWVlpY01CdWgyd1dINkZlYjVwWm1Cc2ZSaWJUZ0RsaXQ5MVRhLTRRY2VERGhBTm1ERGxQMUtOTU9Ucy1JYXBudXRfcGV6M0lNXy1tekI2ZTA4SE1Tckwwc2s2RmpUQ0ZiaTJjaVE3dXlTSHBQZ0Z0bGNGWnNFdw?oc=5",
      "resume": "",
-     "date": "2026-12-12T17:47:12+01:00",
-     "source": "Libération",
+     "date": "2026-12-12T16:02:53+01:00",
+     "source": "Journal du Geek",
      "image": null,
-     "reprises": 3,
-     "score": 5.87
-    },
-    {
-     "titre": "OpenAI vise la Bourse en 2027 malgré ses objectifs manqués",
-     "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRkM2NGlqR18takVRT1lsTWJBZFNYbHU5cm5jc1prRU5JM3NMLTZ6SHNrZmNoN2JId3l2MnRBWV9zV1FodWxIbFc1Ujk5Qy1Xd1k5bks4VDd3dkhwSHJER1dmSDhxdHZkWWZwVjMtd092MTR4VWd6REtPTk5GOThzZUtfQktRaldfbVFwbTNqUzVhOEE?oc=5",
-     "resume": "",
-     "date": "2026-12-12T13:11:13+01:00",
-     "source": "Brief IA",
-     "image": null,
-     "reprises": 3,
-     "score": 4.42
+     "reprises": 1,
+     "score": 3.14
     }
    ],
    "a_traduire": [
@@ -381,17 +381,17 @@
      "source": "TradingView",
      "image": null,
      "reprises": 2,
-     "score": 5.03
+     "score": 5.0
     },
     {
      "titre": "Opinion: Anthropic Is “Trying to Be the Last Company of All Time,” per Jason Calacanis. Software Holders Should Worry",
-     "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdVd2SWFoUk9KVEJLb2ZTTTBzaDI5MHk5eWRVakpMb1F2aVZfWHB6S3BodVJQSGFLZk0zNTVOUTFDVWM1ZXpwSTQxMW95OWFGaGNtZUVOR3o2ZlpCczNVM3R4dzB4endHel8xY2RJMFp2VUZMY3FWY3kydUEzLWFQcUtxNmdvLWpNd3FzX2FTV1puOGtkZGR3V2lxaXRPSEtlTkJ2OFFkdHVrVVVWT1RCeWczbC1wWXczcXE2N2xHRFB5SWg2aWxVTkZibi1weVZVOVFhb1FZek4?oc=5",
+     "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTVFKRUNtT1dNWS15WnM4dVIwS3FCa2pGY1pGb2pBcFVVOUljZG85RXVGY3J2N3QwWDRySTh5a2k2NF9iVDdMOGhyOVRPS05fSWhaV1dNV2hUcng4eUdvbTN4V2g0Y3ZJQUM4TnZRNDYxOVY2WWpwSjNaSFE4ZE5RR3c5WFVKM2xKVkhBTkJQd3ptOFpacjYycHRZeXFjVDhiMTdzcDZHYnRfczF3V2hLQXFockZPMXBVNnh3b0Q2Q3BFRElzNzN4ZEpsc3NkQzF5SWE0bzk1YlI0QQ?oc=5",
      "resume": "",
-     "date": "2026-12-12T17:18:45+01:00",
+     "date": "2026-12-12T17:10:12+01:00",
      "source": "TIKR.com",
      "image": null,
      "reprises": 1,
-     "score": 3.67
+     "score": 3.78
     },
     {
      "titre": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
@@ -401,7 +401,7 @@
      "source": "techcrunch.com",
      "image": null,
      "reprises": 1,
-     "score": 1.57
+     "score": 1.53
     },
     {
      "titre": "OpenAI’s new water and power numbers are missing the big picture",
@@ -411,7 +411,7 @@
      "source": "theverge.com",
      "image": null,
      "reprises": 1,
-     "score": 1.56
+     "score": 1.52
     },
     {
      "titre": "Forget Microsoft: AMD Has More to Lose if OpenAI Is “the WeWork of AI”",
@@ -421,7 +421,7 @@
      "source": "TIKR.com",
      "image": null,
      "reprises": 1,
-     "score": 1.54
+     "score": 1.51
     }
    ]
   },
@@ -437,8 +437,8 @@
      "date": "2026-12-10T16:53:52+01:00",
      "source": "Le Club des Juristes",
      "image": null,
-     "reprises": 28,
-     "score": 80.16,
+     "reprises": 29,
+     "score": 81.47,
      "libertes": true
     },
     {
@@ -449,7 +449,7 @@
      "source": "La France Agricole",
      "image": null,
      "reprises": 4,
-     "score": 7.44,
+     "score": 7.45,
      "libertes": false
     },
     {
@@ -460,7 +460,7 @@
      "source": "Outremers360",
      "image": null,
      "reprises": 3,
-     "score": 5.61,
+     "score": 5.45,
      "libertes": true
     },
     {
@@ -471,7 +471,7 @@
      "source": "Le Monde.fr",
      "image": null,
      "reprises": 3,
-     "score": 5.49,
+     "score": 5.45,
      "libertes": true
     },
     {
@@ -482,7 +482,7 @@
      "source": "StrasInfo.fr",
      "image": null,
      "reprises": 3,
-     "score": 4.96,
+     "score": 4.84,
      "libertes": true
     },
     {
@@ -493,7 +493,7 @@
      "source": "Sud Ouest",
      "image": null,
      "reprises": 2,
-     "score": 3.1,
+     "score": 2.89,
      "libertes": false
     }
    ],
