@@ -1,0 +1,406 @@
+{
+ "date": "2026-12-13",
+ "genere": "2026-12-13T20:29+01:00",
+ "journaux": [
+  {
+   "id": "figaro",
+   "nom": "Le Figaro",
+   "couleur": "#163860",
+   "une": {
+    "fichier": "unes/figaro.jpg",
+    "date": "2026-12-12",
+    "source": "https://static.milibris.com/thumbnail/issue/01637e38-9d3c-4ef3-af90-d7ef4366ad51/front/catalog-cover-large.jpeg"
+   },
+   "articles": [
+    {
+     "titre": "Pourquoi le pape a nommé cardinal l’archevêque de Paris, Laurent Ulrich",
+     "lien": "https://www.lefigaro.fr/actualite-france/pourquoi-le-pape-a-nomme-cardinal-l-archeveque-de-paris-laurent-ulrich-20261213",
+     "resume": "DÉCRYPTAGE - Contre toute attente, il sera élevé à cette fonction avec six autres prélats, à Rome, le 22 février 2027.",
+     "date": "2026-12-13T20:00:59+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/13/ec545fb73ddde12ec158401754bcbfbd48f59e83094eba638450434c640017fb.jpg"
+    },
+    {
+     "titre": "Léon XIV annonce l’imminente création de sept nouveaux cardinaux, dont l’actuel archevêque de Paris Laurent Ulrich",
+     "lien": "https://www.lefigaro.fr/flash-actu/leon-xiv-annonce-l-imminente-creation-de-sept-nouveaux-cardinaux-dont-l-actuel-archeveque-de-paris-laurent-ulrich-20261213",
+     "resume": "Les cardinaux occupent, après le pape, le rang le plus élevé au sein de l’Église catholique.",
+     "date": "2026-12-13T13:51:53+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/orig/2026/12/13/a04caeb7ad501240afd326da8641e7c967fd0a69a896b9bdd3a3e35a291c63c6.JPG"
+    },
+    {
+     "titre": "« Ils ne m’ont pas vu venir » : à Lyon, David Lisnard s’affiche en candidat antisystème et se glisse dans le costume présidentiel",
+     "lien": "https://www.lefigaro.fr/politique/il-peut-gagner-a-l-eurexpo-de-lyon-les-sympathisants-impatients-d-accueillir-david-lisnard-20261213",
+     "resume": "REPORTAGE - Devant 15 000 militants dimanche, le patron de Nouvelle Énergie a salué l’émergence d’une « vague » et promet de s’engager contre le « fatalisme ».",
+     "date": "2026-12-13T18:48:01+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1600x1200_crop/2026/12/13/20f255f0ec04306661ad435e8f4ea2319d125f11983430c1b0000311e86b9cf5.jpg"
+    },
+    {
+     "titre": "« Partout où elle passe, elle gagne » : Alexandra Borchio-Fontimp, la sénatrice qui œuvre en coulisses à l’ascension de David Lisnard",
+     "lien": "https://www.lefigaro.fr/nice/partout-ou-elle-passe-elle-gagne-alexandra-borchio-fontimp-la-senatrice-qui-oeuvre-en-coulisses-a-l-ascension-de-david-lisnard-20261213",
+     "resume": "PORTRAIT - Ancienne directrice de campagne d’Éric Ciotti, cette sénatrice LR des Alpes-Maritimes s’impose aujourd’hui comme l’un des rouages du dispositif présidentiel de David Lisnard. Loin des caméras, elle s’emploie à rallier les parlementaires à la cause…",
+     "date": "2026-12-13T16:23:13+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1997_crop/2026/12/11/7edb0da5baa558bce3181f358e6aa9f771585150fcd334c9ac2f51da7fb21060.jpg"
+    },
+    {
+     "titre": "Guillaume Tabard : «David Lisnard, le retour de “l’espoir” à droite»",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-david-lisnard-le-retour-de-l-espoir-a-droite-20261213",
+     "resume": "CONTRE-POINT - Macronienne dans la dynamique surprise, la candidature du maire de Cannes est cependant davantage sarkozyste dans sa nature.",
+     "date": "2026-12-13T19:45:00+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/13/8b736d61ccf18d6b007a1054ef26a5b9359be6d7656256a69f5101868fad29df.jpg"
+    },
+    {
+     "titre": "Présidentielle 2027 : pourquoi David Lisnard veut mettre la Sécurité sociale en concurrence avec les complémentaires santé",
+     "lien": "https://www.lefigaro.fr/conjoncture/presidentielle-2027-pourquoi-david-lisnard-veut-mettre-la-securite-sociale-en-concurrence-avec-les-complementaires-sante-20261211",
+     "resume": "DÉCRYPTAGE - Le candidat Nouvelle Énergie s’inspire en partie du système de soins en vigueur aux Pays-Bas.",
+     "date": "2026-12-13T18:09:17+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2892x1627_crop/2026/12/11/d64c5a4d30e841ebe4fd64f47222685684dd52ed723ce16e597cc81e67cb993b.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+  },
+  {
+   "id": "monde",
+   "nom": "Le Monde",
+   "couleur": "#111111",
+   "une": {
+    "fichier": "unes/monde.webp",
+    "date": "2026-12-13",
+    "source": "https://www.frontpages.com/t/2026/12/12/le-monde-2315401yw@2x.webp"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les écologistes espèrent ne pas être dilués dans la campagne de LFI",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html",
+     "resume": "Dimanche 13 décembre, les adhérents du parti vert ont approuvé à 67 % l’accord de coalition entre leur parti et LFI. « Ce n’est sûrement pas une décision de retrait. On va faire campagne sur une forme différente », a promis la secrétaire nationale, Marine…",
+     "date": "2026-12-13T19:06:56+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/13/402/0/4420/2210/644/322/60/0/38e6d14_ftp-1-h2qbp5yzv4bu-afp-e2d96yk.jpg"
+    },
+    {
+     "titre": "L’acteur Lee Majors, qui incarnait le héros bionique de la série « L’homme qui valait 3 milliards », est mort",
+     "lien": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html",
+     "resume": "Cette série a marqué l’histoire de la télévision avec sa centaine d’épisodes produits de 1973 à 1978. Dans les années 1980, « L’homme qui tombe à pic », une autre série au succès international, lui vaut une étoile sur Hollywood Boulevard. Il s’est éteint le…",
+     "date": "2026-12-13T15:04:16+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/01/16/304/0/2412/1206/644/322/60/0/537265a_upload-1-2vb2uscbtf9f-gettyimages-903060996.jpg"
+    },
+    {
+     "titre": "Des prisons du Burkina Faso à celles de Russie, l’intrigant itinéraire d’un combattant finlandais en Ukraine",
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/13/des-prisons-du-burkina-faso-a-celles-de-russie-l-intrigant-itineraire-d-un-combattant-finlandais-en-ukraine_6821365_3212.html",
+     "resume": "Né en Estonie en 1972, Daniel Grekin est devenu résident finlandais après la chute de l’URSS. Il combat dans les rangs de l’armée ukrainienne fin 2022 pendant deux ans. Il part ensuite au Burkina Faso, où il est arrêté. Détenteur d’un passeport russe, il est…",
+     "date": "2026-12-13T10:00:19+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/12/975/0/7985/3992/644/322/60/0/30e8c7f_upload-1-hgkpuwttrovf-afp-20240406-34nr4zp-v1-highres-polandfranceukrainerussiaconflictmilitarytraini.jpg"
+    },
+    {
+     "titre": "Après le meurtre brutal de Jacky Liang par des adolescents à New York, le débat sur la justice des mineurs monte aux Etats-Unis",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/13/apres-le-meurtre-brutal-de-jacky-liang-par-des-adolescents-a-new-york-le-debat-sur-la-justice-des-mineurs-monte-aux-etats-unis_6821412_3210.html",
+     "resume": "L’agression mortelle de ce père de famille, d’origine chinoise, a soulevé un élan de mobilisation dans la communauté asiatique du pays, qui déplore les réactions tardives et jugées un peu faibles des autorités. Beaucoup réclament également une justice plus…",
+     "date": "2026-12-13T19:27:07+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/12/1000/0/6000/3000/644/322/60/0/92ec6c6_ftp-1-fpti9yqy7lqn-2309570323.jpg"
+    },
+    {
+     "titre": "L’UE est « prête à relancer » les relations avec Israël, affirme Ursula von der Leyen, après l’investiture de Gadi Eisenkot",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/13/l-ue-est-prete-a-relancer-les-relations-avec-israel-affirme-ursula-von-der-leyen-apres-l-investiture-de-gadi-eisenkot_6821408_3210.html",
+     "resume": "Sous le mandat de Benyamin Nétanyahou, les relations entre les Vingt-Sept et Israël ont été mises à rude épreuve par la guerre à Gaza et la recrudescence des actes de violence commis par les colons en Cisjordanie.",
+     "date": "2026-12-13T18:55:06+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/09/332/0/6000/3000/644/322/60/0/ea13d76_ftp-1-sl3731omeaje-2026-12-09t080921z-1894970895-rc284pazkux2-rtrmadp-3-eu-commission.JPG"
+    },
+    {
+     "titre": "« Mon émotion était brute et incontrôlable. J’étais tellement heureuse pour elle » : quand le bonheur de nos proches nous fait pleurer de joie",
+     "lien": "https://www.lemonde.fr/intimites/article/2026/12/13/mon-emotion-etait-brute-et-incontrolable-j-etais-tellement-heureuse-pour-elle-quand-le-bonheur-de-nos-proches-nous-fait-pleurer-de-joie_6821401_6190330.html",
+     "resume": "« Nos émotions : la joie ». Une réussite à un examen, l’arrivée d’un enfant, un nouvel amour… cette bonne nouvelle qui concerne un proche, certains la vivent si intensément que les larmes leur montent aux yeux. Une joie partagée, de celles qui font ressentir…",
+     "date": "2026-12-13T18:00:15+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/09/298/0/1139/569/644/322/60/0/fc9f918_upload-1-3x6oisomqxnc-yann-joie-1.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+   "id": "croix",
+   "nom": "La Croix",
+   "couleur": "#c8102e",
+   "une": {
+    "fichier": "unes/croix.jpg",
+    "date": "2026-12-13",
+    "source": "https://img.kiosko.net/2026/12/13/fr/lacroix.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "Violences sexuelles dans l’Église : les évêques présentent un dispositif d’accompagnement des victimes majeures",
+     "lien": "https://www.la-croix.com/religion/violences-sexuelles-dans-l-eglise-les-eveques-presentent-un-dispositif-daccompagnement-des-victimes-majeures-20261213",
+     "resume": "La Conférence des évêques de France a dévoilé samedi 12 décembre à des membres de collectifs un dispositif d’accompagnement pour les personnes majeures victimes de violences sexuelles. Au cours de la journée, la protection des lanceurs d’alerte et le…",
+     "date": "2026-12-13T18:50:42+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/13/2612940-assemblee-pleniere-des-eveques-de-france-a-lourdes.jpg"
+    },
+    {
+     "titre": "Qui sont les sept cardinaux qui seront créés par Léon XIV le 22 février prochain ?",
+     "lien": "https://www.la-croix.com/religion/qui-sont-les-sept-cardinaux-qui-seront-crees-par-leon-xiv-le-22-fevrier-prochain-20261213",
+     "resume": "Le pape Léon XIV a annoncé dimanche 13 décembre la création de sept nouveaux cardinaux électeurs à l’occasion du consistoire qui se tiendra à Rome le 22 février 2027. Parmi les noms dévoilés : l’archevêque de Paris, Mgr Laurent Ulrich, les archevêques de…",
+     "date": "2026-12-13T18:37:33+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/13/2612911-l-archeveque-de-paris-laurent-ulrich-a-gauche-ici-.jpg"
+    },
+    {
+     "titre": "Violences sur mineurs : six religieux de la communauté traditionaliste de Riaumont jugés à Béthune",
+     "lien": "https://www.la-croix.com/societe/violences-sur-mineurs-six-religieux-de-la-communaute-traditionaliste-de-riaumont-juges-a-bethune-20261213",
+     "resume": "Six religieux de la communauté traditionaliste de Riaumont sont jugés lundi 14 et mardi 15 décembre 2026 en correctionnelle à Béthune (Pas-de-Calais). Ils sont accusés d’avoir commis des actes violents sur des mineurs dont ils avaient la charge.",
+     "date": "2026-12-13T18:20:02+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/13/2612929-proces-en-appel-d-alain-hocquemiller-ancien-prieur.jpg"
+    },
+    {
+     "titre": "Consistoire : avec Laurent Ulrich, Léon XIV redonne un cardinal à Paris",
+     "lien": "https://www.la-croix.com/religion/consistoire-avec-laurent-ulrich-leon-xiv-redonne-un-cardinal-a-paris-20261213",
+     "resume": "Le pape a annoncé dimanche 13 décembre 2026 créer les sept premiers cardinaux de son pontificat, parmi lesquels Laurent Ulrich. Paris n’avait plus d’électeur depuis 2022. En créant Laurent Ulrich cardinal avec six autres prélats, Léon XIV renoue en partie…",
+     "date": "2026-12-13T18:18:59+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/13/2612896-l-archeveque-de-paris-laurent-ulrich-lors-dune-mes.jpg"
+    },
+    {
+     "titre": "Explosion dans une usine en Serbie : après la catastrophe, le pays en quête d’explications",
+     "lien": "https://www.la-croix.com/international/explosion-dans-une-usine-en-serbie-apres-la-catastrophe-le-pays-en-quete-d-explications-20261213",
+     "resume": "Le pays a entamé un deuil de trois jours, dimanche 13 décembre, au lendemain de la déflagration meurtrière dans une usine d’explosifs dans les environs de Belgrade. Au moins 13 personnes ont été tuées et près de 1 800 blessées. Des centaines de maisons ont…",
+     "date": "2026-12-13T18:03:08+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/13/2612893-les-environs-de-l-usine-dexplosifs-prva-iskra-a-ba.jpg"
+    },
+    {
+     "titre": "Tabac, vapotage : l’Europe va augmenter les prix pour lutter contre la dépendance",
+     "lien": "https://www.la-croix.com/sante/tabac-vapotage-l-europe-va-augmenter-les-prix-pour-lutter-contre-la-dependance-20261213",
+     "resume": "Les Vingt-Sept se sont accordés, vendredi 11 décembre, pour relever les taxes sur le tabac et les étendre aux nouveaux produits nicotiniques, dans l’espoir de freiner l’entrée des jeunes dans la dépendance. En jouant sur une hausse des prix, l’Union…",
+     "date": "2026-12-13T17:34:28+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/13/2612837-des-clients-achetent-des-produits-de-tabac-et-de-v.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
+  },
+  {
+   "id": "equipe",
+   "nom": "L'Équipe",
+   "couleur": "#e2001a",
+   "une": {
+    "fichier": "unes/equipe.jpg",
+    "date": "2026-12-13",
+    "source": "https://img.kiosko.net/2026/12/13/fr/l_equip.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "Après les échecs à l'OM et en équipe d'Italie, Gennaro Gattuso s'est mué en faiseur de miracles à la Lazio Rome : « Il a su conquérir nos coeurs »",
+     "lien": "https://www.lequipe.fr/Football/Article/Apres-les-echecs-a-l-om-et-en-equipe-d-italie-gennaro-gattuso-s-est-mue-en-faiseur-de-miracles-a-la-lazio-rome-il-a-su-conquerir-nos-coeurs/1750733#at_medium=RSS_feeds",
+     "resume": "Neuf mois après avoir échoué à amener l'Italie à la Coupe du monde, l'entraîneur a su transformer la Lazio en un solide leader de Serie A, vainqueur ce dimanche du derby romain (2-1).",
+     "date": "2026-12-13T20:02:50+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/neuviemes-la-saison-passee-sous-les-ordres-de-maurizio-sarri-les-biancocelesti-sont-transfigures-avec-gennaro-gattuso-b-papon-l-equipe/1500000002675982/0:0,1999:1332-828-552-75/7ae5a.jpg"
+    },
+    {
+     "titre": "Inquiétude pour Romane Miradoli, victime d'une lourde chute sur le super-G de Beaver Creek",
+     "lien": "https://www.lequipe.fr/Ski/Actualites/Inquietude-pour-romane-miradoli-victime-d-une-lourde-chute-sur-le-super-g-de-beaver-creek/1750728#at_medium=RSS_feeds",
+     "resume": "La Française Romane Miradoli a lourdement chuté lors du premier super-G de l'hiver à Beaver Creek (États-Unis), ce dimanche. La Haute-Savoyarde a été transportée en barquette jusqu'en bas de la piste avec une attelle au genou droit.",
+     "date": "2026-12-13T19:55:01+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Arteta : «Les joueurs ont pris les choses en main»",
+     "lien": "https://www.lequipe.fr/Football/Video/Premier-league-arsenal-mikel-arteta-ravi-de-la-reaction-d-arsenal-contre-bournemouth-apres-la-defaite-contre-le-real-madrid-les-joueurs-ont-pris-les-choses-en-m/20247633#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-13T19:53:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Thiago Silva et le PSG, ou comment bénéficier de succès auxquels on n'a pas participé",
+     "lien": "https://www.lequipe.fr/Football/Article/Thiago-silva-et-le-psg-ou-comment-beneficier-de-succes-auxquels-on-n-a-pas-participe/1750565#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-13T19:49:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Après quatre victoires en autant de matches, l'équipe de France concède sa première défaite à l'Euro contre l'Allemagne",
+     "lien": "https://www.lequipe.fr/Handball/Actualites/L-equipe-de-france-concede-sa-premiere-defaite-a-l-euro-contre-l-allemagne/1750726#at_medium=RSS_feeds",
+     "resume": "Les Bleues, meilleure attaque de la compétition, ont buté ce dimanche contre leur bourreau au Mondial l'an dernier. L'Allemagne a infligé, in extremis, aux Françaises leur première défaite à l'Euro (22-23) jusqu'ici après un âpre combat dans le deuxième…",
+     "date": "2026-12-13T19:43:55+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/il-reste-deux-matches-aux-bleues-dans-ce-tour-principal-s-mantey-l-equipe/1500000002675980/0:0,1999:1333-828-552-75/6f652.jpg"
+    },
+    {
+     "titre": "Pas d'Edwards et de Ball ? Pas de problème pour Minnesota",
+     "lien": "https://www.lequipe.fr/Basket/Article/Defense-partage-et-contre-attaque-comment-les-timberwolves-continuent-de-gagner-sans-anthony-edwards-ni-lamelo-ball/1750607#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-13T19:42:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    }
+   ],
+   "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
+  }
+ ],
+ "sections": [
+  {
+   "id": "monde",
+   "titre": "Actualité principale",
+   "sous_titre": "Les informations les plus importantes, partout dans le monde",
+   "items": [
+    {
+     "titre": "Explosion dans une usine en Serbie : le bilan passe à 14 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-14-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html",
+     "resume": "L’usine est spécialisée dans la fabrication d’explosifs à usages militaire et civil. Il est impossible à ce stade « de dire avec certitude s’il s’agit d’un acte de sabotage, d’un accident isolé ou encore d’une erreur humaine », selon les autorités.",
+     "date": "2026-12-13T19:36:04+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/12/112/0/5116/2558/644/322/60/0/e715bb4_ftp-1-47kdfx9apnqb-75f6f50c25ea47229fc26246eb853b2b-0-3a86937d2cea4905b7f1ff1984fb58fa.jpg",
+     "reprises": 5,
+     "score": 12.32
+    },
+    {
+     "titre": "David Lisnard : à son premier meeting, il fustige la violence \"portée par l'extrême gauche\"",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261213-david-lisnard-%C3%A0-son-premier-meeting-il-fustige-la-violence-port%C3%A9e-par-l-extr%C3%AAme-gauche",
+     "resume": "Le candidat de la droite libérale à la présidentielle David Lisnard a dénoncé dimanche à Lyon, lors de son premier grand meeting, la \"violence politique portée par l'extrême-gauche\" ainsi que le \"meurtre atroce\" dans la même ville du militant d'extrême…",
+     "date": "2026-12-13T19:27:54+01:00",
+     "source": "france24.com",
+     "image": "https://s.france24.com/media/display/be208818-f722-11f1-9fa2-af8654021c81/w:1024/p:16x9/David-Lisnard-vignette.jpg",
+     "reprises": 2,
+     "score": 8.46
+    },
+    {
+     "titre": "L’UE est « prête à relancer » les relations avec Israël, affirme Ursula von der Leyen, après l’investiture de Gadi Eisenkot",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/13/l-ue-est-prete-a-relancer-les-relations-avec-israel-affirme-ursula-von-der-leyen-apres-l-investiture-de-gadi-eisenkot_6821408_3210.html",
+     "resume": "Sous le mandat de Benyamin Nétanyahou, les relations entre les Vingt-Sept et Israël ont été mises à rude épreuve par la guerre à Gaza et la recrudescence des actes de violence commis par les colons en Cisjordanie.",
+     "date": "2026-12-13T18:55:06+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/09/332/0/6000/3000/644/322/60/0/ea13d76_ftp-1-sl3731omeaje-2026-12-09t080921z-1894970895-rc284pazkux2-rtrmadp-3-eu-commission.JPG",
+     "reprises": 2,
+     "score": 7.88
+    },
+    {
+     "titre": "En Israël, Yaïr Lapid, le nouveau chef de la diplomatie promet une nouvelle approche et déplore les violences en Cisjordanie",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/13/en-israel-le-nouveau-chef-de-la-diplomatie-promet-une-nouvelle-approche-et-deplore-les-violences-en-cisjordanie_6821378_3210.html",
+     "resume": "Le ministre des affaires étrangères du nouveau gouvernement de Gadi Eisenkot a qualifié de « criminels » les auteurs d’agressions commises en Cisjordanie et de « tragédie humaine » le sort des Gazaouis, mais a exclu la création d’un Etat palestinien « dans…",
+     "date": "2026-12-13T13:09:48+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/13/300/0/3600/1800/644/322/60/0/0430b6c_ftp-1-ob1aplnxdrua-afp-e2de4xr.jpg",
+     "reprises": 4,
+     "score": 7.48
+    },
+    {
+     "titre": "Après le meurtre brutal de Jacky Liang par des adolescents à New York, le débat sur la justice des mineurs monte aux Etats-Unis",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/13/apres-le-meurtre-brutal-de-jacky-liang-par-des-adolescents-a-new-york-le-debat-sur-la-justice-des-mineurs-monte-aux-etats-unis_6821412_3210.html",
+     "resume": "L’agression mortelle de ce père de famille, d’origine chinoise, a soulevé un élan de mobilisation dans la communauté asiatique du pays, qui déplore les réactions tardives et jugées un peu faibles des autorités. Beaucoup réclament également une justice plus…",
+     "date": "2026-12-13T19:27:07+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/12/1000/0/6000/3000/644/322/60/0/92ec6c6_ftp-1-fpti9yqy7lqn-2309570323.jpg",
+     "reprises": 3,
+     "score": 7.47
+    },
+    {
+     "titre": "Le pape, Léon XIV, annonce la création de sept nouveaux cardinaux, dont Laurent Ulrich, archevêque de Paris",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/13/le-pape-leon-xiv-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-laurent-ulrich-archeveque-de-paris_6821375_3210.html",
+     "resume": "Sept personnalités issues de divers continents rejoindront le Collège cardinalice, lors d’un consistoire qui se tiendra du 22 au 25 février 2027 au Vatican.",
+     "date": "2026-12-13T12:52:06+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/12/435/0/5500/2750/644/322/60/0/11be3ec_ftp-1-yidqbdzjz8of-2026-12-12t090135z-251566402-rc286pacs62o-rtrmadp-3-pope-meeting.JPG",
+     "reprises": 4,
+     "score": 7.3
+    }
+   ],
+   "a_traduire": []
+  },
+  {
+   "id": "ia",
+   "titre": "Intelligence artificielle",
+   "sous_titre": "Modèles, entreprises, régulation, recherche",
+   "items": [
+    {
+     "titre": "Researchers derailed AI cyberattacks with video games",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+     "resume": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.…",
+     "date": "2026-12-12T20:13:02+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 2,
+     "score": 3.92
+    },
+    {
+     "titre": "OpenAI reportedly sees major revenue slowdown",
+     "lien": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+     "resume": "OpenAI reportedly missed most of its revenue targets in November.",
+     "date": "2026-12-12T18:27:55+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.04
+    },
+    {
+     "titre": "OpenAI dévoile GPT-6.3 Astra : pour la première fois, il comprend nativement le son et la vidéo",
+     "lien": "https://www.numerama.com/tech/2399865-openai-devoile-gpt-6-3-astra-pour-la-premiere-fois-il-comprend-nativement-le-son-et-la-video.html",
+     "resume": "Avec GPT-6.3 Astra, OpenAI revendique de nouveau le meilleur modèle du marché. La plupart des démonstrations montrent un modèle capable de générer des vidéos avec des logiciels d'animation dans une qualité inédite. Jusqu'ici, les modèles d'OpenAI regardaient…",
+     "date": "2026-12-12T09:49:05+01:00",
+     "source": "numerama.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.02
+    },
+    {
+     "titre": "AI fan films have none of their low-budget predecessors’ human charm",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+     "resume": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige…",
+     "date": "2026-12-12T13:00:00+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 1,
+     "score": 0.94
+    }
+   ],
+   "a_traduire": [
+    {
+     "titre": "There’s more to the AI viking slop that’s circulating the internet",
+     "lien": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+     "resume": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+     "date": "2026-12-13T17:00:00+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.54
+    },
+    {
+     "titre": "OpenAI’s new water and power numbers are missing the big picture",
+     "lien": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+     "resume": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a…",
+     "date": "2026-12-12T18:24:57+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.17
+    },
+    {
+     "titre": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+     "lien": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+     "resume": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+     "date": "2026-12-12T19:00:00+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.04
+    }
+   ]
+  },
+  {
+   "id": "droit",
+   "titre": "Actualité juridique",
+   "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
+   "items": [],
+   "a_traduire": []
+  }
+ ]
+}
