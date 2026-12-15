@@ -1,6 +1,6 @@
 {
- "date": "2026-12-14",
- "genere": "2026-12-14T22:34+01:00",
+ "date": "2026-12-15",
+ "genere": "2026-12-15T02:25+01:00",
  "journaux": [
   {
    "id": "figaro",
@@ -12,22 +12,6 @@
     "source": "https://static.milibris.com/thumbnail/issue/07b7e79c-8dd2-4b84-a650-540aeed63a7e/front/catalog-cover-large.jpeg"
    },
    "articles": [
-    {
-     "titre": "Quand les agents de Téhéran téléguident des apprentis terroristes en temps réel",
-     "lien": "https://www.lefigaro.fr/actualite-france/quand-les-agents-de-teheran-teleguident-des-apprentis-terroristes-en-temps-reel-20261214",
-     "resume": "ENQUÊTE - Les justices européennes et américaine enquêtent sur la vague d’attaques fomentées par l’Iran en 2026. Trois « cerveaux » présumés de l’opération, qui manipulaient à distance des petits délinquants, ont été inculpés à New York.",
-     "date": "2026-12-14T20:27:48+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/2848x1602_crop/2026/12/14/ba806db2db3d1a9ad5e2c96d3641cacf1cba5a242617ee9100c83b03a676bfce.jpg"
-    },
-    {
-     "titre": "EN DIRECT - Sommet du G20 : Macron appelle Poutine à mettre fin à la guerre en Ukraine s’il veut la levée des sanctions",
-     "lien": "https://www.lefigaro.fr/international/en-direct-g20-a-miami-xi-dit-que-la-chine-n-est-pas-la-source-des-problemes-de-l-ue-20261214",
-     "resume": "Donald Trump accueille lundi dans un de ses golfs en Floride un sommet du G20 assombri avant d’avoir débuté par des crispations liées à la participation prévue à distance de Vladimir Poutine.",
-     "date": "2026-12-14T22:33:03+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/14/1f3917a1c787890b7de8f3fb2c9a3efdf49db8eb43106f4ec4a2b37e32350ffa.jpg"
-    },
     {
      "titre": "Au G20 de Miami, l’ombre de Vladimir Poutine plane sur le sommet malgré son absence",
      "lien": "https://www.lefigaro.fr/international/au-g20-de-miami-l-ombre-de-vladimir-poutine-plane-sur-le-sommet-malgre-son-absence-20261214",
@@ -53,12 +37,28 @@
      "image": "https://i.f1g.fr/media/cms/orig/2026/12/14/7f1c70f79a23173fcf0cb3109bc67fda9e465e958ac188be283a41c811c90fab.jpg"
     },
     {
+     "titre": "EN DIRECT - Sommet du G20 : Trump riposte aux critiques à l’encontre de Poutine au sujet de l’Ukraine",
+     "lien": "https://www.lefigaro.fr/international/en-direct-g20-a-miami-xi-dit-que-la-chine-n-est-pas-la-source-des-problemes-de-l-ue-20261214",
+     "resume": "Donald Trump accueille lundi dans un de ses golfs en Floride un sommet du G20 assombri avant d’avoir débuté par des crispations liées à la participation prévue à distance de Vladimir Poutine.",
+     "date": "2026-12-14T23:46:02+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2624x1770_crop/2026/12/14/84695a269431d5d07b3902d3ec3a1270ade376fdcf43f93eba4523baaaa2feaa.jpg"
+    },
+    {
      "titre": "« Je ne sais pas si c’est un silence définitif » : mais où est passé Teddy Riner ?",
      "lien": "https://www.lefigaro.fr/elections/presidentielles/je-ne-sais-pas-si-c-est-un-silence-definitif-mais-ou-est-passe-teddy-riner-20261214",
      "resume": "RÉCIT - Après un début de bataille présidentielle mouvementé, le judoka s’astreint à une période de silence médiatique, sauf quelques messages sporadiques sur X. Quant à sa campagne, elle est sur pause, laissant le doute s’installer chez un proche qui confie…",
      "date": "2026-12-14T21:26:45+01:00",
      "source": "",
      "image": "https://i.f1g.fr/media/cms/2493x1402_crop/2026/12/14/bc98b99f8b13d62de817fa2339f24a292e66d1f321a1bb143d7a751f6f931595.jpg"
+    },
+    {
+     "titre": "Présidentielle 2027 : dans l’océan Indien, Marine Le Pen trace son sillon, sans oublier ses adversaires",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-dans-l-ocean-indien-marine-le-pen-trace-son-sillon-sans-oublier-ses-adversaires-20261214",
+     "resume": "DÉCRYPTAGE - En déplacement dans l’océan Indien depuis samedi, la candidate du RN continue de faire campagne dans son couloir. Mais elle ne pouvait échapper longtemps aux attaques de Jean-Luc Mélenchon et à l’émergence de David Lisnard.",
+     "date": "2026-12-14T19:00:00+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/14/4fc89b302e8e146c244aa3c0fd3980a456d426d2d49a64788199c2b5c3b98f3e.jpg"
     }
    ],
    "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
@@ -74,10 +74,10 @@
    },
    "articles": [
     {
-     "titre": "Budget 2027 : l’Assemblée valide une forte hausse des impôts",
+     "titre": "Budget 2027 : l’Assemblée nationale valide une forte hausse des impôts",
      "lien": "https://www.lemonde.fr/politique/article/2026/12/14/budget-2027-l-assemblee-valide-une-forte-hausse-des-impots_6821622_823448.html",
      "resume": "Le budget de la France devrait être adopté vendredi, grâce au soutien de l’extrême droite. Les deux premières motions de censure ont été largement repoussées, lundi 14 décembre. Dans la copie finale, les prélèvements obligatoires vont monter à leur plus haut…",
-     "date": "2026-12-14T19:54:28+01:00",
+     "date": "2026-12-14T19:54:27+01:00",
      "source": "",
      "image": "https://img.lemde.fr/2026/12/11/539/0/8000/4000/644/322/60/0/537e91f_upload-1-bqfbn1xkks6n-jmug261211107.jpg"
     },
@@ -90,18 +90,18 @@
      "image": "https://img.lemde.fr/2025/09/18/1835/0/3658/1829/644/322/60/0/1b0aaed_upload-1-bzi7u93na0fz-rea10190012.jpg"
     },
     {
-     "titre": "EN DIRECT, G20 de Miami : Vladimir Poutine et les tensions autour de la guerre en Ukraine dominent l’ouverture du sommet",
-     "lien": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-g20-de-miami-vladimir-poutine-et-les-tensions-autour-de-la-guerre-en-ukraine-dominent-l-ouverture-du-sommet_6821562_3210.html",
-     "resume": "Donald Trump reçoit pendant deux jours dans un de ses golfs de Floride. Lors du premier tour de table, les chefs d’Etat ou de gouvernement ont abordé l’Ukraine et les accords commerciaux.",
-     "date": "2026-12-14T21:10:38+01:00",
+     "titre": "EN DIRECT, G20 de Miami : plusieurs dirigeants soulignent l’impératif de réguler la croissance de l’IA",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-plusieurs-dirigeants-soulignent-l-imperatif-de-reguler-la-croissance-de-l-ia_6821562_3210.html",
+     "resume": "Donald Trump reçoit pendant deux jours, dans un de ses golfs de Floride, 35 dirigeants issus des pays membres du G20 et de 15 pays invités. Lors du premier tour de table, les chefs d’Etat ou de gouvernement ont abordé l’Ukraine et les accords commerciaux.…",
+     "date": "2026-12-15T01:18:20+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/14/699/0/7128/3564/644/322/60/0/ae73aa0_ftp-1-3ipqesose812-2026-12-14t200356z-878682912-rc2v7pag0hu6-rtrmadp-3-g20-summit.JPG"
+     "image": "https://img.lemde.fr/2026/12/14/837/0/5703/2851/644/322/60/0/2d59fc9_ftp-1-dmfn01ejxsih-2309918370.jpg"
     },
     {
      "titre": "EN DIRECT, présidentielle 2027 : « Jamais le peuple français n’a voulu l’esclavage », affirme Jean-Luc Mélenchon sur l’île de la Martinique",
-     "lien": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-presidentielle-2027-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa-candidature_6821351_823448.html",
+     "lien": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-jamais-le-peuple-francais-n-a-voulu-l-esclavage-affirme-jean-luc-melenchon-sur-l-ile-de-la-martinique_6821351_823448.html",
      "resume": "« L’esclavage a été la volonté des puissants », a affirmé lundi le candidat de La France insoumise à la présidentielle, qui effectue un déplacement aux Antilles.",
-     "date": "2026-12-14T18:36:52+01:00",
+     "date": "2026-12-15T01:25:53+01:00",
      "source": "",
      "image": "https://img.lemde.fr/2026/12/14/553/0/5000/2500/644/322/60/0/efe9cf6_ftp-1-fpssgzwvwvrg-afp-e2hj7nq.jpg"
     },
@@ -114,12 +114,12 @@
      "image": "https://img.lemde.fr/2026/12/11/229/0/5686/2843/644/322/60/0/2feecc5_upload-1-tqbvlqw4rplm-ranapyrenaicaberroneau005.jpg"
     },
     {
-     "titre": "Du champagne au comté, le réchauffement climatique oblige de nombreuses AOP à demander des assouplissements de cahier des charges",
-     "lien": "https://www.lemonde.fr/planete/article/2026/12/14/du-champagne-au-comte-le-rechauffement-climatique-oblige-de-nombreuses-aop-a-demander-des-assouplissements-de-cahier-des-charges_6821623_3244.html",
-     "resume": "Selon une analyse publiée lundi et conduite par une organisation de recherche britannique, l’année 2026 a vu une hausse majeure des demandes de dérogation, pour raisons climatiques, aux cahiers des charges des produits sous appellation.",
-     "date": "2026-12-14T20:00:08+01:00",
+     "titre": "« Si je rentrais, c’était la mort qui m’attendait » : itinéraire d’Ephrem Yalike-Ngonzo, ancienne recrue de Wagner en Centrafrique, réfugié en France",
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/14/si-je-rentrais-c-etait-la-mort-qui-m-attendait-itineraire-d-ephrem-yalike-ngonzo-ancienne-recrue-de-wagner-en-centrafrique-refugie-en-france_6821593_3212.html",
+     "resume": "Ancien rouage de la machine de désinformation du groupe paramilitaire russe, qu’il a contribué à révéler en 2024, le journaliste a obtenu le statut de réfugié le 27 novembre, après plus de deux ans de démarches administratives pour faire reconnaître son…",
+     "date": "2026-12-14T17:00:11+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/14/688/0/8256/4128/644/322/60/0/6c47b87_upload-1-w2bv4s1fs1hd-afp-20261210-e2363lj-v1-highres-franceindustryfoodcheese.jpg"
+     "image": "https://img.lemde.fr/2024/11/15/673/0/4500/2250/644/322/60/0/436d821_1731665402257-1-mathias-benguigui-dscf9876.jpg"
     }
    ],
    "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
@@ -190,58 +190,58 @@
    "nom": "L'Équipe",
    "couleur": "#e2001a",
    "une": {
-    "fichier": "unes/equipe.jpg",
-    "date": "2026-12-14",
-    "source": "https://img.kiosko.net/2026/12/14/fr/l_equip.750.jpg"
+    "fichier": "unes/equipe.webp",
+    "date": "2026-12-15",
+    "source": "https://www.frontpages.com/t/2026/12/15/l-equipe-002838zms@2x.webp"
    },
    "articles": [
     {
-     "titre": "Cojop, Solideo : les Alpes 2030 se projettent sur l'année 2027",
-     "lien": "https://www.lequipe.fr/Tous-sports/Actualites/Cojop-solideo-les-alpes-2030-se-projettent-sur-l-annee-2027/1751000#at_medium=RSS_feeds",
-     "resume": "Bilan des consultations publiques, investissements, nominations, lancement des chantiers : le Cojop des Alpes 2030 et la Solideo ont chacun réuni leur dernier conseil d'administration de l'année lundi à Lyon.",
-     "date": "2026-12-14T22:15:59+01:00",
+     "titre": "Le scandale Bastien : les mots qui déchirent l'arbitrage français",
+     "lien": "https://www.lequipe.fr/Football/Article/Le-scandale-bastien-les-mots-qui-dechirent-l-arbitrage-francais/1751026#at_medium=RSS_feeds",
+     "resume": "Benoît Bastien, manager des arbitres, a critiqué fortement la semaine dernière Clément Turpin et son collègue Brice Parinet, à l'issue de la visioconférence du débriefing de la 13e journée de Ligue 1.",
+     "date": "2026-12-15T00:33:29+01:00",
      "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/les-emblemes-olympique-et-paralympique-des-alpes-2030-revelees-le-18-juin-a-briancon-a-martin-l-equipe/1500000002676871/0:0,2000:1333-828-552-75/eb9ac.jpg"
+     "image": "https://medias.lequipe.fr/img-photo-jpg/sur-la-pelouse-du-stade-de-france-le-28-mai-2022-avant-la-finale-de-ligue-des-champions-entre-le-real-et-liverpool-benoit-bastien-le-quatrieme-arbitre-a-gauche-et-clement-turpin-l-arbitre-principal-de-la-rencontre-johnny-fidelin-icon-sport/1500000002676929/154:221,1733:1274-828-552-75/b6aab.jpg"
     },
     {
-     "titre": "Nantes à la fête après la victoire contre le PSG : Ian Tarrafeta et Romain Lagarde au sommet du 7 de la semaine en Daikin Starligue",
-     "lien": "https://www.lequipe.fr/Handball/Actualites/Nantes-a-la-fete-apres-la-victoire-contre-le-psg-ian-tarrafeta-et-romain-lagarde-au-sommet-du-7-de-la-semaine-en-daikin-starligue/1750999#at_medium=RSS_feeds",
-     "resume": "Acteurs majeurs du coup de force de Nantes face au PSG (32-26), Ian Tarrafeta et Romain Lagarde ont été distingués ce lundi dans le 7 de la semaine de la 14e journée de Championnat.",
-     "date": "2026-12-14T22:14:29+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/comme-nantes-aix-place-deux-joueurs-dans-l-equipe-type-de-la-semaine-ajph/1500000002676869/0:0,960:640-828-552-75/01ede.jpg"
-    },
-    {
-     "titre": "Stéphane Nomis, président de la Fédération française de judo, à propos du candidat Teddy Riner : « Je le mets en pause »",
-     "lien": "https://www.lequipe.fr/Judo/Actualites/Stephane-nomis-president-de-la-federation-francaise-de-judo-a-propos-du-candidat-teddy-riner-je-le-mets-en-pause/1750998#at_medium=RSS_feeds",
-     "resume": "Stéphane Nomis, le président de la Fédération française de judo, ne considère plus Teddy Riner comme un combattant tant qu'il est en campagne pour l'élection présidentielle de 2027.",
-     "date": "2026-12-14T22:08:19+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/teddy-riner-et-stephane-nomis-b-paquot-l-equipe/1500000002676866/0:0,2000:1333-828-552-75/f78bb.jpg"
-    },
-    {
-     "titre": "Cyclisme en hiver : jusqu'à -70 % sur ces cuissards et maillots Le Col pour le Black Friday",
-     "lien": "https://www.lequipe.fr/Guide-d-achat/Equipement-velo/Actualites/Cyclisme-en-hiver-jusqu-a-70-sur-ces-cuissards-et-maillots-le-col-pour-le-black-friday/1747979#at_medium=RSS_feeds",
-     "resume": "",
-     "date": "2026-12-14T22:00:00+01:00",
+     "titre": "Benfica vient à bout de Braga au buzzer dans un choc spectaculaire et reste au contact de Porto",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Benfica-vient-a-bout-de-braga-au-buzzer-dans-un-choc-spectaculaire-et-reste-au-contact-de-porto/1751027#at_medium=RSS_feeds",
+     "resume": "Très offensif depuis le début de saison, le Benfica de Marco Silva s'est imposé sur le fil au terme d'un choc spectaculaire face à Braga (3-2), ce lundi soir. Les Lisboètes maintiennent le cap et recollent à trois points du leader, Porto.",
+     "date": "2026-12-15T00:26:52+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Benoît Bastien, manager des arbitres professionnels, s'en prend virulemment à Clément Turpin : « C'est comme ça qu'il achète certains »",
-     "lien": "https://www.lequipe.fr/Football/Actualites/Benoit-bastien-manager-des-arbitres-professionnels-s-en-prend-virulemment-a-clement-turpin-c-est-comme-ca-qu-il-achete-certains/1750992#at_medium=RSS_feeds",
-     "resume": "Comme nous l'avons communiqué ce lundi après-midi, Benoît Bastien, manager des arbitres, a critiqué Clément Turpin et son collègue Brice Parinet, la semaine passée, au terme de la visioconférence du débriefing de la 13e journée de Ligue 1. Sur sa chaîne…",
-     "date": "2026-12-14T21:45:36+01:00",
+     "titre": "Malago dénonce une mise sur écoute de ses bureaux",
+     "lien": "https://www.lequipe.fr/Football/Video/Malago-denonce-une-mise-sur-ecoute-de-ses-bureaux/20247708#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-14T23:57:00+01:00",
      "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/benoit-bastien-a-pris-sa-retraite-en-2026-s-boue-l-equipe/1500000002676861/0:0,2000:1333-828-552-75/f04db.jpg"
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Son heure est venue : Walid Regragui, le choix d'un entraîneur fédérateur pour entretenir la nouvelle flamme rennaise",
-     "lien": "https://www.lequipe.fr/Football/Article/Son-heure-est-venue-walid-regragui-le-choix-d-un-entraineur-federateur-pour-entretenir-la-nouvelle-flamme-rennaise/1750991#at_medium=RSS_feeds",
-     "resume": "Nommé ce lundi sur le banc rennais pour un contrat jusqu'en 2028, l'ex-sélectionneur du Maroc Walid Regragui ouvre une nouvelle page dans sa carrière, tandis que le club breton espère prolonger avec lui la dynamique Sébastien Tambouret.",
-     "date": "2026-12-14T21:35:51+01:00",
+     "titre": "Vincent Hognon se plaint d'un penalty oublié pour Sochaux contre Montpellier : « S'ils ne voient pas ça, il faut changer de métier... »",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Vincent-hognon-se-plaint-d-un-penalty-oublie-pour-sochaux-contre-montpellier-s-ils-ne-voient-pas-ca-il-faut-changer-de-metier/1751024#at_medium=RSS_feeds",
+     "resume": "L'absence d'assistance vidéo à l'arbitrage en Ligue 2, alors qu'elle existe, certes en version « light » en Ligue 3, a pénalisé Sochaux, 15e, contre Montpellier, 4e (0-0), lundi, comme l'a déploré l'entraîneur doubiste Vincent Hognon et reconnu le coach…",
+     "date": "2026-12-14T23:54:36+01:00",
      "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/walid-regragui-lors-de-la-finale-de-la-can-contre-le-senegal-0-1-a-p-a-rabat-le-18-janvier-stephane-mantey-l-equipe/1500000002676726/0:0,2000:1333-828-552-75/c5062.jpg"
+     "image": "https://medias.lequipe.fr/img-photo-jpg/vincent-hognon-l-entraineur-de-sochaux-a-vu-son-equipe-porter-a-neuf-sa-serie-sans-succes-en-l2-5-revers-4-nuls-j-b-autissier-l-equipe/1500000002676914/0:0,2000:1333-828-552-75/4b5ca.jpg"
+    },
+    {
+     "titre": "Jorge Mendes : « Avec 1000 buts, Cristiano Ronaldo sera le plus grand »",
+     "lien": "https://www.lequipe.fr/Football/Video/Jorge-mendes-avec-1000-buts-cristiano-ronaldo-sera-le-plus-grand/20247707#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-14T23:51:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Malago : « Le football italien avait l’occasion de changer »",
+     "lien": "https://www.lequipe.fr/Football/Video/Italie-malago-le-football-italien-avait-l-occasion-de-changer/20247705#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-14T23:46:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     }
    ],
    "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
@@ -254,14 +254,14 @@
    "sous_titre": "Les informations les plus importantes, partout dans le monde",
    "items": [
     {
-     "titre": "EN DIRECT, G20 de Miami : Vladimir Poutine et les tensions autour de la guerre en Ukraine dominent l’ouverture du sommet",
-     "lien": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-g20-de-miami-vladimir-poutine-et-les-tensions-autour-de-la-guerre-en-ukraine-dominent-l-ouverture-du-sommet_6821562_3210.html",
-     "resume": "Donald Trump reçoit pendant deux jours dans un de ses golfs de Floride. Lors du premier tour de table, les chefs d’Etat ou de gouvernement ont abordé l’Ukraine et les accords commerciaux.",
-     "date": "2026-12-14T21:10:38+01:00",
+     "titre": "EN DIRECT, G20 de Miami : plusieurs dirigeants soulignent l’impératif de réguler la croissance de l’IA",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-plusieurs-dirigeants-soulignent-l-imperatif-de-reguler-la-croissance-de-l-ia_6821562_3210.html",
+     "resume": "Donald Trump reçoit pendant deux jours, dans un de ses golfs de Floride, 35 dirigeants issus des pays membres du G20 et de 15 pays invités. Lors du premier tour de table, les chefs d’Etat ou de gouvernement ont abordé l’Ukraine et les accords commerciaux.…",
+     "date": "2026-12-15T01:18:20+01:00",
      "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/14/699/0/7128/3564/644/322/60/0/ae73aa0_ftp-1-3ipqesose812-2026-12-14t200356z-878682912-rc2v7pag0hu6-rtrmadp-3-g20-summit.JPG",
-     "reprises": 16,
-     "score": 74.65
+     "image": "https://img.lemde.fr/2026/12/14/837/0/5703/2851/644/322/60/0/2d59fc9_ftp-1-dmfn01ejxsih-2309918370.jpg",
+     "reprises": 19,
+     "score": 71.35
     },
     {
      "titre": "Raoni, figure de proue de la lutte pour la préservation de l’Amazonie et de ses communautés indigènes, est mort",
@@ -270,18 +270,8 @@
      "date": "2026-12-14T19:35:01+01:00",
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2025/09/18/1835/0/3658/1829/644/322/60/0/1b0aaed_upload-1-bzi7u93na0fz-rea10190012.jpg",
-     "reprises": 6,
-     "score": 22.03
-    },
-    {
-     "titre": "Explosion d'une usine d'explosifs en Serbie: à Baric, les habitants essaient de sauver ce qu'ils peuvent",
-     "lien": "https://www.rfi.fr/fr/europe/20261214-explosion-d-une-usine-d-explosifs-en-serbie-%C3%A0-baric-les-habitants-essaient-de-sauver-ce-qu-ils-peuvent",
-     "resume": "À Baric, près de la capitale serbe, l'usine d'explosifs Prva Iskra a été soufflée dans la nuit du 11 au 12 décembre. Les dégâts sont immenses et le bilan humain lourd : au moins 14 personnes tuées, et près de 1 800 blessées, souvent à cause des vitres qui…",
-     "date": "2026-12-14T11:09:01+01:00",
-     "source": "© Reuters/Djordje Kojadinovic",
-     "image": "https://s.rfi.fr/media/display/14de68dc-f7a5-11f1-95a0-79671445f994/w:1024/p:16x9/2026-12-13T175552Z-1589999772-RC2W6PAAL11B-RTRMADP-3-SERBIA-BLAST.jpg",
-     "reprises": 4,
-     "score": 9.87
+     "reprises": 5,
+     "score": 21.24
     },
     {
      "titre": "En Israël, la gestion des otages au cœur de la commission d’enquête sur le 7-Octobre",
@@ -291,7 +281,27 @@
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2026/12/14/684/0/8192/4096/644/322/60/0/8394ffb_ftp-1-w0qv6nt5a0xh-2026-12-14t144103z-1419841654-rc2o7pahhmie-rtrmadp-3-israel-eisenkot-october-7-inquiry.JPG",
      "reprises": 5,
-     "score": 9.61
+     "score": 8.64
+    },
+    {
+     "titre": "Explosion d'une usine d'explosifs en Serbie: à Baric, les habitants essaient de sauver ce qu'ils peuvent",
+     "lien": "https://www.rfi.fr/fr/europe/20261214-explosion-d-une-usine-d-explosifs-en-serbie-%C3%A0-baric-les-habitants-essaient-de-sauver-ce-qu-ils-peuvent",
+     "resume": "À Baric, près de la capitale serbe, l'usine d'explosifs Prva Iskra a été soufflée dans la nuit du 11 au 12 décembre. Les dégâts sont immenses et le bilan humain lourd : au moins 14 personnes tuées, et près de 1 800 blessées, souvent à cause des vitres qui…",
+     "date": "2026-12-14T11:09:01+01:00",
+     "source": "© Reuters/Djordje Kojadinovic",
+     "image": "https://s.rfi.fr/media/display/14de68dc-f7a5-11f1-95a0-79671445f994/w:1024/p:16x9/2026-12-13T175552Z-1589999772-RC2W6PAAL11B-RTRMADP-3-SERBIA-BLAST.jpg",
+     "reprises": 3,
+     "score": 7.18
+    },
+    {
+     "titre": "RDC : Félix Tshisekedi relance l’appel au dialogue national",
+     "lien": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261214-rdc-f%C3%A9lix-tshisekedi-relance-l-appel-au-dialogue-national",
+     "resume": "En RDC, Félix Tshisekedi a abordé les grands défis du pays dans son discours annuel : insécurité, vie chère et pénuries de carburants, sur fond de tensions politiques. En Côte d’Ivoire, des organisations féministes réclament une loi spécifique contre les…",
+     "date": "2026-12-15T00:13:51+01:00",
+     "source": "france24.com",
+     "image": "https://s.france24.com/media/display/c451da3e-f812-11f1-b240-e3cb4e4733e8/w:1024/p:16x9/capture-4106f808.jpg",
+     "reprises": 3,
+     "score": 5.94
     },
     {
      "titre": "Le Maroc nomme Zineb Bentahila ambassadrice du Maroc en Israël, une première",
@@ -301,17 +311,7 @@
      "source": "france24.com",
      "image": null,
      "reprises": 3,
-     "score": 5.48
-    },
-    {
-     "titre": "Les futurs billets en euros dévoilés : des oiseaux, des rivières et des institutions européennes",
-     "lien": "https://www.lemonde.fr/economie/article/2026/12/14/les-futurs-billets-en-euros-devoiles-des-oiseaux-des-rivieres-et-des-institutions-europeennes_6821625_3234.html",
-     "resume": "Après cinq années de comités et de consultations, la Banque centrale européenne a suivi l’avis du grand public et rejeté l’idée de faire figurer des personnalités sur les nouveaux billets de banque, présentés lundi, qui seront en circulation au début des…",
-     "date": "2026-12-14T20:05:01+01:00",
-     "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/14/0/0/5808/2904/644/322/60/0/a8b651b_upload-1-0jvzlm6pao9z-20261214-banknotes-design-reveal-fxa2564.jpg",
-     "reprises": 2,
-     "score": 5.35
+     "score": 5.55
     }
    ],
    "a_traduire": []
@@ -329,7 +329,7 @@
      "source": "Les Echos",
      "image": null,
      "reprises": 6,
-     "score": 15.64
+     "score": 12.27
     },
     {
      "titre": "Avec son nouveau modèle GPT-6.3 Astra, OpenAI privilégie l'efficacité plutôt que la course à la puissance",
@@ -338,18 +338,8 @@
      "date": "2026-12-14T15:26:25+01:00",
      "source": "Siècle Digital",
      "image": null,
-     "reprises": 6,
-     "score": 11.16
-    },
-    {
-     "titre": "Le gouvernement Carney veut former les Canadiens à l'intelligence artificielle",
-     "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tWkh4bnZoUUhuSmVhQnRXSDlYcEpKMDc4TTN1VE0tTFVNbFJab0ZJTm4tUUpXc2t4YkdGaUhDanFNMm14UFRBeDl2MFRwdl8xeTRwdXlwSldpdy1YaFJtdWVB?oc=5",
-     "resume": "",
-     "date": "2026-12-14T19:19:14+01:00",
-     "source": "TradingView",
-     "image": null,
      "reprises": 4,
-     "score": 7.55
+     "score": 7.12
     },
     {
      "titre": "\"Nous ne savons pas ce qui se passe à l'intérieur\": Dario Amodei, patron d'Anthropic, réitère ses avertissements sur les dangers de l'intelligence artificielle",
@@ -358,18 +348,28 @@
      "date": "2026-12-14T11:49:43+01:00",
      "source": "BFM",
      "image": null,
-     "reprises": 4,
-     "score": 6.95
+     "reprises": 3,
+     "score": 6.75
     },
     {
-     "titre": "Lux Capital : la prochaine frontière de l’intelligence artificielle est le monde physique",
-     "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNX0Q4NHVHRHpsbnRNQ09QdGZIZTVBRFJJaDRVWUtWM3J6Y0t3aHFyVHhvaWczeHVlWE1WeG5sdWRKNXUyTGQxUkRqQWlsWVkzVXNva3oxdVBJQVY0YmhScm1ZMUUtNG5LOVM2OEVraWM0V01rSVFRVTQ0YlhQS1p1eXZHUXhMV2pRajZVUUNVaWdzNUIxaVhGUHJiYzlxWWVja0FzYU1SMEw3d0NMb1AzUF92bGdNRU5qUURMMUlMSTh5YWtQUDRmcktLUHNvUG5YVy1QTDdJdlBrMkZpb0J5Ql93?oc=5",
+     "titre": "Apple reporte certaines fonctionnalités d'intelligence artificielle pour ses montres connectées en raison de p",
+     "lien": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPR0RTeVNtbVExX3h3eVZXNjFOTkF0cGdDd1d6RzJ5YmZyVEF0Um9Tb0dHaGlMNm5ndTRCbW5DVlk4VTJCSDZXcDNUd3lXOHdLYXNpZEl2bUpHQTVjMUhLb290MV81NHN0LTZRTDd6cnMyWjlxMEpJcTRNRmw3bFgtYVVMNmhPMXo2WWFPYmFudlRyN0ZBQ1pFc1cyZlFCcVVlQVZCa05FaDFPU0I5cDlBOXFqRExxT2tMckF1OGVqaEhmaUFETHU5ZjJuQ3VOUmNLczB3d1pjeU52ODJPSDMyVUd0Wl9wUmtHcEpKbFV1UkdGMHA1R2Q5a3BMWFlZQnQ5dDU2TnJacTBGc2JZZDhMbmZUYkJhaWFpamhtcEJ5S0tCclRndVVYVWlSUGFUV2dISmp1X0gtcEtRWjhZLVM4U0R0c05SWV9HTk5talFYeERMM0tkdEZGbUxNSG1kbERHYWdOWjJHSErSAe4CQVVfeXFMTVFCb3VDekp1WURhTTFLeE5MdjVSc0YxQjNXbk1iS3BBVUNJNUNmcVZkXzNDTDg3TUdzbHpUQjZrX2JsYmlIUW5POEF5MDV5UlREaE9yeEZMWmRpbGRLLVpGX2lpVmhZV0NXc1VxT2toVWZRTjFhNWVwTy1IUnBWSkt6c2Y1MjNGRzRUS3BBWmVZbW94bFVaeXg5cjFzVVJBZFdhcUNzRWcyMFJCaHhsQm9oVS1tOUJaQzdTV0psWGxaN0tPT19sT1prNFk0NUxMc2h6X3Z2TE1COHduMUw1dUZiNjZmWmtlTjkzXzRhS0xLaXRMYzYtd0RDRUxFR292VHpJd2xOVmRSSUV0SzZjdS1rcnNmM29SNDlOeV9FU3B4eEx4S3g1VHZ6cndxZDBsaTd1RHhzalhXZVZhMXhsR2lEbnBIVXZOUXd6WF9hMUh5QlNFeGZwVlNOYTZJSGNlX0h3WDlwVXNpNEVISGZB?oc=5",
      "resume": "",
-     "date": "2026-12-14T20:38:42+01:00",
-     "source": "Zonebourse Suisse",
+     "date": "2026-12-14T23:09:25+01:00",
+     "source": "Boursorama",
      "image": null,
-     "reprises": 2,
-     "score": 4.71
+     "reprises": 3,
+     "score": 5.33
+    },
+    {
+     "titre": "Assurance maladie : vers une intelligence artificielle publique pour répondre aux questions de santé ? Le gouvernement l’envisage dès 2027",
+     "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObl9sanpoMi14S05uMVg0VVJQT2ppZkE5dzJORGsyTVVGa0xBX1JjV3d1ekxZQ0dUem9kV2NoYnRCZDNHSlVuX0dHQ1hnM092OUg2MEZWV3NTM1VLYVFLYTZibGwtMjB0aGl4U19CbEF0SUg0bmY4a3ZxVl9XY28tSnNYdXFQeGo0UjZhcFFiWmkyVmU3LWhWRGZuMmh5ZWxuUWZPVmZnaGR5QmRLUjU4aUVBVW9EaHo1TWlvVG9yeWxEaE9WakxkemlSdFlyMDM4YzY3YkZac3o4Vmk5bDZ0OG1UX2RfT21kT3c3WUhLWFVYcUhoR0cwX295UVhIek5ZVWQ0Q2hMeWk?oc=5",
+     "resume": "",
+     "date": "2026-12-14T22:25:06+01:00",
+     "source": "Sud Ouest",
+     "image": null,
+     "reprises": 3,
+     "score": 5.11
     }
    ],
    "a_traduire": [
@@ -384,14 +384,14 @@
      "score": 4.06
     },
     {
-     "titre": "Anthropic Is Near Its High as Its Lockup Ends. Citi Sees Another 52%",
-     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN2w5bkVKcTlnZ3Q2THFnZkZfU25ZTUhxdTVSNTk4OHN5OURlakQ3Uy1pcjJ0Qy1GYnBVcjhWTkFmZVlCV2pGZTdLYlNYVXFKX2hUY3ptSV9WZlQ4d09wVHZQRl9HREJjNUJSYk1kdW1BczB1enRiWUhoaHhzWnE5QUJTbWFoZVUwVUNBakhlOS1zWktlMmJhd2tvNnk?oc=5",
-     "resume": "",
-     "date": "2026-12-14T15:51:43+01:00",
-     "source": "TIKR.com",
+     "titre": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+     "lien": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+     "resume": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+     "date": "2026-12-15T01:46:47+01:00",
+     "source": "techcrunch.com",
      "image": null,
      "reprises": 1,
-     "score": 1.49
+     "score": 1.59
     },
     {
      "titre": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
@@ -401,27 +401,27 @@
      "source": "theverge.com",
      "image": null,
      "reprises": 1,
-     "score": 1.4
+     "score": 1.34
     },
     {
-     "titre": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-     "lien": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-     "resume": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents…",
-     "date": "2026-12-14T16:27:04+01:00",
-     "source": "theverge.com",
-     "image": null,
-     "reprises": 1,
-     "score": 1.27
-    },
-    {
-     "titre": "There’s more to the AI viking slop that’s circulating on the internet",
-     "lien": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-     "resume": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-     "date": "2026-12-13T17:00:00+01:00",
+     "titre": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+     "lien": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+     "resume": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+     "date": "2026-12-14T18:00:00+01:00",
      "source": "techcrunch.com",
      "image": null,
      "reprises": 1,
-     "score": 1.11
+     "score": 1.33
+    },
+    {
+     "titre": "Anthropic Is Near Its High as Its Lockup Ends. Citi Sees Another 52%",
+     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN2w5bkVKcTlnZ3Q2THFnZkZfU25ZTUhxdTVSNTk4OHN5OURlakQ3Uy1pcjJ0Qy1GYnBVcjhWTkFmZVlCV2pGZTdLYlNYVXFKX2hUY3ptSV9WZlQ4d09wVHZQRl9HREJjNUJSYk1kdW1BczB1enRiWUhoaHhzWnE5QUJTbWFoZVUwVUNBakhlOS1zWktlMmJhd2tvNnk?oc=5",
+     "resume": "",
+     "date": "2026-12-14T15:51:43+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.29
     }
    ]
   },
@@ -438,30 +438,19 @@
      "source": "France 3 Régions",
      "image": null,
      "reprises": 11,
-     "score": 22.42,
+     "score": 21.87,
      "libertes": false
     },
     {
-     "titre": "Réforme de la loi Morin devant le conseil constitutionnel : « J'ai confiance », affirme Mereana Reid Arbelot",
-     "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSFdHOUJRVkstWkM5LWsxV3plWHIzZ0ZqUE1rMEI4d0lySVFwVGFuS3ZlYUhabC1hS0R1dGRWbklWZ2lQYnliWXdETXRqU082cVdaUTJ3bE54SlFEV1lvWjZVelBWWXdQRnlMSWFTaEttYWVzRTZUZ0ZmU0JfQ0g2UXlrbXpWNjJZVHpyUlFITWxxLWY5cXNEOEFIbFdhVUhzUGZUSXd3RlR5V3lCUFMxWGpDeDdmcnBxVUZfRG9GXzlYelI1My03N3VzZ0E0bTJaaFVwQU1CRWhfTjJmLU50OUVkVDNBZURL?oc=5",
+     "titre": "« Représentations stéréotypées des femmes » ou « liberté d’expression »",
+     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ0lfS283UVBkRGlYZjk3TTIyaVdxNXlyc1dBMmtiZ0NpSG5nVGVNZTc5bW9pZUZXb1JHVkZGVGY1RWlBREt1RkpLeUJaa2Y2b1VRV1B3c3lTS2JDMnAxX21ld1oyR2ZzaDlpN2pLc0phNk5EeXBVMGlLVGg0MTVoV1Rqb3NoSUZQX0QzQ0lEVUw0dmFnSHUtTlFrcG0?oc=5",
      "resume": "",
-     "date": "2026-12-14T20:59:56+01:00",
-     "source": "Outre-mer La 1ère",
+     "date": "2026-12-14T19:33:15+01:00",
+     "source": "toulouse7.com",
      "image": null,
      "reprises": 3,
-     "score": 7.39,
+     "score": 6.18,
      "libertes": true
-    },
-    {
-     "titre": "Lot-et-Garonne – Caudecoste : le Conseil d’État confirme la fermeture de la piste ULM",
-     "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb3N3RlFSd3pYc09rOGZ2dTlycHJVR19EZmd3Rkh2VERwWmRoT0U5bU9YUjdEcG4tek90UU5jRDlsSE5VT0JLUnZER3FEMk9BQWtzeExDTF9HaHRrNFpTa3A0aEsydU0tcENRXzBQQUx2VEh5VUdFQmd3d005MF8xYjQtUUNVR0FmNTFoVE1EZURtN0gzNk9YRjFfWFE3VkROTkpPZHJ4SzVWTUNsUlYyY3cwNV92M3FT?oc=5",
-     "resume": "",
-     "date": "2026-12-14T09:09:51+01:00",
-     "source": "La Semaine des Pyrénées",
-     "image": null,
-     "reprises": 3,
-     "score": 6.61,
-     "libertes": false
     },
     {
      "titre": "La CEDH condamne la Turquie pour atteinte aux droits patrimoniaux de fondations chrétiennes",
@@ -471,7 +460,7 @@
      "source": "Le Salon Beige",
      "image": null,
      "reprises": 3,
-     "score": 6.18,
+     "score": 6.09,
      "libertes": true
     },
     {
@@ -482,7 +471,7 @@
      "source": "Ouest-France",
      "image": null,
      "reprises": 3,
-     "score": 5.79,
+     "score": 5.7,
      "libertes": true
     },
     {
@@ -493,7 +482,18 @@
      "source": "Juriguide",
      "image": null,
      "reprises": 2,
-     "score": 5.35,
+     "score": 5.39,
+     "libertes": false
+    },
+    {
+     "titre": "Lot-et-Garonne – Caudecoste : le Conseil d’État confirme la fermeture de la piste ULM",
+     "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb3N3RlFSd3pYc09rOGZ2dTlycHJVR19EZmd3Rkh2VERwWmRoT0U5bU9YUjdEcG4tek90UU5jRDlsSE5VT0JLUnZER3FEMk9BQWtzeExDTF9HaHRrNFpTa3A0aEsydU0tcENRXzBQQUx2VEh5VUdFQmd3d005MF8xYjQtUUNVR0FmNTFoVE1EZURtN0gzNk9YRjFfWFE3VkROTkpPZHJ4SzVWTUNsUlYyY3cwNV92M3FT?oc=5",
+     "resume": "",
+     "date": "2026-12-14T09:09:51+01:00",
+     "source": "La Semaine des Pyrénées",
+     "image": null,
+     "reprises": 2,
+     "score": 5.01,
      "libertes": false
     }
    ],
