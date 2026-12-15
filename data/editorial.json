@@ -1,133 +1,132 @@
 {
- "date": "2026-12-12",
- "edito": "Donald Trump annonce que Vladimir Poutine a accepté deux trêves en Ukraine pendant les fêtes, au lendemain d'un attentat à la voiture piégée qui a tué quatre militaires à Kiev. En Israël, le nouveau Premier ministre Gadi Eisenkot vient d'être investi. En France, Sébastien Lecornu engage le 49.3 sur le budget 2027.",
+ "date": "2026-12-15",
+ "edito": "Donald Trump reçoit le G20 en Floride, où plusieurs dirigeants plaident pour réguler l'essor de l'IA et où la Russie est représentée par Sergueï Lavrov. Le cacique Raoni, figure de la défense de l'Amazonie, est mort au Brésil. En France, l'Assemblée a repoussé les premières motions de censure et le budget 2027, en forte hausse d'impôts, devrait être adopté vendredi.",
  "journaux": {
   "figaro": {
-   "resume": "Le Figaro consacre sa une à David Lisnard après son passage dans « L'Heure de vérité » sur France 2. Le journal compare son style à celui d'Édouard Philippe et annonce son meeting à Lyon.",
+   "resume": "Le Figaro consacre sa une au G20 de Miami, où l'ombre de Vladimir Poutine plane malgré son absence. Le journal décrit aussi Mar-a-Lago comme le théâtre de la diplomatie trumpienne.",
    "points": [
-    "Lisnard et Philippe, deux anciens LR aux personnalités opposées : franc-parler contre souci de la nuance.",
-    "Sur l'Ukraine, Lisnard juge que la capacité de Kiev à résister relève de l'intérêt de la France.",
-    "Le RN le qualifie de « contrebandier du macronisme », d'autres d'« héritier de Madelin ».",
-    "Selon les indiscrets du Figaro, Emmanuel Macron « ne croit pas » à sa victoire."
+    "La guerre en Ukraine s'invite dès l'ouverture du G20, sans délégation ukrainienne.",
+    "Sergueï Lavrov représente la Russie, avant une intervention de Poutine en visioconférence.",
+    "Donald Trump riposte aux critiques visant la participation de Poutine.",
+    "En campagne dans l'océan Indien, Marine Le Pen doit composer avec Mélenchon et la montée de Lisnard."
    ]
   },
   "monde": {
-   "resume": "Le Monde ouvre sur l'attentat à la voiture piégée qui a tué quatre militaires ukrainiens en plein Kiev. Le journal détaille aussi la version finale du budget 2027, que le gouvernement fait passer par le 49.3.",
+   "resume": "Le Monde ouvre sur le budget 2027 : l'Assemblée valide une forte hausse des prélèvements, avec le soutien de l'extrême droite. Le journal rend aussi hommage à Raoni et suit le G20 de Miami.",
    "points": [
-    "Un général de brigade figure parmi les quatre morts de l'attentat de Kiev, attribué à la Russie par le SBU.",
-    "Budget 2027 : hausse de la taxe sur les grandes entreprises et forte ponction sur la Caisse des dépôts pour tenir le déficit.",
-    "L'Europe peine à se faire entendre de Pékin malgré les visites de Donald Tusk et des ministres allemand et français.",
-    "Les maires refusent la réduction des services postaux voulue par La Poste."
+    "Les deux premières motions de censure ont été largement repoussées ; adoption attendue vendredi.",
+    "Raoni Metuktire, porte-parole des peuples autochtones du Brésil, est mort lundi dans le Mato Grosso.",
+    "Au G20, plusieurs dirigeants insistent sur la nécessité de réguler la croissance de l'IA.",
+    "Ancienne recrue de la machine de désinformation de Wagner, le journaliste Ephrem Yalike-Ngonzo obtient le statut de réfugié."
    ]
   },
   "croix": {
-   "resume": "La Croix fait le point sur l'Ukraine, entre les trêves annoncées et l'attentat de Kiev. Le journal raconte aussi l'effacement des femmes en Afghanistan et la vente record de « La Grande Vague » d'Hokusai.",
+   "resume": "La Croix alerte sur la crainte d'une triple épidémie de grippe, Covid et bronchiolite pendant les fêtes. Le journal suit aussi le procès de Vincent Bolloré et l'hommage national à Ginette Kolinka.",
    "points": [
-    "Donald Trump annonce deux trêves acceptées par Vladimir Poutine ; le parquet ukrainien qualifie l'explosion de Kiev d'« attaque terroriste ».",
-    "En Afghanistan, l'interdiction faite aux femmes de vacciner fragilise la campagne contre la poliomyélite.",
-    "Ryanair : une faille chez le prestataire de paiement APEXX expose les données de 500 000 passagers.",
-    "« La Grande Vague » d'Hokusai adjugée 2,7 millions d'euros à Drouot."
+    "Les autorités sanitaires jugent « probable » un pic grippal pendant les fêtes.",
+    "Vincent Bolloré nie toute corruption au Togo à propos de l'exploitation du port de Lomé.",
+    "La famille de Ginette Kolinka s'oppose à la présence du RN à l'hommage national de jeudi.",
+    "Le Parlement pérennise à l'unanimité l'usage des titres-restaurant au supermarché."
    ]
   },
   "equipe": {
-   "resume": "L'Équipe met en avant Victor Wembanyama, en quête d'un premier trophée avec San Antonio. Le journal salue aussi la retraite d'Hugo Lloris, à 39 ans.",
+   "resume": "L'Équipe fait sa une sur la crise de l'arbitrage français, après les critiques de Benoît Bastien contre Clément Turpin. Le journal revient aussi sur l'absence de VAR en Ligue 2.",
    "points": [
-    "Olivier Giroud rend hommage à Hugo Lloris, « un leader exemplaire », après l'annonce de sa retraite.",
-    "Euroligue : le Panathinaïkos de Francisco et Yabusele bat l'Olympiakos d'Evan Fournier (83-76).",
-    "Football féminin : le Paris FC écrase l'OM (5-1) et conforte sa place sur le podium.",
-    "Eagle Football doit toujours 12,7 millions d'euros à Jean-Michel Aulas, selon L'Informé."
+    "Benoît Bastien, manager des arbitres, a vivement critiqué Clément Turpin et Brice Parinet après la 13e journée.",
+    "Vincent Hognon (Sochaux) dénonce un penalty oublié contre Montpellier, faute d'assistance vidéo en Ligue 2.",
+    "Benfica bat Braga (3-2) sur le fil et revient à trois points de Porto.",
+    "Jorge Mendes : « Avec 1000 buts, Cristiano Ronaldo sera le plus grand »."
    ]
   }
  },
  "sections": {
   "monde": [
    {
-    "titre": "Ukraine : Trump annonce deux trêves acceptées par Poutine pour les fêtes",
-    "lien": "https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-donald-trump-affirme-que-vladimir-poutine-a-accepte-des-cessez-le-feu-pour-les-fetes_6818765_3210.html",
+    "titre": "G20 de Miami : l'Ukraine et la régulation de l'IA au menu",
+    "lien": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-plusieurs-dirigeants-soulignent-l-imperatif-de-reguler-la-croissance-de-l-ia_6821562_3210.html",
     "source": "Le Monde",
-    "date": "2026-12-11T18:54:51+01:00",
-    "resume": "Les cessez-le-feu iraient du 31 décembre au 2 janvier, puis du 6 au 8 janvier, selon le président américain.",
-    "pourquoi": "Première pause annoncée dans les combats, au lendemain d'un attentat meurtrier en plein Kiev."
+    "date": "2026-12-15T01:18:20+01:00",
+    "resume": "Donald Trump reçoit 35 dirigeants dans un de ses golfs de Floride ; plusieurs plaident pour encadrer l'essor de l'IA.",
+    "pourquoi": "Le sommet se tient sans l'Ukraine et avec une participation russe à distance, signe du rapprochement Trump-Moscou."
    },
    {
-    "titre": "Gaza : dix morts dans des frappes israéliennes au lendemain de l'investiture d'Eisenkot",
-    "lien": "https://www.lemonde.fr/international/article/2026/12/11/a-gaza-huit-morts-dans-des-frappes-israeliennes-au-lendemain-de-l-investiture-de-gadi-eisenkot_6820749_3210.html",
+    "titre": "Mort de Raoni, figure de la défense de l'Amazonie",
+    "lien": "https://www.lemonde.fr/disparitions/article/2026/12/14/raoni-figure-de-proue-de-la-lutte-pour-la-preservation-de-l-amazonie-et-de-ses-communautes-indigenes-est-mort_6821618_3382.html",
     "source": "Le Monde",
-    "date": "2026-12-11T18:37:49+01:00",
-    "resume": "L'armée israélienne dit avoir visé un membre du Hamas et deux « combattants », sans préciser leur affiliation.",
-    "pourquoi": "Les premiers jours du gouvernement Eisenkot montrent si la ligne d'Israël à Gaza change après Netanyahou."
+    "date": "2026-12-14T19:35:01+01:00",
+    "resume": "Le cacique kayapo Raoni Metuktire, porte-parole des peuples autochtones du Brésil, est mort lundi dans le Mato Grosso.",
+    "pourquoi": "Il a incarné pendant des décennies la lutte mondiale contre la déforestation amazonienne."
    },
    {
-    "titre": "Iran : la crise énergétique s'aggrave avant l'hiver",
-    "lien": "https://www.franceinfo.fr/monde/iran/nous-devons-encore-economiser-20-d-energie-pour-traverser-la-periode-hivernale-en-iran-la-crise-de-l-energie-s-aggrave_8325600.html#xtor=RSS-3-%5Bmonde%5D",
-    "source": "franceinfo",
-    "date": "2026-12-11T19:20:38+01:00",
-    "resume": "Malgré ses ressources, le pays manque de gaz ; à Téhéran, le courant est coupé deux heures certains jours.",
-    "pourquoi": "Les pénuries fragilisent un régime déjà sous pression économique et diplomatique."
+    "titre": "Israël : la commission d'enquête sur le 7-Octobre examinera aussi la gestion des otages",
+    "lien": "https://www.lemonde.fr/international/article/2026/12/14/en-israel-la-gestion-des-otages-au-c-ur-de-la-commission-d-enquete-sur-le-7-octobre_6821617_3210.html",
+    "source": "Le Monde",
+    "date": "2026-12-14T19:30:05+01:00",
+    "resume": "Attendue depuis trois ans, l'enquête d'État portera sur les failles sécuritaires et sur les négociations pour les otages.",
+    "pourquoi": "Elle peut mettre en cause directement les décisions du gouvernement Netanyahou."
    },
    {
-    "titre": "États-Unis : fusillade mortelle dans un centre islamique de Milwaukee",
-    "lien": "https://www.france24.com/fr/am%C3%A9riques/20261211-aux-%C3%A9tats-unis-une-fusillade-fait-plusieurs-victimes-dans-un-centre-islamique-de-milwaukee",
+    "titre": "Le Maroc nomme sa première ambassadrice en Israël",
+    "lien": "https://www.france24.com/fr/afrique/20261214-maroc-nomme-zineb-bentahila-ambassadrice-en-israel-premi%C3%A8re",
     "source": "France 24",
-    "date": "2026-12-11T21:27:13+01:00",
-    "resume": "L'attaque a fait deux morts, dont le tireur présumé, et un blessé ; la police et le FBI sont intervenus.",
-    "pourquoi": "Une nouvelle attaque contre un lieu de culte aux États-Unis."
+    "date": "2026-12-14T21:07:47+01:00",
+    "resume": "Mohammed VI a nommé Zineb Bentahila ; le chef de la diplomatie israélienne salue une chance pour « un avenir meilleur ».",
+    "pourquoi": "Une étape de plus dans la normalisation des relations entre Israël et le monde arabe."
+   },
+   {
+    "titre": "Serbie : l'explosion d'une usine d'explosifs fait au moins 14 morts",
+    "lien": "https://www.rfi.fr/fr/europe/20261214-explosion-d-une-usine-d-explosifs-en-serbie-%C3%A0-baric-les-habitants-essaient-de-sauver-ce-qu-ils-peuvent",
+    "source": "RFI",
+    "date": "2026-12-14T11:09:01+01:00",
+    "resume": "L'usine Prva Iskra, près de Belgrade, a été soufflée dans la nuit du 11 au 12 décembre ; près de 1 800 personnes sont blessées.",
+    "pourquoi": "L'une des catastrophes industrielles les plus lourdes en Europe ces dernières années."
    }
   ],
   "ia": [
    {
-    "titre": "OpenAI lance GPT-6.3 Astra, qui perçoit nativement le son et la vidéo",
-    "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNXVsejRnNnJ6MVlhNTcyaUpsRk8xWF9aRXJoM0t4bmxncFh4TVZpRWM3ODBUaU42TkxQd0xsbC04Uk4zVnhuXzdaTlM5Y2ZFbDZyWGI4MFN1U0lPUE50cGZsbzgxNlhSNEU2VVZXdDZ6Y2ZXZjNlQ2V2M3BDVU9pUnRJZlJLOWU5bnJWeDAyOUI2UFpkbjJqUUVHaDEwNkVlVjdkMnFzVVFlN1k0Mkx5eGNYNllIMC1UTDJTWWFYX0FwZkRkcGxRckNsYkFmby12VEs5WQ?oc=5",
-    "source": "TradingView",
-    "date": "2026-12-11T20:17:12+01:00",
-    "resume": "Le nouveau modèle phare, plus efficace, traite pour la première fois l'audio et la vidéo directement, selon OpenAI cité par TradingView."
+    "titre": "OpenAI dévoile Skydive pour se passer du clavier et de la souris",
+    "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbmY1QTFmRWpiTEhBekJBTTg5Y1hsTG1XNUQyNlVfVm1iNlFIcS1IcWxVcV9CNklVaHhra2ZfSlRzSFF0U3BFNTdKcVlwMWx5V2pheVYtNlhkSmt3UWZDUUctdW1XWEZ2SWNwdFRYTDNnclRJTnpLcFZnbEMtaVpGZHdKd2RqcUFFYS0wZnZ5OElrOTh1cDFHWHFHaGhsZkpSMU9zZ1lDWHJYV0o0R1JJYWJWMG9QaTQ5T25FT2xjaDV2aE9TSGlfMVNNNkFFRklwWDVkeERyamQ4V19saTJ2c2JLeDVOOTJUUUVFcQ?oc=5",
+    "source": "Les Echos",
+    "date": "2026-12-14T20:00:57+01:00",
+    "resume": "Selon Les Echos, OpenAI présente Skydive, une interface qui veut remplacer le clavier et la souris pour piloter l'ordinateur."
    },
    {
-    "titre": "Nvidia veut rester propriétaire de ses systèmes cloud d'IA contre la contrebande de puces",
-    "lien": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-    "source": "The Verge",
-    "date": "2026-12-10T22:28:16+01:00",
-    "resume": "Jensen Huang annonce cette règle de conformité devant la commission du renseignement de la Chambre des représentants."
+    "titre": "Dario Amodei (Anthropic) réitère ses avertissements sur les dangers de l'IA",
+    "lien": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOWnhSRkVoakozQVpKT0VmdW9QRkYwQmZoT0NBSktub0w3V1BaVGRmVU9GN05EM09ONHJVdEVwSGRiN29YakdDQV84eHNDdjdkYXkyVmdROEpHM3ozbXhkWTBVNlBra0JTZmpPOXY2ZU4zcndzb0NGTzF2OXZnUmtyV1AwRVpCR09jMWJvZjRBc2ItOW52VXhsSmsxWklabk5VTWRiRThrU0c5VzctbFJUci1vbWJvRFRXYVRQUDNoZ1VSQ09lN2lLM19sNk1MZmZvOGhrMmdGSng3SnN4cnlvT1pzVEhpU0hSZGNTR1lxZUlZeEFQTTZ3YkstTTg2dUdwREdEeEVEbDBfZElzV3ByMlRWT2Z1QzZZMVJ1ZzFoV2RXekNlQ2VrYzNBRGIwNzFXb0RyOXlYcEdmNFRSdkRPMWQ0bEJ2YUFUMWFCUQ?oc=5",
+    "source": "BFM",
+    "date": "2026-12-14T11:49:43+01:00",
+    "resume": "Le patron d'Anthropic reconnaît : « Nous ne savons pas ce qui se passe à l'intérieur » des modèles, rapporte BFM."
    },
    {
-    "titre": "L'usage de l'IA au travail peine à décoller, selon l'OCDE",
-    "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTzJEai1BVjVqOHRpV3NyY1cyQTg5VEJ3NXNHMG1qZ21ZckdaVHdic1Z6LUV1TVVaeTJXU2RMTDYwN2xTMVZVRUVVTlF0aW9CUVNRLVFqa0IweGcxYzhuaXFHcUxVbnlOaFltcy1HLUtxMXBTdmxHd0N0ZlU5QmxQVlpFMVprak8zdlRFY2tKYlAwR1dOdkpUS0FlY3dtUkxSYURxUTZZUGt2X0djUEZPOFpmQXZac2Qxb09vNDByVmhkVTNYQVZVYzNrQ3Nac3dudWNwbUxBTWVOS0o3dFZqNm9pZGY1NHNvR0E?oc=5",
-    "source": "Le Monde",
-    "date": "2026-12-11T12:30:06+01:00",
-    "resume": "L'OCDE constate une adoption encore limitée de l'intelligence artificielle dans les entreprises, rapporte Le Monde."
+    "titre": "Assurance maladie : le gouvernement envisage une IA publique pour les questions de santé",
+    "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObl9sanpoMi14S05uMVg0VVJQT2ppZkE5dzJORGsyTVVGa0xBX1JjV3d1ekxZQ0dUem9kV2NoYnRCZDNHSlVuX0dHQ1hnM092OUg2MEZWV3NTM1VLYVFLYTZibGwtMjB0aGl4U19CbEF0SUg0bmY4a3ZxVl9XY28tSnNYdXFQeGo0UjZhcFFiWmkyVmU3LWhWRGZuMmh5ZWxuUWZPVmZnaGR5QmRLUjU4aUVBVW9EaHo1TWlvVG9yeWxEaE9WakxkemlSdFlyMDM4YzY3YkZac3o4Vmk5bDZ0OG1UX2RfT21kT3c3WUhLWFVYcUhoR0cwX295UVhIek5ZVWQ0Q2hMeWk?oc=5",
+    "source": "Sud Ouest",
+    "date": "2026-12-14T22:25:06+01:00",
+    "resume": "Selon Sud Ouest, l'exécutif étudie un outil d'intelligence artificielle public pour répondre aux questions des assurés."
    },
    {
-    "titre": "Washington envisage une « nationalisation douce » de l'IA",
-    "lien": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "titre": "Oracle se dit « entièrement financé » jusqu'en 2030 pour ses infrastructures d'IA",
+    "lien": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
     "source": "TechCrunch",
-    "date": "2026-12-11T17:05:06+01:00",
-    "resume": "Les habilitations de sécurité pourraient poser problème pour certains chercheurs, étrangers ou au mode de vie atypique, selon TechCrunch."
+    "date": "2026-12-15T01:46:47+01:00",
+    "resume": "Ses engagements restant à exécuter illustrent toutefois l'écart entre dépenses d'investissement et revenus, note TechCrunch."
    }
   ],
   "droit": [
    {
-    "titre": "Essais nucléaires : Lecornu saisit le Conseil constitutionnel sur l'indemnisation des victimes",
-    "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQM3pZSUdoektOalQ2VEgyclo5aGs4S1lsc0lyMEdJeDg5RWR6cGNWdDRxdEZRUEZWMUJJeHo5Q3pLNkc5SHpKb3NjSWs2Mm9hRzRmUzNxT3JFNlVLSUFzV3BWTEUzbFdPU2NRNDFERm5vVGtGTUZtTXZQMF9Uenl5a28yZFlTdm4zMktCeVlBSEdZU2htNFROQ3VmWDlCaEt2bzdiNFlWUEM2VjlMdVVoUzJONmNVdGlPOWZnVEVaWTJtWWQxaVBVLVRMWHdNSDAtdnZOOTVDREhfT0VlQ3VyMUZUTENqMmZPb25ONEFvX3haSUE0WGQ4dHp1SV9Ddjg0RnE2ZkJfVWZWOVJHTGprekl1QjBvRTQ2bS1z?oc=5",
-    "source": "Outre-mer La 1ère",
-    "date": "2026-12-11T23:14:12+01:00",
-    "resume": "Le Premier ministre défère au Conseil la loi sur l'indemnisation des victimes des essais en Polynésie, selon Outre-mer La 1ère.",
-    "libertes": false,
-    "angle_crfpa": "Contrôle a priori (art. 61 al. 2 C.) à l'initiative du Premier ministre, et responsabilité de l'État pour risque : régime de la loi Morin de 2010."
-   },
-   {
-    "titre": "Lanceur d'alerte : le Conseil d'État annule la sanction d'un agent contractuel",
-    "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMmFTc2FSNTVEbXZXcC1Zaldpd1NCVG8wdl92WS1sU1VLMFVReTBFMUZNR2t0dHRnc01XdUJScEtoeHc2TEZXb0lzZWlka25ZVkpjN1N6VmNndGRYSnl1TG5jRy1BNmpPNHJnQVdWNDVJN2pSNXduQnZDRFhSMWJaR2dIdGFld3ZHUHVVWERLNlpaQkF0TXlxMzVjb1p6bnEtcnhidTBOYzE2MGFibnRfNGhXRlJMclFBYlNFQjBzdmxuSGc0ckZjdGFuZzlnXzlFejBnaVo2SWFpRFBJNDIxYWhSeVp1bHBpSndOanVmQ3hOeWtnOHNtQzRR?oc=5",
-    "source": "Acteurs Publics",
-    "date": "2026-12-10T12:13:55+01:00",
-    "resume": "Le Conseil d'État juge disproportionnée la sanction disciplinaire infligée à un contractuel de la fonction publique, selon Acteurs publics.",
+    "titre": "La CEDH condamne la Turquie pour atteinte aux biens de fondations chrétiennes",
+    "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdFJ2ZG1xejFxcFdRdVJmQk85Y2ZUT1p4bDBvbV8xYXMzRmlFVmQwa1JmdDlYd3NsVkJLZjhoTGN6dEZkYmNscTZBdFRYcGFKZW5hQWxDeEdodkJ0RWU2LVg1YlVGS3FZLWdwUDc5aVRwbDNTY1BZUDladnE2di1kQnZpNWhoa1FtVndzdzE3MVVmWGd4enhqWXExZFJVS0VjckhXcWR0ajBxTHJlQXRDMUFXYlZ2SzA?oc=5",
+    "source": "Le Salon Beige",
+    "date": "2026-12-14T09:01:52+01:00",
+    "resume": "La Cour européenne des droits de l'homme juge que la Turquie a porté atteinte aux droits patrimoniaux de fondations chrétiennes.",
     "libertes": true,
-    "angle_crfpa": "Contrôle normal de proportionnalité des sanctions (CE, Ass., 2013, Dahan) et protection des lanceurs d'alerte (loi Sapin II, art. 6 et s.)."
+    "angle_crfpa": "Article 1 du Protocole n° 1 (protection de la propriété) combiné à la liberté de religion (art. 9) : l'autonomie des communautés religieuses passe aussi par leurs biens."
    }
   ]
  },
  "notion": {
-  "titre": "L'arrêt Dame Lamotte et le recours pour excès de pouvoir",
-  "texte": "Une loi de 1943 excluait tout recours contre les concessions de terres incultes. Le Conseil d'État juge pourtant que le recours pour excès de pouvoir est ouvert, même sans texte, contre tout acte administratif, car il assure le respect de la légalité conformément aux principes généraux du droit. Seule une disposition expresse peut l'écarter, et la formule générale de la loi n'y suffisait pas. L'arrêt fait du recours pour excès de pouvoir un principe général du droit, rattaché depuis au droit au recours effectif.",
-  "reference": "CE, Ass., 17 février 1950, Ministre de l'agriculture c. Dame Lamotte"
+  "titre": "Les principes généraux du droit et le pouvoir réglementaire autonome",
+  "texte": "Le Conseil d'État juge que le Premier ministre, même lorsqu'il exerce le pouvoir réglementaire autonome de l'article 37 de la Constitution, reste tenu de respecter les principes généraux du droit. Ces principes, qui résultent notamment du préambule de la Constitution, s'imposent à toute autorité réglementaire, même en l'absence de disposition législative. L'arrêt situe les principes généraux du droit à une valeur infra-législative mais supra-décrétale. Il garantit ainsi que le domaine réglementaire autonome n'échappe pas au contrôle du juge.",
+  "reference": "CE, Sect., 26 juin 1959, Syndicat général des ingénieurs-conseils"
  }
 }
