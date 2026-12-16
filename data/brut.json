@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "genere": "2026-12-16T01:44+01:00",
+ "genere": "2026-12-16T03:14+01:00",
  "journaux": [
   {
    "id": "figaro",
@@ -40,7 +40,7 @@
      "titre": "EN DIRECT - G20 : Macron «regrette» que la déclaration finale «ne mentionne pas l’Ukraine»",
      "lien": "https://www.lefigaro.fr/international/en-direct-sommet-g20-donald-trump-vladimir-poutine-miami-dirigeants-europeens-xi-jinping-ia-20261215",
      "resume": "Le G20 organisé par le président américain dans un de ses golfs de Floride s’est achevé avec la publication d’une déclaration, signée par la quasi-totalité des pays membres, qui ne mentionne pas la guerre en Ukraine, pourtant revenue inlassablement dans les…",
-     "date": "2026-12-16T01:37:03+01:00",
+     "date": "2026-12-16T02:03:02+01:00",
      "source": "",
      "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/15/3382badc794e2c939781626e0a2697996a8e7b53b528432ebd6c1d3814b09a9e.jpg"
     },
@@ -254,14 +254,24 @@
    "sous_titre": "Les informations les plus importantes, partout dans le monde",
    "items": [
     {
-     "titre": "EN DIRECT, G20 de Miami : intelligence artificielle, guerre en Ukraine, soupçons de corruption… Donald Trump balaie de nombreux sujets lors de sa conférence de presse de clôture",
-     "lien": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-g20-de-miami-intelligence-artificielle-guerre-en-ukraine-soupcons-de-corruption-donald-trump-balaie-de-nombreux-sujets-lors-de-sa-conference-de-presse-de-cloture_6821562_3210.html",
-     "resume": "Le communiqué final du G20, surnommé « Déclaration de Doral », du nom de la ville près de Miami où s’est tenu le sommet organisé par Donald Trump, a été signé par la totalité des membres, à l’exception du Brésil. Il est par ailleurs précisé que « certains…",
-     "date": "2026-12-16T00:29:28+01:00",
+     "titre": "EN DIRECT, guerre en Ukraine : Vladimir Poutine « veut conclure un accord » mais pas Volodymyr Zelensky, selon Donald Trump",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-vladimir-poutine-veut-conclure-un-accord-mais-pas-volodymyr-zelensky-selon-donald-trump_6821338_3210.html",
+     "resume": "Le président américain a aussi estimé, lors du sommet du G20, que son homologue ukrainien, dont le mandat a expiré en 2024, devrait organiser sans attendre une élection présidentielle. Par ailleurs, sept personnes ont été tuées dans une attaque de missiles…",
+     "date": "2026-12-16T02:30:59+01:00",
      "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/15/0/0/6000/3000/644/322/60/0/d1d281a_ftp-1-rfslxbpriuej-2310076473.jpg",
-     "reprises": 20,
-     "score": 88.42
+     "image": "https://img.lemde.fr/2026/12/15/520/0/6240/3120/644/322/60/0/70f92ab_ftp-1-ybncmyic4pu9-7cf39545490d47cd807473781e3a50e0-0-677ed179b961471eaa838a0b61a8a5bf.jpg",
+     "reprises": 17,
+     "score": 73.87
+    },
+    {
+     "titre": "Les militaires français de retour au Tchad après en avoir été sèchement expulsés il y a deux ans",
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/15/les-militaires-francais-de-retour-au-tchad-apres-en-avoir-ete-sechement-expulses-il-y-a-deux-ans_6821881_3212.html",
+     "resume": "Les armées française et tchadienne ont mené lundi un exercice aéroterrestre conjoint, illustrant le retour en grâce de la France dans un pays où le président, Mahamat Idriss Deby, se sait menacé.",
+     "date": "2026-12-15T18:00:03+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/15/416/0/5000/2500/644/322/60/0/9f7694d_upload-1-kghcpimlgcqg-afp-20261013-d36f2fy-v1-highres-francechadpoliticsdiplomacy.jpg",
+     "reprises": 5,
+     "score": 10.82
     },
     {
      "titre": "Allemagne : le dirigeant de Saxe-Anhalt s'engage à appliquer sa politique anti-immigration",
@@ -271,17 +281,7 @@
      "source": "france24.com",
      "image": "https://s.france24.com/media/display/a4afe0c6-f8cc-11f1-9ca0-dda51d11c6f2/w:1024/p:16x9/FR-20261215-190136-190426-CS.jpg",
      "reprises": 5,
-     "score": 8.92
-    },
-    {
-     "titre": "Les militaires français de retour au Tchad après en avoir été sèchement expulsés il y a deux ans",
-     "lien": "https://www.lemonde.fr/afrique/article/2026/12/15/les-militaires-francais-de-retour-au-tchad-apres-en-avoir-ete-sechement-expulses-il-y-a-deux-ans_6821881_3212.html",
-     "resume": "Les armées française et tchadienne ont mené lundi un exercice aéroterrestre conjoint, illustrant le retour en grâce de la France dans un pays où le président, Mahamat Idriss Deby, se sait menacé.",
-     "date": "2026-12-15T18:00:03+01:00",
-     "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/15/416/0/5000/2500/644/322/60/0/9f7694d_upload-1-kghcpimlgcqg-afp-20261013-d36f2fy-v1-highres-francechadpoliticsdiplomacy.jpg",
-     "reprises": 3,
-     "score": 5.72
+     "score": 8.89
     },
     {
      "titre": "Deux avions entrent en collision au sol à l’aéroport JFK de New York, faisant trois blessés",
@@ -291,7 +291,17 @@
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2026/12/15/710/0/1205/602/644/322/60/0/d88ef03_ftp-1-ajur1on6ke3b-2026-12-15t111151z-1082208857-rc2b8pak6f6f-rtrmadp-3-usa-crash-airport.JPG",
      "reprises": 3,
-     "score": 4.69
+     "score": 4.55
+    },
+    {
+     "titre": "Message de la BBC, bunker, intervention militaire… Le Royaume-Uni se prépare à la guerre avec la Russie",
+     "lien": "https://www.franceinfo.fr/monde/royaume-uni/message-de-la-bbc-bunker-intervention-militaire-le-royaume-uni-se-prepare-a-la-guerre-avec-la-russie_8330589.html#xtor=RSS-3-%5Bmonde%5D",
+     "resume": "Face au risque croissant d’un conflit avec la Russie, Londres réactive une planification militaire héritée de la guerre froide pour protéger son territoire et soutenir les alliés de l’Otan.",
+     "date": "2026-12-15T18:28:45+01:00",
+     "source": "franceinfo.fr",
+     "image": "https://www.franceinfo.fr/pictures/M5A45RGJnvIx984rqST8vBJSlfw/0x53:1024x629/432x243/filters:format(jpg)/2026/12/15/6b21768c2eab6246288308.jpg",
+     "reprises": 2,
+     "score": 4.43
     },
     {
      "titre": "Haïti: l'ONU dénonce la mort de près de 300 personnes en 9 jours dans une opération contre les gangs",
@@ -301,17 +311,7 @@
      "source": "© Patrice Noel / AP Photo",
      "image": "https://s.rfi.fr/media/display/77292990-f7c9-11f1-9fd9-2733bb4eb9ba/w:1024/p:16x9/AP26346847705201.jpg",
      "reprises": 3,
-     "score": 4.65
-    },
-    {
-     "titre": "\"C'est une perte pour tout le Brésil\" : la mort du chef Raoni émeut le monde entier",
-     "lien": "https://www.franceinfo.fr/monde/bresil/c-est-une-perte-pour-tout-le-bresil-la-mort-du-chef-raoni-emeut-le-monde-entier_8330388.html#xtor=RSS-3-%5Bmonde%5D",
-     "resume": "Au lendemain de la mort de Raoni Metuktire, survenue lundi 14 décembre, les hommages pleuvent. Le leader indigène avait réussi à lier son mode de vie autochtone et les représentations internationales auprès des plus puissants dirigeants pour dénoncer la…",
-     "date": "2026-12-15T15:54:07+01:00",
-     "source": "franceinfo.fr",
-     "image": "https://www.franceinfo.fr/pictures/GQJ7SQoBgmx3qhciR_pYj2TDTXs/0x24:1451x840/432x243/filters:format(jpg)/2026/12/15/6b2154296a283268462804.jpg",
-     "reprises": 3,
-     "score": 4.22
+     "score": 4.35
     }
    ],
    "a_traduire": []
@@ -329,7 +329,7 @@
      "source": "Le Monde.fr",
      "image": null,
      "reprises": 8,
-     "score": 17.47
+     "score": 17.48
     },
     {
      "titre": "Entre appels à la régulation et concurrence internationale, l'intelligence artificielle est au centre des discussions lors du sommet du G20",
@@ -338,8 +338,8 @@
      "date": "2026-12-15T17:33:13+01:00",
      "source": "franceinfo",
      "image": null,
-     "reprises": 4,
-     "score": 12.01
+     "reprises": 5,
+     "score": 11.72
     },
     {
      "titre": "OpenAI veut enterrer votre clavier et votre souris avec ChatGPT Skydive",
@@ -349,27 +349,27 @@
      "source": "Frandroid",
      "image": null,
      "reprises": 6,
-     "score": 10.27
+     "score": 10.37
     },
     {
-     "titre": "« Fais-moi un widget » : Anthropic fait encore évoluer Claude et vous permet de créer vos propres mini-outils sur iOS et Android",
-     "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeWFoMkh2bkxvVDEzT1VNRmdIQUdiWkpFbktuM1Rld3lZaktTSFB0VjJNSkF5NFgzZHlGXzZWd2RtQjZXSmFVS0JpWmNPSFh0bjZKTG1tX3pZbjBUT2tuMWEtMWZkQlJocDZRS0FXXzNiMFZobzlKZTBCZ1JRVFBLdFZDVEpXbmozRmE5MUVlU0xienRXNGUwcmpITkYxZ2xRcXo4U3ZxandKalprYVYzUUhRTTZIcncydWRJQ21kb3hNV2FseXk4dkQ2SFBNS21fTWNhb0Y0QjQtZ0YtSDZDQnJPSXhzWUVHM2xQNkp2aGZ1elZGUV8yUA?oc=5",
+     "titre": "Anthropic ouvre la création de widgets Claude par prompt sur iOS et Android",
+     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTmNXQy03dWxEbWdxNzVab1R4eklWdEZMVG9LOTNEWVBwODFMNjdNZ0trazZ5TUQzY3NYb0diUHpvRTlLWkh6R2VzanN5WHpnVXJQeC1IeEZUVkI0VGpXdWR0M21IWHRtWVVuNjdBLVlIQVJJLTg5UG1jbFdOYXhtQWNVSTJnanNHN1RhVkxjeWJaVmkxQi1xdTc5YktUamNqbUN2dXdPSF92aV9QR2wwOEhRNGp5YVBOdjFETTloZGxWU2VSZUd3THFxTGlFYlNtdXc?oc=5",
      "resume": "Anthropic a lancé le 14 décembre 2026 une fonctionnalité qui permet de créer des widgets personnalisés pour smartphone en les décrivant à Claude. Elle est proposée en bêta aux abonnés payants, sur iOS comme sur Android.",
-     "date": "2026-12-15T10:35:35+01:00",
-     "source": "Numerama",
-     "image": null,
-     "reprises": 4,
-     "score": 6.6
-    },
-    {
-     "titre": "Conjecture de Beal : OpenAI affirme avoir résolu une énigme mathématique à un million de dollars grâce à l’IA",
-     "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZTRUdVphRnI2Tk1KNlkwZE9sS3NYY3BwSF9MOUYwQzdvd1BrXzBzSmxTNlFBWDN2UWRvcTBQb3ZuSGQxckxhN0JsVVozRnBuM1E1VGx1bW1CaWdtb1dQcEloQk1zR1FrcXBGWGpVLU5LcGpKRjJ2N0x0Z2lLQzJMMmM1TGVWQTAzODdhX3F3eDdheDliaGJxaDBiUURvZEUzdmNQcndsUDZEeWNvYnp2N0p2Z1MzSzFiaWdoZ0FpdlNZLXNZeEtfcWVZd18xMkdqZ1FzZDA5bVZlZGs0NWg0bC1OaVE?oc=5",
-     "resume": "Un doctorant affirme avoir « entièrement résolu » JEPA, l’architecture sur laquelle mise Yann LeCun pour dépasser les limites des LLM, l'architecture derrière les outils comme ChatGPT ou Claude. L’annonce a même attiré l’attention du chercheur français. Mais…",
-     "date": "2026-12-15T20:51:54+01:00",
-     "source": "La Croix",
+     "date": "2026-12-15T10:12:25+01:00",
+     "source": "Immobilier 2.0",
      "image": null,
      "reprises": 3,
-     "score": 4.56
+     "score": 4.83
+    },
+    {
+     "titre": "Pétition : et si vous pouviez choisir entre une intelligence artificielle et un interlocuteur humain ?",
+     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVWZBY3htME5DVUFwbnpTeHBMTVIzQ2o5V2Z6SXhvNl81ajNwTndBVnZOWHVoeWRWMVhJcV9WVFY1dktSek02aS1LcFRvNE5sdzBTXzBDMndvQ1daa1c4NmdySnEtblVBc0MzWmREQXJ0cUNaZzF6eURQYkdrWndwVDVIcXJCa3BRTE1HRThKS3NnY0tVRmlOb2JobVRTTGdGR3NwR09OTFdlLUIyc2EwOVU5ZlplMjJIQnEwMGFpODFxOUhadkE?oc=5",
+     "resume": "",
+     "date": "2026-12-15T18:34:00+01:00",
+     "source": "L'Union",
+     "image": null,
+     "reprises": 3,
+     "score": 4.62
     }
    ],
    "a_traduire": [
@@ -381,7 +381,7 @@
      "source": "techcrunch.com",
      "image": null,
      "reprises": 1,
-     "score": 1.55
+     "score": 1.52
     },
     {
      "titre": "The New York Times reaches AI licensing deal with Google",
@@ -391,7 +391,7 @@
      "source": "theverge.com",
      "image": null,
      "reprises": 1,
-     "score": 1.54
+     "score": 1.52
     },
     {
      "titre": "AI is getting smarter — and better at hiding what it’s up to",
@@ -401,7 +401,7 @@
      "source": "theverge.com",
      "image": null,
      "reprises": 1,
-     "score": 1.37
+     "score": 1.35
     },
     {
      "titre": "Ark Invest buys roughly $145.9M of Anthropic stock and trims Solana and Ether staking ETFs",
@@ -411,7 +411,7 @@
      "source": "TradingView",
      "image": null,
      "reprises": 1,
-     "score": 1.37
+     "score": 1.35
     },
     {
      "titre": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
@@ -421,7 +421,7 @@
      "source": "techcrunch.com",
      "image": null,
      "reprises": 1,
-     "score": 1.27
+     "score": 1.24
     }
    ]
   },
@@ -437,8 +437,8 @@
      "date": "2026-12-15T09:56:38+01:00",
      "source": "Le Club des Juristes",
      "image": null,
-     "reprises": 16,
-     "score": 57.85,
+     "reprises": 15,
+     "score": 58.58,
      "libertes": false
     },
     {
@@ -448,8 +448,8 @@
      "date": "2026-12-15T12:49:15+01:00",
      "source": "Ouest-France",
      "image": null,
-     "reprises": 12,
-     "score": 23.62,
+     "reprises": 11,
+     "score": 21.67,
      "libertes": false
     },
     {
@@ -459,8 +459,8 @@
      "date": "2026-12-15T18:59:11+01:00",
      "source": "franceinfo",
      "image": null,
-     "reprises": 3,
-     "score": 6.48,
+     "reprises": 4,
+     "score": 8.68,
      "libertes": true
     },
     {
@@ -471,7 +471,7 @@
      "source": "Landot & associés",
      "image": null,
      "reprises": 2,
-     "score": 5.71,
+     "score": 5.68,
      "libertes": false
     },
     {
@@ -482,18 +482,18 @@
      "source": "Le Salon Beige",
      "image": null,
      "reprises": 3,
-     "score": 5.51,
+     "score": 5.47,
      "libertes": true
     },
     {
-     "titre": "Interconnexion électrique France-Espagne par le golfe de Gascogne : le Conseil d’État confirme la légalité de l’autorisation environnementale | Les services de l’État dans les Landes",
-     "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZnRlbFA5Rk1SWnZOckxvNGR6QUhhVnZseGlFM1AwWlFnQ2xqWEJ6anQtLUdHRXV6QmUyaDg4WjZfeGxaTVZrcmlFN21EV1pheExETjZDMmlsQmxoTFhSVzJ2SV9ZQlpzSF93b1JhR2QzejhkZm5yNGRXb2NNM1BpaW12c0JkbTk2NVFHMk5jN2xWN1JHUXJfN2Eyak55cjN0RUVyQnQ0SWV2ZElGeVU2WkpQSjI4YTcyVEkzV1phVTlsOHhoSW9VVUZORUxROXV4QkRr?oc=5",
+     "titre": "Textiles sanitaires à usage unique : victoire des associations devant le Conseil d’Etat",
+     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOFZtSFRpOVJ4TnowTTJjN3ZUWnRScGJ4ejZub0wwbEFMS1dVVGFkOTcxYmF0ZFdNZE0yX2xQZkVKRWNnR1RrNUx1VjB0YjkxaEVmRGFPMVZRLWh1MFNSUHdLd3o5bC15dHhkdTRpMXR3Xzlzazg2cTFGQmdtRDluMnpLLU55ZExRdEtsUW9uV0gxVnQweUV6S1kyQURIOGZrSTJ5STJ1UW0xQ3FOekJWWnkyZzNxZ3c?oc=5",
      "resume": "",
-     "date": "2026-12-15T10:03:17+01:00",
-     "source": "landes.gouv.",
+     "date": "2026-12-14T21:11:10+01:00",
+     "source": "Surfrider France",
      "image": null,
-     "reprises": 2,
-     "score": 4.74,
+     "reprises": 3,
+     "score": 4.73,
      "libertes": false
     }
    ],
