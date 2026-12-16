@@ -1,6 +1,6 @@
 {
- "date": "2026-12-15",
- "genere": "2026-12-15T06:56+01:00",
+ "date": "2026-12-16",
+ "genere": "2026-12-16T01:44+01:00",
  "journaux": [
   {
    "id": "figaro",
@@ -8,57 +8,57 @@
    "couleur": "#163860",
    "une": {
     "fichier": "unes/figaro.jpg",
-    "date": "2026-12-15",
-    "source": "https://static.milibris.com/thumbnail/issue/07b7e79c-8dd2-4b84-a650-540aeed63a7e/front/catalog-cover-large.jpeg"
+    "date": "2026-12-16",
+    "source": "https://static.milibris.com/thumbnail/issue/f12cc977-173b-4839-84e4-2521b1fd81fb/front/catalog-cover-large.jpeg"
    },
    "articles": [
     {
-     "titre": "EN DIRECT - Sommet du G20 : «Il faut aussi que Zelensky s’y mette», Donald Trump riposte aux critiques à l’encontre de Poutine sur l’Ukraine",
+     "titre": "Au G20, chez lui, Donald Trump plus isolé que jamais face aux Européens et à la Chine",
+     "lien": "https://www.lefigaro.fr/international/au-g20-chez-lui-donald-trump-plus-isole-que-jamais-face-aux-europeens-et-a-la-chine-20261215",
+     "resume": "DÉCRYPTAGE - Malgré la pompe et les ors du sommet de Miami, le président américain a été contredit pour son soutien à la Russie et sa politique de taxes douanières.",
+     "date": "2026-12-15T20:05:55+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/15/32b1085dd8dd63fb78168e84995132eb867898dd120e7891b6c266827b46d0ed.jpg"
+    },
+    {
+     "titre": "Giorgia Meloni réaffirme son soutien à l’Ukraine et s’en prend à Vladimir Poutine",
+     "lien": "https://www.lefigaro.fr/international/giorgia-meloni-reaffirme-son-soutien-a-l-ukraine-et-s-en-prend-a-vladimir-poutine-20261215",
+     "resume": "DÉCRYPTAGE - Lors du sommet du G20 en Floride, la présidente du Conseil italien a vertement dénoncé devant ses pairs « le choix de la Russie d’envahir injustement l’Ukraine ».",
+     "date": "2026-12-15T18:45:00+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2660x1496_crop/2026/12/15/ef39ef5f2a2918f0cfd42b3d47a78ce5f499ef08ee30ab24339ceecfe75c7fbf.jpg"
+    },
+    {
+     "titre": "Sur fond de menace russe grandissante, le chef des armées britanniques appelle à reconstruire des forces « exsangues »",
+     "lien": "https://www.lefigaro.fr/international/sur-fond-de-menace-russe-grandissante-le-chef-des-armees-britanniques-appelle-a-reconstruire-des-forces-exsangues-20261215",
+     "resume": "DÉCRYPTAGE - Le général Richard Knighton a présenté l’opération Forceful, qui vise à préparer le Royaume-Uni au combat alors qu’un rapport parlementaire affirme que le pays ne sera pas prêt pour une guerre dans 1 000 jours.",
+     "date": "2026-12-15T15:11:48+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2000x1200_crop/2026/12/15/503bf6fd829d798a61b0bc5180eb2fa8ea88da7d23450cfd57c794bc49ea580b.jpg"
+    },
+    {
+     "titre": "EN DIRECT - G20 : Macron «regrette» que la déclaration finale «ne mentionne pas l’Ukraine»",
      "lien": "https://www.lefigaro.fr/international/en-direct-sommet-g20-donald-trump-vladimir-poutine-miami-dirigeants-europeens-xi-jinping-ia-20261215",
-     "resume": "Le président américain a reçu lundi les chefs d’État et de gouvernement et une pléiade de patrons américains de la tech pour le dîner de gala du sommet du G20 dans sa résidence de Mar-a-Lago, en Floride.",
-     "date": "2026-12-15T06:49:02+01:00",
+     "resume": "Le G20 organisé par le président américain dans un de ses golfs de Floride s’est achevé avec la publication d’une déclaration, signée par la quasi-totalité des pays membres, qui ne mentionne pas la guerre en Ukraine, pourtant revenue inlassablement dans les…",
+     "date": "2026-12-16T01:37:03+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/15/a0ff9863137a3d166d55bd9382f40c3a112a2115f340f5874ca80080a88cff1e.jpg"
+     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/15/3382badc794e2c939781626e0a2697996a8e7b53b528432ebd6c1d3814b09a9e.jpg"
     },
     {
-     "titre": "Au G20 de Miami, l’ombre de Vladimir Poutine plane sur le sommet malgré son absence",
-     "lien": "https://www.lefigaro.fr/international/au-g20-de-miami-l-ombre-de-vladimir-poutine-plane-sur-le-sommet-malgre-son-absence-20261214",
-     "resume": "DÉCRYPTAGE - Malgré l’absence de l’Ukraine, le conflit qui déstabilise l’économie mondiale a été évoqué dès l’ouverture de la rencontre.",
-     "date": "2026-12-14T20:37:47+01:00",
+     "titre": "L’éditorial de Patrick Saint-Paul : «Un G20 symbole des dérives de Donald Trump»",
+     "lien": "https://www.lefigaro.fr/vox/monde/l-editorial-de-patrick-saint-paul-un-g20-symbole-des-derives-de-donald-trump-20261215",
+     "resume": "Fidèle à lui-même, le président américain a promis de se battre jusqu’au bout et de mener la guerre à ses adversaires plutôt que de chercher un terrain d’entente. Au risque de paralyser l’Amérique.",
+     "date": "2026-12-15T19:54:31+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/14/12c772062198e21372d235ba60e9e2c3accb45ef3fa4cb4ece61d7f30c99f957.jpg"
+     "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/15/5122545ad9b1f49af3b0017e38d42de69087bfe5936204e0541636eec9cb02d6.jpg"
     },
     {
-     "titre": "Mar-a-Lago, le temple kitsch de la diplomatie trumpienne",
-     "lien": "https://www.lefigaro.fr/international/mar-a-lago-le-temple-kitsch-de-la-diplomatie-trumpienne-20261214",
-     "resume": "RÉCIT - Le président américain a fait de sa résidence clinquante de Floride, où il reçoit les dirigeants du G20, le théâtre de ses représentations.",
-     "date": "2026-12-15T04:33:42+01:00",
+     "titre": "Présence du RN à l’hommage à Ginette Kolinka : Emmanuel Macron en appelle à «l’esprit de décence» et à la «dignité»",
+     "lien": "https://www.lefigaro.fr/politique/presence-du-rn-a-l-hommage-a-ginette-kolinka-emmanuel-macron-en-appelle-a-l-esprit-de-decence-et-a-la-dignite-20261215",
+     "resume": "Le président de la République a estimé mardi que «l’esprit de décence et la dignité» devraient conduire les représentants du Rassemblement national à réfléchir à leur présence lors de la cérémonie.",
+     "date": "2026-12-15T23:48:08+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/14/4dd509e521ac2c3d235b5b4cad8e793543da142ceae28b0561ccfbb93aaa2f8e.jpg"
-    },
-    {
-     "titre": "Jusqu’à 110 km/h sur les côtes : un gros coup de vent pourrait balayer une large partie de la France en fin de semaine",
-     "lien": "https://www.lefigaro.fr/meteo/jusqu-a-110-km-h-sur-les-cotes-un-gros-coup-de-vent-pourrait-balayer-une-large-partie-de-la-france-en-fin-de-semaine-20261214",
-     "resume": "Avant le coup d’envoi des vacances de Noël, des rafales pouvant atteindre 70 à 90 km/h dans les terres sont attendues au cours d’un épisode de vents forts qui pourrait toucher une large partie de la France samedi.",
-     "date": "2026-12-15T06:29:24+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/orig/2026/12/15/41b36e7297af6bd7881f807399ee007c8c60d20aee621ec00f52dee3dbd9359b.JPG"
-    },
-    {
-     "titre": "« Je ne sais pas si c’est un silence définitif » : mais où est passé Teddy Riner ?",
-     "lien": "https://www.lefigaro.fr/elections/presidentielles/je-ne-sais-pas-si-c-est-un-silence-definitif-mais-ou-est-passe-teddy-riner-20261214",
-     "resume": "RÉCIT - Après un début de bataille présidentielle mouvementé, le judoka s’astreint à une période de silence médiatique, sauf quelques messages sporadiques sur X. Quant à sa campagne, elle est sur pause, laissant le doute s’installer chez un proche qui confie…",
-     "date": "2026-12-14T21:26:45+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/2493x1402_crop/2026/12/14/bc98b99f8b13d62de817fa2339f24a292e66d1f321a1bb143d7a751f6f931595.jpg"
-    },
-    {
-     "titre": "Présidentielle 2027 : dans l’océan Indien, Marine Le Pen trace son sillon, sans oublier ses adversaires",
-     "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-dans-l-ocean-indien-marine-le-pen-trace-son-sillon-sans-oublier-ses-adversaires-20261214",
-     "resume": "DÉCRYPTAGE - En déplacement dans l’océan Indien depuis samedi, la candidate du RN continue de faire campagne dans son couloir. Mais elle ne pouvait échapper longtemps aux attaques de Jean-Luc Mélenchon et à l’émergence de David Lisnard.",
-     "date": "2026-12-14T19:00:00+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/14/4fc89b302e8e146c244aa3c0fd3980a456d426d2d49a64788199c2b5c3b98f3e.jpg"
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/15/844f44e4d156ddf7578b558692f27962a324013e3f7973f9fc93b70ddfd81414.jpg"
     }
    ],
    "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
@@ -69,57 +69,57 @@
    "couleur": "#111111",
    "une": {
     "fichier": "unes/monde.webp",
-    "date": "2026-12-15",
-    "source": "https://www.frontpages.com/t/2026/12/14/le-monde-140030qly@2x.webp"
+    "date": "2026-12-16",
+    "source": "https://www.frontpages.com/t/2026/12/15/le-monde-140021034@2x.webp"
    },
    "articles": [
     {
-     "titre": "Au G20, les Européens opposent à Vladimir Poutine un bloc uni en soutien à l’Ukraine",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/15/au-g20-les-europeens-opposent-a-vladimir-poutine-un-bloc-uni-en-soutien-a-l-ukraine_6821770_3210.html",
-     "resume": "Réunis à Miami sous la houlette de Donald Trump, les dirigeants des puissances européennes ont réfuté à tour de rôle, lundi, le discours prononcé en visioconférence par le président russe, dans lequel il a tenté de faire porter sur ses voisins la…",
-     "date": "2026-12-15T05:31:17+01:00",
+     "titre": "EN DIRECT, G20 de Miami : intelligence artificielle, guerre en Ukraine, soupçons de corruption… Donald Trump balaie de nombreux sujets lors de sa conférence de presse de clôture",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-g20-de-miami-intelligence-artificielle-guerre-en-ukraine-soupcons-de-corruption-donald-trump-balaie-de-nombreux-sujets-lors-de-sa-conference-de-presse-de-cloture_6821562_3210.html",
+     "resume": "Le communiqué final du G20, surnommé « Déclaration de Doral », du nom de la ville près de Miami où s’est tenu le sommet organisé par Donald Trump, a été signé par la totalité des membres, à l’exception du Brésil. Il est par ailleurs précisé que « certains…",
+     "date": "2026-12-16T00:29:28+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/14/684/0/8192/4096/644/322/60/0/316b32a_ftp-1-ezj73qx7hjg7-afp-e2gy84g.jpg"
+     "image": "https://img.lemde.fr/2026/12/15/0/0/6000/3000/644/322/60/0/d1d281a_ftp-1-rfslxbpriuej-2310076473.jpg"
     },
     {
-     "titre": "Budget 2027 : l’Assemblée nationale valide une forte hausse des impôts",
-     "lien": "https://www.lemonde.fr/politique/article/2026/12/14/budget-2027-l-assemblee-valide-une-forte-hausse-des-impots_6821622_823448.html",
-     "resume": "Le budget de la France devrait être adopté vendredi, grâce au soutien de l’extrême droite. Les deux premières motions de censure ont été largement repoussées, lundi 14 décembre. Dans la copie finale, les prélèvements obligatoires vont monter à leur plus haut…",
-     "date": "2026-12-14T19:54:27+01:00",
+     "titre": "Présidentielle 2027 : Emmanuel Macron encore un peu plus sous pression pour avancer la date de l’élection",
+     "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-emmanuel-macron-encore-un-peu-plus-sous-pression-pour-avancer-la-date-de-l-election_6821918_6205049.html",
+     "resume": "Réunies mardi 15 décembre au ministère de l’intérieur pour de nouvelles consultations, les forces politiques n’ont pas réussi à s’accorder sur le très sensible calendrier électoral. La majorité réclame néanmoins l’avancement d’une semaine du scrutin. A…",
+     "date": "2026-12-15T23:44:18+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/11/539/0/8000/4000/644/322/60/0/537e91f_upload-1-bqfbn1xkks6n-jmug261211107.jpg"
+     "image": "https://img.lemde.fr/2026/12/13/358/0/4294/2147/644/322/60/0/0189a58_ftp-1-kyvqrcdxgotf-afp-e2dy7y4.jpg"
     },
     {
-     "titre": "Mouvement lycéen : « coups de pression » ou fermeté, les conseils de discipline se multiplient et suscitent la controverse",
-     "lien": "https://www.lemonde.fr/societe/article/2026/12/15/mouvement-lyceen-coups-de-pression-ou-fermete-les-conseils-de-discipline-se-multiplient-et-suscitent-la-controverse_6821775_3224.html",
-     "resume": "Près de 1 000 exclusions définitives ont été prononcées depuis le début de la mobilisation lycéenne. Malgré les polémiques, au niveau local comme à l’échelle nationale, le ministère prévoit de renforcer les pouvoirs des directeurs académiques en la matière.",
-     "date": "2026-12-15T06:00:23+01:00",
+     "titre": "En Ukraine, après quatre ans sans nouvelles, des femmes retrouvent leurs maris lors du plus large échange de prisonniers depuis le début de la guerre : « Tout tremble autour de moi, j’ai même oublié mon prénom »",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/15/en-ukraine-des-familles-attendent-de-retrouver-leurs-proches-a-l-occasion-du-plus-large-echange-de-prisonniers-depuis-le-debut-de-la-guerre-tout-tremble-autour-de-moi-j-ai-meme-oublie-mon-prenom_6821913_3210.html",
+     "resume": "Plus de trois mille détenus, Russes et Ukrainiens, doivent être échangés entre mardi 15 et mercredi 16 décembre, dans la région de Tchernihiv, au nord de l’Ukraine. Une partie d’entre eux est arrivée en car, mardi soir, accueillie par plusieurs centaines de…",
+     "date": "2026-12-15T21:30:03+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/02/491/0/3071/1535/644/322/60/0/955b7a6_upload-1-6hvoz51xy45r-001-5h9a1795-millerand.jpg"
+     "image": "https://img.lemde.fr/2026/12/15/713/0/2953/1476/644/322/60/0/89093ef_upload-1-uqusv6mektfb-2026-12-15-heg-ukraine-0275.JPG"
     },
     {
-     "titre": "EN DIRECT, présidentielle 2027 : Laurent Nuñez reçoit, mardi, les formations politiques pour une « consultation » sur les dates du scrutin présidentiel",
-     "lien": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-laurent-nunez-recoit-mardi-les-formations-politiques-pour-une-consultation-sur-les-dates-du-scrutin-presidentiel_6821351_823448.html",
-     "resume": "Le premier tour est prévu le 18 avril 2027 et le second tour le 2 mai, au lendemain des défilés très politiques du 1er-Mai. Plusieurs candidats à la présidentielle, mais aussi le président du Sénat, Gérard Larcher, ont appelé à avancer le calendrier d’une…",
-     "date": "2026-12-15T06:30:30+01:00",
+     "titre": "« Un réseau fragile et figé depuis un siècle » : la Cour des comptes appelle à faire le ménage dans les sous-préfectures",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/15/un-reseau-fragile-et-fige-depuis-un-siecle-la-cour-des-comptes-appelle-a-faire-le-menage-dans-les-sous-prefectures_6821905_823448.html",
+     "resume": "La réduction des missions et des effectifs des 232 sous-préfectures « n’a pas entraîné de révision de leur maillage géographique », regrette la Cour, dans un rapport publié mardi 15 décembre. La dernière réforme majeure de leurs implantations remonte à 1926.",
+     "date": "2026-12-15T20:00:05+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/14/0/0/4839/2419/644/322/60/0/306265e_ftp-1-r3l5hc9lg37c-afp-e2fj7r6.jpg"
+     "image": "https://img.lemde.fr/2026/12/15/2228/0/4016/2008/644/322/60/0/5e05237_upload-1-5vdtvkbbznzb-aliettecaron047.jpg"
     },
     {
-     "titre": "L’Algérie multiplie les demandes d’extradition à la France alors que le dialogue judiciaire reprend timidement",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/15/l-algerie-multiplie-les-demandes-d-extradition-a-la-france-alors-que-le-dialogue-judiciaire-reprend-timidement_6821779_3210.html",
-     "resume": "Selon nos informations, les demandes d’extradition algériennes adressées à la France ont explosé en 2026 avec 33 requêtes, contre 12 cumulées sur les deux années 2024 et 2025. Parmi les personnes réclamées figurent des opposants, des influenceurs sulfureux…",
-     "date": "2026-12-15T06:00:38+01:00",
+     "titre": "Xenia Fedorova visée par une enquête pour non-déclaration d’activités d’influence étrangère",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/15/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_6821915_823448.html",
+     "resume": "Le parquet de Paris a ouvert une enquête, mardi 15 décembre, contre l’ancienne chroniqueuse russe des médias du groupe de Vincent Bolloré, qui ne s’était pas inscrite au répertoire de l’influence étrangère, créé en 2024.",
+     "date": "2026-12-15T21:59:16+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/14/50/0/7488/3744/644/322/60/0/e19dc8a_upload-1-c0wxjlptctan-afp-20250523-47uz79u-v1-highres-francealgeriapoliticsportrait.jpg"
+     "image": "https://img.lemde.fr/2026/12/15/185/0/6000/3000/644/322/60/0/bea2b08_upload-1-d4u5sn2oup2s-sipa-01285685-000002.jpg"
     },
     {
-     "titre": "Léo Péria-Peigné : « Si le Royaume-Uni dispose de forces armées affaiblies, l’ensemble du bilan défensif européen est fragilisé »",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/15/leo-peria-peigne-si-le-royaume-uni-dispose-de-forces-armees-affaiblies-l-ensemble-du-bilan-defensif-europeen-est-fragilise_6821776_3210.html",
-     "resume": "Dans un entretien au « Monde », le chercheur à l’Institut français des relations internationales souligne les fragilités des forces armées britanniques et les risques qui en découlent pour la défense du Vieux Continent.",
-     "date": "2026-12-15T06:00:19+01:00",
+     "titre": "Démographie : la baisse de la natalité en recul en 2026, un possible « point de bascule »",
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/15/demographie-la-baisse-de-la-natalite-en-recul-en-2026-un-possible-un-point-de-bascule_6821903_3224.html",
+     "resume": "Dans son rapport annuel, l’Institut national d’études démographiques relève que la baisse des naissances sur les dix premiers mois de 2026 n’est que de 1,1 % par rapport à 2025, contre 2,6 % en 2025 et 2,8 % en 2024. Une variation notable, mais qu’il est…",
+     "date": "2026-12-15T19:50:04+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/11/17/797/0/5731/2865/644/322/60/0/47b2f22_ftp-1-65cia07bhjgu-2026-11-17t025022z-1867671937-rc2epoa4yqt6-rtrmadp-3-ukraine-crisis-poland-military-drill.JPG"
+     "image": "https://img.lemde.fr/2026/12/09/347/0/5303/2651/644/322/60/0/6681fd6_upload-1-deqkqdddselu-afp-20220629-32dg3pz-v2-highres-francehealthhospitalpregnancychild.jpg"
     }
    ],
    "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
@@ -130,57 +130,57 @@
    "couleur": "#c8102e",
    "une": {
     "fichier": "unes/croix.jpg",
-    "date": "2026-12-14",
-    "source": "https://img.kiosko.net/2026/12/14/fr/lacroix.750.jpg"
+    "date": "2026-12-15",
+    "source": "https://img.kiosko.net/2026/12/15/fr/lacroix.750.jpg"
    },
    "articles": [
     {
-     "titre": "Cryptomonnaies : démantèlement d’une vaste escroquerie, 2 600 victimes identifiées en Europe",
-     "lien": "https://www.la-croix.com/demantelement-d-une-vaste-escroquerie-aux-cryptomonnaies-2-600-victimes-identifiees-en-europe-20261214",
-     "resume": "Le parquet de Troyes a annoncé lundi 14 décembre le démantèlement d’un réseau criminel international spécialisé dans l’escroquerie aux cryptomonnaies. Menée à Chypre, l’opération implique Eurojust et Europol, 2 600 victimes identifiées et un préjudice…",
-     "date": "2026-12-15T06:52:00+01:00",
+     "titre": "Licenciements par IA, surveillance cérébrale, droit à la déconnexion : ce que l’UE veut interdire aux employeurs",
+     "lien": "https://www.la-croix.com/economie/licenciements-par-ia-surveillance-cerebrale-droit-a-la-deconnexion-ce-que-l-ue-veut-interdire-aux-employeurs-20261215",
+     "resume": "La Commission européenne a présenté mardi 15 décembre au Parlement européen un projet de loi inédit visant à encadrer l’IA dans le monde du travail, interdisant les licenciements algorithmiques et consacrant le droit à la déconnexion.",
+     "date": "2026-12-15T22:29:00+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/10/05/2552873-la-france-restait-lundi-sous-haute-surveillance-de.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/15/2614956-la-commission-europeenne-veut-encadrer-l-usage-de-.jpeg"
     },
     {
-     "titre": "Venezuela : 1 200 personnes graciées, dont une majorité de prisonniers politiques",
-     "lien": "https://www.la-croix.com/venezuela-1-200-personnes-graciees-en-majorite-poursuivies-pour-motifs-politiques-20261215",
-     "resume": "Au Venezuela, 1 200 personnes ont été graciées lundi 14 décembre par la présidente par intérim Delcy Rodriguez, dont des prisonniers politiques emprisonnés après la présidentielle contestée de 2024. Une mesure qualifiée par Delcy Rodriguez de « plus grande…",
-     "date": "2026-12-15T06:46:52+01:00",
+     "titre": "Guerre en Ukraine : attaque meurtrière à Kiev… Le bilan du mardi 15 décembre",
+     "lien": "https://www.la-croix.com/international/ukraine-russie-jour-1756-point-conflit-ukrainien-poutine-aujourdhui-20261215",
+     "resume": "Le président américain a appelé les dirigeants russe et ukrainien à s’asseoir à la table des négociations et à discuter, au lendemain de l’intervention de Vladimir Poutine au G20. Une attaque sur Kiev a fait au moins quatre morts. Suivez l’actualité de la…",
+     "date": "2026-12-15T21:42:30+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/15/2614162-des-proches-de-prisonniers-politiques-celebrent-la.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/15/2614206-a-kiev-le-10-decembre-la-neige-a-recouvert-le-memo.jpg"
     },
     {
-     "titre": "Natalité : quel est le poids de l’infertilité dans la baisse des naissances ?",
-     "lien": "https://www.la-croix.com/societe/natalite-quel-est-le-poids-de-l-infertilite-dans-la-baisse-des-naissances-20261214",
-     "resume": "Dans un rapport publié mardi 15 décembre 2026, l’Ined revient sur 80 ans de croissance démographique française. Alors que les naissances reculent, une question reste peu explorée : quel est le poids de l’infertilité qui touche aujourd’hui 3,3 millions de…",
-     "date": "2026-12-15T06:30:12+01:00",
+     "titre": "Présidentielle 2027 : le RN sera à l’hommage pour Kolinka… Le résumé de ce mardi 15 décembre",
+     "lien": "https://www.la-croix.com/politique/presidentielle-2027-jour-124-candidats-programmes-propositions-election-aujourdhui-20261215",
+     "resume": "Marine Le Pen estime que l’hommage à Ginette Kolinka ne peut pas se faire « en excluant » le RN. David Lisnard se mettra en réserve de la présidence de l’Association des maires de France mi-janvier. Retrouvez l’actualité de la campagne présidentielle du…",
+     "date": "2026-12-15T21:26:28+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/14/2613592-les-francais-font-de-moins-en-moins-d-enfants-une-.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/15/2614587-des-partisans-du-rn-mayotte-le-12-decembre-2026-ma.jpg"
     },
     {
-     "titre": "La France dans le monde : ancienne gloire ou puissance moyenne d’avenir ?",
-     "lien": "https://www.la-croix.com/international/la-france-dans-le-monde-ancienne-gloire-ou-puissance-moyenne-d-avenir-20261214",
-     "resume": "En perte de vitesse sur le continent africain et peu audible au Proche-Orient, la France se cherche un nouveau destin sur la scène internationale pour continuer de peser sur les affaires du monde. Deuxième volet de notre série « La France, bilan de santé ».",
-     "date": "2026-12-15T06:30:09+01:00",
+     "titre": "Conjecture de Beal : OpenAI affirme avoir résolu une énigme mathématique à un million de dollars grâce à l’IA",
+     "lien": "https://www.la-croix.com/economie/conjecture-de-beal-openai-affirme-avoir-resolu-une-enigme-mathematique-a-un-million-de-dollars-grace-a-l-ia-20261215",
+     "resume": "Après l’équation de Navier-Stokes et l’hypothèse de Riemann, un nouveau problème mathématique, la conjecture de Beal, pourrait avoir été résolu par l’intelligence artificielle. L’annonce faite par OpenAI mardi 15 décembre, reste toutefois à valider par les…",
+     "date": "2026-12-15T20:51:54+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/14/2613709-la-france-est-classee-7e-puissance-economique-mond.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/15/2614969-openai-affirme-avoir-resolu-grace-a-l-intelligence.jpeg"
     },
     {
-     "titre": "Budget 2027 : comment Sébastien Lecornu a manœuvré pour faire passer les textes",
-     "lien": "https://www.la-croix.com/politique/budget-2027-comment-sebastien-lecornu-a-manouvre-pour-faire-passer-les-textes-20261214",
-     "resume": "Le premier ministre a échappé à quatre motions de censure et a de nouveau engagé le 49.3, lundi 14 décembre, pour faire passer les textes du budget 2027, comptant sur l’indulgence du Rassemblement national.",
-     "date": "2026-12-15T06:20:13+01:00",
+     "titre": "Peut-on encore faire du BHV la vitrine du « Made in France » ?",
+     "lien": "https://www.la-croix.com/economie/peut-on-encore-faire-du-bhv-la-vitrine-du-made-in-france-20261215",
+     "resume": "À quelques jours d’une audience décisive à Paris, le duo qui voulait faire du BHV le grand magasin du « fabriqué en France » a retiré son offre de reprise. Un coup dur, même si l’étincelle allumée par le projet ne s’éteint pas.",
+     "date": "2026-12-15T19:38:37+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/14/2613888-le-premier-ministre-sebastien-lecornu-a-l-assemble.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/15/2614877-le-tribunal-des-activites-economiques-de-paris-exa.jpg"
     },
     {
-     "titre": "Présidentielle 2027 : l’exécutif consulte sur un possible changement des dates de l’élection",
-     "lien": "https://www.la-croix.com/politique/presidentielle-2027-l-executif-consulte-sur-un-possible-changement-des-dates-de-lelection-20261214",
-     "resume": "Le ministre de l’intérieur reçoit les formations politiques, ce mardi 15 décembre, afin de discuter des dates de l’élection présidentielle, actuellement prévues le 18 avril et le 2 mai 2027. Toutes contestent celle du second tour, au lendemain du 1er-Mai, à…",
-     "date": "2026-12-15T06:00:16+01:00",
+     "titre": "Après les pillages du 17 octobre à Paris, une enquête au long cours menée par 200 policiers",
+     "lien": "https://www.la-croix.com/societe/apres-les-pillages-du-17-octobre-a-paris-une-enquete-au-long-cours-menee-par-200-policiers-20261215",
+     "resume": "Alors que les autorités redoutent de nouveaux débordements samedi 19 décembre, la procureure de Paris et la préfecture de police ont communiqué, mardi 15 décembre, sur l’enquête lancée après les pillages du 17 octobre. Grâce à un travail sur l’ADN, la…",
+     "date": "2026-12-15T19:29:33+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/14/2613882-laurent-nunez-ministre-de-l-interieur-le-9-decembr.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/15/2614908-lors-de-la-manifestation-du-17-octobre-2026-a-pari.jpg"
     }
    ],
    "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
@@ -191,57 +191,57 @@
    "couleur": "#e2001a",
    "une": {
     "fichier": "unes/equipe.webp",
-    "date": "2026-12-15",
-    "source": "https://www.frontpages.com/t/2026/12/15/l-equipe-002838zms@2x.webp"
+    "date": "2026-12-16",
+    "source": "https://www.frontpages.com/t/2026/12/16/l-equipe-005639kis@2x.webp"
    },
    "articles": [
     {
-     "titre": "Tenu en haute estime par son entraîneur et fixé en pointe, Amine Gouiri est devenu plus fort que jamais à l'OM",
-     "lien": "https://www.lequipe.fr/Football/Article/Tenu-en-haute-estime-par-son-entraineur-et-pas-pousse-par-la-concurrence-amine-gouiri-est-devenu-plus-fort-que-jamais-a-l-om/1750988#at_medium=RSS_feeds",
-     "resume": "Deuxième meilleur buteur de L1 et auteur d'un doublé à Lyon dimanche (2-1), Amine Gouiri est devenu incontournable à l'OM, où il exploite enfin pleinement son potentiel.",
-     "date": "2026-12-15T06:05:00+01:00",
+     "titre": "Grâce à la différence de buts, la Hongrie rejoint les demi-finales de l'Euro",
+     "lien": "https://www.lequipe.fr/Handball/Actualites/Grace-a-la-difference-de-buts-la-hongrie-rejoint-les-demi-finales-de-l-euro/1751223#at_medium=RSS_feeds",
+     "resume": "Dix jours après avoir frôlé l'élimination au tour préliminaire, la Hongrie a validé ce mardi son billet pour le dernier carré de l'Euro grâce à la défaite du Monténégro contre le Danemark (23-27). Elle accompagne la Norvège tenante du titre, 1re du groupe I.",
+     "date": "2026-12-16T00:42:50+01:00",
      "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/amine-gouiri-a-brille-sur-la-pelouse-du-groupama-stadium-dimanche-face-a-l-ol-2-1-a-mounic-l-equipe/1500000002676856/18:16,858:576-828-552-75/79879.jpg"
+     "image": "https://medias.lequipe.fr/img-photo-jpg/blanka-boede-biro-et-les-hongroises-ont-valide-une-incroyable-qualification-pour-les-demi-finales-a-reau-l-equipe/1500000002677477/0:0,2000:1333-828-552-75/d2ee3.jpg"
     },
     {
-     "titre": "Une série irrésistible après un démarrage très difficile : comment Paris s'est métamorphosé en deux mois",
-     "lien": "https://www.lequipe.fr/Basket/Article/Une-serie-irresistible-apres-un-demarrage-tres-difficile-comment-paris-s-est-metamorphose-en-deux-mois/1750970#at_medium=RSS_feeds",
-     "resume": "Au fond du classement il y a deux mois, le Paris Basketball marche désormais sur l'Europe. Les partenaires de Nadir Hifi reçoivent mardi soir (20 h 45) le roi Olympiakos, tenant du titre, pour égaler le record du club : dix victoires consécutives. Une…",
-     "date": "2026-12-15T05:55:00+01:00",
+     "titre": "« Il n'y a rien qu'il fasse mieux que moi » : Jake Paul plus que confiant avant son combat contre Cédric Doumbè",
+     "lien": "https://www.lequipe.fr/Boxe/Actualites/-ils-me-huent-mais-ils-applaudissent-emmanuel-macron-ca-en-dit-long-jake-paul-repond-au-public-francais-avant-son-combat-contre-cedric-doumbe/1751117#at_medium=RSS_feeds",
+     "resume": "Hué le 10 novembre à Paris, Jake Paul n'a épargné ni le public ni Cédric Doumbè, qu'il affrontera le 24 décembre à Dubaï. Cofondateur de Most Valuable Promotions (MVP), la société qui organise ce gala de boxe, l'Américain de 29 ans a promis de raccrocher les…",
+     "date": "2026-12-16T00:14:00+01:00",
      "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/nadir-hifi-face-au-real-madrid-le-10-decembre-lors-de-la-victoire-parisienne-80-75-avec-25-points-inscrits-d-derajinski-icon-sport/1500000002676830/0:0,2000:1333-828-552-75/54bff.jpg"
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Stress d'une fuite, honte, gêne : ce que jouer en short blanc pendant la menstruation provoque chez les joueuses",
-     "lien": "https://www.lequipe.fr/Handball/Article/Stress-d-une-fuite-honte-gene-ce-que-jouer-en-short-blanc-pendant-la-menstruation-provoque-chez-les-joueuses/1750989#at_medium=RSS_feeds",
-     "resume": "Des fédérations scandinaves ne jouent plus en short blanc, source de gêne chez certaines joueuses pendant leurs menstruations. Au Championnat d'Europe à Katowice, les Bleues, en blanc face à la Suède mardi soir (18 heures), évoquent ce sujet tabou et ses…",
-     "date": "2026-12-15T05:55:00+01:00",
+     "titre": "« On est tous scandalisés » : réunis à Clairefontaine, les arbitres français choqués par les propos polémiques de Benoît Bastien",
+     "lien": "https://www.lequipe.fr/Football/Article/-on-est-tous-scandalises-reunis-a-clairefontaine-les-arbitres-francais-choques-par-les-propos-polemiques-de-benoit-bastien/1751180#at_medium=RSS_feeds",
+     "resume": "Présents à Clairefontaine pour un stage de mi-saison prévu de longue date, les arbitres français se disent choqués des propos tenus par Benoît Bastien envers Clément Turpin et Brice Parinet.",
+     "date": "2026-12-16T00:09:00+01:00",
      "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/les-joueuses-de-l-equipe-de-france-dans-leur-tenue-blanche-s-mantey-l-equipe/1500000002676858/0:0,1951:1300-828-552-75/81158.jpg"
+     "image": "https://medias.lequipe.fr/img-photo-jpg/clement-turpin-a-ete-violemment-critique-par-benoit-bastien-lors-d-une-visioconference-j-m-hervio-l-/1500000002677325/150:258,1595:1221-828-552-75/0cd71.jpg"
     },
     {
-     "titre": "« Arrête tes conneries Benoît, je sais où tu étais samedi soir » : Loïc Le Bourhis, speaker dans la vie et dans le film « Le Vélo de Ghislain Lambert »",
-     "lien": "https://www.lequipe.fr/Respire/Message-personnel/Actualites/-arrete-tes-conneries-benoit-je-sais-ou-tu-etais-samedi-soir-loic-le-bourhis-speaker-dans-la-vie-et-dans-le-film-le-velo-de-ghislain-lambert/1749828#at_medium=RSS_feeds",
-     "resume": "Speaker sur les courses bretonnes, Loïc Le Bourhis a campé son propre rôle dans le film culte. Un film que le retraité de 77 ans aime toujours autant, vingt-cinq ans après sa sortie en salles. Malgré ses imperfections. Et grâce à Benoît Poelvoorde.",
-     "date": "2026-12-15T05:35:00+01:00",
+     "titre": "Pas de miracle face à Rouen pour les Français Volants, Grenoble éliminé par Bordeaux",
+     "lien": "https://www.lequipe.fr/Hockey-sur-glace/Actualites/Pas-de-miracle-face-a-rouen-pour-les-francais-volants-grenoble-elimine-par-bordeaux/1751219#at_medium=RSS_feeds",
+     "resume": "Rouen, tenant du titre et leader de Synerglace Ligue Magnus, s'est qualifié pour les demi-finales de la Coupe de France en mettant fin au beau parcours des Français Volants (7-0), mardi à Bercy. Bordeaux a éliminé Grenoble aux tirs au but (2-1 t.a.b.) tandis…",
+     "date": "2026-12-16T00:08:42+01:00",
      "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/la-poignee-de-mains-avec-entre-loic-le-bourhis-et-ghislain-lambert-aka-benoit-poelvoorde-c-2001-les-productions-lazennec-studiocanal-tf1/1500000002672860/0:0,1500:1000-828-552-75/c048e.jpg"
+     "image": "https://medias.lequipe.fr/img-photo-jpg/rouen-poursuit-sa-route-en-coupe-de-france-dragons-de-rouen-d-r/1500000002677465/2:583,1944:1878-828-552-75/a2855.jpg"
     },
     {
-     "titre": "Toujours sous « vigilance renforcée » en raison du conflit au Moyen-Orient, Doha se prépare à accueillir la finale de la Coupe intercontinentale entre le PSG et les Mamelodi Sundowns sans crainte apparente",
-     "lien": "https://www.lequipe.fr/Football/Article/Comment-doha-prepare-la-finale-de-la-coupe-intercontinentale-alors-que-la-ville-est-encore-placee-en-vigilance-renforcee-en-raison-du-conflit-au-moyen-orient/1750980#at_medium=RSS_feeds",
-     "resume": "Soumise aux alertes aux missiles en février, la capitale du Qatar, Doha, a retrouvé un quotidien calme. Où les événements sportifs, dont la Coupe intercontinentale, se déroulent normalement. Sans crainte apparente.",
-     "date": "2026-12-15T05:30:00+01:00",
+     "titre": "Deux clubs de Liga à la trappe en 16es de Coupe du Roi : Villarreal et Malaga éliminés par des D3, le Séville FC s'en sort aux tirs au but",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Un-club-de-liga-a-la-trappe-en-16es-de-finale-de-coupe-du-roi-malaga-elimine-par-le-ce-europa-un-club-de-d3/1751186#at_medium=RSS_feeds",
+     "resume": "Cette Coupe du Roi est décidément folle : avant même la fin des 16es de finale, la moitié des équipes de Liga ont été sorties par des équipes de divisions inférieures. Ce mardi, Malaga et Villarreal sont tombés contre des D3, alors que le Séville FC a eu…",
+     "date": "2026-12-16T00:08:00+01:00",
      "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/la-delegation-du-psg-devant-le-musee-d-art-islamique-de-doha-ce-lundi-a-reau-l-equipe/1500000002676851/0:0,2000:1333-828-552-75/bbac9.jpg"
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "« Il est beaucoup moins dans le compromis »... Fabien Galthié, un management de plus en plus tranchant à la tête des Bleus",
-     "lien": "https://www.lequipe.fr/Rugby/Article/-il-est-beaucoup-moins-dans-le-compromis-fabien-galthie-un-management-de-plus-en-plus-tranchant-a-la-tete-des-bleus/1751005#at_medium=RSS_feeds",
-     "resume": "L'éviction de William Servat confirme que Fabien Galthié a basculé dans son deuxième mandat sur un management plus dur, en tout cas sans état d'âme. Après certains joueurs, ce sont donc les membres de son staff qui y sont exposés.",
-     "date": "2026-12-15T05:25:00+01:00",
+     "titre": "Joao Cancelo expulsé avec le FC Barcelone en 16es de finale de la Coupe du Roi pour avoir mimé des lunettes à l'arbitre",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Joao-cancelo-expulse-avec-le-fc-barcelone-en-16es-de-finale-de-la-coupe-du-roi-pour-avoir-mime-des-lunettes-a-l-arbitre/1751218#at_medium=RSS_feeds",
+     "resume": "Triple passeur décisif sur la pelouse du Real Saragosse (3-0) ce mardi en 16es de finale de la Coupe du Roi, Joao Cancelo a été exclu à l'heure de jeu après avoir mimé à l'arbitre des lunettes, à la suite d'une décision qu'il contestait.",
+     "date": "2026-12-16T00:06:05+01:00",
      "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/fabien-galthie-pratique-desormais-a-la-tete-des-bleus-un-management-beaucoup-plus-rude-tant-a-l-egard-de-ses-joueurs-que-de-son-staff-a-mounic-l-equipe/1500000002676876/266:100,1786:1113-828-552-75/c5d40.jpg"
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     }
    ],
    "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
@@ -254,64 +254,64 @@
    "sous_titre": "Les informations les plus importantes, partout dans le monde",
    "items": [
     {
-     "titre": "Au G20, les Européens opposent à Vladimir Poutine un bloc uni en soutien à l’Ukraine",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/15/au-g20-les-europeens-opposent-a-vladimir-poutine-un-bloc-uni-en-soutien-a-l-ukraine_6821770_3210.html",
-     "resume": "Réunis à Miami sous la houlette de Donald Trump, les dirigeants des puissances européennes ont réfuté à tour de rôle, lundi, le discours prononcé en visioconférence par le président russe, dans lequel il a tenté de faire porter sur ses voisins la…",
-     "date": "2026-12-15T05:31:17+01:00",
+     "titre": "EN DIRECT, G20 de Miami : intelligence artificielle, guerre en Ukraine, soupçons de corruption… Donald Trump balaie de nombreux sujets lors de sa conférence de presse de clôture",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-g20-de-miami-intelligence-artificielle-guerre-en-ukraine-soupcons-de-corruption-donald-trump-balaie-de-nombreux-sujets-lors-de-sa-conference-de-presse-de-cloture_6821562_3210.html",
+     "resume": "Le communiqué final du G20, surnommé « Déclaration de Doral », du nom de la ville près de Miami où s’est tenu le sommet organisé par Donald Trump, a été signé par la totalité des membres, à l’exception du Brésil. Il est par ailleurs précisé que « certains…",
+     "date": "2026-12-16T00:29:28+01:00",
      "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/14/684/0/8192/4096/644/322/60/0/316b32a_ftp-1-ezj73qx7hjg7-afp-e2gy84g.jpg",
-     "reprises": 23,
-     "score": 76.87
+     "image": "https://img.lemde.fr/2026/12/15/0/0/6000/3000/644/322/60/0/d1d281a_ftp-1-rfslxbpriuej-2310076473.jpg",
+     "reprises": 20,
+     "score": 88.42
     },
     {
-     "titre": "Raoni, figure de proue de la lutte pour la préservation de l’Amazonie et de ses communautés indigènes, est mort",
-     "lien": "https://www.lemonde.fr/disparitions/article/2026/12/14/raoni-figure-de-proue-de-la-lutte-pour-la-preservation-de-l-amazonie-et-de-ses-communautes-indigenes-est-mort_6821618_3382.html",
-     "resume": "Le cacique indigène kayapo Raoni Metuktire, porte-parole des populations natives du Brésil dont le combat l’a amené à côtoyer les plus grands de ce monde, est mort lundi 14 décembre dans le Mato Grosso.",
-     "date": "2026-12-14T19:35:01+01:00",
-     "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2025/09/18/1835/0/3658/1829/644/322/60/0/1b0aaed_upload-1-bzi7u93na0fz-rea10190012.jpg",
-     "reprises": 6,
-     "score": 21.77
-    },
-    {
-     "titre": "En Israël, la gestion des otages au cœur de la commission d’enquête sur le 7-Octobre",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/14/en-israel-la-gestion-des-otages-au-c-ur-de-la-commission-d-enquete-sur-le-7-octobre_6821617_3210.html",
-     "resume": "Attendue depuis trois ans par les familles, l’enquête d’Etat ne concerne pas seulement les failles sécuritaires qui ont permis au Hamas de lancer son attaque sur le territoire hébreu. Elle devrait aussi jeter une lumière crue sur les négociations pour…",
-     "date": "2026-12-14T19:30:03+01:00",
-     "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2025/11/01/443/0/5318/2659/644/322/60/0/f0775ee_ftp-import-images-1-hmwo1fn355ro-5328440-01-06.jpg",
-     "reprises": 5,
-     "score": 8.51
-    },
-    {
-     "titre": "Le Maroc nomme Zineb Bentahila ambassadrice du Maroc en Israël, une première",
-     "lien": "https://www.france24.com/fr/afrique/20261214-maroc-nomme-zineb-bentahila-ambassadrice-en-israel-premi%C3%A8re",
-     "resume": "Le roi Mohammed VI a nommé, lundi, Zineb Bentahila première ambassadrice du Maroc en Israël. Une chance pour \"un avenir meilleur\", a réagit le chef de la diplomatie israélienne.",
-     "date": "2026-12-14T21:07:47+01:00",
+     "titre": "Allemagne : le dirigeant de Saxe-Anhalt s'engage à appliquer sa politique anti-immigration",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261215-allemagne-le-dirigeant-de-saxe-anhalt-s-engage-%C3%A0-appliquer-sa-politique-anti-immigration",
+     "resume": "Le ministre-président de Saxe-Anhalt, ⁠s'exprimant pour la ​première fois mardi devant le parlement régional du Land, s'est engagé à accélérer les expulsions de migrants sans titre de séjour et à encourager les ​départs volontaires. Les précisions de…",
+     "date": "2026-12-15T23:25:06+01:00",
      "source": "france24.com",
-     "image": null,
-     "reprises": 4,
-     "score": 7.39
+     "image": "https://s.france24.com/media/display/a4afe0c6-f8cc-11f1-9ca0-dda51d11c6f2/w:1024/p:16x9/FR-20261215-190136-190426-CS.jpg",
+     "reprises": 5,
+     "score": 8.92
     },
     {
-     "titre": "\"On n'est pas à l'abri\" : après l'explosion en Serbie, les habitants de Sorgues craignent un accident similaire",
-     "lien": "https://www.franceinfo.fr/vaucluse/on-n-est-pas-a-l-abri-apres-l-explosion-en-serbie-les-habitants-de-sorgues-craignent-un-accident-similaire_8329311.html#xtor=RSS-3-%5Bmonde%5D",
-     "resume": "Après l’explosion d’une usine d’explosifs en Serbie, les habitants de Sorgues, dans le Vaucluse, s’interrogent sur les risques liés à la poudrerie Eurenco, implantée à proximité de leurs habitations. Classé Seveso seuil haut, le site est soumis à des règles…",
-     "date": "2026-12-14T21:13:15+01:00",
-     "source": "franceinfo.fr",
-     "image": "https://www.franceinfo.fr/pictures/yVGxJoGxzygVbak4PrzZ4moBnj4/0x24:1511x873/432x243/filters:format(jpg)/2026/12/14/6b204dad0359d491340741.jpg",
-     "reprises": 2,
-     "score": 5.03
-    },
-    {
-     "titre": "A Bruxelles, les Européens veulent maintenir une certaine pression sur Israël",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/14/a-bruxelles-les-europeens-veulent-maintenir-une-certaine-pression-sur-israel_6821613_3210.html",
-     "resume": "Rassemblés lundi 14 décembre à Bruxelles, les ministres des affaires étrangères européens ont appelé l’Etat hébreu à faire entrer massivement de l’aide humanitaire à Gaza et à mettre un terme aux violences des colons en Cisjordanie. D’ici là, ils n’entendent…",
-     "date": "2026-12-14T18:37:36+01:00",
+     "titre": "Les militaires français de retour au Tchad après en avoir été sèchement expulsés il y a deux ans",
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/15/les-militaires-francais-de-retour-au-tchad-apres-en-avoir-ete-sechement-expulses-il-y-a-deux-ans_6821881_3212.html",
+     "resume": "Les armées française et tchadienne ont mené lundi un exercice aéroterrestre conjoint, illustrant le retour en grâce de la France dans un pays où le président, Mahamat Idriss Deby, se sait menacé.",
+     "date": "2026-12-15T18:00:03+01:00",
      "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/14/520/0/5447/2723/644/322/60/0/2b416f6_ftp-1-vzyvvqfzh4gd-2026-12-14t081150z-1809136868-rc2j7pak626s-rtrmadp-3-eu-foreign.JPG",
-     "reprises": 2,
-     "score": 4.73
+     "image": "https://img.lemde.fr/2026/12/15/416/0/5000/2500/644/322/60/0/9f7694d_upload-1-kghcpimlgcqg-afp-20261013-d36f2fy-v1-highres-francechadpoliticsdiplomacy.jpg",
+     "reprises": 3,
+     "score": 5.72
+    },
+    {
+     "titre": "Deux avions entrent en collision au sol à l’aéroport JFK de New York, faisant trois blessés",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/15/deux-avions-entrent-en-collision-au-sol-a-l-aeroport-jfk-de-new-york-faisant-trois-blesses_6821864_3210.html",
+     "resume": "La collision entre un avion de la compagnie israélienne El Al et un appareil d’Endeavor Air, filiale de la compagnie américaine Delta, a fait trois blessés. Les passagers des deux avions ont dû débarquer et ont été reconduits au terminal.",
+     "date": "2026-12-15T16:35:24+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/15/710/0/1205/602/644/322/60/0/d88ef03_ftp-1-ajur1on6ke3b-2026-12-15t111151z-1082208857-rc2b8pak6f6f-rtrmadp-3-usa-crash-airport.JPG",
+     "reprises": 3,
+     "score": 4.69
+    },
+    {
+     "titre": "Haïti: l'ONU dénonce la mort de près de 300 personnes en 9 jours dans une opération contre les gangs",
+     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261215-ha%C3%AFti-l-onu-d%C3%A9nonce-pr%C3%A8s-de-300-morts-en-9-jours-dans-une-op%C3%A9ration-des-autorit%C3%A9s-contre-les-gangs",
+     "resume": "Près de 300 personnes ont été tuées et 150 blessées en Haïti entre le 2 et le 10 décembre dans une vaste offensive des autorités contre les gangs qui contrôlaient une commune près de Port-au-Prince, a rapporté l'ONU mardi 15 décembre, dans un communiqué du…",
+     "date": "2026-12-15T13:18:24+01:00",
+     "source": "© Patrice Noel / AP Photo",
+     "image": "https://s.rfi.fr/media/display/77292990-f7c9-11f1-9fd9-2733bb4eb9ba/w:1024/p:16x9/AP26346847705201.jpg",
+     "reprises": 3,
+     "score": 4.65
+    },
+    {
+     "titre": "\"C'est une perte pour tout le Brésil\" : la mort du chef Raoni émeut le monde entier",
+     "lien": "https://www.franceinfo.fr/monde/bresil/c-est-une-perte-pour-tout-le-bresil-la-mort-du-chef-raoni-emeut-le-monde-entier_8330388.html#xtor=RSS-3-%5Bmonde%5D",
+     "resume": "Au lendemain de la mort de Raoni Metuktire, survenue lundi 14 décembre, les hommages pleuvent. Le leader indigène avait réussi à lier son mode de vie autochtone et les représentations internationales auprès des plus puissants dirigeants pour dénoncer la…",
+     "date": "2026-12-15T15:54:07+01:00",
+     "source": "franceinfo.fr",
+     "image": "https://www.franceinfo.fr/pictures/GQJ7SQoBgmx3qhciR_pYj2TDTXs/0x24:1451x840/432x243/filters:format(jpg)/2026/12/15/6b2154296a283268462804.jpg",
+     "reprises": 3,
+     "score": 4.22
     }
    ],
    "a_traduire": []
@@ -322,106 +322,106 @@
    "sous_titre": "Modèles, entreprises, régulation, recherche",
    "items": [
     {
-     "titre": "OpenAI dévoile Skydive pour tuer l'idée du clavier et de la souris devant un ordinateur",
-     "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbmY1QTFmRWpiTEhBekJBTTg5Y1hsTG1XNUQyNlVfVm1iNlFIcS1IcWxVcV9CNklVaHhra2ZfSlRzSFF0U3BFNTdKcVlwMWx5V2pheVYtNlhkSmt3UWZDUUctdW1XWEZ2SWNwdFRYTDNnclRJTnpLcFZnbEMtaVpGZHdKd2RqcUFFYS0wZnZ5OElrOTh1cDFHWHFHaGhsZkpSMU9zZ1lDWHJYV0o0R1JJYWJWMG9QaTQ5T25FT2xjaDV2aE9TSGlfMVNNNkFFRklwWDVkeERyamQ4V19saTJ2c2JLeDVOOTJUUUVFcQ?oc=5",
+     "titre": "IA et désinformation : OpenAI, Anthropic et Meta ont mis au jour une opération russe de recrutement à l’étranger",
+     "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQSXZueGQ2Wm9nRVVUSlB1RDE4VjIxSkJGMmdGbHpaaVRZLUxfVExmcFNVM3AyaEFKX2doY3l4Nzh6aG1OTjJqQ0FmYU01YXZwTjBhbXJSN3lzUjBIYm42ak9vS2N3SlFubk93WVgxT19EanBzczMxWTB1dWVGcXEwc2syeU5oWWlsQ2tyaFNMOWtHUFJjNHEzcVl2RThORWF1TGZndGRFU3dJZ2l0RG1aVDhFVGVvaEJDcUJ2cDB6RWRObml6Q3JqSm0zNGlpQ1RsTUpTcmYtQ3VONTBzOXhfaVdoTWZ3Z2VlRUxLM3gySzh4WnBrak5zcTc1ZEpyZUhoUnBtZ3NTYU1nNms?oc=5",
      "resume": "",
-     "date": "2026-12-14T20:00:57+01:00",
-     "source": "Les Echos",
+     "date": "2026-12-15T20:05:55+01:00",
+     "source": "Le Monde.fr",
      "image": null,
-     "reprises": 5,
-     "score": 13.52
+     "reprises": 8,
+     "score": 17.47
     },
     {
-     "titre": "Anthropic signe un bail de 15 ans pour un autre centre de données en Australie",
-     "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeDh1Z0tJN3V6TlhCM2NyWndzM3Y1UjRrSUhwUW45RWU4OFBhQktFZ3UwX1ZXQ1Vkc1kwUDlCODN5MllKNVpoMWVaQ2JfalZXMlpBVG9qUEJXZV85SnFxeTZPTTdma0kyTjBiUDlpZFBwYmw4Q2ZvbWpId1NPTUpnRmlSWXRqMVBudl9lcWJyMkNmYUJva2E2WHE2a0dDRDRxbnNxSHlxWUJLcHo2b2Z2SW5Ja0hpYlZNMGpPVjhGeE5ueVFlZzE4Sm15TkZxVm5wTlBmVE5jQXVtRkQ5LU4ya1lQcDhGOXcwWlpxWNIB8gFBVV95cUxQRV9CVEdPZjF6MnBTTFlsTzFMWkJON3hHdGN4eldOcUJVTkREMEdENUdWLVlpVm13MFV2NHduaElJcHc5QUdacHcxc25iWEdHcnBSb3NiWlBKZU5XSUVFX2w4T2l3UTNsNXhCNXhaOTJ1OThTdFZpNzI0Mk9lSjVJZ1FiZDE1d1ZONnRLTXpjWEJHTUJtVzJEZDVFdGtvR0NzTUFIMmpJazNOTmlZbThTWWM5T3EyWlpPY1g1RThHN3ltTkM2MngxU1g0TWc0NXduMW5lY1JHeUtVSHluOHhFc3hhQ1Y5UHA4anVuY095NnUtdw?oc=5",
+     "titre": "Entre appels à la régulation et concurrence internationale, l'intelligence artificielle est au centre des discussions lors du sommet du G20",
+     "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOX29yTklZRzUyWC1UaVB3aXlzaFZoSXlnSk5wWHVtZEJHWXd3MnZaMWl4RnBZSHZGbHgtUUdlZ2hyRFppYXdkSmEtYkQzcVV5ZnUyZk0taU1lVGlEanlTc19vNzF2SHlleFcxTWxpcllJc1lBUG1oaU0yRXpJcVBwbHBmS1RXX0JyeHY3UW9ZZE9ONkxOZWRBdDREaTJWTWhaZW5XdXlVZUlDUFNmdzBoOGNXWm1NSENaRzNGMXdma2dJVEdtb0l1RHhXbG1qZnRpNHMxNDdWSGZwaE9icmtESDI4cDV3QjlBQ1plYldPREZvZ1kyeHhRNEVaYUlvdGJnaEFfZnNjNGw4Ukg3SUVHeXFQV2JIUQ?oc=5",
      "resume": "",
-     "date": "2026-12-15T04:50:40+01:00",
-     "source": "Boursorama",
-     "image": null,
-     "reprises": 2,
-     "score": 7.39
-    },
-    {
-     "titre": "Avec son nouveau modèle GPT-6.3 Astra, OpenAI privilégie l'efficacité plutôt que la course à la puissance",
-     "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbFBRTUJQbHVhYXFTT2VFdEJ0N1RFOGhwdG5NS21nZldpc0ZYWU1QS3NNZURISmZlTzUtNjJxZlJGY3dYLTlXdWFNbkYzczRsQS16ZjE5TTJFNXh3OXc5UjIzZDdqX2NCYmVWTnh3cFRHaEhVNE9CTFZ4cjdFQWRGVk1iRk1RZThKbVcyTDd5M2QydjVZTTJsa1E5TlAzV3o4cjJRVUpFWjV2S0Z5MjVnZE81SHFHajV6ekhPS1ZxbnQzVjVlUFdEN0Q3amVFWFpidHppcnZR?oc=5",
-     "resume": "",
-     "date": "2026-12-14T15:26:25+01:00",
-     "source": "Siècle Digital",
+     "date": "2026-12-15T17:33:13+01:00",
+     "source": "franceinfo",
      "image": null,
      "reprises": 4,
-     "score": 6.38
+     "score": 12.01
     },
     {
-     "titre": "\"Nous ne savons pas ce qui se passe à l'intérieur\": Dario Amodei, patron d'Anthropic, réitère ses avertissements sur les dangers de l'intelligence artificielle",
-     "lien": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOWnhSRkVoakozQVpKT0VmdW9QRkYwQmZoT0NBSktub0w3V1BaVGRmVU9GN05EM09ONHJVdEVwSGRiN29YakdDQV84eHNDdjdkYXkyVmdROEpHM3ozbXhkWTBVNlBra0JTZmpPOXY2ZU4zcndzb0NGTzF2OXZnUmtyV1AwRVpCR09jMWJvZjRBc2ItOW52VXhsSmsxWklabk5VTWRiRThrU0c5VzctbFJUci1vbWJvRFRXYVRQUDNoZ1VSQ09lN2lLM19sNk1MZmZvOGhrMmdGSng3SnN4cnlvT1pzVEhpU0hSZGNTR1lxZUlZeEFQTTZ3YkstTTg2dUdwREdEeEVEbDBfZElzV3ByMlRWT2Z1QzZZMVJ1ZzFoV2RXekNlQ2VrYzNBRGIwNzFXb0RyOXlYcEdmNFRSdkRPMWQ0bEJ2YUFUMWFCUQ?oc=5",
+     "titre": "OpenAI veut enterrer votre clavier et votre souris avec ChatGPT Skydive",
+     "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNeFhUUVdaLVlRQUlOQkRLR3BtRW5mU1hqZkJMdUxORjNHeWlKbXNuWkVGR1RoN18wZ3huV3d5WFJGTXR5LXVEWllmN0cwdHVoa0RFUTVReEVRLVRzVTFiQktvMFZaU1BES1NEbWZuczFENWtvR1lqWm93aGl5c3NvaEd6Zkpvdy1fMldyYlo2OFNNbmZ5WTQtTk5wUnZjRDlZR19yMXZRcUR6ZEJPOVRSc3dPc0RheXMxblZJU3hDMGIzc0F0UmV4S2paY3p4NG5SdlJ3VXBEWDNwdEpMZzU3cTNoZjN2SmZiSnRrUFRqT2FOYTlaemY0YjJ6ME11NG1Yd2dNcXF5U1Nmb1AtS0cw?oc=5",
      "resume": "",
-     "date": "2026-12-14T11:49:43+01:00",
-     "source": "BFM",
+     "date": "2026-12-15T11:13:48+01:00",
+     "source": "Frandroid",
+     "image": null,
+     "reprises": 6,
+     "score": 10.27
+    },
+    {
+     "titre": "« Fais-moi un widget » : Anthropic fait encore évoluer Claude et vous permet de créer vos propres mini-outils sur iOS et Android",
+     "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeWFoMkh2bkxvVDEzT1VNRmdIQUdiWkpFbktuM1Rld3lZaktTSFB0VjJNSkF5NFgzZHlGXzZWd2RtQjZXSmFVS0JpWmNPSFh0bjZKTG1tX3pZbjBUT2tuMWEtMWZkQlJocDZRS0FXXzNiMFZobzlKZTBCZ1JRVFBLdFZDVEpXbmozRmE5MUVlU0xienRXNGUwcmpITkYxZ2xRcXo4U3ZxandKalprYVYzUUhRTTZIcncydWRJQ21kb3hNV2FseXk4dkQ2SFBNS21fTWNhb0Y0QjQtZ0YtSDZDQnJPSXhzWUVHM2xQNkp2aGZ1elZGUV8yUA?oc=5",
+     "resume": "Anthropic a lancé le 14 décembre 2026 une fonctionnalité qui permet de créer des widgets personnalisés pour smartphone en les décrivant à Claude. Elle est proposée en bêta aux abonnés payants, sur iOS comme sur Android.",
+     "date": "2026-12-15T10:35:35+01:00",
+     "source": "Numerama",
      "image": null,
      "reprises": 4,
-     "score": 5.53
+     "score": 6.6
     },
     {
-     "titre": "Assurance maladie : vers une intelligence artificielle publique pour répondre aux questions de santé ? Le gouvernement l’envisage dès 2027",
-     "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObl9sanpoMi14S05uMVg0VVJQT2ppZkE5dzJORGsyTVVGa0xBX1JjV3d1ekxZQ0dUem9kV2NoYnRCZDNHSlVuX0dHQ1hnM092OUg2MEZWV3NTM1VLYVFLYTZibGwtMjB0aGl4U19CbEF0SUg0bmY4a3ZxVl9XY28tSnNYdXFQeGo0UjZhcFFiWmkyVmU3LWhWRGZuMmh5ZWxuUWZPVmZnaGR5QmRLUjU4aUVBVW9EaHo1TWlvVG9yeWxEaE9WakxkemlSdFlyMDM4YzY3YkZac3o4Vmk5bDZ0OG1UX2RfT21kT3c3WUhLWFVYcUhoR0cwX295UVhIek5ZVWQ0Q2hMeWk?oc=5",
-     "resume": "",
-     "date": "2026-12-14T22:25:06+01:00",
-     "source": "Sud Ouest",
+     "titre": "Conjecture de Beal : OpenAI affirme avoir résolu une énigme mathématique à un million de dollars grâce à l’IA",
+     "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZTRUdVphRnI2Tk1KNlkwZE9sS3NYY3BwSF9MOUYwQzdvd1BrXzBzSmxTNlFBWDN2UWRvcTBQb3ZuSGQxckxhN0JsVVozRnBuM1E1VGx1bW1CaWdtb1dQcEloQk1zR1FrcXBGWGpVLU5LcGpKRjJ2N0x0Z2lLQzJMMmM1TGVWQTAzODdhX3F3eDdheDliaGJxaDBiUURvZEUzdmNQcndsUDZEeWNvYnp2N0p2Z1MzSzFiaWdoZ0FpdlNZLXNZeEtfcWVZd18xMkdqZ1FzZDA5bVZlZGs0NWg0bC1OaVE?oc=5",
+     "resume": "Un doctorant affirme avoir « entièrement résolu » JEPA, l’architecture sur laquelle mise Yann LeCun pour dépasser les limites des LLM, l'architecture derrière les outils comme ChatGPT ou Claude. L’annonce a même attiré l’attention du chercheur français. Mais…",
+     "date": "2026-12-15T20:51:54+01:00",
+     "source": "La Croix",
      "image": null,
      "reprises": 3,
-     "score": 4.55
+     "score": 4.56
     }
    ],
    "a_traduire": [
     {
-     "titre": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
-     "lien": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-     "resume": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-     "date": "2026-12-15T01:46:47+01:00",
+     "titre": "Nvidia is latest to challenge Jev with its first open weight decision model",
+     "lien": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+     "resume": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+     "date": "2026-12-15T22:34:10+01:00",
      "source": "techcrunch.com",
      "image": null,
      "reprises": 1,
-     "score": 1.51
+     "score": 1.55
     },
     {
-     "titre": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-     "lien": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-     "resume": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new…",
-     "date": "2026-12-14T20:00:00+01:00",
+     "titre": "The New York Times reaches AI licensing deal with Google",
+     "lien": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+     "resume": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI…",
+     "date": "2026-12-15T22:09:49+01:00",
      "source": "theverge.com",
      "image": null,
      "reprises": 1,
-     "score": 1.42
+     "score": 1.54
     },
     {
-     "titre": "Anthropic Is Near Its High as Its Lockup Ends. Citi Sees Another 52%",
-     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN2w5bkVKcTlnZ3Q2THFnZkZfU25ZTUhxdTVSNTk4OHN5OURlakQ3Uy1pcjJ0Qy1GYnBVcjhWTkFmZVlCV2pGZTdLYlNYVXFKX2hUY3ptSV9WZlQ4d09wVHZQRl9HREJjNUJSYk1kdW1BczB1enRiWUhoaHhzWnE5QUJTbWFoZVUwVUNBakhlOS1zWktlMmJhd2tvNnk?oc=5",
+     "titre": "AI is getting smarter — and better at hiding what it’s up to",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+     "resume": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed…",
+     "date": "2026-12-15T20:00:00+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.37
+    },
+    {
+     "titre": "Ark Invest buys roughly $145.9M of Anthropic stock and trims Solana and Ether staking ETFs",
+     "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZGpERGJKb1ZsY2tvSDFCQWJXMXROa2hpUkdaM1VMREs5VnROenJtdVRHM0NBc2xNUjl6UlBHbkdWS2RvelhBVHViQlp5djE4NW9sYWh2cU1IbGg4UzRKeldEcWN1V2VfVzBQcERLdEpYeEl1OF82Y2V5anp5ZVB2VGVqbF9MRHhUeVktOUlGU2pKSzU2WVlsYmpnTWhTeFlfNUFtSnpyRmdQd1NhOFBVNzh1Szc4WExFcVlFcURLNEgzb21EdVNTUXM2UVVDZVluVm5fc1JidHN0c0FNTXR5VDNEeHZxSWR5?oc=5",
      "resume": "",
-     "date": "2026-12-14T15:51:43+01:00",
-     "source": "TIKR.com",
+     "date": "2026-12-15T11:59:57+01:00",
+     "source": "TradingView",
      "image": null,
      "reprises": 1,
-     "score": 1.35
+     "score": 1.37
     },
     {
-     "titre": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-     "lien": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-     "resume": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier…",
-     "date": "2026-12-14T18:37:01+01:00",
-     "source": "theverge.com",
-     "image": null,
-     "reprises": 1,
-     "score": 1.26
-    },
-    {
-     "titre": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-     "lien": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-     "resume": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-     "date": "2026-12-14T18:00:00+01:00",
+     "titre": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+     "lien": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+     "resume": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+     "date": "2026-12-15T13:41:58+01:00",
      "source": "techcrunch.com",
      "image": null,
      "reprises": 1,
-     "score": 1.25
+     "score": 1.27
     }
    ]
   },
@@ -431,37 +431,48 @@
    "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
    "items": [
     {
-     "titre": "Le maire sortant l'avait emporté de seulement deux voix : le Conseil d'État annule les élections municipales de Seyssins, près de Grenoble",
-     "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNcm1QSFNXNmxRMnVzczNFNmpOUDJYQVVyUHp6NktiQjloZGx5V2VKWER0aXg3LU1KZzFWTWtqSWpnaTNXbklSWXZVc3U5UHAxNzUtN3lZR21OSWhOMDd5SDl5cmxnQTJOZFV5c0dNQU5BaGMxWmxCdWFxem5qMVBBeU1leWVDVy05NlZTOGlrb0Zkb1dPWUFteVFkQXIwY0dpNm1uWGxvOEEzaHlvMEhhaWJQTFVORFFiRGZqOVdzeEdGY285S3M2X2l5VUxOckZoRGJCM2llN0FVdnBJUDQ1UDlxcHVBaThiTXltQkZJcEFQdzlFNGVtTHVZV3h0azhEY0w2dDJWYXhQbml4ZzJ0Q2U5V1oxbFVGM0p2S2F1TXprNjE1T1NKVko1eHBaNGgtMmFnWnFsZzM?oc=5",
+     "titre": "La Cour de cassation va examiner les questions prioritaires de constitutionnalité déposées par la défense de Marine Le Pen",
+     "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQVlsQXdpMEs1MXBiXzV4NlEzZEN5UTRlclR0aE9nYncxd2VVLVpQMTJGX2lPQlZLOFN1bXNrS2tJT2t0aUNiZTg1ZE45Q3BCLUJsT3ZEcE1IS0pXQlVLQnJXVzZ2d2FrY1ZzNnNCd1h5dG9XamZJS0REemw0ZzhxNVZ1RWY5cWR2ck5lVWJhSEZDV2tMS3pUbF9Cd1QyclZTRmM2LV9GSmtlS3hyTnlpX0paR25YOUswQzMwR3BUbTdtOEpWTzZrWUFnaW44eGE0MEZhVk9GQ0VDcUZybWdXR3M5bE5TTjdDbFBSU1FobnRFdkluQjNPU2traVhtZw?oc=5",
      "resume": "",
-     "date": "2026-12-14T17:11:31+01:00",
-     "source": "France 3 Régions",
+     "date": "2026-12-15T09:56:38+01:00",
+     "source": "Le Club des Juristes",
      "image": null,
-     "reprises": 4,
-     "score": 7.95,
+     "reprises": 16,
+     "score": 57.85,
      "libertes": false
     },
     {
-     "titre": "Présidentielle 2027 : qu'est-ce qu'une QPC, cette procédure qui pourrait repousser l'échéance judiciaire de Marine Le Pen ?",
-     "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeFZpTlI2djlkeWItczIzZkVjbjhDTzVCUEdHRFFuNmg4WnNWM2JNTFE5ZjNva0pSSjUtMjBNbWZIYWg2WFBsV19MNEMyN2tXQWhIS24xLWtNZFRZRnF1eUFFNG85ZUk5WVlsVF9KUGh0Ny1FM0JGRW50WXBwci1TcFpMV21mem5TejdPVndyVmxnX3pfUnZxX0hESGtGSFo3QWx3WDZ6c0hFMTJhY3pWMkxUclFwVk96QXVPdTRXM1UybEhac2JXbEF1RGQ1bHdncmJrV0tYUFdiUWhIZ0dUaU80ekRGUkJpdUVXUg?oc=5",
+     "titre": "Dans cette ville du Finistère, un citoyen contestait les résultats des élections municipales : le Conseil d’État a rendu sa décision",
+     "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOS1RMZ3BnSlFBYUxIdXZyNlZWckVKQWxISEVFVnlvN3BVUXJablJOYlk2VzUycFRJbFQzbnFRRWpYUVZFcjF0YTZpVFZDS1FjNGo5SjZEM0VpTFdTU0pMbVdTeGItYVEzTGhXUkk1M2ptMC00OXlwLXNadEVXNW1EWjZjaktGME8xcEN2SDZOZ0xrb29ieVh0ODlJTjlxVnhPUU5CVC1KNXlZN2g2cWZWS1BISzRYeHVzeXE3RlFGUE9rV204ZU9GRWFIV3dndUdwQXJOYU9aOW5teHJZU2dZSEZha3NXeXk1UmJPaUdwVTVHVHpmMTAzVWVRMDV0VlBkN2NOOFhhUUlVVmhwZjJib2c2VlhhTGg0elBYbzlUTkwzaGlHS1lyZkMtcjBDbDI5TXhr?oc=5",
      "resume": "",
-     "date": "2026-12-14T17:24:00+01:00",
-     "source": "Europe 1",
+     "date": "2026-12-15T12:49:15+01:00",
+     "source": "Ouest-France",
      "image": null,
-     "reprises": 2,
-     "score": 6.3,
+     "reprises": 12,
+     "score": 23.62,
+     "libertes": false
+    },
+    {
+     "titre": "Les députés Renaissance dénoncent des mesures \"rétroactives\" du budget 2027 et veulent saisir le Conseil constitutionnel",
+     "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPX2NIOS0ybk5DYXRETWNNUlpfTUlPM21CVE92WE93UkJrU2E4VXFtcHR0cHRnelhkVjZQdXlIdU9sTmh6R1BfNDRDMEpOVG9UaVdDX2I3M1VHZnF3VWFWOE43Ui1rcG81TjJQTVM4cC10Y2Z0dEJuQmRWUGppN1NvQjNLN1VpSS1aQmk1dld5cEFKYlMtX3hEWXQ4VWF3VDItOGdzcGY0VDRnaVV2R29pbnRvTUdfLWFMcTJUT2JnSW8xOXpRSlpJdWZmXzJHQjZMeHA4WHNXTlJFd2tkZ0t3czVxdXJOQ05fcGVkME1hcmRxVjVKR1dWMXBtUnFfZGgzV0tF?oc=5",
+     "resume": "",
+     "date": "2026-12-15T18:59:11+01:00",
+     "source": "franceinfo",
+     "image": null,
+     "reprises": 3,
+     "score": 6.48,
      "libertes": true
     },
     {
-     "titre": "« Représentations stéréotypées des femmes » ou « liberté d’expression »",
-     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ0lfS283UVBkRGlYZjk3TTIyaVdxNXlyc1dBMmtiZ0NpSG5nVGVNZTc5bW9pZUZXb1JHVkZGVGY1RWlBREt1RkpLeUJaa2Y2b1VRV1B3c3lTS2JDMnAxX21ld1oyR2ZzaDlpN2pLc0phNk5EeXBVMGlLVGg0MTVoV1Rqb3NoSUZQX0QzQ0lEVUw0dmFnSHUtTlFrcG0?oc=5",
+     "titre": "Le Conseil d’État ferme la porte au REP contre une simple « position générale » de Bercy",
+     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS3BSX3hia1pLcTUwZE1vZ1ZhTDB2ZzRUZXZFZUtZaE9zQ3dZeTVVWmRWV0dpVG1wdVFQcGFjWmdIUnQ5OUYzM1hFNW5CUVBxX3BfV0lEaWxSaTRBRHBUOTBVMjRUZDdZSlVFandwT1dpbjR3ZEczRzk0dU5zRXd6aUVHTW9tY056YnlHSVJITzNyekNtdDkwd0F6a1JCMnpUQkpHdENncjBaNG16eEUtRDNLd1FRMEZYZnNxNmFlTHpTcHB5X0HSAcsBQVVfeXFMTzVjOTlTMVk5WnFDaEN2ZTVURG53UUN6SjUwYUhfQVRtUFZZQVQwcGlxUFJFR2ZlQVBaZ1NqZV9xZ2k5X1RCdUdrMGZCMkxCdUpLZzJpN1VmZ3RRc3UxdmhoaWY4WENSbk0xdjFsV0VhcjZhSmdQbHRZZmpyU2pjUlU2aXpxQXhnaFBwVGl5XzZMck50RnVGTFhFN3FCeWpvNExMeF9iSlowWEZNb3lIY2g0NXE1N0lhN1hmZGJTZkpJOFFjWkgyRk1DNFk?oc=5",
      "resume": "",
-     "date": "2026-12-14T19:33:15+01:00",
-     "source": "toulouse7.com",
+     "date": "2026-12-15T09:57:37+01:00",
+     "source": "Landot & associés",
      "image": null,
-     "reprises": 3,
-     "score": 6.06,
-     "libertes": true
+     "reprises": 2,
+     "score": 5.71,
+     "libertes": false
     },
     {
      "titre": "La CEDH condamne la Turquie pour atteinte aux droits patrimoniaux de fondations chrétiennes",
@@ -471,29 +482,18 @@
      "source": "Le Salon Beige",
      "image": null,
      "reprises": 3,
-     "score": 5.98,
+     "score": 5.51,
      "libertes": true
     },
     {
-     "titre": "Chantage à la sextape : l’ex-maire de Saint-Étienne, Gaël Perdriau, demande sa remise en liberté trois mois après sa condamnation",
-     "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOeWVDMzMtRklveUNyZWwtdHJQWjFqVXF1MmV0S2R2NVJvVXZyTzh0YVZfMzN5U180OWdHMXZrUmo2MDhhUEdsYmxQSDhYbmJrZFlSdWN5VU4wdWo5UXBIQVFKaG1oZWNMQWYxNms5OFk5bVJ6aUpXZTdoTlQ0aHoxYkg2VndvbXJjMnZzMGdpR0o3S3VIN3ktb2lSVWJNMHA5YUYzOGtaWEZTbGVleklRSDNZY0dkY25sMkNZaGxZVkFWQVBPc01aNTBNRklTYzNGdEZoNjJDWkw4VGxpZGd4aTVwSTdyZUtzSDF2WEJTb1kxam5iWi1LSlFjVHZ2cE5ySU9qdjd2VEhaajlxbW1YOXF4YVZnYzBjUlptTkVha0hrRTg5UlN4MHZUSWxpUQ?oc=5",
+     "titre": "Interconnexion électrique France-Espagne par le golfe de Gascogne : le Conseil d’État confirme la légalité de l’autorisation environnementale | Les services de l’État dans les Landes",
+     "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZnRlbFA5Rk1SWnZOckxvNGR6QUhhVnZseGlFM1AwWlFnQ2xqWEJ6anQtLUdHRXV6QmUyaDg4WjZfeGxaTVZrcmlFN21EV1pheExETjZDMmlsQmxoTFhSVzJ2SV9ZQlpzSF93b1JhR2QzejhkZm5yNGRXb2NNM1BpaW12c0JkbTk2NVFHMk5jN2xWN1JHUXJfN2Eyak55cjN0RUVyQnQ0SWV2ZElGeVU2WkpQSjI4YTcyVEkzV1phVTlsOHhoSW9VVUZORUxROXV4QkRr?oc=5",
      "resume": "",
-     "date": "2026-12-14T20:02:37+01:00",
-     "source": "Ouest-France",
-     "image": null,
-     "reprises": 3,
-     "score": 5.32,
-     "libertes": true
-    },
-    {
-     "titre": "Assistants parlementaires du FN : ce que la Cour de cassation décidera le 16 décembre",
-     "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYlpTdm5VcWdEVThJOHAtTVY3YUxIZFB2bUw3TkNuUnQxWkVvNDJqdkY2NVlyNW9EZUdmUURZNkpIZ3VkWHJxUlVQSFhyRHlvaDdyMEw4X0Z6ZmFNcXN6eFRhZDBMTjduSG9tVGxXaGJFbm5TLVMwMXZBYS04YjREYXZkSlZLUDRlM0hheDRUN2s?oc=5",
-     "resume": "",
-     "date": "2026-12-14T11:39:58+01:00",
-     "source": "Juriguide",
+     "date": "2026-12-15T10:03:17+01:00",
+     "source": "landes.gouv.",
      "image": null,
      "reprises": 2,
-     "score": 5.09,
+     "score": 4.74,
      "libertes": false
     }
    ],
