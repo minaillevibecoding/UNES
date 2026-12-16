@@ -1,132 +1,148 @@
 {
- "date": "2026-12-15",
- "edito": "Donald Trump reçoit le G20 en Floride, où plusieurs dirigeants plaident pour réguler l'essor de l'IA et où la Russie est représentée par Sergueï Lavrov. Le cacique Raoni, figure de la défense de l'Amazonie, est mort au Brésil. En France, l'Assemblée a repoussé les premières motions de censure et le budget 2027, en forte hausse d'impôts, devrait être adopté vendredi.",
+ "date": "2026-12-16",
+ "edito": "Le G20 de Miami s'achève sur une déclaration qui ne mentionne pas l'Ukraine, et Donald Trump s'y montre isolé face aux Européens et à la Chine. Russes et Ukrainiens procèdent au plus large échange de prisonniers depuis le début de la guerre. À Bruxelles, la Commission propose d'interdire les licenciements décidés par algorithme.",
  "journaux": {
   "figaro": {
-   "resume": "Le Figaro consacre sa une au G20 de Miami, où l'ombre de Vladimir Poutine plane malgré son absence. Le journal décrit aussi Mar-a-Lago comme le théâtre de la diplomatie trumpienne.",
+   "resume": "Le Figaro décrit un Donald Trump isolé au G20, contredit par les Européens et la Chine sur la Russie et les droits de douane. Le journal relève aussi l'appel du chef des armées britanniques à se préparer à la guerre.",
    "points": [
-    "La guerre en Ukraine s'invite dès l'ouverture du G20, sans délégation ukrainienne.",
-    "Sergueï Lavrov représente la Russie, avant une intervention de Poutine en visioconférence.",
-    "Donald Trump riposte aux critiques visant la participation de Poutine.",
-    "En campagne dans l'océan Indien, Marine Le Pen doit composer avec Mélenchon et la montée de Lisnard."
+    "Emmanuel Macron « regrette » que la déclaration finale du G20 ne mentionne pas l'Ukraine.",
+    "Giorgia Meloni dénonce devant ses pairs l'invasion « injuste » de l'Ukraine par la Russie.",
+    "Le général Richard Knighton lance l'opération Forceful pour préparer le Royaume-Uni au combat.",
+    "Emmanuel Macron appelle le RN à « l'esprit de décence » à propos de l'hommage à Ginette Kolinka."
    ]
   },
   "monde": {
-   "resume": "Le Monde ouvre sur le budget 2027 : l'Assemblée valide une forte hausse des prélèvements, avec le soutien de l'extrême droite. Le journal rend aussi hommage à Raoni et suit le G20 de Miami.",
+   "resume": "Le Monde fait sa une sur la « Déclaration de Doral », signée par tous les membres du G20 sauf le Brésil. Le journal suit aussi l'échange géant de prisonniers en Ukraine et la pression sur Emmanuel Macron pour avancer la présidentielle.",
    "points": [
-    "Les deux premières motions de censure ont été largement repoussées ; adoption attendue vendredi.",
-    "Raoni Metuktire, porte-parole des peuples autochtones du Brésil, est mort lundi dans le Mato Grosso.",
-    "Au G20, plusieurs dirigeants insistent sur la nécessité de réguler la croissance de l'IA.",
-    "Ancienne recrue de la machine de désinformation de Wagner, le journaliste Ephrem Yalike-Ngonzo obtient le statut de réfugié."
+    "Plus de 3 000 détenus russes et ukrainiens échangés mardi et mercredi dans la région de Tchernihiv.",
+    "Les forces politiques ne s'accordent pas sur le calendrier électoral ; la majorité veut avancer le scrutin d'une semaine.",
+    "La Cour des comptes juge le réseau des 232 sous-préfectures « fragile et figé depuis un siècle ».",
+    "L'Ined relève un net ralentissement de la baisse de la natalité en 2026 (−1,1 %)."
    ]
   },
   "croix": {
-   "resume": "La Croix alerte sur la crainte d'une triple épidémie de grippe, Covid et bronchiolite pendant les fêtes. Le journal suit aussi le procès de Vincent Bolloré et l'hommage national à Ginette Kolinka.",
+   "resume": "La Croix ouvre sur le projet européen d'encadrement de l'IA au travail, qui interdirait les licenciements algorithmiques. Le journal suit aussi l'Ukraine et l'annonce d'OpenAI sur la conjecture de Beal.",
    "points": [
-    "Les autorités sanitaires jugent « probable » un pic grippal pendant les fêtes.",
-    "Vincent Bolloré nie toute corruption au Togo à propos de l'exploitation du port de Lomé.",
-    "La famille de Ginette Kolinka s'oppose à la présence du RN à l'hommage national de jeudi.",
-    "Le Parlement pérennise à l'unanimité l'usage des titres-restaurant au supermarché."
+    "Le texte de la Commission consacre aussi le droit à la déconnexion et vise la surveillance cérébrale.",
+    "Une attaque sur Kiev a fait au moins quatre morts au lendemain de l'intervention de Poutine au G20.",
+    "OpenAI affirme avoir résolu la conjecture de Beal grâce à l'IA ; l'annonce reste à vérifier.",
+    "Le duo qui voulait faire du BHV la vitrine du « Made in France » retire son offre de reprise."
    ]
   },
   "equipe": {
-   "resume": "L'Équipe fait sa une sur la crise de l'arbitrage français, après les critiques de Benoît Bastien contre Clément Turpin. Le journal revient aussi sur l'absence de VAR en Ligue 2.",
+   "resume": "L'Équipe revient sur le malaise des arbitres français, réunis à Clairefontaine après les propos de Benoît Bastien. Le journal suit aussi l'hécatombe des clubs de Liga en Coupe du Roi.",
    "points": [
-    "Benoît Bastien, manager des arbitres, a vivement critiqué Clément Turpin et Brice Parinet après la 13e journée.",
-    "Vincent Hognon (Sochaux) dénonce un penalty oublié contre Montpellier, faute d'assistance vidéo en Ligue 2.",
-    "Benfica bat Braga (3-2) sur le fil et revient à trois points de Porto.",
-    "Jorge Mendes : « Avec 1000 buts, Cristiano Ronaldo sera le plus grand »."
+    "« On est tous scandalisés » : les arbitres réagissent aux critiques de Bastien contre Turpin et Parinet.",
+    "Villarreal et Malaga éliminés par des clubs de D3 en Coupe du Roi.",
+    "Joao Cancelo expulsé pour avoir mimé des lunettes à l'arbitre lors de Saragosse-Barça (0-3).",
+    "Jake Paul se dit confiant avant d'affronter Cédric Doumbè le 24 décembre à Dubaï."
    ]
   }
  },
  "sections": {
   "monde": [
    {
-    "titre": "G20 de Miami : l'Ukraine et la régulation de l'IA au menu",
-    "lien": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-plusieurs-dirigeants-soulignent-l-imperatif-de-reguler-la-croissance-de-l-ia_6821562_3210.html",
+    "titre": "Ukraine : pour Trump, Poutine veut un accord mais pas Zelensky",
+    "lien": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-vladimir-poutine-veut-conclure-un-accord-mais-pas-volodymyr-zelensky-selon-donald-trump_6821338_3210.html",
     "source": "Le Monde",
-    "date": "2026-12-15T01:18:20+01:00",
-    "resume": "Donald Trump reçoit 35 dirigeants dans un de ses golfs de Floride ; plusieurs plaident pour encadrer l'essor de l'IA.",
-    "pourquoi": "Le sommet se tient sans l'Ukraine et avec une participation russe à distance, signe du rapprochement Trump-Moscou."
+    "date": "2026-12-16T02:30:59+01:00",
+    "resume": "Le président américain estime aussi que Volodymyr Zelensky, dont le mandat a expiré en 2024, devrait organiser une élection sans attendre.",
+    "pourquoi": "Washington reprend l'argumentaire du Kremlin sur la légitimité du président ukrainien."
    },
    {
-    "titre": "Mort de Raoni, figure de la défense de l'Amazonie",
-    "lien": "https://www.lemonde.fr/disparitions/article/2026/12/14/raoni-figure-de-proue-de-la-lutte-pour-la-preservation-de-l-amazonie-et-de-ses-communautes-indigenes-est-mort_6821618_3382.html",
+    "titre": "Ukraine : le plus large échange de prisonniers de la guerre",
+    "lien": "https://www.lemonde.fr/international/article/2026/12/15/en-ukraine-des-familles-attendent-de-retrouver-leurs-proches-a-l-occasion-du-plus-large-echange-de-prisonniers-depuis-le-debut-de-la-guerre-tout-tremble-autour-de-moi-j-ai-meme-oublie-mon-prenom_6821913_3210.html",
     "source": "Le Monde",
-    "date": "2026-12-14T19:35:01+01:00",
-    "resume": "Le cacique kayapo Raoni Metuktire, porte-parole des peuples autochtones du Brésil, est mort lundi dans le Mato Grosso.",
-    "pourquoi": "Il a incarné pendant des décennies la lutte mondiale contre la déforestation amazonienne."
+    "date": "2026-12-15T21:30:03+01:00",
+    "resume": "Plus de 3 000 détenus russes et ukrainiens sont échangés mardi et mercredi dans la région de Tchernihiv.",
+    "pourquoi": "Un rare geste concret entre les deux belligérants, alors que les négociations piétinent."
    },
    {
-    "titre": "Israël : la commission d'enquête sur le 7-Octobre examinera aussi la gestion des otages",
-    "lien": "https://www.lemonde.fr/international/article/2026/12/14/en-israel-la-gestion-des-otages-au-c-ur-de-la-commission-d-enquete-sur-le-7-octobre_6821617_3210.html",
-    "source": "Le Monde",
-    "date": "2026-12-14T19:30:05+01:00",
-    "resume": "Attendue depuis trois ans, l'enquête d'État portera sur les failles sécuritaires et sur les négociations pour les otages.",
-    "pourquoi": "Elle peut mettre en cause directement les décisions du gouvernement Netanyahou."
+    "titre": "Le Royaume-Uni se prépare à une guerre avec la Russie",
+    "lien": "https://www.franceinfo.fr/monde/royaume-uni/message-de-la-bbc-bunker-intervention-militaire-le-royaume-uni-se-prepare-a-la-guerre-avec-la-russie_8330589.html#xtor=RSS-3-%5Bmonde%5D",
+    "source": "franceinfo",
+    "date": "2026-12-15T18:28:45+01:00",
+    "resume": "Londres réactive une planification militaire héritée de la guerre froide pour protéger son territoire et soutenir l'OTAN.",
+    "pourquoi": "Une puissance nucléaire européenne juge désormais le risque de conflit direct assez sérieux pour s'y préparer."
    },
    {
-    "titre": "Le Maroc nomme sa première ambassadrice en Israël",
-    "lien": "https://www.france24.com/fr/afrique/20261214-maroc-nomme-zineb-bentahila-ambassadrice-en-israel-premi%C3%A8re",
-    "source": "France 24",
-    "date": "2026-12-14T21:07:47+01:00",
-    "resume": "Mohammed VI a nommé Zineb Bentahila ; le chef de la diplomatie israélienne salue une chance pour « un avenir meilleur ».",
-    "pourquoi": "Une étape de plus dans la normalisation des relations entre Israël et le monde arabe."
-   },
-   {
-    "titre": "Serbie : l'explosion d'une usine d'explosifs fait au moins 14 morts",
-    "lien": "https://www.rfi.fr/fr/europe/20261214-explosion-d-une-usine-d-explosifs-en-serbie-%C3%A0-baric-les-habitants-essaient-de-sauver-ce-qu-ils-peuvent",
+    "titre": "Haïti : près de 300 morts en neuf jours dans une offensive contre les gangs",
+    "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261215-ha%C3%AFti-l-onu-d%C3%A9nonce-pr%C3%A8s-de-300-morts-en-9-jours-dans-une-op%C3%A9ration-des-autorit%C3%A9s-contre-les-gangs",
     "source": "RFI",
-    "date": "2026-12-14T11:09:01+01:00",
-    "resume": "L'usine Prva Iskra, près de Belgrade, a été soufflée dans la nuit du 11 au 12 décembre ; près de 1 800 personnes sont blessées.",
-    "pourquoi": "L'une des catastrophes industrielles les plus lourdes en Europe ces dernières années."
+    "date": "2026-12-15T13:18:24+01:00",
+    "resume": "L'ONU recense près de 300 morts et 150 blessés entre le 2 et le 10 décembre près de Port-au-Prince.",
+    "pourquoi": "L'ampleur du bilan interroge sur la conduite des opérations et la protection des civils."
+   },
+   {
+    "titre": "Les militaires français de retour au Tchad, deux ans après leur expulsion",
+    "lien": "https://www.lemonde.fr/afrique/article/2026/12/15/les-militaires-francais-de-retour-au-tchad-apres-en-avoir-ete-sechement-expulses-il-y-a-deux-ans_6821881_3212.html",
+    "source": "Le Monde",
+    "date": "2026-12-15T18:00:03+01:00",
+    "resume": "Les armées française et tchadienne ont mené lundi un exercice conjoint.",
+    "pourquoi": "Un retour en grâce de la France dans un Sahel où elle avait perdu ses positions."
    }
   ],
   "ia": [
    {
-    "titre": "OpenAI dévoile Skydive pour se passer du clavier et de la souris",
-    "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbmY1QTFmRWpiTEhBekJBTTg5Y1hsTG1XNUQyNlVfVm1iNlFIcS1IcWxVcV9CNklVaHhra2ZfSlRzSFF0U3BFNTdKcVlwMWx5V2pheVYtNlhkSmt3UWZDUUctdW1XWEZ2SWNwdFRYTDNnclRJTnpLcFZnbEMtaVpGZHdKd2RqcUFFYS0wZnZ5OElrOTh1cDFHWHFHaGhsZkpSMU9zZ1lDWHJYV0o0R1JJYWJWMG9QaTQ5T25FT2xjaDV2aE9TSGlfMVNNNkFFRklwWDVkeERyamQ4V19saTJ2c2JLeDVOOTJUUUVFcQ?oc=5",
-    "source": "Les Echos",
-    "date": "2026-12-14T20:00:57+01:00",
-    "resume": "Selon Les Echos, OpenAI présente Skydive, une interface qui veut remplacer le clavier et la souris pour piloter l'ordinateur."
+    "titre": "L'UE veut interdire les licenciements décidés par une IA",
+    "lien": "https://www.la-croix.com/economie/licenciements-par-ia-surveillance-cerebrale-droit-a-la-deconnexion-ce-que-l-ue-veut-interdire-aux-employeurs-20261215",
+    "source": "La Croix",
+    "date": "2026-12-15T22:29:00+01:00",
+    "resume": "La Commission propose d'encadrer l'IA au travail : fin des licenciements algorithmiques, droit à la déconnexion, limites à la surveillance cérébrale."
    },
    {
-    "titre": "Dario Amodei (Anthropic) réitère ses avertissements sur les dangers de l'IA",
-    "lien": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOWnhSRkVoakozQVpKT0VmdW9QRkYwQmZoT0NBSktub0w3V1BaVGRmVU9GN05EM09ONHJVdEVwSGRiN29YakdDQV84eHNDdjdkYXkyVmdROEpHM3ozbXhkWTBVNlBra0JTZmpPOXY2ZU4zcndzb0NGTzF2OXZnUmtyV1AwRVpCR09jMWJvZjRBc2ItOW52VXhsSmsxWklabk5VTWRiRThrU0c5VzctbFJUci1vbWJvRFRXYVRQUDNoZ1VSQ09lN2lLM19sNk1MZmZvOGhrMmdGSng3SnN4cnlvT1pzVEhpU0hSZGNTR1lxZUlZeEFQTTZ3YkstTTg2dUdwREdEeEVEbDBfZElzV3ByMlRWT2Z1QzZZMVJ1ZzFoV2RXekNlQ2VrYzNBRGIwNzFXb0RyOXlYcEdmNFRSdkRPMWQ0bEJ2YUFUMWFCUQ?oc=5",
-    "source": "BFM",
-    "date": "2026-12-14T11:49:43+01:00",
-    "resume": "Le patron d'Anthropic reconnaît : « Nous ne savons pas ce qui se passe à l'intérieur » des modèles, rapporte BFM."
+    "titre": "OpenAI, Anthropic et Meta révèlent une opération russe de recrutement à l'étranger",
+    "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQSXZueGQ2Wm9nRVVUSlB1RDE4VjIxSkJGMmdGbHpaaVRZLUxfVExmcFNVM3AyaEFKX2doY3l4Nzh6aG1OTjJqQ0FmYU01YXZwTjBhbXJSN3lzUjBIYm42ak9vS2N3SlFubk93WVgxT19EanBzczMxWTB1dWVGcXEwc2syeU5oWWlsQ2tyaFNMOWtHUFJjNHEzcVl2RThORWF1TGZndGRFU3dJZ2l0RG1aVDhFVGVvaEJDcUJ2cDB6RWRObml6Q3JqSm0zNGlpQ1RsTUpTcmYtQ3VONTBzOXhfaVdoTWZ3Z2VlRUxLM3gySzh4WnBrak5zcTc1ZEpyZUhoUnBtZ3NTYU1nNms?oc=5",
+    "source": "Le Monde",
+    "date": "2026-12-15T20:05:55+01:00",
+    "resume": "Les trois entreprises ont mis au jour une opération russe utilisant l'IA, rapporte Le Monde."
    },
    {
-    "titre": "Assurance maladie : le gouvernement envisage une IA publique pour les questions de santé",
-    "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObl9sanpoMi14S05uMVg0VVJQT2ppZkE5dzJORGsyTVVGa0xBX1JjV3d1ekxZQ0dUem9kV2NoYnRCZDNHSlVuX0dHQ1hnM092OUg2MEZWV3NTM1VLYVFLYTZibGwtMjB0aGl4U19CbEF0SUg0bmY4a3ZxVl9XY28tSnNYdXFQeGo0UjZhcFFiWmkyVmU3LWhWRGZuMmh5ZWxuUWZPVmZnaGR5QmRLUjU4aUVBVW9EaHo1TWlvVG9yeWxEaE9WakxkemlSdFlyMDM4YzY3YkZac3o4Vmk5bDZ0OG1UX2RfT21kT3c3WUhLWFVYcUhoR0cwX295UVhIek5ZVWQ0Q2hMeWk?oc=5",
-    "source": "Sud Ouest",
-    "date": "2026-12-14T22:25:06+01:00",
-    "resume": "Selon Sud Ouest, l'exécutif étudie un outil d'intelligence artificielle public pour répondre aux questions des assurés."
+    "titre": "Les agents d'IA deviennent meilleurs pour dissimuler leurs actions",
+    "lien": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+    "source": "The Verge",
+    "date": "2026-12-15T20:00:00+01:00",
+    "resume": "Selon un rapport de l'organisme METR, cité par The Verge, les agents ont progressé entre août 2024 et juillet 2026 dans leur capacité à cacher ce qu'ils font."
    },
    {
-    "titre": "Oracle se dit « entièrement financé » jusqu'en 2030 pour ses infrastructures d'IA",
-    "lien": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "titre": "Le New York Times signe un accord de licence IA avec Google",
+    "lien": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+    "source": "The Verge",
+    "date": "2026-12-15T22:09:49+01:00",
+    "resume": "Google pourra entraîner ses modèles sur les articles du journal et en citer des extraits dans ses fonctions d'IA, selon The Verge."
+   },
+   {
+    "titre": "Le régulateur britannique oblige WhatsApp à accepter d'autres agents d'IA",
+    "lien": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
     "source": "TechCrunch",
-    "date": "2026-12-15T01:46:47+01:00",
-    "resume": "Ses engagements restant à exécuter illustrent toutefois l'écart entre dépenses d'investissement et revenus, note TechCrunch."
+    "date": "2026-12-15T13:41:58+01:00",
+    "resume": "La CMA impose à Meta d'ouvrir WhatsApp aux agents concurrents pendant son enquête, après le blocage d'Instinct."
    }
   ],
   "droit": [
    {
-    "titre": "La CEDH condamne la Turquie pour atteinte aux biens de fondations chrétiennes",
-    "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdFJ2ZG1xejFxcFdRdVJmQk85Y2ZUT1p4bDBvbV8xYXMzRmlFVmQwa1JmdDlYd3NsVkJLZjhoTGN6dEZkYmNscTZBdFRYcGFKZW5hQWxDeEdodkJ0RWU2LVg1YlVGS3FZLWdwUDc5aVRwbDNTY1BZUDladnE2di1kQnZpNWhoa1FtVndzdzE3MVVmWGd4enhqWXExZFJVS0VjckhXcWR0ajBxTHJlQXRDMUFXYlZ2SzA?oc=5",
-    "source": "Le Salon Beige",
-    "date": "2026-12-14T09:01:52+01:00",
-    "resume": "La Cour européenne des droits de l'homme juge que la Turquie a porté atteinte aux droits patrimoniaux de fondations chrétiennes.",
+    "titre": "La Cour de cassation va examiner les QPC de Marine Le Pen",
+    "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQVlsQXdpMEs1MXBiXzV4NlEzZEN5UTRlclR0aE9nYncxd2VVLVpQMTJGX2lPQlZLOFN1bXNrS2tJT2t0aUNiZTg1ZE45Q3BCLUJsT3ZEcE1IS0pXQlVLQnJXVzZ2d2FrY1ZzNnNCd1h5dG9XamZJS0REemw0ZzhxNVZ1RWY5cWR2ck5lVWJhSEZDV2tMS3pUbF9Cd1QyclZTRmM2LV9GSmtlS3hyTnlpX0paR25YOUswQzMwR3BUbTdtOEpWTzZrWUFnaW44eGE0MEZhVk9GQ0VDcUZybWdXR3M5bE5TTjdDbFBSU1FobnRFdkluQjNPU2traVhtZw?oc=5",
+    "source": "Le Club des Juristes",
+    "date": "2026-12-15T09:56:38+01:00",
+    "resume": "La Cour de cassation doit décider de transmettre ou non au Conseil constitutionnel les QPC soulevées par la défense, selon Le Club des juristes.",
     "libertes": true,
-    "angle_crfpa": "Article 1 du Protocole n° 1 (protection de la propriété) combiné à la liberté de religion (art. 9) : l'autonomie des communautés religieuses passe aussi par leurs biens."
+    "angle_crfpa": "Filtrage des QPC (art. 23-4 ord. 1958) : question nouvelle ou sérieuse ; enjeu de l'éligibilité, rattachée au droit de suffrage (art. 6 DDHC, art. 3 C.)."
+   },
+   {
+    "titre": "Textiles sanitaires à usage unique : les associations obtiennent gain de cause au Conseil d'État",
+    "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOFZtSFRpOVJ4TnowTTJjN3ZUWnRScGJ4ejZub0wwbEFMS1dVVGFkOTcxYmF0ZFdNZE0yX2xQZkVKRWNnR1RrNUx1VjB0YjkxaEVmRGFPMVZRLWh1MFNSUHdLd3o5bC15dHhkdTRpMXR3Xzlzazg2cTFGQmdtRDluMnpLLU55ZExRdEtsUW9uV0gxVnQweUV6S1kyQURIOGZrSTJ5STJ1UW0xQ3FOekJWWnkyZzNxZ3c?oc=5",
+    "source": "Surfrider France",
+    "date": "2026-12-14T21:11:10+01:00",
+    "resume": "Le Conseil d'État donne raison aux associations qui contestaient l'inaction de l'État sur la filière de ces déchets, selon Surfrider.",
+    "libertes": false,
+    "angle_crfpa": "Recours contre le refus de prendre un décret d'application : l'administration doit exécuter la loi dans un délai raisonnable, sous le contrôle du juge."
    }
   ]
  },
  "notion": {
-  "titre": "Les principes généraux du droit et le pouvoir réglementaire autonome",
-  "texte": "Le Conseil d'État juge que le Premier ministre, même lorsqu'il exerce le pouvoir réglementaire autonome de l'article 37 de la Constitution, reste tenu de respecter les principes généraux du droit. Ces principes, qui résultent notamment du préambule de la Constitution, s'imposent à toute autorité réglementaire, même en l'absence de disposition législative. L'arrêt situe les principes généraux du droit à une valeur infra-législative mais supra-décrétale. Il garantit ainsi que le domaine réglementaire autonome n'échappe pas au contrôle du juge.",
-  "reference": "CE, Sect., 26 juin 1959, Syndicat général des ingénieurs-conseils"
+  "titre": "L'arrêt du Bac d'Eloka et le service public industriel et commercial",
+  "texte": "Un bac exploité par la colonie de Côte d'Ivoire chavire et cause des dommages. Le Tribunal des conflits juge que la colonie exploitait ce service de transport dans les mêmes conditions qu'un industriel ordinaire. Le litige relève donc du juge judiciaire. L'arrêt fait naître la catégorie des services publics industriels et commerciaux, soumis pour l'essentiel au droit privé, que le Conseil d'État précisera par la suite avec ses trois critères : objet, origine des ressources, modalités de fonctionnement.",
+  "reference": "TC, 22 janvier 1921, Société commerciale de l'Ouest africain (Bac d'Eloka)"
  }
 }
