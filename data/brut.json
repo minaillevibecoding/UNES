@@ -1,6 +1,6 @@
 {
- "date": "2026-12-16",
- "genere": "2026-12-16T18:05+01:00",
+ "date": "2026-12-17",
+ "genere": "2026-12-17T12:14+01:00",
  "journaux": [
   {
    "id": "figaro",
@@ -8,57 +8,57 @@
    "couleur": "#163860",
    "une": {
     "fichier": "unes/figaro.jpg",
-    "date": "2026-12-16",
-    "source": "https://static.milibris.com/thumbnail/issue/f12cc977-173b-4839-84e4-2521b1fd81fb/front/catalog-cover-large.jpeg"
+    "date": "2026-12-17",
+    "source": "https://static.milibris.com/thumbnail/issue/7c8be28e-4a69-4aa8-8907-ec79cf4ef73f/front/catalog-cover-large.jpeg"
    },
    "articles": [
     {
-     "titre": "Le statut de député européen peut-il sauver Marine Le Pen de l’inéligibilité ?",
-     "lien": "https://www.lefigaro.fr/actualite-france/le-statut-de-depute-europeen-peut-il-sauver-marine-le-pen-de-l-ineligibilite-20261216",
-     "resume": "COMPTE RENDU D’AUDIENCE - C’est la question qui sous-tendait l’audience de ce mercredi, au terme de laquelle la Cour de cassation décidera de transférer ou non une question prioritaire de constitutionnalité.",
-     "date": "2026-12-16T17:11:11+01:00",
+     "titre": "EN DIRECT - Hommage à Ginette Kolinka : Emmanuel Macron dénonce ceux qui ont voulu «réduire les chambres à gaz» à «un point de détail de l’histoire»",
+     "lien": "https://www.lefigaro.fr/actualite-france/en-direct-hommage-national-ginette-kolinka-famille-rn-emmanuel-macron-ceremonie-invalides-20261217",
+     "resume": "Emmanuel Macron préside jeudi une cérémonie nationale d’hommage à Ginette Kolinka, une des dernières rescapées des camps de la mort nazis décédée la semaine dernière, à laquelle participent des représentants du RN en dépit de la volonté de la famille.",
+     "date": "2026-12-17T12:13:06+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/16/40e51dae1b1d39fa12ab6f6cb08d2bc109a6e282186a755f1d6349fb95f6f494.jpg"
+     "image": "https://i.f1g.fr/media/cms/3000x2250_crop/2026/12/17/0db534d1c7524f00cb82875bda845af12ef4e1aac755456671e418efa8ea5370.jpg"
     },
     {
-     "titre": "Marine Le Pen : une étape judiciaire décisive dans la course à la présidentielle",
-     "lien": "https://www.lefigaro.fr/actualite-france/marine-le-pen-une-etape-judiciaire-decisive-dans-la-course-a-la-presidentielle-20261215",
-     "resume": "DÉCRYPTAGE - La Cour de cassation doit juger, ce mercredi, si elle transmet ou non une question prioritaire de constitutionnalité. De cette décision pourrait dépendre l’éligibilité de la candidate RN.",
-     "date": "2026-12-16T16:02:45+01:00",
+     "titre": "Présidentielle 2027 : tirée par Mélenchon et Glucksmann, la gauche se remobilise face à Lisnard… Découvrez le sondage du Figaro",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-tiree-par-melenchon-et-glucksmann-la-gauche-se-remobilise-face-a-lisnard-decouvrez-le-sondage-du-figaro-20261216",
+     "resume": "EXCLUSIF - À quatre mois du scrutin, les leaders de La France insoumise et de Place publique gagnent un peu de terrain alors que le maire de Cannes se stabilise, révèle un sondage Ifop-Fiducial pour Le Figaro, LCI et Sud Radio. Ils restent relégués loin de…",
+     "date": "2026-12-16T19:31:17+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/2996x1685_crop/2026/12/15/64925e5b10cedbf44dc0b5abbd93069b83b99f81a4917f4ccef0a1d5b10dc3ec.jpg"
+     "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/16/782db50d3cd50b76e33f7d213b52eba8ab940363381d15073d4bf36a935f4dc4.jpg"
     },
     {
-     "titre": "Présidentielle 2027 : Marine Le Pen assume le choc frontal avec David Lisnard",
-     "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-marine-le-pen-assume-le-choc-frontal-avec-david-lisnard-20261215",
-     "resume": "DÉCRYPTAGE - La charge virulente de Marine Le Pen contre David Lisnard, l’accusant d’être « radical », montre à quel point la candidate RN a changé son analyse sur son concurrent, et son angle d’attaque contre lui.",
-     "date": "2026-12-15T21:51:20+01:00",
+     "titre": "Malgré les polémiques et la poussée de David Lisnard, Jean-Luc Mélenchon poursuit sa campagne « pieds sous la table »",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/malgre-les-polemiques-et-la-poussee-de-david-lisnard-jean-luc-melenchon-poursuit-sa-campagne-pieds-sous-la-table-20261216",
+     "resume": "DÉCRYPTAGE - En tournée aux Antilles depuis vendredi, l’Insoumis en chef se tient loin des controverses qui le rattrapent dans l’Hexagone et assure qu’il ne déviera pas de sa « trajectoire » présidentielle.",
+     "date": "2026-12-17T09:21:37+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/1918x1079_crop/2026/12/15/6a99eea62ad03ce08e605f3ee194e3f9b1ab29b4633a77ca539794c90856b12b.jpg"
+     "image": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/17/4cb685d2cb14734e753b7fda0758a97a9b5372322f0f95cdca01540d9bc54bcf.jpg"
     },
     {
-     "titre": "Hommage à Ginette Kolinka : sa famille sera bien présente aux Invalides malgré la présence d’élus du RN",
-     "lien": "https://www.lefigaro.fr/flash-actu/hommage-a-ginette-kolinka-sa-famille-bien-presente-malgre-la-presence-d-elus-du-rn-20261216",
-     "resume": "La famille de Ginette Kolinka, décédée le 9 décembre et rescapée des camps d’extermination allemands, s’oppose à la présence d’élus du Rassemblement National lors de l’hommage prévu aux Invalides ce jeudi 17 décembre.",
-     "date": "2026-12-16T16:55:46+01:00",
+     "titre": "Présidentielle 2027 : à Bordeaux, Édouard Philippe en campagne pour éviter un échec à la Juppé",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-a-bordeaux-edouard-philippe-en-campagne-pour-eviter-un-echec-a-la-juppe-20261216",
+     "resume": "REPORTAGE - « En immersion » auprès d’artisans, puis en visite express dans la ville de son mentor, Édouard Philippe s’est présenté mercredi en allié des entrepreneurs contre l’excès de normes et d’impôts, un thème agité par son rival de Nouvelle Énergie,…",
+     "date": "2026-12-17T08:42:15+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/orig/2026/12/16/d8666e0dd0ed637f6e954e713b8f3718af3ba6f14d2b9784de772851c7715bb0.JPG"
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/16/c29fd2ca0d502a01cd9383ee055184ac8d4979460da38b888d12c9cac7a64cdc.jpg"
     },
     {
-     "titre": "Présence du RN à l’hommage à Ginette Kolinka : Emmanuel Macron «ne comprend rien à la République», estime Marine Le Pen",
-     "lien": "https://www.lefigaro.fr/politique/presence-du-rn-a-l-hommage-a-ginette-kolinka-emmanuel-macron-ne-comprend-rien-a-la-republique-estime-marine-le-pen-20261216",
-     "resume": "Appelée par le chef de l’État à avoir la «décence» de tenir son parti à l’écart de l’hommage national à Ginette Kolinka, Marine Le Pen a répliqué en l’accusant de ne rien comprendre «ni à ce qu’est la Nation, ni à ce qu’est la République».",
-     "date": "2026-12-16T16:10:38+01:00",
+     "titre": "Présidentielle 2027 : Raphaël Glucksmann lance un «cahier de Noël» pour «aider» ses militants lors des repas de famille",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-raphael-glucksmann-lance-un-cahier-de-noel-pour-aider-ses-militants-lors-des-repas-de-famille-20261216",
+     "resume": "INFO LE FIGARO - Le candidat socialiste diffusera vendredi un outil ludique, avec jeux, QCM et bingo, pour favoriser le dialogue lors des fêtes de fin d’année.",
+     "date": "2026-12-16T17:46:06+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/orig/2026/12/16/c936b5b5b969dfee7f23769f97a39fa21d53157ee4b31eda0782e7fc99b30d45.JPG"
+     "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/16/91e18288eafcf6aa70febb1f53886967f9aa0d08dbb1a275191580fd56cf30b8.jpg"
     },
     {
-     "titre": "Contre l’avis de la famille, le RN défend sa présence à l’hommage à Ginette Kolinka",
-     "lien": "https://www.lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215",
-     "resume": "Emmanuel Macron présidera jeudi, aux Invalides, une cérémonie d’hommage national à l’une des dernières rescapées du camp d’extermination d’Auschwitz-Birkenau, décédée mercredi dernier à l’âge de 101 ans.",
-     "date": "2026-12-15T21:06:39+01:00",
+     "titre": "EN DIRECT - Présidentielle 2027 : David Lisnard affirme vouloir «additionner pour gagner», du RN à la gauche, en passant par Sarah Knafo",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-sondage-marine-le-pen-cour-de-cassation-teddy-riner-20261217",
+     "resume": "«Je ne gouvernerai pas avec le RN, pas plus que je ne suis allé au macronisme», assure David Lisnard, au coude à coude dans les sondages avec Jean-Luc Mélenchon pour la deuxième place derrière Marine Le Pen.",
+     "date": "2026-12-17T11:32:02+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/15/4c92cbdf4fe91cb543ed15c9aa3dd04775b402c74bc19aaa1866ae1827d0a3a6.jpg"
+     "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/17/df6b653016ba29875b952a1fab57754df23bf3cdae26ee6e59a605719018403d.jpg"
     }
    ],
    "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
@@ -74,52 +74,52 @@
    },
    "articles": [
     {
-     "titre": "EN DIRECT, présidentielle 2027 | « Nous ne participerons pas plus longtemps à cette mascarade budgétaire » : les sénateurs LR quittent la séance de questions au gouvernement",
-     "lien": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-le-budget-de-la-secu-definitivement-adopte-par-l-assemblee-apres-le-rejet-de-deux-motions-de-censure_6821351_823448.html",
-     "resume": "S’adressant au premier ministre, le sénateur Mathieu Darnaud (Les Républicains) déclare qu’il ne s’« épancher[a] pas plus longtemps sur le contenu de ce 49.3 tant il dit tout sur l’écart qu’il y a entre ce que nous avions proposé et ce que vous avez acté ».",
-     "date": "2026-12-16T13:37:00+01:00",
+     "titre": "EN DIRECT, hommage national à Ginette Kolinka, survivante de la Shoah | « Il est des voix et des visages qui traversent le temps, guident dans les tempêtes, déchirent le silence » : le témoignage d’une enseignante aux Invalides",
+     "lien": "https://www.lemonde.fr/societe/live/2026/12/17/en-direct-hommage-national-a-ginette-kolinka-survivante-de-la-shoah-il-est-des-voix-et-des-visages-qui-traversent-le-temps-guident-dans-les-tempetes-dechirent-le-silence-le-temoignage-d-une-enseignante-aux-invalides_6822513_3224.html",
+     "resume": "La survivante d’Auschwitz-Birkenau, devenue passeuse de mémoire des déportés, est morte le 9 décembre à l’âge de 101 ans. Si sa famille sera aux Invalides, selon l’Elysée, un des petits-fils de Ginette Kolinka a annoncé qu’il n’y assistera pas en raison de…",
+     "date": "2026-12-17T12:05:17+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/16/60/0/2500/1250/644/322/60/0/92f96f7_upload-1-hfb534vepx0r-jmug261216006.jpg"
+     "image": "https://img.lemde.fr/2026/12/17/171/0/2048/1024/644/322/60/0/77c3817_upload-1-y8mwikj1szht-whatsapp-image-2026-12-17-at-11-47-10-1.jpeg"
     },
     {
-     "titre": "Après le 17 octobre, une hausse inédite des surveillances administratives calquée sur un modèle de lutte contre le terrorisme",
-     "lien": "https://www.lemonde.fr/societe/article/2026/12/16/apres-le-17-octobre-une-hausse-inedite-des-surveillances-administratives-calquee-sur-un-modele-de-lutte-contre-le-terrorisme_6822233_3224.html",
-     "resume": "Pour éviter de nouveaux débordements, les demandes « en urgence » de placement sous surveillance administrative par les services secrets ont atteint « un niveau inhabituellement élevé ». Le gendarme des renseignements a veillé à la conformité des requêtes…",
-     "date": "2026-12-16T17:00:20+01:00",
+     "titre": "TikTok : la Commission européenne inflige une amende record de 1,91 milliard d’euros pour sa « conception addictive »",
+     "lien": "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html",
+     "resume": "Dans une sanction publiée jeudi, l’exécutif communautaire reproche au réseau social chinois sa « conception addictive » et l’impact néfaste de celle-ci sur « le bien-être physique et mental des utilisateurs, en particulier des mineurs et des adultes…",
+     "date": "2026-12-17T12:00:03+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/15/367/0/4785/2392/644/322/60/0/256ff9a_ftp-1-b8r96cpjjacf-afp-d8j44cq.jpg"
+     "image": "https://img.lemde.fr/2024/12/09/1283/0/7686/3843/644/322/60/0/ef95e83_2024-12-09t143221z-680956707-rc2plbakw8e2-rtrmadp-3-usa-tiktok.JPG"
     },
     {
-     "titre": "Les nouveaux réseaux russes de recrutement de soldats en Afrique",
-     "lien": "https://www.lemonde.fr/afrique/article/2026/12/16/les-nouveaux-reseaux-russes-de-recrutement-de-soldats-en-afrique_6822203_3212.html",
-     "resume": "Les recruteurs cherchent désormais des combattants ailleurs qu’au Kenya, au Ghana et en Afrique du Sud, pays dans lesquels les voies de recrutement ont été largement coupées par les autorités. Depuis 2022, 5 500 Africains ont été enrôlés par l’armée russe,…",
-     "date": "2026-12-16T15:00:01+01:00",
+     "titre": "EN DIRECT, présidentielle 2027 | « Marine Le Pen a tout intérêt à ce que son pourvoi soit rejeté, mais le plus tard possible »",
+     "lien": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-la-decision-de-la-cour-de-cassation-fragilise-incontestablement-les-moyens-des-avocats-de-marine-le-pen_6821351_823448.html",
+     "resume": "La Cour de cassation a refusé, mercredi, de transmettre au Conseil constitutionnel les questions prioritaires de constitutionnalité soumises par la défense. Franck Johannès, grand reporter au « Monde », répond à vos questions.",
+     "date": "2026-12-17T10:14:50+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/15/486/0/5287/2643/644/322/60/0/a691245_upload-1-c4ewd61lmra0-afp-20260911-c7zq8cr-v3-highres-russiaukraineconflict.jpg"
+     "image": "https://img.lemde.fr/2026/12/16/500/0/6000/3000/644/322/60/0/70336e1_upload-1-mzpuh8hmqjk7-cbi1363178.jpg"
     },
     {
-     "titre": "A La Réunion, Marine Le Pen renvoyée à ses ambiguïtés sur l’esclavage",
-     "lien": "https://www.lemonde.fr/politique/article/2026/12/16/a-la-reunion-marine-le-pen-renvoyee-a-ses-ambiguites-sur-l-esclavage_6822223_823448.html",
-     "resume": "Une trentaine d’opposants ont manifesté contre le dépôt d’une gerbe devant le monument commémorant l’abolition de l’esclavage, à Saint-Pierre, perturbant le déplacement de trois jours de la candidate du RN à la présidentelle 2027 sur l’île, verrouillé et à…",
-     "date": "2026-12-16T16:30:04+01:00",
+     "titre": "Donald Trump a conçu le sommet du G20 à Miami comme un produit de télé-réalité en faveur de son engagement prorusse",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/17/donald-trump-a-concu-le-sommet-du-g20-a-miami-comme-un-produit-de-telerealite-en-faveur-de-son-engagement-prorusse_6822520_3210.html",
+     "resume": "La déroute aux élections de mi-mandat du 3 novembre n’a eu aucun impact sur le ton employé et le cap choisi par le président américain sur le conflit en Ukraine. Le Kremlin est conforté dans sa ligne dure par une administration américaine complaisante.",
+     "date": "2026-12-17T10:11:53+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/16/39/0/1500/750/644/322/60/0/cb73da2_upload-1-nreynf3hh2cl-gj3a8246.jpg"
+     "image": "https://img.lemde.fr/2026/12/14/571/0/6854/3427/644/322/60/0/2a80e51_ftp-1-euzwqbtjnpdm-44a12b116a044bfb9d11e0e6011a87d6-0-a62020acfcca4d1d96a0e28891cf29f6.jpg"
     },
     {
-     "titre": "Soudan : des frappes de drones de paramilitaires à la frontière avec l’Ethiopie ; les pays du G7 et l’UE appellent à la « désescalade »",
-     "lien": "https://www.lemonde.fr/afrique/article/2026/12/16/soudan-des-frappes-de-drones-de-paramilitaires-a-la-frontiere-avec-l-ethiopie-les-pays-du-g7-et-l-ue-appellent-a-la-desescalade_6822230_3212.html",
-     "resume": "L’Ethiopie, qui partage au nord-ouest une frontière de près de 750 kilomètres avec le Soudan, est régulièrement accusée d’être alliée aux paramilitaires soudanais des Forces de soutien rapide, contre l’armée soudanaise.",
-     "date": "2026-12-16T16:51:01+01:00",
+     "titre": "« Riyad est sûre, sinon je ne serais pas là » : dans la capitale saoudienne, la vie continue malgré la menace houthiste",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/17/riyad-est-sure-sinon-je-ne-serais-pas-la-dans-la-capitale-saoudienne-la-vie-continue-malgre-la-menace-houthiste_6822501_3210.html",
+     "resume": "Depuis la reprise des hostilités entre le royaume et le groupe yéménite, en juillet, la ville, régulièrement ciblée par des missiles et des drones, vit au rythme des alertes aériennes. Derrière un discours officiel qui se veut rassurant, la menace fragilise…",
+     "date": "2026-12-17T06:00:16+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/14/280/0/5472/2736/644/322/60/0/d16d60e_ftp-1-ltjul2oa1k7d-afp-e2fu763.jpg"
+     "image": "https://img.lemde.fr/2026/12/09/1149/0/1609/804/644/322/60/0/f6659a4_ftp-1-rau3z1wmcuaz-2026-12-09t160945z-1675035357-rc2e4pakobaz-rtrmadp-3-iran-crisis-saudi-yemen.JPG"
     },
     {
-     "titre": "Au Japon, un couple de franco-japonaises au cœur du combat pour la reconnaissance du mariage homosexuel",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/16/au-japon-un-couple-de-franco-japonaises-au-c-ur-du-combat-pour-la-reconnaissance-du-mariage-homosexuel_6822211_3210.html",
-     "resume": "La ville d’Amagasaki a décidé, mardi 15 décembre, de faire appel de la décision inédite, prononcée début décembre, qui l’obligeait à reconnaître le certificat de mariage de la Japonaise Rei Watanabe-Prosper et la Française Coralie Watanabe-Prosper.",
-     "date": "2026-12-16T16:00:01+01:00",
+     "titre": "Parcoursup : tout ce qui change en 2027, avant son remplacement annoncé pour 2028",
+     "lien": "https://www.lemonde.fr/campus/article/2026/12/17/tout-ce-qui-change-sur-parcoursup-en-2027-refus-explique-epreuve-de-maths-ajoutee-au-dossier-nouveau-parcours-sante_6822502_4401467.html",
+     "resume": "La plateforme d’orientation ouvre ce jeudi dans une version réformée. Les nouveautés portent essentiellement sur la transparence des critères et les informations transmises aux candidats. Le remplacement du dispositif est renvoyé à 2028.",
+     "date": "2026-12-17T06:00:05+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/10/500/0/6000/3000/644/322/60/0/7d7d26e_ftp-1-nfxlrbe9bgd3-2026-12-10t093626z-1697458203-rc2p3pa6g0nx-rtrmadp-3-japan-lgbt-marriage.JPG"
+     "image": "https://img.lemde.fr/2026/12/16/500/0/6000/3000/644/322/60/0/c536d0d_upload-1-yjgjwji0cuxe-afp-20260603-hl-jmbarrere-3181867-v1-highres-parcoursupeducationfrance.jpg"
     }
    ],
    "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
@@ -130,57 +130,57 @@
    "couleur": "#c8102e",
    "une": {
     "fichier": "unes/croix.jpg",
-    "date": "2026-12-16",
-    "source": "https://img.kiosko.net/2026/12/16/fr/lacroix.750.jpg"
+    "date": "2026-12-17",
+    "source": "https://img.kiosko.net/2026/12/17/fr/lacroix.750.jpg"
    },
    "articles": [
     {
-     "titre": "Hommage national à Ginette Kolinka : l’ironie de l’histoire",
-     "lien": "https://www.la-croix.com/a-vif/hommage-national-a-ginette-kolinka-l-ironie-de-lhistoire-20261216",
-     "resume": "Contre la volonté de la famille, le RN assistera à l’hommage national rendu ce jeudi à Ginette Kolinka.",
-     "date": "2026-12-16T18:00:46+01:00",
+     "titre": "DIRECT. Hommage national à Ginette Kolinka : suivez la cérémonie",
+     "lien": "https://www.la-croix.com/societe/direct-hommage-national-ginette-kolinka-invalides-shoah-macron-aujourdhui-20261217",
+     "resume": "Emmanuel Macron préside ce jeudi 17 décembre 2026 à partir de 11 h 30 une cérémonie d’hommage national à Ginette Kolinka, infatigable témoin des horreurs de la Shoah. Malgré les polémiques et l’opposition de la famille, Marine Le Pen a décidé que le RN…",
+     "date": "2026-12-17T12:14:26+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/01/2603076-jerome-chapuis-directeur-de-la-croix.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/17/2616556-l-hommage-national-a-ginette-kolinka-aux-invalides.jpg"
     },
     {
-     "titre": "Guerre en Ukraine : les émissaires américains à Kiev ; Macron réplique à Trump",
-     "lien": "https://www.la-croix.com/international/ukraine-russie-jour-1757-point-conflit-ukrainien-poutine-aujourdhui-20261216",
-     "resume": "« S’il y a un pays qui veut la paix, c’est l’Ukraine », a assuré Emmanuel Macron qui accueille Volodymyr Zelensky à Paris. L’échange de plus d’un millier de prisonniers se poursuit en Biélorussie. Suivez l’actualité de la guerre en Ukraine de ce mercredi 16…",
-     "date": "2026-12-16T17:57:59+01:00",
+     "titre": "Présidentielle 2027 : Teddy Riner à la recherche d’un second souffle",
+     "lien": "https://www.la-croix.com/politique/presidentielle-2027-teddy-riner-a-la-recherche-d-un-second-souffle-20261217",
+     "resume": "Le judoka et candidat à l’élection présidentielle 2027 a repris, mercredi 16 décembre, après une quinzaine de jours de mutisme, le fil de ses déplacements. Entre réorganisation de l’équipe et discrétion médiatique revendiquée, le Teddy Riner tente de…",
+     "date": "2026-12-17T12:09:29+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/16/2615169-des-frappes-aeriennes-russes-sur-la-zone-ukrainien.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/17/2616339-teddy-riner-cherchant-a-elargir-ses-soutiens-aux-a.jpg"
     },
     {
-     "titre": "« Avez-vous vu mon père ? » : en Ukraine, des familles cherchent leurs disparus après un échange de prisonniers",
-     "lien": "https://www.la-croix.com/international/avez-vous-vu-mon-pere-en-ukraine-des-familles-cherchent-leurs-disparus-apres-un-echange-de-prisonniers-20261216",
-     "resume": "Kiev et Moscou procèdent depuis le 15 octobre 2026 à l’un des plus grands échanges de prisonniers depuis 2022. À Tchernihiv, des familles ukrainiennes attendent, pancartes en main, dans l’espoir de retrouver un proche.",
-     "date": "2026-12-16T17:43:15+01:00",
+     "titre": "Peluches IA : un cadeau de Noël emballé dans un vide juridique inquiétant",
+     "lien": "https://www.la-croix.com/societe/peluches-ia-un-cadeau-de-noel-emballe-dans-un-vide-juridique-inquietant-20261217",
+     "resume": "À l’approche de Noël, les peluches connectées à l’IA envahissent les rayons jouets. Mais ces compagnons high-tech, vendus entre 80 et 130 €, suscitent de vives inquiétudes : collecte de données, propos inappropriés… et un vide juridique persistant jusqu’en…",
+     "date": "2026-12-17T12:09:02+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/16/2615641-arrivee-d-ex-prisonniers-ukrainiens-a-l-hopital-de.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/17/2615371-a-noel-2026-les-peluches-dopees-a-l-ia-envahissent.jpg"
     },
     {
-     "titre": "Présidentielle 2027 : les responsables religieux mettent en scène leur entente dans une société fracturée",
-     "lien": "https://www.la-croix.com/religion/presidentielle-2027-les-responsables-religieux-mettent-en-scene-leur-entente-dans-une-societe-fracturee-20261216",
-     "resume": "Mardi 15 décembre 2026, les représentants des cultes se sont réunis au Collège des Bernardins à Paris. À quatre mois de l’élection présidentielle, les responsables religieux multiplient les démonstrations publiques de bonne entente et veulent montrer leur…",
-     "date": "2026-12-16T17:37:43+01:00",
+     "titre": "Au Japon, un nouveau souffle pour les écoles à l’abandon",
+     "lien": "https://www.la-croix.com/international/au-japon-un-nouveau-souffle-pour-les-ecoles-a-l-abandon-20261217",
+     "resume": "En raison de la baisse de la natalité, de plus en plus d’écoles japonaises ferment leurs portes. Mais les initiatives se multiplient pour en faire de nouveaux lieux de vie.",
+     "date": "2026-12-17T11:49:39+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/16/2615792-le-grand-rabbin-de-france-haim-korsia-le-recteur-d.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/17/2616336-cour-de-recreation-de-l-ecole-primaire-dokumo-aban.jpg"
     },
     {
-     "titre": "Présidentielle 2027 : Le Pen prête à faire campagne « avec un boulet au pied »",
-     "lien": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
-     "resume": "La candidate du RN à l’élection présidentielle assure qu’elle sera dans la course à l’Élysée jusqu’au bout, même si son pourvoi en cassation devait être rejeté. Elle défend également la présence de son parti à l’hommage national à Ginette Kolinka. Suivez…",
-     "date": "2026-12-16T17:28:31+01:00",
+     "titre": "« Ce que l’art véhicule », de Christophe Donner : l’incroyable épopée d’un cadre de Renault",
+     "lien": "https://www.la-croix.com/culture/ce-que-l-art-vehicule-de-christophe-donner-lincroyable-epopee-dun-cadre-de-renault-20261217",
+     "resume": "À la fin des années 1960, un cadre de chez Renault réussit à opérer une jonction aussi hardie que romanesque entre l’art contemporain et l’industrie automobile. Le journaliste et écrivain Christophe Donner retrace cette histoire.",
+     "date": "2026-12-17T10:58:42+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/16/2615611-marine-le-pen-lors-d-un-debat-organise-par-lassoci.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/16/2613634-accumulation-spirale-renaul-l-une-des-ouvres-de-la.jpg"
     },
     {
-     "titre": "« L’accord de tous les accords » : l’UE et l’Inde scellent un pacte commercial « historique »",
-     "lien": "https://www.la-croix.com/economie/l-accord-de-tous-les-accords-lue-et-linde-scellent-un-pacte-commercial-historique-20261216",
-     "resume": "Après vingt ans de négociations, l’Union européenne et l’Inde ont officiellement scellé mercredi 16 décembre à Bruxelles un vaste accord de libre-échange. Ce pacte, qui concerne deux milliards d’habitants, doit doper des échanges déjà en forte hausse.",
-     "date": "2026-12-16T17:26:35+01:00",
+     "titre": "Guerre en Ukraine : l’UE réaffirme son soutien à Zelensky, accusé par Trump de ne pas vouloir la paix",
+     "lien": "https://www.la-croix.com/international/ukraine-russie-jour-1758-point-conflit-ukrainien-poutine-aujourdhui-20261217",
+     "resume": "Volodymyr Zelensky a accusé mercredi 16 décembre Donald Trump de « prendre le parti de la Russie » en mettant en doute sa volonté de paix lors du G20 à Miami. Les Européens ont réaffirmé leur soutien au président ukrainien. Suivez l’actualité de la guerre en…",
+     "date": "2026-12-17T09:59:53+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/16/2615813-le-president-du-conseil-europeen-antonio-costa-2e-.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/17/2616305-des-soldats-russes-de-retour-a-moscou-dans-le-cadr.jpg"
     }
    ],
    "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
@@ -191,57 +191,57 @@
    "couleur": "#e2001a",
    "une": {
     "fichier": "unes/equipe.jpg",
-    "date": "2026-12-16",
-    "source": "https://img.kiosko.net/2026/12/16/fr/l_equip.750.jpg"
+    "date": "2026-12-17",
+    "source": "https://img.kiosko.net/2026/12/17/fr/l_equip.750.jpg"
    },
    "articles": [
     {
-     "titre": "Alex Dunne, champion de F2, roulera en Indycar en 2027 avec l'équipe Dale Coyne Racing",
-     "lien": "https://www.lequipe.fr/Sport-auto/Actualites/Alex-dunne-champion-de-f2-roulera-en-indycar-en-2027-avec-l-equipe-dale-coyne-racing/1751353#at_medium=RSS_feeds",
-     "resume": "L'Irlandais Alex Dunne, qui a décroché le titre en F2 cette saison, a été engagé par Dale Coyne Racing dans le Championnat Indycar.",
-     "date": "2026-12-16T18:00:26+01:00",
+     "titre": "La malchance ne quitte plus « Prince Hali » : le nouveau calvaire de Tyrese Haliburton",
+     "lien": "https://www.lequipe.fr/Basket/Article/La-malchance-ne-quitte-plus-prince-hali-le-nouveau-calvaire-de-tyrese-haliburton/1751486#at_medium=RSS_feeds",
+     "resume": "De retour au jeu après une année blanche, Tyrese Haliburton accumule les pépins physiques. Le meneur international, qui avait guidé Indiana jusqu'au match 7 de la finale en 2025, s'est de nouveau blessé à l'ischio-jambier gauche.",
+     "date": "2026-12-17T12:04:00+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Mourinho tacle l'agent d'Endrick",
-     "lien": "https://www.lequipe.fr/Football/Video/Coupe-du-roi-real-madrid-mourinho-tacle-l-agent-d-endrick/20247808#at_medium=RSS_feeds",
+     "titre": "Alpe d'Huez, Ventoux, Tourmalet... Avant les pavés en 2028, ces lieux mythiques qui ont déjà été visités par le Tour de France femmes",
+     "lien": "https://www.lequipe.fr/Cyclisme-sur-route/Actualites/Alpe-d-huez-ventoux-tourmalet-avant-les-paves-en-2028-ces-lieux-mythiques-qui-ont-deja-ete-visites-par-le-tour-de-france-femmes/1751430#at_medium=RSS_feeds",
+     "resume": "Comme ont pu l'être certaines ascensions majeures lors des étés précédents, l'introduction des pavés sur le parcours du Tour de France Femmes avec Zwift, révélée ce jeudi, sera l'une des grandes attractions de l'édition 2028.",
+     "date": "2026-12-17T11:58:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/l-ascension-du-mont-ventoux-a-ete-l-un-des-moments-forts-du-tour-de-france-femmes-2026-e-garnier-l-equipe/1500000002678077/0:0,2000:1333-828-552-75/30f9d.jpg"
+    },
+    {
+     "titre": "Des points sur 11 matches de suite : Macklin Celebrini et Ivar Stenberg, les deux pépites des San Jose Sharks qui affolent la NHL",
+     "lien": "https://www.lequipe.fr/Hockey-sur-glace/Actualites/Des-buts-sur-onze-matches-de-suite-macklin-celebrini-et-ivar-stenberg-les-deux-pepites-des-san-jose-sharks-qui-affolent-la-nhl/1751483#at_medium=RSS_feeds",
+     "resume": "Les San Jose Sharks ont deux pépites dans leur effectif cette saison : Macklin Celebrini (20 ans), déjà une star de la NHL, et Ivar Stenberg (19 ans). Ils sont sur une série de 11 matches de suite avec au moins 1 point marqué. C'est un record dans la ligue…",
+     "date": "2026-12-17T11:57:59+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Bodart, le gardien rebondissant",
+     "lien": "https://www.lequipe.fr/Football/Article/Imperial-depuis-deux-matches-dans-le-but-du-havre-maintenant-qu-il-est-lance-vous-allez-voir-le-vrai-bodart/1751433#at_medium=RSS_feeds",
      "resume": "",
-     "date": "2026-12-16T17:58:00+01:00",
+     "date": "2026-12-17T11:55:00+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Alexander Zverev Senior élu coach de la saison 2026 par ses pairs",
-     "lien": "https://www.lequipe.fr/Tennis/Actualites/Alexander-zverev-senior-elu-coach-de-la-saison-2026-par-ses-pairs/1751345#at_medium=RSS_feeds",
-     "resume": "Le père d'Alexander Zverev a remporté le prix du meilleur entraîneur de l'année 2026, a révélé ce mercredi l'ATP.",
-     "date": "2026-12-16T17:33:53+01:00",
+     "titre": "Petit-fils de champion olympique, passé par la Troisième Division universitaire, Cedric Coward ne s'arrête plus de grimper",
+     "lien": "https://www.lequipe.fr/Basket/Actualites/-il-va-devenir-un-tres-bon-joueur-qui-est-cedric-coward-le-top-scoreur-de-la-nuit-en-nba-avec-44-points/1751083#at_medium=RSS_feeds",
+     "resume": "Déjà auteur de 44 points lundi dans un duel de scoreurs avec Stephen Curry, Cedric Coward (1,96 m, 23 ans) a encore brillé mercredi en cumulant 27 points et 10 rebonds dans une nouvelle victoire des Memphis Grizzlies, à domicile face à Miami (113-106).…",
+     "date": "2026-12-17T11:52:00+01:00",
      "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/deux-alexander-zverev-pour-le-prix-d-un-lors-de-dernieres-finales-atp-a-turin-f-faugere-l-equipe/1500000002677840/0:0,2000:1333-828-552-75/7a0b3.jpg"
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Mourinho : « Nous ne pouvons pas nous faire éliminer par Avila »",
-     "lien": "https://www.lequipe.fr/Football/Video/Coupe-du-roi-real-madrid-mourinho-nous-ne-pouvons-pas-nous-faire-eliminer-par-avila/20247806#at_medium=RSS_feeds",
+     "titre": "Ils ont vécu une expérience VIP au Grand-Bornand grâce au jeu Carton Plein",
+     "lien": "https://www.lequipe.fr/Biathlon/Video/Coupe-du-monde-ils-ont-vecu-une-experience-vip-au-grand-bornand-grace-au-jeu-carton-plein/20247857#at_medium=RSS_feeds",
      "resume": "",
-     "date": "2026-12-16T17:30:00+01:00",
+     "date": "2026-12-17T11:45:00+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
-    },
-    {
-     "titre": "Cible du PSG, Antonio Nusa a-t-il le profil pour remplacer Désiré Doué et Khvitcha Kvaratskhelia ?",
-     "lien": "https://www.lequipe.fr/Football/Article/Cible-du-psg-antonio-nusa-a-t-il-le-profil-pour-remplacer-desire-doue-et-khvitcha-kvaratskhelia/1751172#at_medium=RSS_feeds",
-     "resume": "À la recherche d'un élément offensif, le Paris Saint-Germain a mis le Norvégien Antonio Nusa dans sa short-list. L'ailier de Leipzig peut-il être la bonne pioche du mercato hivernal ? Analyse du profil d'un joueur destiné à aller encore plus haut.",
-     "date": "2026-12-16T17:20:00+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/antonio-nusa-avec-le-rb-leipzig-anp-sport-marcel-ter-bals/1500000002677306/0:0,1500:1000-828-552-75/47d60.jpg"
-    },
-    {
-     "titre": "Ligue 2 : le match entre Reims et Laval décalé de deux jours à la demande de la préfecture de la Marne",
-     "lien": "https://www.lequipe.fr/Football/Actualites/Ligue-2-le-match-entre-reims-et-laval-decale-de-deux-jours-a-la-demande-de-la-prefecture-de-la-marne/1751340#at_medium=RSS_feeds",
-     "resume": "Initialement programmé le samedi 2 janvier à 19 heures, le match de la 16e journée de Ligue 2 entre Reims et Laval a été décalé au 4 janvier à 20h45 à la demande de la préfecture de la Marne.",
-     "date": "2026-12-16T17:11:21+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/daouda-guindo-sous-le-maillot-de-reims-le-24-aout-2026-face-a-annecy-3-1-b-autissier-presse-sports/1500000002677824/0:0,2000:1333-828-552-75/81a84.jpg"
     }
    ],
    "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
@@ -254,64 +254,64 @@
    "sous_titre": "Les informations les plus importantes, partout dans le monde",
    "items": [
     {
-     "titre": "Deux casques bleus népalais tués en Syrie par un tir accidentel des forces israéliennes",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/16/des-casques-bleus-nepalais-tues-en-syrie-par-un-tir-accidentel-des-forces-israeliennes_6822234_3210.html",
-     "resume": "Le premier ministre israélien, Gadi Eisenkot, a exprimé « ses profonds regrets à la suite de cet incident » et a réaffirmé « l’engagement d’Israël à garantir la sûreté et la sécurité du personnel de l’ONU ».",
-     "date": "2026-12-16T17:11:04+01:00",
+     "titre": "EN DIRECT, guerre en Ukraine : la Russie accuse les pays européens de mener une « guerre hybride » contre Moscou",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-la-russie-accuse-les-pays-europeens-de-mener-une-guerre-hybride-contre-moscou_6821338_3210.html",
+     "resume": "Le porte-parole du Kremlin, Dmitri Peskov, a affirmé, jeudi, que « l’environnement hostile » de Kaliningrad, exclave russe située entre la Pologne et la Lituanie, nécessitait que Moscou prenne des mesures de sécurité appropriées, rapporte l’agence de presse…",
+     "date": "2026-12-17T11:09:57+01:00",
      "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/11/700/0/8405/4202/644/322/60/0/fb998e0_ftp-1-ypxkbojehlpa-288206fe88134d9fb062082a1a4e5c9a-1-6202f080d07345a69966793fa394e7b5.jpg",
-     "reprises": 4,
-     "score": 8.82
+     "image": "https://img.lemde.fr/2026/12/10/431/0/4473/2236/644/322/60/0/8f89d5b_ftp-1-0zfl6alrxlb0-afp-e24282t.jpg",
+     "reprises": 12,
+     "score": 27.8
     },
     {
-     "titre": "« S’il y a un pays qui veut la paix, c’est l’Ukraine » : Emmanuel Macron répond à Donald Trump",
-     "lien": "https://www.lemonde.fr/international/video/2026/12/16/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-emmanuel-macron-repond-a-donald-trump_6822208_3210.html",
-     "resume": "Lors de la conférence de presse conjointe avec Volodymyr Zelensky, le président français a répondu à Donald Trump qui a affirmé lors du G20 qu’il pensait que le président ukrainien « ne voulait pas conclure un accord » sur la fin de la guerre en Ukraine.",
-     "date": "2026-12-16T15:36:40+01:00",
+     "titre": "Affaire Epstein : Donald Trump bloque une loi pour davantage de transparence, la Chambre des représentants va voter pour passer outre ce veto",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html",
+     "resume": "Le président américain a refusé, mercredi soir, de promulguer une loi adoptée à la quasi-unanimité par le Congrès, qui visait à contraindre le ministère de la justice à divulguer davantage de documents.",
+     "date": "2026-12-17T06:32:28+01:00",
      "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/16/342/0/4112/2056/644/322/60/0/c3f22d3_ftp-1-tn8kzfwgfv2l-2026-12-16t132312z-842702057-rc209pahdv01-rtrmadp-3-ukraine-crisis-france.JPG",
-     "reprises": 3,
-     "score": 7.49
+     "image": "https://img.lemde.fr/2026/12/16/266/0/3196/1598/644/322/60/0/1888c5a_ftp-1-tu1qkcmiar1y-4be7924507874d719997c3836f2902c5-0-ace3151212104a048950f5bcc854bcef.jpg",
+     "reprises": 7,
+     "score": 22.23
     },
     {
-     "titre": "Hommage national à Ginette Kolinka : sa famille assistera à la cérémonie malgré la présence du RN",
-     "lien": "https://www.lemonde.fr/societe/article/2026/12/16/hommage-national-a-ginette-kolinka-sa-famille-assistera-a-la-ceremonie-malgre-la-presence-du-rn_6822240_3224.html",
-     "resume": "Les proches de l’ancienne déportée, qui s’opposaient à la venue du Rassemblement national, avaient envisagé de ne pas assister à la cérémonie, qui sera présidée par Emmanuel Macron jeudi matin, si leur souhait n’était pas respecté.",
-     "date": "2026-12-16T17:30:38+01:00",
-     "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/09/40/0/7488/3744/644/322/60/0/a10eb71_ftp-1-1mtfu8ra2hin-afp-d9zz79e.jpg",
-     "reprises": 3,
-     "score": 6.97
-    },
-    {
-     "titre": "Guerre en Ukraine : 3 400 prisonniers libérés dans le cadre d'une opération d'échange avec la Russie",
-     "lien": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-3-400-prisonniers-liberes-dans-le-cadre-d-une-operation-d-echange-avec-la-russie_8332029.html#xtor=RSS-3-%5Bmonde%5D",
-     "resume": "Le plus important échange de prisonniers depuis le début de l'offensive russe est en cours entre l'Ukraine et la Russie. Mardi 15 décembre, une première étape a permis à 1 000 soldats et civils de rentrer chez eux.",
-     "date": "2026-12-16T16:13:38+01:00",
-     "source": "franceinfo.fr",
-     "image": "https://www.franceinfo.fr/pictures/85PQrZH4USeo_00FZPi4TbtTEao/0x71:1492x910/432x243/filters:format(jpg)/2026/12/16/6b22a7da258f4257204554.png",
-     "reprises": 1,
-     "score": 5.22
-    },
-    {
-     "titre": "Record du monde en Allemagne : un homme installe 650 sapins décorés à son domicile",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261216-record-du-monde-en-allemagne-un-homme-installe-650-sapins-d%C3%A9cor%C3%A9s-%C3%A0-son-domicile",
-     "resume": "Depuis près de dix ans, Thomas Jeromin bat ses propres records du monde en regroupant autant de sapins que possible dans sa maison. Dans le nord-ouest de l’Allemagne, le domicile de ce couple a été entièrement métamorphosé en forêt de Noël avec à…",
-     "date": "2026-12-16T18:04:44+01:00",
+     "titre": "Le RN présent à l'hommage à Ginette Kolinka : \"Ils seront là, je n'y serai pas\" (Roman Kolinka)",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261217-le-rn-pr%C3%A9sent-%C3%A0-l-hommage-%C3%A0-ginette-kolinka-ils-seront-l%C3%A0-je-n-y-serai-pas-roman-kolinka",
+     "resume": "Une cérémonie d'hommage national a lieu ce jeudi 17 décembre pour rendre hommage à Ginette Kolinka, rescapée du camp d'Auschwitz-Birkenau décédée à 101 ans. L'un de ses petits-fils a expliqué qu'il ne s'y rendrait pas. \"Je trouve très dur d'aller à ce point…",
+     "date": "2026-12-17T11:40:00+01:00",
      "source": "france24.com",
-     "image": "https://s.france24.com/media/display/d6b203a6-f96c-11f1-aa08-dda51d11c6f2/w:1024/p:16x9/FR-20261216-162126-162323-CS.jpg",
-     "reprises": 2,
-     "score": 3.97
+     "image": "https://s.france24.com/media/display/1ed18038-fa05-11f1-922d-dda51d11c6f2/w:1024/p:16x9/FR-20261217-110104-110514-CS-01.jpg",
+     "reprises": 5,
+     "score": 13.07
     },
     {
-     "titre": "Soudan : des frappes de drones de paramilitaires à la frontière avec l’Ethiopie ; les pays du G7 et l’UE appellent à la « désescalade »",
-     "lien": "https://www.lemonde.fr/afrique/article/2026/12/16/soudan-des-frappes-de-drones-de-paramilitaires-a-la-frontiere-avec-l-ethiopie-les-pays-du-g7-et-l-ue-appellent-a-la-desescalade_6822230_3212.html",
-     "resume": "L’Ethiopie, qui partage au nord-ouest une frontière de près de 750 kilomètres avec le Soudan, est régulièrement accusée d’être alliée aux paramilitaires soudanais des Forces de soutien rapide, contre l’armée soudanaise.",
-     "date": "2026-12-16T16:51:01+01:00",
+     "titre": "Donald Trump a conçu le sommet du G20 à Miami comme un produit de télé-réalité en faveur de son engagement prorusse",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/17/donald-trump-a-concu-le-sommet-du-g20-a-miami-comme-un-produit-de-telerealite-en-faveur-de-son-engagement-prorusse_6822520_3210.html",
+     "resume": "La déroute aux élections de mi-mandat du 3 novembre n’a eu aucun impact sur le ton employé et le cap choisi par le président américain sur le conflit en Ukraine. Le Kremlin est conforté dans sa ligne dure par une administration américaine complaisante.",
+     "date": "2026-12-17T10:11:53+01:00",
      "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/14/280/0/5472/2736/644/322/60/0/d16d60e_ftp-1-ltjul2oa1k7d-afp-e2fu763.jpg",
-     "reprises": 2,
-     "score": 3.62
+     "image": "https://img.lemde.fr/2026/12/14/571/0/6854/3427/644/322/60/0/2a80e51_ftp-1-euzwqbtjnpdm-44a12b116a044bfb9d11e0e6011a87d6-0-a62020acfcca4d1d96a0e28891cf29f6.jpg",
+     "reprises": 4,
+     "score": 7.14
+    },
+    {
+     "titre": "Le siège de Vox, parti d’extrême droite espagnol, perquisitionné à Madrid dans le cadre d’une enquête sur un possible détournement de fonds de l’UE",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/17/en-espagne-le-siege-du-parti-d-extreme-droite-vox-perquisitionne-dans-le-cadre-d-une-enquete-sur-un-possible-detournement-de-fonds-de-l-ue_6822522_3210.html",
+     "resume": "L’enquête porte sur des soupçons de « fraude au détriment du budget général de l’Union européenne, un détournement de fonds publics et des faits de faux », a précisé dans un communiqué le parquet européen.",
+     "date": "2026-12-17T10:36:31+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/11/30/491/0/5900/2950/644/322/60/0/28f896d_ftp-1-shrwibdermno-2026-11-30t122104z-60872427-rc2cyoa8tu7i-rtrmadp-3-spain-election-vox.JPG",
+     "reprises": 3,
+     "score": 6.21
+    },
+    {
+     "titre": "Des catamarans fabriqués à Perpignan pour les mers du monde entier, un concept montpelliérain désormais installé à Melbourne, La Foir'Fouille qui s'attaque au marché africain... Cap sur l'international pour les pépites d'Occitanie",
+     "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNZURGNUtNaTFDX2l5N1htV214ZFdfakJFQUpLR0x2RDJ5U0h5V2Z3dTA1X3RUS0V4Y0RYWlR3SUcyOTNWYmh3Wi1EVnVuZ2JFSXhQaF82NVpzTDl0N25NZFVyRFVOT3IzdXI0c1l6SEdiZHBET2FESTRUYTVicnpITkZlX1l1QUtLREJ6Uy1NX0RsVW9lYXoxUV9EWlB6RkFmVi1NZGI3eEFkYnRDTHliVFNTN3FyZXpLVVpyNUFXZDRmTkhacjRZWC16WWE1VlpER213UENqS2drZ28xWG16OEFWVUNQU1ZDZkdxVkJicGVpbHFMYkpLSkhicWhBbFRwTDdyYmdKM1NzUlVWZWN6SHBXLTBCZUFNUlJzRVgwQQ?oc=5",
+     "resume": "",
+     "date": "2026-12-17T10:28:00+01:00",
+     "source": "L'Indépendant",
+     "image": null,
+     "reprises": 3,
+     "score": 5.73
     }
    ],
    "a_traduire": []
@@ -322,54 +322,54 @@
    "sous_titre": "Modèles, entreprises, régulation, recherche",
    "items": [
     {
-     "titre": "« Fais-moi un widget » : Anthropic fait encore évoluer Claude et vous permet de créer vos propres mini-outils sur iOS et Android",
-     "lien": "https://www.numerama.com/tech/2401781-fais-moi-un-widget-anthropic-fait-encore-evoluer-claude-et-vous-permet-de-creer-vos-propres-mini-outils-sur-ios-et-android.html",
-     "resume": "Anthropic a lancé le 14 décembre 2026 une fonctionnalité qui permet de créer des widgets personnalisés pour smartphone en les décrivant à Claude. Elle est proposée en bêta aux abonnés payants, sur iOS comme sur Android.",
-     "date": "2026-12-15T10:35:35+01:00",
-     "source": "numerama.com",
+     "titre": "OpenAI, Google, Meta… La course à l’intelligence artificielle menacée d’un coup d’arrêt aux États-Unis",
+     "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQVlfdVlyelJIWmxWaGxfcThmS09ua1RxMFF4cEpMVWdNdnU3R3Uyd2s4a2h3N01jYXhmWS1ROEtvaVlRVGZkVnBHb3Y2SnluaXJMbG04UU5yY3dmV0pfTlQ0MmttdXpHR2VIeE5QNnFpLVQzUXJQNEgxNTJBbFpzZFBMVGVFaTBTclFKdTFaVFBwN1RTYU5FNTh6WHBTQy1yNXBwNFVvbTR2SVcweFExNUVmTVNtdzczaF9mZ0xVYnI3VDVsT1RLQmp6U3JVWkxWQ1ZzUXdn?oc=5",
+     "resume": "",
+     "date": "2026-12-17T09:00:23+01:00",
+     "source": "ZDNET",
      "image": null,
-     "reprises": 2,
-     "score": 2.49
+     "reprises": 7,
+     "score": 15.76
     },
     {
-     "titre": "OpenAI thinks AI agents need to get simpler",
-     "lien": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-     "resume": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually…",
-     "date": "2026-12-16T17:33:19+01:00",
-     "source": "theverge.com",
+     "titre": "Anthropic en négociations pour acheter 17 milliards de puces Nvidia",
+     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUHoxdV9NNzRmbnB2VC05UENSWFJ3enR5eGFBODlIaTgtWm1lZEFJRFFWSkgxMjNHcEpfY2h6R25vTVIyWnhDZ3I5WlZMN25OcURvVWptTFNLZEc5MElxcUp3NXhuNkU1OTVqM05tMm82c0tydktfczdDZTNLQjBkMzVGMkNuYVdRa3dPclowVlNhS3BHMEhVTU9qV0NmaVBxdl9nRlBqTmIycGJOS18taHhYOExpdkpvU1BSLWZhTFg?oc=5",
+     "resume": "",
+     "date": "2026-12-17T06:15:00+01:00",
+     "source": "Investing.com France",
      "image": null,
-     "reprises": 1,
-     "score": 1.59
+     "reprises": 5,
+     "score": 8.57
     },
     {
-     "titre": "Le problème des « dictionnaires déterministes » : l’IA de Google a aidé à résoudre une énigme informatique vieille de 35 ans",
-     "lien": "https://www.numerama.com/tech/2402747-le-probleme-des-dictionnaires-deterministes-lia-de-google-a-aide-a-resoudre-une-enigme-informatique-vieille-de-35-ans.html",
-     "resume": "Les ordinateurs peuvent-ils se passer du hasard pour retrouver aussi rapidement des informations ? Avec l’aide de Gemini 4 Neon, deux chercheurs ont apporté une réponse à cette question qui intriguait les informaticiens depuis 1991.",
-     "date": "2026-12-16T12:45:00+01:00",
-     "source": "numerama.com",
+     "titre": "Anthropic suspend sa collaboration avec la start-up de données d’IA Mercor après une cyberattaque, selon Forbe",
+     "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQUHp6a2ZDTzNLeGgxVWcwMFFQTUJDLVFxMW9FRVEwcER2Y2RSX1JVMzlnNngtQ2RTNEZJN1htSWY4MzhLaXlKNTJKckNYakpIYlAzcVJoNEU5UTRJYW5BeUpWOXVPQ0NCOFp1cUkzZGRXMEVSS3lnT2kzSGJZNUVjTjFfbXNvYk53WUxDZUJNY1Z2TVdnYi16UXlUQ2EtMTVaVWl1eUFINUlSRHVmODd3ak1lUkVQTzgyN3FTaFVTWGcxNFpWWHZ3OGhLYjhZNml5X1hEbWlRUzBRWjhzbV9hd2pvcjgxRGRZUXp4Qko5OG5nSGtaN0lFYWdkMEI4Y1RVZzhHU1pNZngxUlNSUTdtN2JCeGxsNFXSAZwCQVVfeXFMT2ZPendlSFlqcFJZT1VWWVhVUk1zRmphRDhsb0dJVVVQNkRlUnpHa0RpTUVBOWpOYmpSRnVwWENZTmdQTVg3NVlKLWZRYU1QTS1wdHExX1NPYzJpV3UxdG5iMU8zWWR3T2JpNlFkMUtraUxyQ0Z2VHhRSG05MUJBdUhiY3lnRWFCUUJGbW4ya2tPUmpUQ0haMWk3UTZiREptRndFaHdaRFhSZEp5djdJMlpOTVd0eTJDQnBfaThwOWs1cEotM3JnZWtwdHh2SzF4c2ZpT0lfMWtjTW5BYlh4Ulp0STlXZ2ZfMkdrWGRWWm1vdExnY3dpcVJBejVVRk5adTlfLVNvSzJYNkdoZzJnRldoMjB4ajNRQkdUMng?oc=5",
+     "resume": "",
+     "date": "2026-12-17T05:17:46+01:00",
+     "source": "Boursorama",
      "image": null,
-     "reprises": 1,
-     "score": 1.51
+     "reprises": 3,
+     "score": 6.23
     },
     {
-     "titre": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-     "lien": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-     "resume": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first…",
-     "date": "2026-12-16T14:13:06+01:00",
-     "source": "theverge.com",
+     "titre": "Clôture Wall Street : le Nasdaq rebondit, Anthropic atteint un nouveau record",
+     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMnBPajN5UV93ZnE5ZVJIVkFESXY1UzVKNEZTYjF6X1ZOVkcxczV3MGdQVFo1c2JDckRReVV3d2FMdXA0RWU1bFlKcUdjNVpmTU5GaDVfZ1htT01LSXI4cWJkR0FFeWtSZUlmTW9rWTAzVEVKajkzX2VmWUxGeWtTYWpWQlpBcU1mOVlZbEdkWGFxanZWanJkZ1VicjFudVNpeHltbldzSzRYQmtscjZQUHZR?oc=5",
+     "resume": "",
+     "date": "2026-12-17T10:16:00+01:00",
+     "source": "Le Revenu",
      "image": null,
-     "reprises": 1,
-     "score": 1.4
+     "reprises": 3,
+     "score": 5.09
     },
     {
-     "titre": "« Ne mentionnez pas la Russie » : piégés par un logiciel espion conçu avec Claude, des étrangers venus refaire leur vie à Moscou étaient poussés vers le front",
-     "lien": "https://www.numerama.com/cyberguerre/2402631-ne-mentionnez-pas-la-russie-pieges-par-un-logiciel-espion-concu-avec-claude-des-etrangers-venus-refaire-leur-vie-a-moscou-etaient-envoyes-au-front.html",
-     "resume": "Anthropic, OpenAI et Meta ont révélé le 15 décembre 2026 avoir démantelé un réseau qui utilisait leurs services pour attirer des demandeurs d'emploi étrangers vers le front ukrainien. Le collectif INPACT, qui enquêtait sur ces recruteurs depuis février, a…",
-     "date": "2026-12-16T11:05:43+01:00",
-     "source": "numerama.com",
+     "titre": "Attention arnaque ! JouéClub alerte sur des fausses pubs générées par intelligence artificielle, à une semaine de Noël",
+     "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRjVOVjdWbERQYXpHWmZwSEFvWVBid040X281OHBtdGtteGdKT3pzczc5NXdyRmhkYWpPeGtnOVliQTE0MUlzWFByNkJXbHVROTNwbkw4a1JQRUlkSUZsazBQU0FpMEp3ekoycFVXVjM2SzdDMHNTRmRuUXhEMFlHUHZHNE9UZkk4emg1bWxOUWRVcVh0ZWhrUnRMZGRveVBsT2xnQ3lYVmJmVGlhWVdzbjg1QjZraDVvOUdjQ2RjcmR4UlN5T1BWY1JoaDVVdGsxWGZia21ka3RaRTR2VzgtSFR2QnpocHpsWFBFd0lyeVRWc3VBUVoxVA?oc=5",
+     "resume": "",
+     "date": "2026-12-17T11:59:18+01:00",
+     "source": "Sud Ouest",
      "image": null,
-     "reprises": 1,
-     "score": 1.35
+     "reprises": 3,
+     "score": 4.87
     }
    ],
    "a_traduire": [
@@ -381,7 +381,27 @@
      "source": "theverge.com",
      "image": null,
      "reprises": 2,
-     "score": 4.33
+     "score": 3.41
+    },
+    {
+     "titre": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+     "lien": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+     "resume": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+     "date": "2026-12-17T02:09:22+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.43
+    },
+    {
+     "titre": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+     "lien": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+     "resume": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+     "date": "2026-12-17T01:21:58+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.29
     },
     {
      "titre": "ChatGPT’s Skydive is a wild vision of the AI computer future",
@@ -391,37 +411,17 @@
      "source": "theverge.com",
      "image": null,
      "reprises": 1,
-     "score": 1.4
+     "score": 1.1
     },
     {
-     "titre": "AI shopping is glitchy, messy, and maybe great for business",
-     "lien": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-     "resume": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings,…",
-     "date": "2026-12-16T13:00:00+01:00",
-     "source": "theverge.com",
-     "image": null,
-     "reprises": 1,
-     "score": 1.28
-    },
-    {
-     "titre": "Nvidia is latest to challenge Jev with its first open weight decision model",
-     "lien": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-     "resume": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-     "date": "2026-12-15T22:34:10+01:00",
+     "titre": "Google will let schools switch off AI in Search after $1B FTC settlement",
+     "lien": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+     "resume": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+     "date": "2026-12-16T18:39:53+01:00",
      "source": "techcrunch.com",
      "image": null,
      "reprises": 1,
-     "score": 1.14
-    },
-    {
-     "titre": "The New York Times reaches AI licensing deal with Google",
-     "lien": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-     "resume": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI…",
-     "date": "2026-12-15T22:09:49+01:00",
-     "source": "theverge.com",
-     "image": null,
-     "reprises": 1,
-     "score": 0.96
+     "score": 1.08
     }
    ]
   },
@@ -429,7 +429,74 @@
    "id": "droit",
    "titre": "Actualité juridique",
    "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
-   "items": [],
+   "items": [
+    {
+     "titre": "Affaire des assistants d'eurodéputés du FN : le pourvoi de Marine Le Pen sera examiné le 4 mars, la Cour de cassation ayant décidé de ne pas transmettre de QPC au Conseil constitutionnel",
+     "lien": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxOVkc4OERTcXJ0OWp4V0ZSMzVMQl9JVkxPOXRMWHBMMGRuTVl4d1hxaENiUXl6aXg5TjFWQk5USUtDRnZiald4NllUUS02Q2x0OXFuSFlnMDFMMWh5XzdmaG54dGRaZWQwbTh0VVFBN2w5anMxNnk2SFRXa1lMRy1SQ0pDcUxYaGtWcHB4ei1UYWJ5cDJ5TkdidVR5Z3p6elB5WkoxZEdieDY3LTNVYkJrRXhaYVB1WXpwcThDcnlWbktiQkhWeEFwNXg2M1VQY3Y0T1d5M0JRQjQ2REo0NTNzdXVuLTJabWg0d1pLNVE5WFVXQzBKLVJNV3hZUWEyMG5pdGl4aDF6MGEwazFNSHZDVW9ZeFF1TmhWLWFFdmZ3aWlycVJOVXlqNmFKSTF0eUtWUXVJUV9ndS1hanEtanhDVE1OVE5NX3NXMTV1OTlTc01JQ2FvOFVlRjVacW9CVUhYZDQ1ejc3b2Rta1hxN1Zib3RiUlB0eFQ1UjJGUHRWbU5jc2h3QlpqUWlOZHRYWDVWTG5sc0F4UGVpY0ZRTW5fQVV2UlkxOVJaMFdlRnBxQUJqX09BYTNuZGFvRWtObC1lMFpTZ05aWTk2cGtKc3NvNWhBYWVIODRFS0tpczBHVUZWbUZrb25SWDRmQ1REV0FhbExJUg?oc=5",
+     "resume": "",
+     "date": "2026-12-16T21:37:53+01:00",
+     "source": "Franceinfo",
+     "image": null,
+     "reprises": 65,
+     "score": 236.71,
+     "libertes": true
+    },
+    {
+     "titre": "Réforme de la loi Morin : le Pays veut peser sur la décision du Conseil constitutionnel",
+     "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPelZEZUhUQ0pNT2I1bm9fdWgwQ0JxbzRoRkJFcS1PVjJ3emx5SnNsdXFSQUl0NnVldzE1dnZ1Rk9iRFpXNFNKaW4xeGRxbFRjYXdyVWthdGtteVlieHJDMjZNVTdTUjNSRExGbUcyUFdxQ3ZfdWYtSFowRjlRTmtTOTM2VGhIWU5uYUhGR3Nxb3hVOW94RkswajRvNnc3UTI3cG8tRG5oVE5fNlIwNWlLT2ZZeEhJWlZPamxQbzZHNHhkemNQdUFWSFVCZlcySi1mQlI4?oc=5",
+     "resume": "",
+     "date": "2026-12-17T04:02:06+01:00",
+     "source": "Outre-mer La 1ère",
+     "image": null,
+     "reprises": 1,
+     "score": 3.03,
+     "libertes": true
+    },
+    {
+     "titre": "Textiles sanitaires à usage unique : victoire des associations devant le Conseil d’Etat",
+     "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVkdueVp3WjRhRlUzckRCYmRHc2R1TVFhYzNoRk5OR3NvbHJMRnNZWXlTd3d1MWxmSlJxcEhJdEtkV3h3TGUyN0xxb3c2SVF4VGpIOUtFa2lGTVB0RHZMekdTLURxdElwZnVmR0RaenM3NDAzcTYxblN2UUZJYUJMNkJLX3BvbldHTjUxb3IzRjNZSDhnN2FmZEJ6bmlWX2tiTDMwRmxfWElEVXhuNWJ1c1paZXA5TUM1eWZrMWF1cVRMTktiaTlqazVFRzI1aWtl?oc=5",
+     "resume": "",
+     "date": "2026-12-14T18:23:02+01:00",
+     "source": "Zero Waste France",
+     "image": null,
+     "reprises": 2,
+     "score": 2.32,
+     "libertes": false
+    },
+    {
+     "titre": "Chartes pesticides « de bon voisinage » : 20 chartes annulées dans 19 départements, les tribunaux administratifs confirment la décision du Conseil d'État",
+     "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOWZYNGtQWjlwMUQ2U3NyX3VTTEQ5Wl8wenVsa241aFdZdGk2Y3BvWVdISDU4dExET1FEcDJOUnJMS1FpbzhoWTBMVWp3VmhYcVp3R0pDZ0NPLS14RHFPNG1KTUF5VFdFcHM3bDN6eEZXYjV1aEdIY3pHX2QzVW12Rw?oc=5",
+     "resume": "",
+     "date": "2026-12-17T11:32:34+01:00",
+     "source": "Générations Futures",
+     "image": null,
+     "reprises": 1,
+     "score": 1.59,
+     "libertes": false
+    },
+    {
+     "titre": "Prison de Strasbourg : la France sourde à la condamnation de la Cour européenne des droits de l’homme",
+     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMUs1MkFJOGJZYnpkcEgxaTF4cnVhNkZfaTBGb2hVb2E2VE1venplNkdEcVdlNnVTVmNwS244SmxPNE9hYkc5SVFtck5ELWFmNU52RE9IUHhCa2lTZ1l2OUROakdablpvaFhKNWVoZGU4b2N2Tm1kRG9LTGlaWFZ1SzBXZjZsMXBQbTJ0SnVSN1piY05relV1a29Wcm1sd2U4MThONDlGMmgyT3pPWXhvRFhmNEhGbGRkZ0hXQUJXdl96WEps?oc=5",
+     "resume": "",
+     "date": "2026-12-17T07:57:55+01:00",
+     "source": "oip.org",
+     "image": null,
+     "reprises": 1,
+     "score": 1.56,
+     "libertes": false
+    },
+    {
+     "titre": "CEDH et mise en concurrence : du droit d’accès à un tribunal pour contester une procédure de passation",
+     "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPM1VhbXBTVEs2R2kzOE9FVFZkYlR4d2s3LTdzamdrd0VLcHF0RUZtZWlrcGZzU1YxbkNDSDRvZ0tVYngzbmVBM1hfc2JZcU9hV0hzRC0yaFpZdV9LR2ZhdVZMT282SmRSSVhUT29FUmpsNmlsM2NYUVBlVS1faG90bF8tX1RYMEtRUG5BNEdob2tFU2tuMk1ULXUyZzdBakhISW51eWUwdDFMU25LcjcwQk01U0QybXpIYXJzLUtFZnRXdWlVNjZ4WFJuVTY?oc=5",
+     "resume": "",
+     "date": "2026-12-17T01:06:44+01:00",
+     "source": "Dalloz Actualité",
+     "image": null,
+     "reprises": 1,
+     "score": 1.38,
+     "libertes": true
+    }
+   ],
    "a_traduire": []
   }
  ]
