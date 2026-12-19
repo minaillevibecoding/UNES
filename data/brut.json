@@ -1,6 +1,6 @@
 {
- "date": "2026-12-18",
- "genere": "2026-12-18T13:33+01:00",
+ "date": "2026-12-19",
+ "genere": "2026-12-19T11:17+01:00",
  "journaux": [
   {
    "id": "figaro",
@@ -8,57 +8,57 @@
    "couleur": "#163860",
    "une": {
     "fichier": "unes/figaro.jpg",
-    "date": "2026-12-18",
-    "source": "https://static.milibris.com/thumbnail/issue/8417d124-7568-446c-9e25-e0fca94c343f/front/catalog-cover-large.jpeg"
+    "date": "2026-12-19",
+    "source": "https://static.milibris.com/thumbnail/issue/f5c071fd-ea00-4dae-a544-309ed2874cbb/front/catalog-cover-large.jpeg"
    },
    "articles": [
     {
-     "titre": "EN DIRECT - Présidentielle 2027 : le «souhait» de Poutine est que Le Pen soit élue, affirme Attal",
-     "lien": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-jean-luc-melenchon-david-lisnard-sondage-edouard-philippe-raphael-glucksmann-20261218",
-     "resume": "Le candidat à la présidentielle Gabriel Attal, en visite en Ukraine, a estimé vendredi que Vladimir Poutine souhaitait la victoire de Marine Le Pen à l’élection afin que Paris cesse de soutenir Kiev.",
-     "date": "2026-12-18T12:40:03+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/18/ed8891eb1d49e984400547c55efe73e9d098ddcaf76313898dfee98506a51a0f.jpg"
-    },
-    {
-     "titre": "«Ça le rend presque sympathique» : comment David Lisnard a transformé ses vieux tweets déterrés par le RN en argument de campagne",
-     "lien": "https://www.lefigaro.fr/elections/presidentielles/ca-le-rend-presque-sympathique-comment-david-lisnard-a-transforme-ses-vieux-tweets-deterres-par-le-rn-en-argument-de-campagne-20261218",
-     "resume": "Refusant de supprimer des messages à l’humour jugé douteux ciblant Marine Le Pen, exhumés par les cadres RN, David Lisnard assume de se présenter face aux Français «tel qu’il est». «Mes œuvres complètes ont d’ailleurs trouvé des lecteurs inattendus», a-t-il…",
-     "date": "2026-12-18T12:40:10+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/1712x1141_crop/2026/12/17/7f13a53d7e95a82580dfce6447ddbb5fdb91be8737f1397864e9268af460000b.jpg"
-    },
-    {
-     "titre": "Présidentielle 2027 : Marion Maréchal voit «beaucoup de points communs» avec David Lisnard, pas Marine Le Pen",
-     "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-marion-marechal-voit-beaucoup-de-points-communs-avec-david-lisnard-pas-marine-le-pen-20261218",
-     "resume": "L’eurodéputée tend la main au candidat Nouvelle Énergie en vue de former une majorité. Elle se démarque de sa tante, qui lui prête un projet trop «radical».",
-     "date": "2026-12-18T12:07:46+01:00",
+     "titre": "Un incendie est en cours sur un site industriel de Safran en Alsace, classé Seveso",
+     "lien": "https://www.lefigaro.fr/societes/un-incendie-en-cours-sur-un-site-industriel-de-safran-en-alsace-classe-seveso-20261219",
+     "resume": "Les personnes à proximité de l’usine, classée Seveso «seuil haut», sont appelées à «se confiner immédiatement», à maintenir fermés et calfeutrés «portes, fenêtres, volets et stores», ainsi qu’à éviter de toucher les retombées de suies.",
+     "date": "2026-12-19T10:59:41+01:00",
      "source": "",
      "image": null
     },
     {
-     "titre": "Guillaume Tabard : «L’offensive anti-Lisnard de Marine Le Pen»",
-     "lien": "https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-l-offensive-anti-lisnard-de-marine-le-pen-20261217",
-     "resume": "CONTRE-POINT - En enfermant Lisnard dans une « radicalité » ultra-libérale, Le Pen cherche à protéger son socle électoral de premier tour en rappelant à ceux qui sont prêts à voter pour elle que lisnardisme et lepénisme ne sont pas deux nuances d’un même…",
-     "date": "2026-12-17T19:30:00+01:00",
+     "titre": "David Lisnard et Bruno Retailleau : après la trêve de Noël, les enjeux d’un rapprochement attendu à droite",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/david-lisnard-et-bruno-retailleau-apres-la-treve-de-noel-les-enjeux-d-un-rapprochement-attendu-a-droite-20261219",
+     "resume": "RÉCIT - La dynamique du candidat de Nouvelle Énergie a mis progressivement celui des Républicains sous la pression d’une entente. Dans les deux camps, les militants de droite la réclament depuis longtemps. Un chantier «majeur» à guetter dès le mois de janvier.",
+     "date": "2026-12-19T08:00:00+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/17/4dca51e132d68ad04ae787cf0dc37cf5dfd97bcf0e893c54642e469771a696b4.jpg"
+     "image": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/18/43ac398dabdffd321296059497919f8286459826ea41f4b6958c578ab83b08ae.jpg"
     },
     {
-     "titre": "Mélenchon chez les très jeunes, Le Pen et Lisnard chez les retraités : le spectre d’un choc des générations plane sur l’élection présidentielle",
-     "lien": "https://www.lefigaro.fr/elections/presidentielles/melenchon-chez-les-tres-jeunes-le-pen-et-lisnard-chez-les-retraites-le-spectre-d-un-choc-des-generations-plane-sur-l-election-presidentielle-20261217",
-     "resume": "DÉCRYPTAGE - À mesure que le scrutin se rapproche, les sondages font apparaître une ligne de fracture entre les deux bouts de la pyramide des âges. Au point de dessiner deux France aux valeurs et aux priorités parfois aux antipodes.",
-     "date": "2026-12-18T10:16:47+01:00",
+     "titre": "Face à Lisnard, François Hollande veut afficher sur la déclaration d’impôts ce que les Français reçoivent de la Sécurité sociale",
+     "lien": "https://www.lefigaro.fr/conjoncture/face-a-lisnard-francois-hollande-veut-afficher-sur-la-declaration-d-impots-ce-que-les-francais-recoivent-de-la-securite-sociale-20261218",
+     "resume": "Toujours pas officiellement candidat dans la course à l’Élysée, François Hollande continue d’égrener des idées pour préparer les esprits à une nouvelle candidature.",
+     "date": "2026-12-19T10:24:50+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/1869x1051_crop/2026/12/17/2d4458df27d2581703535656c06b47a1676e66201ea7adf78ef4541abf1369fb.jpg"
+     "image": null
     },
     {
-     "titre": "Meurtre de Thomas à Crépol : la circonstance aggravante de racisme contre «la race blanche et la nation française» confirmée par la justice",
-     "lien": "https://www.lefigaro.fr/faits-divers/meurtre-de-thomas-a-crepol-la-circonstance-aggravante-de-racisme-contre-la-race-blanche-et-la-nation-francaise-confirmee-par-la-justice-20261218",
-     "resume": "La cour d’appel de Grenoble a validé le renvoi pour «meurtre» des mis en cause, avec la circonstance aggravante que les faits ont été accompagnés d’insultes racistes. Le parquet de Valence et des avocats de la défense s’opposent à cette lecture du dossier.",
-     "date": "2026-12-18T11:11:01+01:00",
+     "titre": "EN DIRECT - Manifestations du 19 décembre : 70.000 policiers et gendarmes mobilisés, les centres-villes interdits aux manifestants pour éviter un nouveau 17 octobre",
+     "lien": "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219",
+     "resume": "Deux mois après les émeutes qui ont embrasé la France, les «gilets jaunes» et plusieurs organisations lycéennes et étudiantes appellent à manifester contre la vie chère. En ce premier samedi des vacances de Noël, les autorités redoutent de nouveaux pillages…",
+     "date": "2026-12-19T10:24:02+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/18/51661c9effa8928b28029e4e7db24e1a012862e0452285df5d9acbc3f8b45dcd.jpg"
+     "image": "https://i.f1g.fr/media/cms/2848x1602_crop/2026/12/19/36996279d544f8490409e757e9936c6409283ba529331830de66c58e5f426a1f.jpg"
+    },
+    {
+     "titre": "Manifestations du 19 décembre : la France sous haute surveillance, les commerçants sur le qui-vive",
+     "lien": "https://www.lefigaro.fr/actualite-france/manifestations-du-19-decembre-la-france-sous-haute-surveillance-les-commercants-sur-le-qui-vive-20261218",
+     "resume": "Face aux risques de violence et de casse ce samedi, l’exécutif a mobilisé un dispositif de sécurité renforcé par le Raid, le GIGN et les BRI.",
+     "date": "2026-12-19T08:31:48+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/18/e228a3ec35f1a24633f1891cff572f2ea8badd80f5625f30b1dfffab0bb2de1c.jpg"
+    },
+    {
+     "titre": "Maison à 2,3 millions d’euros, assurances-vie… Comment le patrimoine d’Emmanuel Macron a évolué depuis 2022",
+     "lien": "https://www.lefigaro.fr/politique/maison-a-2-3-millions-d-euros-assurances-vie-comment-le-patrimoine-d-emmanuel-macron-a-evolue-depuis-2022-20261219",
+     "resume": "La déclaration de patrimoine du président de la République a été publiée au Journal officiel. Le montant de ses revenus annuels, ainsi que ses placements financiers sont rendus publics.",
+     "date": "2026-12-19T10:39:01+01:00",
+     "source": "",
+     "image": null
     }
    ],
    "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
@@ -70,52 +70,52 @@
    "une": null,
    "articles": [
     {
-     "titre": "EN DIRECT, présidentielle 2027 : Bernard Cazeneuve annonce officiellement son soutien à Raphaël Glucksmann et appelle à un « large rassemblement »",
-     "lien": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-bernard-cazeneuve-annonce-officiellement-son-soutien-a-raphael-glucksmann-et-appelle-a-un-un-large-rassemblement_6822762_823448.html",
-     "resume": "« J’ai dit que j’aiderai et je suis là pour vous aider », a assumé l’ancien premier ministre lors d’une conférence de presse commune avec le candidat à la présidentielle. Ce dernier a salué « un modèle d’intégrité et de solidité démocratique » en la personne…",
-     "date": "2026-12-18T13:14:37+01:00",
+     "titre": "Présidentielle 2027 : David Lisnard, la tentation d’un libéralisme autoritaire",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/19/pourfendeur-des-normes-defenseur-de-l-ordre-populiste-intermittent-de-quel-liberalisme-david-lisnard-est-il-le-nom_6823282_823448.html",
+     "resume": "Devenu pour la droite le candidat crédible pour la qualification au second tour, le président de Nouvelle Energie prône les vertus de la concurrence pour l’école ou la Sécurité sociale. Mais ce détracteur de « l’Etat bureaucratique » présente un visage bien…",
+     "date": "2026-12-19T05:30:06+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/18/238/0/4672/2336/644/322/60/0/cbbd103_ftp-1-fnc6d06rdvec-afp-e2wy4th.jpg"
+     "image": "https://img.lemde.fr/2026/12/14/199/0/8256/4128/644/322/60/0/4cae9a7_upload-1-4bske5e0wdjv-dsc-7300.jpg"
     },
     {
-     "titre": "« La taxation des plus hauts patrimoines est à la fois nécessaire et juste »",
-     "lien": "https://www.lemonde.fr/idees/article/2026/12/18/la-taxation-des-plus-hauts-patrimoines-est-a-la-fois-necessaire-et-juste_6822773_3232.html",
-     "resume": "L’ancien ministre des finances Eric Lombard et quatre économistes dont Olivier Blanchard et Jean Pisani-Ferry proposent un impôt sur la fortune de 0,5 % par an au-dessus de 5 millions d’euros de patrimoine.",
-     "date": "2026-12-18T06:47:44+01:00",
+     "titre": "Manifestations du 19 décembre : à quoi s’attendre pour cette nouvelle journée de mobilisation ?",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/19/manifestations-du-19-decembre-a-quoi-s-attendre-pour-cette-nouvelle-journee-de-mobilisation_6823390_823448.html",
+     "resume": "De nombreux messages publiés sur les réseaux sociaux appellent à un « acte X » de la mobilisation contre la vie chère. Le ministère de l’intérieur, qui juge cette journée « à haut risque », a déployé un important dispositif, tandis que dans de nombreuses…",
+     "date": "2026-12-19T08:04:53+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2025/01/17/6/0/4371/2185/644/322/60/0/34b052b_ftp-import-images-1-7g42vfxq2b19-2025-01-17t102354z-1175087521-rc2lbcavjsgd-rtrmadp-3-france-politics.JPG"
+     "image": "https://img.lemde.fr/2026/11/21/339/0/4041/2020/644/322/60/0/b1bf79f_ftp-1-ioedcdagx0v4-2026-11-21t132842z-421435721-rc2csoa32uyc-rtrmadp-3-france-protest.JPG"
     },
     {
-     "titre": "Meurtre de Thomas Perotto à Crépol : la justice confirme que la circonstance aggravante de racisme est retenue contre les onze accusés",
-     "lien": "https://www.lemonde.fr/societe/article/2026/12/18/meurtre-de-thomas-perotto-a-crepol-la-justice-confirme-que-la-circonstance-aggravante-de-racisme-est-retenue-contre-les-onze-accuses_6822812_3224.html",
-     "resume": "La circonstance aggravante de discrimination envers « la race blanche et la nation française », fondée sur des propos rapportés par 19 témoins, expose les accusés à une condamnation à la perpétuité.",
-     "date": "2026-12-18T11:55:53+01:00",
+     "titre": "« Dès le début du mouvement social, il y a eu des policiers en garde à vue, des défèrements » : le patron de l’IGPN défend la « police des polices »",
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/19/des-le-debut-du-mouvement-social-il-y-a-eu-des-policiers-en-garde-a-vue-des-deferements-le-patron-de-l-igpn-defend-la-police-des-polices_6823250_3224.html",
+     "resume": "Le magistrat Stéphane Hardouin, qui se dit favorable à une généralisation des caméras-piétons, dresse le bilan inédit des procédures en cours dans un entretien au « Monde ». Depuis le début du mouvement lycéen, 457 enquêtes judiciaires ont été ouvertes, dont…",
+     "date": "2026-12-19T05:00:01+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/18/150/0/1800/900/644/322/60/0/b059147_upload-1-ak7ayqeayqoj-afp-20231122-344e4nt-v1-midres-francecrimeviolencepoliticsjusticeinquiry.jpg"
+     "image": "https://img.lemde.fr/2026/12/18/203/0/7803/3901/644/322/60/0/7fdd279_upload-1-mmxa61syluvq-divergence-afa2036006.JPG"
     },
     {
-     "titre": "Paco Cerda, écrivain espagnol : « Cette Europe à la fois amnésique et sans imagination m’inquiète »",
-     "lien": "https://www.lemonde.fr/idees/article/2026/12/18/paco-cerda-ecrivain-espagnol-cette-europe-a-la-fois-amnesique-et-sans-imagination-m-inquiete_6822813_3232.html",
-     "resume": "Le lauréat du prix Jacques Delors 2026 dénonce, dans une tribune au « Monde », la peur instillée par l’extrême droite dans le discours politique, qui conduit l’Europe à s’aligner peu à peu sur ses obscures obsessions : insécurité, « priorité nationale », «…",
-     "date": "2026-12-18T12:00:05+01:00",
+     "titre": "Budget 2027 : Sébastien Lecornu survit à la censure et fait adopter les textes grâce à la bienveillance du RN",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html",
+     "resume": "Les dernières motions de censure déposées sur le projet de loi de finances et le projet de loi de financement de la Sécurité sociale ont été rejetées vendredi soir. L’Assemblée nationale a ainsi adopté définitivement les textes budgétaires pour 2027 avant…",
+     "date": "2026-12-19T05:00:13+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/3677534_upload-1-wgsxggfi1hbc-frame-1359.jpg"
+     "image": "https://img.lemde.fr/2026/12/17/429/0/8000/4000/644/322/60/0/8c9aa1d_upload-1-ehelqmidakbc-jmug261216079.jpg"
     },
     {
-     "titre": "EN DIRECT, guerre en Ukraine : reprise du trafic ferroviaire sur le pont de Crimée",
-     "lien": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-reprise-du-trafic-ferroviaire-sur-le-pont-de-crimee_6821338_3210.html",
-     "resume": "Les autorités d’occupation russes ont confirmé une nouvelle attaque ukrainienne contre le pont de Crimée, vendredi. Des photographies présentées comme ayant été prises vendredi matin montrent que l’arche ferroviaire est toujours debout, rapporte Radio Svoboda.",
-     "date": "2026-12-18T12:35:32+01:00",
+     "titre": "Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l’accord sur le « made in Europe »",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html",
+     "resume": "Pour valider l’accord sur la préférence européenne dans certains secteurs industriels, les Vingt-Sept risquent d’autoriser les ventes de voitures neuves à moteurs thermiques alimentés aux biocarburants comme l’exige la cheffe du gouvernement italien. Un «…",
+     "date": "2026-12-19T08:34:46+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/18/335/0/9700/4850/644/322/60/0/b70907f_upload-1-nv8eo65ix32f-afp-20261119-d82b9cu-v1-highres-ukrainerussiaconflictwarcrimea.jpg"
+     "image": "https://img.lemde.fr/2026/12/15/23/0/5760/2880/644/322/60/0/969738b_ftp-1-gnbuakyoqgsi-afp-e2le4j6.jpg"
     },
     {
-     "titre": "William Sheller, chanteur et compositeur à l’éclectisme délicat, est mort à l’âge de 80 ans",
-     "lien": "https://www.lemonde.fr/disparitions/article/2026/12/18/william-sheller-chanteur-et-compositeur-a-l-electisme-raisonne-est-mort-a-l-age-de-80-ans_6822797_3382.html",
-     "resume": "L’auteur d’« Un homme heureux » et du « Carnet à spirale » avait une culture classique très poussée, même s’il s’est, assez tôt, tourné vers la variété. Un « monument de la chanson française s’en est allé », a réagi Emmanuel Macron.",
-     "date": "2026-12-18T10:33:24+01:00",
+     "titre": "Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html",
+     "resume": "« L’appareil s’est posé normalement à Keflavik à 20 h 11 où les passagers sont actuellement pris en charge », a fait savoir la compagnie aérienne, précisant que les passagers seraient réacheminés à Paris samedi 19 décembre.",
+     "date": "2026-12-19T10:10:24+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2015/10/16/360/0/4320/2160/644/322/60/0/925a2ee_28480-bz7i51.jpg"
+     "image": "https://img.lemde.fr/2026/12/19/363/0/4032/2016/644/322/60/0/f02507e_upload-1-9hyycvesmg59-afp-20260918-c8p989e-v1-highres-ustraveleconomyaircraft.jpg"
     }
    ],
    "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
@@ -126,57 +126,57 @@
    "couleur": "#c8102e",
    "une": {
     "fichier": "unes/croix.jpg",
-    "date": "2026-12-18",
-    "source": "https://img.kiosko.net/2026/12/18/fr/lacroix.750.jpg"
+    "date": "2026-12-19",
+    "source": "https://img.kiosko.net/2026/12/19/fr/lacroix.750.jpg"
    },
    "articles": [
     {
-     "titre": "À New York, la communauté asiatique ne veut plus souffrir en silence : « Nous sommes Jacky ! »",
-     "lien": "https://www.la-croix.com/international/a-new-york-la-communaute-asiatique-ne-veut-plus-souffrir-en-silence-nous-sommes-jacky-20261218",
-     "resume": "La mort du chef cuisinier Jacky Liang, qui est enterré ce vendredi 18 décembre à New York, a mis en lumière le fléau longtemps ignoré des actes de violence visant les Asiatiques aux États-Unis.",
-     "date": "2026-12-18T13:13:38+01:00",
+     "titre": "L’Irlande affronte son passé de censure, en exhumant des milliers de livres interdits",
+     "lien": "https://www.la-croix.com/culture/l-irlande-affronte-son-passe-de-censure-en-exhumant-des-milliers-de-livres-interdits-20261219",
+     "resume": "À partir de janvier 2027, le public pourra consulter des ouvrages jugés « obscènes » ou « indécents » et interdits entre 1929 et 1998, ainsi que les registres des censeurs.",
+     "date": "2026-12-19T11:11:54+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/18/2617572-lors-d-une-veillee-en-hommage-a-liang-jie-cai-jack.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/19/2616757-des-ouvrages-autrefois-interdits-par-le-comite-sur.jpg"
     },
     {
-     "titre": "« Ray Gunn » sur Netflix, un luxueux polar animé sur la société du spectacle",
-     "lien": "https://www.la-croix.com/culture/ray-gunn-sur-netflix-un-luxueux-polar-anime-sur-la-societe-du-spectacle-20261218",
-     "resume": "Brad Bird, réalisateur des Indestructibles, signe sur Netflix un film noir ambitieux en animation, entre Le Grand Sommeil et Blade Runner, portant une critique de la ségrégation sociale et de la course au profit.",
-     "date": "2026-12-18T12:59:16+01:00",
+     "titre": "Ebola : en RD-Congo, les chercheurs s’activent pour retracer l’origine de l’épidémie",
+     "lien": "https://www.la-croix.com/international/ebola-en-rd-congo-les-chercheurs-s-activent-pour-retracer-lorigine-de-lepidemie-20261219",
+     "resume": "En République démocratique du Congo, les scientifiques cherchent toujours à comprendre l’origine de la pire épidémie du virus Ebola de l’histoire du pays.",
+     "date": "2026-12-19T10:19:00+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/18/2616816-ray-gunn-met-en-scene-un-detective-prive-dans-une-.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/19/2615336-dans-les-locaux-de-l-institut-national-de-recherch.JPG"
     },
     {
-     "titre": "Accord de libre-échange « historique » : ce que l’Inde et l’Union européenne ont à gagner",
-     "lien": "https://www.la-croix.com/economie/accord-de-libre-echange-historique-ce-que-l-inde-et-lunion-europeenne-ont-a-gagner-20261218",
-     "resume": "Conclu mercredi 16 décembre 2026, après presque vingt ans de négociations, l’accord de libre-échange entre l’Inde et l’Union européenne ouvre un marché de près de deux milliards de consommateurs. Un rapprochement historique dont les effets ne seront…",
-     "date": "2026-12-18T12:24:35+01:00",
+     "titre": "« Mes meubles ont bougé » : pourquoi un séisme de magnitude 4 a été ressenti à Pau",
+     "lien": "https://www.la-croix.com/societe/mes-meubles-ont-bouge-pourquoi-un-seisme-de-magnitude-4-a-ete-ressenti-a-pau-20261219",
+     "resume": "La secousse s’est produite vendredi 19 décembre peu avant minuit dans le Béarn, près du gisement de gaz naturel de Lacq, où malgré la fin de l’extraction intensive en 2013, la sismicité de la zone n’a pas diminué.",
+     "date": "2026-12-19T10:17:21+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/18/2617640-le-premier-ministre-indien-narendra-modi-entoure-d.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/19/2618312-nicolas-auermaxppp-22052001-illustration-sur-la-vi.jpg"
     },
     {
-     "titre": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann ; Attal assure que Poutine « souhaite » Le Pen",
-     "lien": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
-     "resume": "L’ancien premier ministre Bernard Cazeneuve officialise son soutien à Raphaël Glucksmann. Le RN estime qu’une condamnation définitive de Marine Le Pen ne poserait aucun problème éthique pour sa candidate. Suivez l’actualité de la campagne du vendredi 18…",
-     "date": "2026-12-18T12:05:18+01:00",
+     "titre": "« Un immense gâchis » : le BHV en route vers la liquidation judiciaire",
+     "lien": "https://www.la-croix.com/economie/un-immense-gachis-le-bhv-en-route-vers-la-liquidation-judiciaire-20261219",
+     "resume": "Le tribunal des activités économiques de Paris n’a retenu aucune offre de reprise vendredi 18 décembre. Il annoncera officiellement le 11 janvier 2027 la liquidation judiciaire du grand magasin parisien né il y a 170 ans. Quelque 650 salariés sont concernés.",
+     "date": "2026-12-19T09:48:43+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/18/2617632-l-ancien-premier-ministre-socialiste-bernard-cazen.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/19/2618300-le-bhv-marais-rue-de-rivoli-a-paris-a-ete-place-en.jpg"
     },
     {
-     "titre": "« Face à l’IA, il faut laisser les salariés expérimenter, bricoler, et échanger en équipe »",
-     "lien": "https://www.la-croix.com/economie/face-a-l-ia-il-faut-laisser-les-salaries-experimenter-bricoler-et-echanger-en-equipe-20261218",
-     "resume": "Le 16 décembre 2026, le Collège des Bernardins a présenté les conclusions de deux ans de réflexion pour se « réapproprier » le travail. Jean-Baptiste Barfety, codirecteur de l’équipe de recherche, et directeur du collectif de DRH « Projet Sens », revient sur…",
-     "date": "2026-12-18T11:29:44+01:00",
+     "titre": "Léon XIV, le pape qu’on disait ennuyeux",
+     "lien": "https://www.la-croix.com/religion/leon-xiv-le-pape-qu-on-disait-ennuyeux-20261218",
+     "resume": "LETTRE DU VATICAN. Fin 2025, certains le disaient ennuyeux. Dès les premières semaines de 2026, Léon XIV s’est imposé comme une voix que le monde écoute, sur la guerre comme sur l’intelligence artificielle. Relecture, depuis Rome, de l’année où Léon XIV est…",
+     "date": "2026-12-19T09:00:06+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/18/2617503-jean-baptiste-barfety-codirecteur-de-l-equipe-de-r.jpeg"
+     "image": "https://i.la-croix.com/x/2026/10/16/2564089-mikael-corre-envoye-special-permanent-a-rome.jpg"
     },
     {
-     "titre": "Meurtre de Crépol : la circonstance aggravante de racisme anti-Blancs validée par la justice",
-     "lien": "https://www.la-croix.com/societe/meurtre-de-crepol-la-circonstance-aggravante-de-racisme-anti-blancs-validee-par-la-justice-20261218",
-     "resume": "La chambre de l’instruction de la cour d’appel de Grenoble a confirmé vendredi 18 décembre le renvoi pour un procès aux assises de onze jeunes hommes pour le meurtre de Thomas Perotto à Crépol, avec la circonstance aggravante de racisme anti-Blancs.",
-     "date": "2026-12-18T11:22:25+01:00",
+     "titre": "Mobilisation du 19 décembre : le dilemme des commerçants avant « la journée la plus importante de l’année »",
+     "lien": "https://www.la-croix.com/economie/la-journee-la-plus-importante-de-l-annee-avant-la-mobilisation-du-19-decembre-le-dilemme-des-commercants-20261218",
+     "resume": "Crucial pour les ventes, le dernier week-end avant Noël est menacé par une forte mobilisation sociale, qui ravive le spectre du 17 octobre. Dans le centre-ville de Lyon, où la reprise reste très fragile, les magasins hésitent entre survie financière et…",
+     "date": "2026-12-19T08:45:14+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/18/2617532-un-hommage-thomas-mort-a-crepol-lors-d-un-match-de.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/18/2617540-un-magasin-barricade-lors-du-week-end-du-black-fri.jpg"
     }
    ],
    "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
@@ -187,57 +187,57 @@
    "couleur": "#e2001a",
    "une": {
     "fichier": "unes/equipe.jpg",
-    "date": "2026-12-18",
-    "source": "https://img.kiosko.net/2026/12/18/fr/l_equip.750.jpg"
+    "date": "2026-12-19",
+    "source": "https://img.kiosko.net/2026/12/19/fr/l_equip.750.jpg"
    },
    "articles": [
     {
-     "titre": "Le super-G de Val Gardena annulé à cause de la météo",
-     "lien": "https://www.lequipe.fr/Ski/Actualites/Le-super-g-de-val-gardena-annule-a-cause-de-la-meteo/1751781#at_medium=RSS_feeds",
-     "resume": "Retardé à deux reprises, le super-G de Val Gardena a finalement été annulé vendredi, en raison des conditions météo. Rendez-vous samedi pour la deuxième descente de la semaine, après celle remportée par Dominik Paris samedi",
-     "date": "2026-12-18T13:05:42+01:00",
+     "titre": "Le départ du second super-G de Saint-Moritz en suspens",
+     "lien": "https://www.lequipe.fr/Ski/Actualites/Le-depart-du-second-super-g-de-saint-moritz-en-suspens/1752021#at_medium=RSS_feeds",
+     "resume": "Les conditions toujours défavorables à Saint-Moritz ont poussé le jury à retarder le départ du second super-G, ce samedi matin.",
+     "date": "2026-12-19T10:54:42+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/lauren-macuga-lors-du-super-g-vendredi-r4924-italyphotopress-ipp/1500000002679524/0:0,2000:1333-828-552-75/317ed.jpg"
+    },
+    {
+     "titre": "Slogan historique, supporters venus en nombre : la Saint-Pierre Milizac entend marquer le coup pour son 32e de finale contre le PSG",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Slogan-historique-supporters-venus-en-nombre-la-saint-pierre-milizac-entend-marquer-le-coup-pour-son-32e-de-finale-contre-le-psg/1752020#at_medium=RSS_feeds",
+     "resume": "Ils seront près de 15 000 à encourager la Saint-Pierre Milizac (N2), ce samedi soir au stade Francis-Le Blé de Brest, à l'occasion du 32e de finale de Coupe de France face au Paris-SG (21 heures). Avec un kop qui lancera de nombreux « Chargez Milizac ! », un…",
+     "date": "2026-12-19T10:47:43+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Florian Thauvin suspendu pour le 32e de finale de Coupe de France face à Reipertswiller, Mathieu Gorgelin titulaire",
-     "lien": "https://www.lequipe.fr/Football/Actualites/Florian-thauvin-suspendu-pour-le-32e-de-finale-de-coupe-de-france-face-a-reipertswiller-mathieu-gorgelin-titulaire/1751780#at_medium=RSS_feeds",
-     "resume": "Le capitaine du RC Lens Florian Thauvin sera suspendu pour affronter Reipertswiller (R1) en 32es de finale de Coupe de France ce dimanche. Mathieu Gorgelin sera lui titulaire.",
-     "date": "2026-12-18T13:02:03+01:00",
+     "titre": "Un début de saison compliqué, une rétrogradation puis une remise en confiance : Jules Koundé, à nouveau un pilier du Barça",
+     "lien": "https://www.lequipe.fr/Football/Article/Un-debut-de-saison-complique-une-retrogradation-puis-une-remise-en-confiance-jules-kounde-a-nouveau-un-pilier-du-barca/1751900#at_medium=RSS_feeds",
+     "resume": "Après un début de saison difficile, Jules Koundé a inversé la tendance. Le latéral français enchaîne les titularisations avec le Barça, dont cinq depuis le 2 décembre, et regagne la confiance de son entraîneur. Les Catalans reçoivent la Real Sociedad ce…",
+     "date": "2026-12-19T10:43:00+01:00",
      "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/suspendu-florian-thauvin-sera-absent-face-a-reipertswiller-en-coupe-de-france-a-mounic-l-equipe/1500000002678958/316:152,1991:1269-828-552-75/2a86f.jpg"
+     "image": "https://medias.lequipe.fr/img-photo-jpg/apres-une-periode-compliquee-jules-kounde-est-de-retour-en-forme-dans-le-onze-du-barca-j-corchero-zuma-icon-sport/1500000002679207/0:0,918:612-828-552-75/6a60c.jpg"
     },
     {
-     "titre": "DAZN : les grands rendez-vous sportifs s'enchaînent avant Noël!",
-     "lien": "https://www.lequipe.fr/Guide-d-achat/Equipement-football/Actualites/Boxe-football-dazn-passe-a-7-99-et-8364-par-mois-avant-les-grands-chocs-de-noel/1751104#at_medium=RSS_feeds",
+     "titre": "Wembanyama : «Beaucoup d'amour pour mes coéquipiers»",
+     "lien": "https://www.lequipe.fr/Basket/Video/Nba-spurs-wembanyama-beaucoup-d-amour-pour-mes-coequipiers/20247987#at_medium=RSS_feeds",
      "resume": "",
-     "date": "2026-12-18T13:00:00+01:00",
+     "date": "2026-12-19T10:33:00+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Seth Clevenger, demi-fondeur suspecté de s'être dopé en NCAA, finalement suspendu 4 ans",
-     "lien": "https://www.lequipe.fr/Athletisme/Actualites/Seth-clevenger-demi-fondeur-suspecte-de-s-etre-dope-en-ncaa-finalement-suspendu-4-ans/1751779#at_medium=RSS_feeds",
-     "resume": "L'Agence américaine antidopage (USADA) a annoncé jeudi la suspension pour 4 ans par un arbitre indépendant de Seth Clevenger, athlète de division 3 de la NCAA, le Championnat universitaire américain, après une enquête de plusieurs mois.",
-     "date": "2026-12-18T12:57:33+01:00",
+     "titre": "L'émouvante histoire de Julien Veysseyre, premier athlète amputé à avoir fini l'UTMB",
+     "lien": "https://www.lequipe.fr/explore/video/l-equipe-explore-documentaire-julien-veysseyre-un-pas-de-plus/20247696#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-19T10:30:00+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Plus d'un mois et demi après la mort de Jesus de Miguel, Jesus Owono veut rejouer avec Andorre une fois sa suspension purgée",
-     "lien": "https://www.lequipe.fr/Football/Actualites/Plus-d-un-mois-et-demi-apres-la-mort-de-jesus-de-miguel-jesus-owono-veut-rejouer-avec-andorre-une-fois-sa-suspension-purgee/1751778#at_medium=RSS_feeds",
-     "resume": "À l'origine de la mort de Jesus de Miguel, qu'il a violemment percuté début novembre lors du match de 2e division espagnole, Jesus Owono espère reprendre le fil de sa carrière en 2027 selon « Mundo Deportivo ». Le gardien équato-guinéen reste toutefois…",
-     "date": "2026-12-18T12:50:08+01:00",
+     "titre": "Le départ de la deuxième descente de Val Gardena abaissé en raison des conditions météo",
+     "lien": "https://www.lequipe.fr/Ski/Actualites/Le-depart-de-la-deuxieme-descente-de-val-gardena-abaisse-en-raison-des-conditions-meteo/1752019#at_medium=RSS_feeds",
+     "resume": "Le départ de la deuxième descente de Val Gardena (Italie), prévu ce samedi, a été abaissé en raison de fortes chutes de neige. Le super-G de la veille avait déjà été annulé.",
+     "date": "2026-12-19T10:23:57+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
-    },
-    {
-     "titre": "Frais de scolarité pour ses enfants, appartement, véhicule... Le projet de compte en banque caché de la FIFA pour Gianni Infantino",
-     "lien": "https://www.lequipe.fr/Football/Article/Frais-de-scolarite-pour-ses-enfants-appartement-vehicule-le-projet-de-compte-en-banque-cache-de-la-fifa-pour-gianni-infantino/1751655#at_medium=RSS_feeds",
-     "resume": "Gianni Infantino, via deux avocats très proches, avait pour projet, l'an dernier, de faire ouvrir un compte distinct, appartenant à la FIFA et financé par celle-ci, mais géré par ses proches, afin de prendre en charge ses dépenses personnelles. Certains…",
-     "date": "2026-12-18T12:30:00+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/gianni-infantino-a-doha-mercredi-a-l-occasion-de-psg-mamelodi-sundowns-a-reau-l-equipe/1500000002678581/0:0,2000:1333-828-552-75/59dd8.jpg"
     }
    ],
    "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
@@ -250,64 +250,64 @@
    "sous_titre": "Les informations les plus importantes, partout dans le monde",
    "items": [
     {
-     "titre": "Affaire Epstein : le Congrès inflige une humiliation à Donald Trump en surmontant son veto et en imposant plus de transparence",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/18/affaire-epstein-le-congres-inflige-une-humiliation-a-donald-trump-en-surmontant-son-veto-et-impose-plus-de-transparence_6822758_3210.html",
-     "resume": "Alors que la future majorité démocrate promet de redoubler d’efforts dans ce dossier, le Sénat et la Chambre, par deux votes bipartisans quasi unanimes, ont donné force de loi à un texte visant à surmonter les entraves posées par le ministère de la justice à…",
-     "date": "2026-12-18T05:30:35+01:00",
+     "titre": "Etats-Unis : Luigi Mangione condamné à trente-cinq ans de prison dans l’affaire du meurtre du patron d’UnitedHealthcare, à New York, en 2024",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/18/etats-unis-luigi-mangione-condamne-a-trente-cinq-ans-de-prison-dans-l-affaire-du-meurtre-du-patron-d-unitedhealthcare-a-new-york-en-2024_6822898_3210.html",
+     "resume": "Le jeune homme de 28 ans a été condamné, vendredi, par une cour fédérale de Manhattan, pour la traque criminelle qui l’a conduit à assassiner, en pleine rue, le dirigeant d’une entreprise d’assurance santé américaine, Brian Thompson.",
+     "date": "2026-12-18T22:55:26+01:00",
      "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/17/884/0/7879/3939/644/322/60/0/a1b37b1_ftp-1-iwfy1a5gpvur-afp-e2uq7wh.jpg",
-     "reprises": 7,
-     "score": 19.76
+     "image": "https://img.lemde.fr/2026/12/18/434/0/5201/2600/644/322/60/0/39af920_ftp-1-fresokthlwuf-afp-e2xt4we.jpg",
+     "reprises": 13,
+     "score": 27.81
     },
     {
-     "titre": "EN DIRECT, guerre en Ukraine : reprise du trafic ferroviaire sur le pont de Crimée",
-     "lien": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-reprise-du-trafic-ferroviaire-sur-le-pont-de-crimee_6821338_3210.html",
-     "resume": "Les autorités d’occupation russes ont confirmé une nouvelle attaque ukrainienne contre le pont de Crimée, vendredi. Des photographies présentées comme ayant été prises vendredi matin montrent que l’arche ferroviaire est toujours debout, rapporte Radio Svoboda.",
-     "date": "2026-12-18T12:35:32+01:00",
-     "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/18/335/0/9700/4850/644/322/60/0/b70907f_upload-1-nv8eo65ix32f-afp-20261119-d82b9cu-v1-highres-ukrainerussiaconflictwarcrimea.jpg",
-     "reprises": 7,
-     "score": 15.03
-    },
-    {
-     "titre": "Attentat antisémite de Sydney : un raté dans le port d’armes octroyé à l’un des auteurs, selon l’enquête",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/18/attentat-antisemite-de-sydney-un-rate-dans-le-port-d-armes-octroye-a-l-un-des-auteurs-selon-l-enquete_6822690_3210.html",
-     "resume": "La commission royale fédérale appelle par ailleurs à renforcer la sécurité des institutions juives australiennes et alerte sur la menace persistante visant la population juive.",
-     "date": "2026-12-18T03:38:19+01:00",
-     "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/14/589/0/4500/2250/644/322/60/0/7851426_ftp-1-kdqk88grs30q-afp-e2eq6cr.jpg",
-     "reprises": 5,
-     "score": 10.92
-    },
-    {
-     "titre": "En Israël, flambée de violences contre les citoyens arabes depuis l’arrivée au pouvoir de Gadi Eisenkot",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/18/en-israel-flambee-de-violences-contre-les-citoyens-arabes-depuis-l-arrivee-au-pouvoir-de-gadi-eisenkot_6822785_3210.html",
-     "resume": "Une semaine après l’investiture du nouveau gouvernement, les agressions racistes, les expéditions punitives et les appels au meurtre de la part de militants d’extrême droite se multiplient en Israël et en Cisjordanie occupée. Le successeur de Benyamin…",
-     "date": "2026-12-18T08:57:49+01:00",
-     "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/17/837/0/6000/3000/644/322/60/0/7048182_ftp-1-wuhaxy7zv6fj-2026-12-17t200309z-1266674705-rc2v9pa9vlsg-rtrmadp-3-israel-protests.JPG",
-     "reprises": 4,
-     "score": 9.46
-    },
-    {
-     "titre": "Coupe du Roi : le Real Madrid en huitièmes de finale après sa victoire facile face au Real Avila",
-     "lien": "https://www.france24.com/fr/%C3%A9missions/sports/20261218-espagne-coupe-du-roi-lreal-madrid-en-huitiemes-de-finale-apres-sa-victoire-facile-face-au-real-avila",
-     "resume": "Grâce à des buts de Denzel Dumfries, Carlos Espi et Vinicius Junior, le Real Madrid s'est imposé tranquillement jeudi face au Real Avila, club de quatrième division espagnole. Voilà trois saisons que la Coupe du Roi échappe aux Merengues, qui sont, cette…",
-     "date": "2026-12-18T08:24:04+01:00",
+     "titre": "Gaza : Eisenkot exclut un retrait israélien dans \"un avenir proche\"",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-eisenkot-exclut-un-retrait-isra%C3%A9lien-dans-un-avenir-proche",
+     "resume": "Le Premier ministre israélien Gadi Eisenkot affirme qu’Israël ne quittera pas la bande de Gaza dans \"un avenir proche\". Les bombardements se poursuivent et les récentes inondations aggravent encore les conditions de vie de la population. Correspondance de…",
+     "date": "2026-12-19T11:02:55+01:00",
      "source": "france24.com",
-     "image": "https://s.france24.com/media/display/145bf498-fa83-11f1-972e-b345180e84f4/w:1024/p:16x9/real-1.jpg",
-     "reprises": 4,
-     "score": 6.68
+     "image": "https://s.france24.com/media/display/a5ded16c-fb8f-11f1-9690-216aed18483f/w:1024/p:16x9/FR-20261219-090808-091220-CS.jpg",
+     "reprises": 5,
+     "score": 9.35
     },
     {
-     "titre": "Le gouvernement israélien valide la construction de 3 000 logements dans des colonies de Cisjordanie occupée, la France y voit un \"signal préoccupant\"",
-     "lien": "https://www.franceinfo.fr/monde/israel/le-gouvernement-israelien-valide-la-construction-de-3-000-logements-dans-des-colonies-de-cisjordanie-occupee-la-france-y-voit-un-signal-preoccupant_8334825.html#xtor=RSS-3-%5Bmonde%5D",
-     "resume": "Les projets prévoient notamment la construction de logements dans trois nouvelles colonies récemment établies dans le nord de la Cisjordanie occupée.",
-     "date": "2026-12-18T11:24:15+01:00",
+     "titre": "Au Liban, l’ONU acte le retrait d’une Finul affaiblie, laissant craindre un « vide sécuritaire » dans le sud du pays",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-onu-acte-le-retrait-d-une-finul-affaiblie-laissant-craindre-un-vide-securitaire-dans-le-sud-du-pays_6823391_3210.html",
+     "resume": "La résolution adoptée, vendredi, par le Conseil de sécurité des Nations unies réduit les prérogatives de la Force intérimaire déployée au Liban depuis 2006. Mais elle ne règle pas la question cruciale de son remplacement, alors que les Etats-Unis ont…",
+     "date": "2026-12-19T08:27:44+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/11/24/639/0/7667/3833/644/322/60/0/92b4803_ftp-1-o1pn4zqqto81-be0529adff704c4ab8878738e18d9f51-0-6df1279db642411190e89239f7b7031c.jpg",
+     "reprises": 4,
+     "score": 9.24
+    },
+    {
+     "titre": "Au Pérou, une coulée de boue fait au moins 21 morts dans un village de montagne",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/19/au-perou-une-coulee-de-boue-fait-au-moins-21-morts_6823117_3210.html",
+     "resume": "Une conduite d’eau alimentée par un ruisseau a cédé et a provoqué un glissement de terrain sur des habitations situées sur les pentes d’une montagne, dans l’est du pays.",
+     "date": "2026-12-19T03:57:30+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/18/464/0/6500/3250/644/322/60/0/d3c700a_ftp-1-zulcxpjph2iy-2026-12-18t231557z-675030182-rc2qgfaen8xc-rtrmadp-3-peru-weather.JPG",
+     "reprises": 4,
+     "score": 6.5
+    },
+    {
+     "titre": "Huit femmes et sept enfants meurent dans un naufrage à Lampedusa",
+     "lien": "https://www.franceinfo.fr/monde/europe/naufrage-a-lampedusa/huit-femmes-et-sept-enfants-meurent-dans-un-naufrage-a-lampedusa_8335848.html#xtor=RSS-3-%5Bmonde%5D",
+     "resume": "Les corps de huit femmes et sept enfants ont été retrouvés en mer, vendredi 18 décembre. Le canot pneumatique à bord duquel ils tentaient de rejoindre l’Europe a heurté des rochers de l’île italienne de Lampedusa. Trente-deux personnes ont été secourues.",
+     "date": "2026-12-18T23:00:02+01:00",
      "source": "franceinfo.fr",
-     "image": "https://www.franceinfo.fr/pictures/DAQRcPaJ15UtK2NHuUsl2f6sN_s/0x768:7771x5139/432x243/filters:format(jpg)/2026/12/18/6b25051f4b043676302385.jpg",
+     "image": "https://www.franceinfo.fr/pictures/OoOCaWj8aOONg9ByA9NvEypW0RY/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/18/6b25a8c124e26458710685.jpg",
+     "reprises": 2,
+     "score": 6.28
+    },
+    {
+     "titre": "« Dune. Troisième partie » : l’avant-première officielle annulée en Chine après une polémique sur un costume inspiré du dalaï-lama",
+     "lien": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html",
+     "resume": "De nombreux cinémas chinois avaient déjà annoncé l’annulation d’avant-premières de la superproduction américaine, dont la sortie est prévue le 31 décembre, au motif que la « ligne rouge » avait été franchie, selon le magazine « The Hollywood Reporter ».",
+     "date": "2026-12-19T09:24:39+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/05/500/0/6000/3000/644/322/60/0/8c54198_ftp-1-98ypdfoifpev-0ccff4ad82364cb98b2cd310e3b4c158-0-96f2a35e1ca94f9db96457d044928f0f.jpg",
      "reprises": 3,
-     "score": 4.74
+     "score": 6.12
     }
    ],
    "a_traduire": []
@@ -320,64 +320,74 @@
     {
      "titre": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et prévoit jusqu’à 100 millions de dollars pour aider des chercheurs à les tester",
      "lien": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNTUF5U1N6dHFlWjV2ZVl5dEhOR2l1ek5kU0tTM2liSVR2TmFsSDNpcDFVZmY2UWFnd0lmU3Rfbmg5NUZULV9wUURzYVZLMzBjZVRlWW9qVG12MGxHYWYycHZWSlpHcWdsbkdYeWFqVHJTUjFWTmU5Mk1mU3hHX3JmaktBejN2N2RUejBhYktBOEpKN3BhZ2RmZ2NKOTh0YUItZGNYdnBRTDdMdTFCYml4eDVMQzFQdVluM1hodHh0dk95U3ZadzQ0bTJJRGU5emo4OXpNRDVqWmRvSFRHZWQ1TGdHbVEzQlV3OVdIQUNjbDB2a3VTQ01jMGdWSDE1LWE0SVlMNmRhZnZob2dMWjBUQUM4eU5yREY2cTdIVHFtTHEySlFfUFQ3aE5kUlBLTzBPZGZzSk14UXRMcVFxQ0pvbA?oc=5",
-     "resume": "",
+     "resume": "En deux mois, des milliers d’agents IA (Claude) ont passé au crible des données biologiques accessibles à tous. Les chercheurs d’Anthropic en ont tiré 270 hypothèses. Ils proposent désormais de financer les laboratoires qui voudraient les vérifier.",
      "date": "2026-12-18T03:14:12+01:00",
      "source": "Le Monde.fr",
      "image": null,
-     "reprises": 7,
-     "score": 14.23
+     "reprises": 8,
+     "score": 13.89
     },
     {
-     "titre": "Anthropic repousse les frontières de la recherche",
-     "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeU9yeFplbGxrTkxfdTZmQzJEdnAzWjlLVDhiYU9lTlRzMEEtSnl0d3BzcW85UGZLZFh6Y2p6bE11YjJ4WG5VbzVFeGxzdVhpaFlMVGxlVVgzMHh2RmFqRko5YTlsSDNYU2VnM01XRHFHWlJCTy14b1NVdWlWOE9yblVEV05hOHRWWkZnb2h2cWlESjBOMnRRb2VKMWVKeE55YWlydUFB?oc=5",
-     "resume": "En deux mois, des milliers d’agents IA (Claude) ont passé au crible des données biologiques accessibles à tous. Les chercheurs d’Anthropic en ont tiré 270 hypothèses. Ils proposent désormais de financer les laboratoires qui voudraient les vérifier.",
-     "date": "2026-12-18T12:13:44+01:00",
-     "source": "ActuLabo",
-     "image": null,
-     "reprises": 6,
-     "score": 13.27
-    },
-    {
-     "titre": "Mistral AI dévoile deux modèles d'intelligence artificielle à poids ouverts avec Nvidia",
-     "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONkNOZlhxRWpXTkxiSU02c0V0N1BXVngyTTExV0NvaWJ4TmJ1am10elM0NEIzNm9xck02cC13NmhFVTJSMUszd28wX3VnY1I1bWdTNzQ3VUJ6LWVjcnktYkxDZDI4NXdMNGRTQXdHbnhHV2xpMUVjczMtWHdueDdvcEwtOFhrZ2ZLeUh3VkM4V1RZanBSaXBUTmplV3kzX1lFcnNwNHloYlRMTVJWUHRYVGFqTTlxVUlDNTUzMGxaTnJ3dHNhTi1ZSkN4RmUwNDc3OUtzMlpzMC1xQnlLRklROWFWSzhXZw?oc=5",
-     "resume": "24 heures après un teasing d'Arthur Mensch, son patron, le français Mistral a publié de nouveaux modèles d'intelligence artificielle sous la forme de deux fichiers torrent. Il s'agit d'une nouvelle génération, Mistral 5, déclinée en versions Nano et Flash.",
-     "date": "2026-12-18T09:33:00+01:00",
-     "source": "JDN",
+     "titre": "OpenAI lance GPT-Live-1.2 avec la vidéo en temps réel dans ChatGPT",
+     "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa29PaEhCX0htSndzQjNJSUZkODdITUlvN09mYTFNR0FDb2hlY2U0RnZMcW9oV0tMbkVDY05wRFpGTksxd3hUX2UxcktkZ21vODJfbEZ5ejRkTXlXZlRGSDNJLThsQU1zUEtpMUZzeUIyVnhfYU1sSFQtVjJmUzdSell0WlBoT2UwUWFteU1B?oc=5",
+     "resume": "OpenAI a dévoilé ce 18 décembre GPT-Live-1.2, un nouveau modèle d’intelligence artificielle capable de traiter simultanément le son et la vidéo. De quoi permettre à ChatGPT d’intervenir spontanément en fonction de ce que vous lui montrez.",
+     "date": "2026-12-19T08:00:00+01:00",
+     "source": "KultureGeek",
      "image": null,
      "reprises": 5,
-     "score": 10.55
+     "score": 12.06
     },
     {
-     "titre": "L’intelligence artificielle générative : vers de nouveaux usages qui interrogent",
-     "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbTJ4ZU1JdjBNTGJtdVFPYkNseE1ya2pNSDFnTjlIdXR5czNGc0VCRjhCMjJ6NW9FWDdJbFdBazBWYVdaZTVFRF9FX1dWREhxdWl1QVd2R1E2T1RKcWZWRmFyNjF6NjZldXJvTHc2cHJ5bVhfYzVqcE9lUGJLVUt1Z1RoX1cyRmxYTHF6czlUUkM1RUU4MzB3eTFmbWNDUmpIdUd5Q1N6YWZLWGlZWnJ1VHhNTFB1R2F4c3hnOWhnbXRsR2J1dXBJNEZYVE16NnhUTURVRldBbEhOYWh2eVNlWjlsdE5RTGNRQnhQX1BDenlZLTh0OERjV04zZw?oc=5",
-     "resume": "",
-     "date": "2026-12-18T11:30:32+01:00",
-     "source": "Église catholique en France",
+     "titre": "« Je ne sais pas combien de temps il nous reste » : un responsable de Google DeepMind démissionne et appelle à ralentir le développement de l’IA",
+     "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOeFZPV3RyRlljYmdWTm45aTNLVXhZWjlnM0lJdlBJbkRDVDRLRlo5cUZnVXdYSDRkN3N1VERwQjd6bm90aFp4M1Y5cEJuNnA0d0RGUjZnT1RmcWs0QW03c21uWURRNmwwWlZjRF9nYUN0Zmo5MXlrVlZrR2E3YnFvU0d3YmxKSWpMVXJGdi1zeTdwMlFHM21nNEJBNzdQdnpyVFVtRWxVWThfWWl5Y01FZDlCaDRQb1o3bWVEeE5sLXl4SjJlNVhNcU5FU2k0bF9BTVRRYVNTQ3FNa3VsVk9DdXBsSWVqbGtRMlIyN1NiaTRDNm43WEo1OHIyWUVMdHNOVkdXQ2RDbTRvYWw4?oc=5",
+     "resume": "Après trois ans à la tête de l’équipe chargée de décrypter le fonctionnement des intelligences artificielles de Google DeepMind, Neel Nanda a annoncé sa démission. Le chercheur estime que les progrès de l’IA sont tels que les scientifiques pourraient bientôt…",
+     "date": "2026-12-19T09:55:31+01:00",
+     "source": "Numerama",
      "image": null,
-     "reprises": 3,
-     "score": 5.32
+     "reprises": 4,
+     "score": 10.31
     },
     {
-     "titre": "OpenAI envisage une introduction en Bourse au printemps 2027",
-     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWXgzaWk5aGNRUjhJUWFUaVN0S1EzOTVfWUQtZWJ4a2h0aUJQaVhRYmd2Wl9PenFyb2tSZlZDbks4c1FIaGMweWJtWVdldlN6NXNVSm5ORERVazFFZmZ0cUx0eFcwUXl3LVh6NXhvSTJFaF9EMVFWMGxtbFZacklldVVlYktieVhqMnFzcDlwVUtOWTQyR1gxSFZfRXB4WUwxZVFHMWJBbDhXb3haX3JIUF9XaXlua2VMOTZz?oc=5",
+     "titre": "Anthropic renforce les garde-fous de Claude pour bloquer la recherche sur le pré-entraînement",
+     "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYmg1eUFMdTVWeEN5c2hkQmRDOWNTQk1UN1IwR2FVQXNjQWZhNlNyZVlZajB3Q3V1ZEpOWFZsOHZsTUpUV3l2NEZWQ1BUTVJhZHBBbDJxMVlzWWVyWDNiYVhjUUNPb3ktQkxUQ1Mxcl9VaGFtcE10bWpDYmR2bFFRUU1qVWJSd3duREF5MTNfdVpNbUs5YXF5QktqWkxhYktvY1BVZlg5Yk95OTZGZkVDaFhDSVdLTVoyU1ZuX1FsSDZWQnROUXlPbVZWYzNTNk1hZ285Q1ZxNEJUQ05TdUhORFo5ZEFlNDhReWc3bzR2aldCRzhKQzF2WHd2ci1lamhq0gGGAkFVX3lxTE1GdzRwazc5d0docERyNk44RlV3VHRxSHU5clBuWTZnMFp5RUxvVTlzX09tRlY2VTdXMUIyTmRZWnhJLXBYRDJTbGp1VF9HSk5aMk5fOG00WDU0VVY1QnNsSmVoU3dzeGhiek5UbjE0OUVrTE90RTNyUHpMWG1QbzVRZlEySnUxQjJXUE9Bcm96MVNfLXU2QVlRNno3N195ZEpXNTZRNk5HOGVfUngxNERTZDJuYTdVcUlxajUtR3QyRS1JYzJCNnZuUC1OSDB6c1JJUjRyUmNVX0RqZ1dCT3BiXzdUaFFtekZUV3ZLdDdkOGZiSTJNMXdmYjZQZG9vbUpUaHpNYVE?oc=5",
      "resume": "",
-     "date": "2026-12-18T11:02:00+01:00",
-     "source": "Le Revenu",
+     "date": "2026-12-19T03:27:26+01:00",
+     "source": "Boursorama",
+     "image": null,
+     "reprises": 4,
+     "score": 8.31
+    },
+    {
+     "titre": "IA: Anthropic franchit les 2.000 milliards de dollars de capitalisation boursière",
+     "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZWFoQWJUTUc3aDBsZTdLQkNIdDg3bzZSa1BjU21VandjdUVHTzZuZVcySkdIMVpGY3VLNkloejhPWVFxanJ6SWkxN2tDUHgteTVlR2N6cnF6YVFZVDUxTGJFbnN2YmdBRWtNdWVzTnkydVZPU0FTbXZoVWxUM1g1U05PTHRnUFdmYktOMzZldUZEUVBlazFZU3MydWZkTDJ3dW9aWGUydXBVOTc4d0Y0eGlmS3VySGF0RXR1VjI3VXRZNXR3MEdOWlByMzYwZw?oc=5",
+     "resume": "",
+     "date": "2026-12-19T10:26:32+01:00",
+     "source": "La Tribune",
      "image": null,
      "reprises": 3,
-     "score": 4.96
+     "score": 5.37
     }
    ],
    "a_traduire": [
     {
-     "titre": "You can use Claude to dictate text in other apps and websites now",
-     "lien": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-     "resume": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's…",
-     "date": "2026-12-17T19:12:25+01:00",
+     "titre": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+     "lien": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+     "resume": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+     "date": "2026-12-18T21:48:26+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.38
+    },
+    {
+     "titre": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+     "resume": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to…",
+     "date": "2026-12-18T14:00:03+01:00",
      "source": "theverge.com",
      "image": null,
-     "reprises": 2,
-     "score": 3.65
+     "reprises": 1,
+     "score": 1.25
     },
     {
      "titre": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -387,27 +397,7 @@
      "source": "theverge.com",
      "image": null,
      "reprises": 1,
-     "score": 1.42
-    },
-    {
-     "titre": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-     "lien": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-     "resume": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just…",
-     "date": "2026-12-17T14:30:00+01:00",
-     "source": "theverge.com",
-     "image": null,
-     "reprises": 1,
-     "score": 0.98
-    },
-    {
-     "titre": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-     "lien": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-     "resume": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-     "date": "2026-12-17T02:09:22+01:00",
-     "source": "techcrunch.com",
-     "image": null,
-     "reprises": 1,
-     "score": 0.88
+     "score": 0.93
     }
    ]
   },
@@ -417,25 +407,36 @@
    "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
    "items": [
     {
-     "titre": "Le Conseil constitutionnel valide la loi instaurant une présomption d'usage légal des armes par les forces de l'ordre",
-     "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPUkIxSmlCczRjSWp4cUpyZk9PTXhTQ19xLWVETW4xMUtwYVRWaktFU1dyeGlwYVZNc19fTlVnSEg0bnI5VDdUTWVZbTlRSUM2d04yckwwdnZjU19Tb1dOT1k3OW5abU9vcG1xQzVlSUwyXzJzSkE3bFBjeXF2YVBPMVdvRG5QZDNKU0tfVmV4RnVQM1FXQ1FEQ05yX2xxVUlEaTJ4MVdCYUtCeDdpRWdYMGh0cWt0ay1IbE9GbGZwdzI2am9xTXdCQWw2WUJJLUZzMU5zdWF5NXZEQzZubW9xSTNja0E3Y3FkdWozVThDQnBldjBUbzhmX3FrV1FxRzFVNlBvaFVLWQ?oc=5",
+     "titre": "France : les réserves du Conseil constitutionnel sur la loi « permis de tuer » ne suffiront pas pour écarter les risques de nouvelles morts et garantir l’accès à la justice",
+     "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQdElEWW1ZMm1GOGczbmU2TGNLVG1xeFVEM1h3ZGFydmgwZVc1Vjc4T252SFVkaTU3X3RaNU4yYXpscjhXdER3SDhyWTZFN0FTZERIOEF4ME5JeDJJcGJVaTZZa29GeVNpZlQwdHh6UmVPRTRwcjdNV1hjNVFlSElOQ1NKcmc1SDZQUjBhU0pxbmhHdklLOXlaMU8yS2NSLVdYMG9TVk5yZmxaV1RQVTRsV1FqcExYaG1CdDg3OW1OZENUb3hIWTctVk43ejBJVGpiMHRsTGpOdTl4NTM0aEFydHdpdVl0cDNqbzU4TjlYVjdFX2pJZlFydi16TmNZZHRkTEZzVURUYlhlbVhmTHNvb1YxcEVzRE9GdE1pekt4UjRGdw?oc=5",
      "resume": "",
-     "date": "2026-12-17T21:25:19+01:00",
-     "source": "franceinfo",
+     "date": "2026-12-18T17:14:25+01:00",
+     "source": "Amnesty International France",
      "image": null,
-     "reprises": 41,
-     "score": 144.88,
+     "reprises": 48,
+     "score": 130.67,
      "libertes": true
     },
     {
-     "titre": "OnVousRépond. Course à la présidentielle, pourvoi en cassation, décision du Conseil constitutionnel… Notre journaliste a répondu à vos questions sur les prochaines étapes pour Marine Le Pen",
-     "lien": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxORWVRRzJNZXFtQWRfOXZBcUZ3LThGT1ZVeUtYbFZZVW00eXZJbTRfVlAtYTdmR0ZIeThpQUhzVXdMMTRfdjFYM0d4eEJfQ0lRMUtIVXF3Ny15VFU1X0swWDFrQXZGQU1KOWNocThkU29iN3F5Wk0wS1Zrd3FnUHA3SUZGUmRQYmdkQXp5eUJhVllFR2oxbFZxWTRKNW5SdzNCSkxmSjdQVXFzWVlMNlFkSXZQMElHNzI1eE0wMUMtSFdpdkFUZ2Ffak9KV3JxTWFIT3plcmJaWWVkcGFJNG9MWmlIZ3d0WUlGRmlOQ25GU0dNYWhWRlNncFZaQnNKLTFtel9Vckw4SE15eTlHbWMyQ0FVSGRPams0eGtNYkVuUFpraEFxejB2WjRITkxuX09LNF9jQ2dBRWxhVG1aYlA3YVdKb2haRDQtdU9IVmlRcDBfd0M2b1lCWlRpblNUTW1XNGxnRHgteDFsTXRaMGtUOWhxdDZJT3NKSjJMd2lzSFdEbGxUek9mNGI2dXZnZ3JPNmI2Nkd2SHpGT2tqWFpETmN3LWFGR2xUTlVtamIyOGhzY0otVVhNbDAxY1JNeVRpSllPUVdhX3VPU3BQU3BsM3p6MDhlUmQzWDVIZS1xRWpiS2doYW1UWVRrRnVuR045cEZvVHZqZw?oc=5",
+     "titre": "La Cour de cassation rejette la QPC de Marine Le Pen, audience au fond le 4 mars",
+     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQblZvQnlQal9JUnRVcWdaUlJzMXNDekh3UzZIQ2JoZTQyY1BjSDQ0aVViU3drZUVUYkFYR2FCNXVXMkR2QlFtLUVBZnQtdjFwMjc2UFJJcUllekNvMGhtQnlROWd0NFptMEpCa1l3VXRvOEFFeDRkbEsteUlaVy1FMkZ3dGNTclNaeERFMk5hakFzcmVpaXhHdEFfRzlNSGxMWVNqU09rOFJPTlFhOTVlcG1pM184aU03ZzFEQk9hR0p5LTVYUkE?oc=5",
      "resume": "",
-     "date": "2026-12-17T19:39:00+01:00",
-     "source": "franceinfo",
+     "date": "2026-12-16T21:51:55+01:00",
+     "source": "tv5monde",
      "image": null,
-     "reprises": 22,
-     "score": 53.95,
+     "reprises": 11,
+     "score": 21.0,
+     "libertes": true
+    },
+    {
+     "titre": "Budget 2027 : les mesures que les sénateurs s’apprêtent à contester devant le Conseil constitutionnel",
+     "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONURvck5Uel9NSmw5QzBGMWsyRmF5SnRRSHk1OGwxSzNUVDZGR0I2YUVRX2VFSlFtQmNfRk1fQi1pbmhaNFc4Zlo3RkM4bHhPX2hOTmZidkYzX29mUkszRXZEVWFRY3pjQmk2WjJ6b29zS0NHYTQ2Qk82MUp1OGtabW1rV3JhRHZYYnQtVFprWmtETU1lVjgyOGV2VXpLZXRTZzQzTDVBV0hVN0lCUFZZT05YTXNUenN0aWFlamdiUlB3Y2lQeTJXdVZfTU1nUnlreXV4aTRDbnFDeGo1aDg4?oc=5",
+     "resume": "",
+     "date": "2026-12-17T17:18:10+01:00",
+     "source": "Public Sénat",
+     "image": null,
+     "reprises": 8,
+     "score": 15.5,
      "libertes": true
     },
     {
@@ -445,42 +446,31 @@
      "date": "2026-12-17T11:16:38+01:00",
      "source": "30 Millions d'Amis",
      "image": null,
-     "reprises": 10,
-     "score": 16.93,
+     "reprises": 4,
+     "score": 5.89,
      "libertes": false
     },
     {
-     "titre": "« Nous avons tenu compte des remarques du Conseil constitutionnel » : la bataille contre les réseaux sociaux rouverte par le gouvernement",
-     "lien": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPRURic2RQOExYenNNMDlnV191UndyUW4ySmRXaURndlVzeVZ3T0VuOUJPTnhZODhpX3NkS1c1Nl9za1NIQVR0WUFEdFJxT1UycnpXTjVYeVV0Q2hQUnEtcklraE1rNVUzc1hQWmZrV2hkelpQZ3luTzZiUFNGOEZHUktVUUtpLU5hcHh3YzhCQWgyc3NIMllGZXRBd0FmQktISVZRNHFxbkZ4SzhTbER3RUJUQm5pcFctNTNTLUxRRHJGREZpTHJsYUEzWThVYXpOdlJBZGt2c0FsVjRJV1F6RlQ3aTg2bndoNVVES2RLbF9ZbFk0MG9xajZueGdidTQydy1YcjRwU0xiNkhld2dCcnMtLUo3Mll1ZWFmeHVxbkl0c3ozQWYwbV9JVGpiN3NpeXdueHJJQ0JrOGxnbXh3YzVSamI?oc=5",
+     "titre": "Prison de Strasbourg : la France sourde à la condamnation de la Cour européenne des droits de l’homme",
+     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMUs1MkFJOGJZYnpkcEgxaTF4cnVhNkZfaTBGb2hVb2E2VE1venplNkdEcVdlNnVTVmNwS244SmxPNE9hYkc5SVFtck5ELWFmNU52RE9IUHhCa2lTZ1l2OUROakdablpvaFhKNWVoZGU4b2N2Tm1kRG9LTGlaWFZ1SzBXZjZsMXBQbTJ0SnVSN1piY05relV1a29Wcm1sd2U4MThONDlGMmgyT3pPWXhvRFhmNEhGbGRkZ0hXQUJXdl96WEps?oc=5",
      "resume": "",
-     "date": "2026-12-17T16:52:48+01:00",
-     "source": "Ouest-France",
+     "date": "2026-12-17T07:57:55+01:00",
+     "source": "oip.org",
      "image": null,
-     "reprises": 2,
-     "score": 3.04,
-     "libertes": true
-    },
-    {
-     "titre": "Le Conseil d’État limite l’inéligibilité des directeurs généraux d’offices publics de l’habitat",
-     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVE5MZmlXNnFpTVBDT3JuN2djSDVHOGFlN250VFBiU3F4TXZHQ2lRbklEOF9ERjJQNzhHdGdkTmg4cTd5czVobHZtVS16MGhSeDg1VEhYb1J6YWtFaVFVcmFKOS1Na2RZYUV0dmVaQk1ydVFzLVpuV3Q2UF82NXpXM3RCbUg0NTdERF85WHlBbHZSUWg4b2w2a1h6X05jX0VOQnRKZjFiQW5OcWVLUkNoT0FFT1duVy1yMWpNZV9UUzZYSzI3ZHc?oc=5",
-     "resume": "",
-     "date": "2026-12-18T11:36:56+01:00",
-     "source": "Acteurs Publics",
-     "image": null,
-     "reprises": 1,
-     "score": 1.58,
+     "reprises": 3,
+     "score": 5.35,
      "libertes": false
     },
     {
-     "titre": "CEDH et autorités de régulation : retour sur l’exigence de proportionnalité des amendes administratives",
-     "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYzY1LU9kZWZVNTl4M1p4WUNHT055RUJzSC1SMkRPbEZ0WmxfRUt4cDVrOUVLc04tRzdnOFNPTlVKX1ZTcDNYV1UwNVUzRzNCdjR4YWJqSjg2cWFnRW5ZMW5HUDd0Mmt3Mi1lNUNDaDlzTThnRXJOV0dmWjczeFZ4UWFrWEo3eWNsVHNWTjh0Ry1qVTROZjVVSVctTFRhb2ZWc3dKbU9OSFBKSU9YRWViZnlHWEtLUktKZHdiTkM5WWZDZlRNR0F0TDhFSVA?oc=5",
+     "titre": "Casino de Bruxelles: le Conseil d'Etat a rejeté un des recours en suspension",
+     "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSkJpaFBGUEFNVFg2MGVYcWQ0dlFfTFVwMnYxbHhmd2NSeXJQSU83TWxPSmxjcTdILUpkQXJHeDQzSnFNeVMtSlZwMmI5Z3FFVGpmdDRQaTcxd3h4SGpseFRtTmF1VzQxcGN4RHhvRGw4SEdhZHZtRGRIN1N0NzQ2TDdWdjBqa1JMZFZ0dXdFQnlCbXB0cmFPSy11WnYxSE9QRkpNZS1MN21NMmJaWDRhd3hsbkg5bnpDTThSSndvMDl5dEtpX3dJR1J1ank1X0xWTGdidXdZUi04T0xtQk41a1RzS0xyWlFsVXctajZrNTJfRzFDdUpVTw?oc=5",
      "resume": "",
-     "date": "2026-12-18T01:23:29+01:00",
-     "source": "Dalloz Actualité",
+     "date": "2026-12-18T15:28:00+01:00",
+     "source": "La Libre.be",
      "image": null,
-     "reprises": 1,
-     "score": 1.5,
-     "libertes": true
+     "reprises": 3,
+     "score": 4.3,
+     "libertes": false
     }
    ],
    "a_traduire": []
