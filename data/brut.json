@@ -1,6 +1,6 @@
 {
- "date": "2026-12-21",
- "genere": "2026-12-21T15:59+01:00",
+ "date": "2026-12-22",
+ "genere": "2026-12-22T13:04+01:00",
  "journaux": [
   {
    "id": "figaro",
@@ -8,57 +8,57 @@
    "couleur": "#163860",
    "une": {
     "fichier": "unes/figaro.jpg",
-    "date": "2026-12-21",
-    "source": "https://static.milibris.com/thumbnail/issue/13681d95-7c86-49fb-95aa-e1f248e65d12/front/catalog-cover-large.jpeg"
+    "date": "2026-12-22",
+    "source": "https://static.milibris.com/thumbnail/issue/2cc53c31-1a1a-4fd9-a326-e4c54715f694/front/catalog-cover-large.jpeg"
    },
    "articles": [
     {
-     "titre": "1130 armes, deux tonnes de munitions, douze interpellés… Le trafic hors norme d’un armurier strasbourgeois et de ses deux fils",
-     "lien": "https://www.lefigaro.fr/faits-divers/1-130-armes-deux-tonnes-de-munitions-douze-interpelles-le-trafic-hors-norme-d-un-armurier-strasbourgeois-et-de-ses-deux-fils-20261221",
-     "resume": "INFO LE FIGARO - Un collectionneur est soupçonné d’avoir importé des armes de pays voisins pour les revendre à des délinquants strasbourgeois. Un douzième suspect vient d’être interpellé, après un an et demi d’enquête.",
-     "date": "2026-12-21T14:12:06+01:00",
+     "titre": "« Une fois qu’ils avaient tout pris, ils ont fouetté les gens et leur ont tiré dessus » : Souk Libya, ancien bastion des FSR et miroir d’un Soudan fragmenté",
+     "lien": "https://www.lefigaro.fr/international/une-fois-qu-ils-avaient-tout-pris-ils-ont-fouette-les-gens-et-leur-ont-tire-dessus-souk-libya-ancien-bastion-des-fsr-et-miroir-d-un-soudan-fragmente-20261222",
+     "resume": "REPORTAGE - À l’ouest de Khartoum, le plus grand marché de gros du pays a retrouvé une partie de son activité depuis la reprise de la capitale aux rebelles des Forces de soutien rapide par l’armée. Mais la guerre a fermé les routes commerciales qui faisaient…",
+     "date": "2026-12-22T12:00:00+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/21/d0cb12fad76b57d183ca1176462e88dbec1b0a28dd1a0d3ebd8ff2238c4d9a63.jpg"
+     "image": "https://i.f1g.fr/media/cms/3000x2252_crop/2026/12/21/1c8a03fa472ed545ab59c0f1e3cc0d78fc4f281f4591cc40b3555674439375da.jpg"
     },
     {
-     "titre": "Automobile : l’UE échoue à trouver un compromis pour soutenir l’industrie face à la concurrence chinoise",
-     "lien": "https://www.lefigaro.fr/societes/automobile-l-ue-echoue-a-trouver-un-compromis-pour-soutenir-l-industrie-face-a-la-concurrence-chinoise-20261221",
-     "resume": "Malgré six mois de travail, les discussions continuent d’achopper sur la définition du «Made in Europe» qui ouvre le droit à des subventions, ainsi que sur une réduction des émissions de CO2.",
-     "date": "2026-12-21T15:46:23+01:00",
+     "titre": "« La ville ne sera plus jamais la même » : à Khartoum, la vie reprend dans l’ombre d’une guerre qui n’en finit pas",
+     "lien": "https://www.lefigaro.fr/international/la-ville-ne-sera-plus-jamais-la-meme-a-khartoum-la-vie-reprend-dans-l-ombre-d-une-guerre-qui-n-en-finit-pas-20261221",
+     "resume": "REPORTAGE - Trois ans après le début des combats entre les Forces armées soudanaises et les Forces de soutien rapide du général Hemedti, qui ont fait plus de 150 000 morts, la population est de retour dans la capitale meurtrie.",
+     "date": "2026-12-21T21:00:00+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/21/839666381e44a0af358e9627671b68c19d71fff6b23960d6ec0551fb0a1e0daf.jpg"
+    },
+    {
+     "titre": "L’éditorial de Philippe Gélie : « Soudan, guerre du Sud, myopie du Nord »",
+     "lien": "https://www.lefigaro.fr/vox/monde/l-editorial-de-philippe-gelie-soudan-guerre-du-sud-myopie-du-nord-20261221",
+     "resume": "Les grandes puissances, de l’Occident à la Chine, regardent ailleurs, accaparées par l’invasion russe de l’Ukraine ou le blocus américain de l’Iran.",
+     "date": "2026-12-21T19:56:44+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1918x1079_crop/2026/12/21/809144b09672e2c6ba5b6b8cb3418e273151935941f09e1510f672b23684f3bc.jpg"
+    },
+    {
+     "titre": "La Russie sonde l’opinion publique sur un éventuel recours à l’arme nucléaire en Ukraine",
+     "lien": "https://www.lefigaro.fr/international/la-russie-sonde-l-opinion-publique-sur-un-eventuel-recours-a-l-arme-nucleaire-en-ukraine-20261222",
+     "resume": "Alors que la guerre en Ukraine se poursuit, l’institut de sondage russe VTsIOM a intégré une question sur le recours à l’arme nucléaire dans l’une de ses enquêtes. Une démarche qui suscite des interrogations sur les intentions du Kremlin.",
+     "date": "2026-12-22T10:31:58+01:00",
      "source": "",
      "image": null
     },
     {
-     "titre": "«On ne va pas s’arrêter de chercher, il faut le retrouver» : l’inquiétude et la détresse des proches de Luka, disparu à la sortie d’une discothèque allemande",
-     "lien": "https://www.lefigaro.fr/actualite-france/on-ne-va-pas-s-arreter-de-chercher-il-faut-le-retrouver-l-inquietude-et-la-detresse-des-proches-de-luka-disparu-a-la-sortie-d-une-discotheque-allemande-20261221",
-     "resume": "RÉCIT - Dix jours après sa disparition à Kehl (Allemagne), ville séparée de Strasbourg par le Rhin, le jeune homme de 21 ans reste introuvable. Alors que la police allemande poursuit son enquête, son père réclame une meilleure coordination entre enquêteurs…",
-     "date": "2026-12-21T14:43:25+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/2998x1687_crop/2026/12/21/47f983b2365742acd2fe95711ba244269d0a04ba0239a7b338958ce93b40bafd.jpg"
-    },
-    {
-     "titre": "Fnac Darty visé par une cyberattaque, des coordonnées de clients susceptibles d'être compromises",
-     "lien": "https://www.lefigaro.fr/secteur/high-tech/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-de-clients-susceptibles-d-etre-compromises-20261221",
-     "resume": "Le groupe n’a pas encore précisé le nombre de personnes potentiellement concernées mais assure que des mesures correctives ont été mises en œuvre.",
-     "date": "2026-12-21T15:45:39+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/21/e342e501c28093c7b8458182710122254c4664fc5829450d924f3d56299a4f75.jpg"
-    },
-    {
-     "titre": "Ikea : une cyberattaque expose les données personnelles de clients de plusieurs pays",
-     "lien": "https://www.lefigaro.fr/secteur/high-tech/ikea-une-cyberattaque-expose-les-donnees-personnelles-de-clients-de-plusieurs-pays-20261221",
-     "resume": "Parmi les informations compromises se trouvent les noms ou pseudonymes, ainsi que les adresses e-mail des clients ayant publié des avis en ligne en 2024 ou avant.",
-     "date": "2026-12-21T15:53:31+01:00",
+     "titre": "Guerre en Ukraine : la ville de Zaporijjia est confrontée à une situation «extrêmement difficile», affirme Volodymyr Zelensky",
+     "lien": "https://www.lefigaro.fr/international/guerre-en-ukraine-la-ville-de-zaporijjia-est-confrontee-a-une-situation-extremement-difficile-affirme-volodymyr-zelensky-20261222",
+     "resume": "Située à une vingtaine de kilomètres des positions russes, la ville de Zaporijjia subit une intensification des bombardements. Moscou chercherait notamment à détruire ses ponts pour couper les liaisons entre les deux rives du Dniepr et perturber l’activité…",
+     "date": "2026-12-22T07:18:01+01:00",
      "source": "",
      "image": null
     },
     {
-     "titre": "Le secteur financier plus que jamais exposé au risque de cyberattaques, alertent Bercy et la Banque de France",
-     "lien": "https://www.lefigaro.fr/conjoncture/le-secteur-financier-plus-que-jamais-expose-au-risque-de-cyberattaques-alertent-bercy-et-la-banque-de-france-20261221",
-     "resume": "La multiplication des incidents au cours des dernières semaines appelle à une «vigilance accrue» de la part de l’ensemble des acteurs du système financier, estime le Haut Conseil de stabilité financière.",
-     "date": "2026-12-21T12:50:57+01:00",
+     "titre": "«Je viens d’entrer à Gaza», «levée du blocus» : les exagérations de Jean-Noël Barrot lors de sa visite au poste-frontière de Kerem Shalom",
+     "lien": "https://www.lefigaro.fr/international/je-viens-d-entrer-a-gaza-levee-du-blocus-les-exagerations-de-jean-noel-barrot-lors-de-sa-visite-au-poste-frontiere-de-kerem-shalom-20261222",
+     "resume": "LA VÉRIF’ - Dans une singulière mise en scène relayée sur ses réseaux sociaux lundi 21 décembre, le ministre français des Affaires étrangères se félicite d’avoir «fait passer un convoi humanitaire de sept camions».",
+     "date": "2026-12-22T13:01:28+01:00",
      "source": "",
-     "image": null
+     "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/22/a0523f3caf0e708bae6dc3e3dd519c56b0f8c0b64c9a0f7b1d922ff164ede253.jpg"
     }
    ],
    "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
@@ -70,52 +70,52 @@
    "une": null,
    "articles": [
     {
-     "titre": "Mykhaïlo Fedorov, ex-ministre de la défense ukrainien : « Nous vivons la dernière guerre faite par des humains »",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/21/mykhailo-fedorov-ex-ministre-de-la-defense-ukrainien-nous-vivons-la-derniere-guerre-faite-par-des-humains_6823980_3210.html",
-     "resume": "L’ancien ministre a créé une entreprise de défense financée par la société américaine Palantir, et demande à l’Europe de le rejoindre « dans cette aventure ». Il explique que « se déroulent de concert, au cœur du Vieux Continent, le conflit le plus…",
-     "date": "2026-12-21T06:00:14+01:00",
+     "titre": "Comptines et crèches de Noël sèment la discorde dans des communes dirigées par l’extrême droite",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/22/comptines-et-creches-de-noel-sement-la-discorde-dans-des-communes-dirigees-par-l-extreme-droite_6824371_823448.html",
+     "resume": "Rivesaltes, La Flèche, Castres, Perpignan, Beaucaire… Ces communes dirigées par des maires Rassemblement National sont secouées par des polémiques parfois violentes autour des fêtes de fin d’année. Les élus d’extrême droite veulent mettre en avant des…",
+     "date": "2026-12-22T05:45:08+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/13/1062/0/2362/1181/644/322/60/0/d718d42_upload-1-sfgrs5keaqr1-2026-12-12-heg-ukraine-0181.JPG"
+     "image": "https://img.lemde.fr/2026/12/22/246/0/2953/1476/644/322/60/0/a46bb51_upload-1-x7ezcqioijr3-dessin-hd-marre-de-noel-3-lemonde.jpg"
     },
     {
-     "titre": "Emmanuel Macron à l’Elysée, une concentration du pouvoir et des institutions malmenées",
-     "lien": "https://www.lemonde.fr/politique/article/2026/12/21/sous-emmanuel-macron-une-concentration-du-pouvoir-et-un-mepris-des-institutions_6823942_823448.html",
-     "resume": "Alors que, pendant sa campagne en 2017, le chef de l’Etat avait promis un renouveau démocratique, il n’a cessé, depuis son accession à l’Elysée, de contourner le Parlement et d’utiliser tous les outils constitutionnels pour concentrer le pouvoir au sommet de…",
-     "date": "2026-12-21T05:30:00+01:00",
+     "titre": "Les Etats-Unis veulent restreindre les exportations de puces informatiques, l’Europe dénonce une « atteinte massive » à sa souveraineté",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html",
+     "resume": "Le Congrès américain a adopté, lundi, un projet de loi visant à limiter les exportations de semi-conducteurs dans l’espoir de freiner la Chine dans la course mondiale à l’intelligence artificielle. Le texte impose aux alliés des Etats-Unis des restrictions…",
+     "date": "2026-12-22T12:38:30+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/19/1387/0/5000/2500/644/322/60/0/10cd62f_upload-1-sf1b2yzworlw-kzihnioglu-elysee-macron-13062025-7.jpg"
+     "image": "https://img.lemde.fr/2026/12/21/688/0/8256/4128/644/322/60/0/0bcba09_ftp-1-bn0hqvidupvu-afp-e37k6we.jpg"
     },
     {
-     "titre": "Au Royaume-Uni, l’extrême droite s’ancre dans le paysage politique, malgré scandales et controverses",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/21/au-royaume-uni-l-extreme-droite-s-ancre-dans-le-paysage-politique-malgre-scandales-et-controverses_6824073_3210.html",
-     "resume": "Après un pic historique à 29 % lors d’élections régionales aux printemps 2025 et 2026, Reform UK se situe autour de 21 % des intentions de vote. Ce score le place en deuxième ou troisième force du pays. Plus radical, le parti Restore Britain, créé en…",
-     "date": "2026-12-21T12:30:03+01:00",
+     "titre": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
+     "lien": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html",
+     "resume": "L’analyse des votes et des déclarations du Rassemblement national et de La France insoumise à l’Assemblée nationale et au Parlement européen depuis l’invasion de l’Ukraine ne peut que ravir le chef du Kremlin, observe l’ancien champion du monde d’échecs et…",
+     "date": "2026-12-22T06:00:04+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/11/30/400/0/5000/2500/644/322/60/0/063a357_ftp-1-yxebdj87k7sn-2026-11-30t180825z-948530015-rc2iyoa5epjv-rtrmadp-3-britain-politics-reform.JPG"
+     "image": "https://img.lemde.fr/2026/12/21/371/595/4197/2099/644/322/60/0/fcb93ee_upload-1-fhebdklvmfwr-afp-20261012-d32c7g3-v1-highres-polandnatopoliticsdefencediplomacysecurity.jpg"
     },
     {
-     "titre": "Le raffinage de pétrole, une industrie en sursis en France",
-     "lien": "https://www.lemonde.fr/economie/article/2026/12/21/le-raffinage-de-petrole-une-industrie-en-sursis-en-france_6823979_3234.html",
-     "resume": "« La France sous dépendances » (5/8). Les tumultes géopolitiques ont remis en lumière la dépendance du pays aux importations pour ses approvisionnements en carburant.",
-     "date": "2026-12-21T06:00:14+01:00",
+     "titre": "La France rouvre son consulat à Benghazi, espérant regagner de l’influence dans l’Est libyen",
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/22/la-france-rouvre-son-consulat-a-benghazi-esperant-regagner-de-l-influence-dans-l-est-libyen_6824495_3212.html",
+     "resume": "Paris amorce un nouveau rapprochement avec le clan du maréchal Khalifa Haftar, après des relations diplomatiques soutenues entre 2014 et 2019, dans le contexte de la lutte contre les groupes djihadistes. L’entente s’était rompue après une offensive surprise…",
+     "date": "2026-12-22T12:23:24+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/20/591/0/7094/3547/644/322/60/0/90315c5_upload-1-r5piat95kax7-afp-20260423-a8r843v-v4-highres-franceenergyoil.jpg"
+     "image": "https://img.lemde.fr/2026/12/20/448/0/5382/2691/644/322/60/0/9335597_ftp-1-yv6d0hycvlig-afp-e33q6t3.jpg"
     },
     {
-     "titre": "Faire face à la solitude du deuil périnatal : « Il faut qu’on parle davantage de ces décès. Cela permettrait de légitimer la souffrance ressentie »",
-     "lien": "https://www.lemonde.fr/societe/article/2026/12/21/faire-face-a-la-solitude-du-deuil-perinatal-il-faut-qu-on-parle-davantage-de-ces-deces-cela-permettrait-de-legitimer-la-souffrance-ressentie_6823910_3224.html",
-     "resume": "En Seine-Saint-Denis, Empathie 93, structure unique en son genre, propose un accompagnement médico-psychologique aux familles touchées par la mort d’un enfant juste avant ou juste après la naissance. Une manière de les aider à briser le silence qui, souvent,…",
-     "date": "2026-12-21T05:00:07+01:00",
+     "titre": "Cuba, exsangue économiquement, vit sous la menace d’une intervention militaire américaine",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/22/cuba-exsangue-economiquement-vit-sous-la-menace-d-une-intervention-militaire-americaine_6824405_3210.html",
+     "resume": "L’île affronte une pénurie alimentaire et une crise énergétique dans le cadre d’un blocus imposé par Washington. Le président américain, Donald Trump, entretient le flou sur l’avenir du pays.",
+     "date": "2026-12-22T06:00:09+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/11/20/3215/0/4480/2240/644/322/60/0/d98b8a6_upload-1-txyklao7gdov-261021jbalague-lemonde-empathie93-043.jpg"
+     "image": "https://img.lemde.fr/2026/12/17/278/0/3500/1750/644/322/60/0/f8334ba_ftp-1-heiwpzhoxe0v-afp-e2h38vt.jpg"
     },
     {
-     "titre": "« Quel livre aimez-vous le plus offrir en 2026 ? » Seize journalistes du « Monde » dévoilent l’ouvrage qu’ils adorent partager",
-     "lien": "https://www.lemonde.fr/livres/article/2026/12/21/quel-livre-aimez-vous-le-plus-offrir-en-2026-seize-journalistes-du-monde-devoilent-l-ouvrage-qu-ils-adorent-partager_6823877_3260.html",
-     "resume": "Des membres de la rédaction ont répondu à la question posée par « Le Monde des livres ». Cette année, s’ils ne devaient en choisir qu’un…",
-     "date": "2026-12-21T04:30:04+01:00",
+     "titre": "Le crash industriel de Bolloré dans les bus électriques, « c’est un choc dans l’histoire du groupe »",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/22/le-crash-industriel-de-bollore-dans-les-bus-electriques-c-est-un-choc-dans-l-histoire-du-groupe_6824472_3234.html",
+     "resume": "L’arrêt de Bluebus et le plan social dans la division des batteries, au cœur du bastion breton des Bolloré, marque un tournant pour l’entreprise. Plus de 3 milliards d’euros ont été investis, à perte, dans ces activités. Les salariés s’interrogent sur leur…",
+     "date": "2026-12-22T08:00:02+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/21/317/0/3841/1920/644/322/60/0/f564e63_upload-1-k3bnhjtk7ywv-select2026-1.png"
+     "image": "https://img.lemde.fr/2026/12/21/356/0/4624/2312/644/322/60/0/a7f9a18_upload-1-muldfolfwsqz-20261106tgb9261.jpg"
     }
    ],
    "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
@@ -126,57 +126,57 @@
    "couleur": "#c8102e",
    "une": {
     "fichier": "unes/croix.jpg",
-    "date": "2026-12-21",
-    "source": "https://img.kiosko.net/2026/12/21/fr/lacroix.750.jpg"
+    "date": "2026-12-22",
+    "source": "https://img.kiosko.net/2026/12/22/fr/lacroix.750.jpg"
    },
    "articles": [
     {
-     "titre": "« Un successeur désigné » : en Libye, Saddam Haftar va remplacer son père à la tête de l’armée",
-     "lien": "https://www.la-croix.com/international/un-successeur-designe-en-libye-saddam-haftar-va-remplacer-son-pere-a-la-tete-de-l-armee-20261221",
-     "resume": "Après un vote du Parlement libyen lundi 21 décembre, Saddam Haftar s’apprête à prendre officiellement les rênes de l’Armée nationale libyenne le 28 décembre, succédant à son père Khalifa Haftar dans un pays toujours divisé.",
-     "date": "2026-12-21T15:51:33+01:00",
+     "titre": "Sexistes, racistes… Sur les falaises de la Drôme, les noms des voies d’escalade ne font plus rire",
+     "lien": "https://www.la-croix.com/sport/sexistes-racistes-sur-les-falaises-de-la-drome-les-noms-des-voies-d-escalade-ne-font-plus-rire-20261222",
+     "resume": "Laissés au choix de leurs « ouvreurs », les noms de certaines voies d’escalade alimentent des stéréotypes racistes ou sexistes. Un travail de révision a été engagé dans le département de la Drôme, où 44 voies sont concernées.",
+     "date": "2026-12-22T12:36:49+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/21/2619620-saddam-haftar-le-fils-du-marechal-khalifa-haftar-l.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/22/2619575-dans-la-drome-un-travail-de-revision-des-noms-des-.jpeg"
     },
     {
-     "titre": "Automobile : les Vingt-Sept échouent sur une définition commune du « Made in Europe »",
-     "lien": "https://www.la-croix.com/automobile-les-27-echouent-sur-une-definition-commune-du-made-in-europe-20261221",
-     "resume": "Réduction des émissions de CO2, interdiction du thermique en 2035, définition du « Made in Europe » : les ambassadeurs des pays de l’UE n’ont pas trouvé de compromis lundi 21 décembre à Bruxelles. Les discussions se poursuivront en 2027.",
-     "date": "2026-12-21T15:28:30+01:00",
+     "titre": "Cyberattaque : les données de milliers de journalistes volées à la Commission de la carte de presse",
+     "lien": "https://www.la-croix.com/societe/cyberattaque-les-donnees-de-milliers-de-journalistes-volees-a-la-commission-de-la-carte-de-presse-20261222",
+     "resume": "La CCIJP, organisme gérant les données des 35 000 détenteurs de la carte de presse, a été victime d’une cyberattaque, a-t-on appris lundi 21 décembre. Le parquet de Paris a ouvert une enquête, tandis que RSF dénonce une atteinte grave à la sécurité des…",
+     "date": "2026-12-22T12:29:53+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/21/2619570-a-l-interieur-d-une-usine-opel-groupe-stellantis-a.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/22/2620279-la-commission-de-la-carte-d-identite-des-journalis.jpg"
     },
     {
-     "titre": "« Le nucléaire est une capture de l’avenir, un péché contre l’espérance »",
-     "lien": "https://www.la-croix.com/a-vif/le-nucleaire-est-une-capture-de-l-avenir-un-peche-contre-lesperance-20261221",
-     "resume": "La France sera dotée à terme de 14 réacteurs nucléaires de nouvelle génération. Le philosophe chrétien Benoît Sibille renouvelle son alerte sur la dangerosité de l’énergie nucléaire et critique la stratégie française au nom de la liberté et de l’espérance.",
-     "date": "2026-12-21T15:11:56+01:00",
+     "titre": "« Charles de Gaulle, le funambule », sur France Inter : une fresque sonore pour la postérité",
+     "lien": "https://www.la-croix.com/culture/charles-de-gaulle-le-funambule-sur-france-inter-une-fresque-sonore-pour-la-posterite-20261222",
+     "resume": "Le nouveau podcast de Philippe Collin diffusé sur France Inter, disponible depuis ce mois de décembre 2026, livre un récit passionnant du destin de Charles de Gaulle. Avec empathie, mais sans verser dans un hommage compassé, les 13 épisodes donnent à…",
+     "date": "2026-12-22T12:24:37+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/21/2619317-la-centrale-nucleaire-de-golfech-tarn-et-garonne-l.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/22/26195199-charles-de-gaulle-passe-en-revue-des-troupes-colon.jpg"
     },
     {
-     "titre": "Un prêtre, un pasteur et un imam : trois aumôniers auprès des casques bleus qui fêtent Noël au Liban",
-     "lien": "https://www.la-croix.com/religion/un-pretre-un-pasteur-et-un-imam-trois-aumoniers-aupres-des-casques-bleus-qui-fetent-noel-au-liban-20261221",
-     "resume": "Au sein de la force française de l’ONU au Liban (Finul), des aumôniers catholique, protestant et musulman travaillent ensemble. Entre prières, alertes et patrouilles, ces trois hommes vivent au plus près des militaires exposés aux dangers de la guerre.",
-     "date": "2026-12-21T14:44:24+01:00",
+     "titre": "Royaume-Uni : Andy Burnham annonce le retour de l’État dans l’économie britannique",
+     "lien": "https://www.la-croix.com/international/royaume-uni-andy-burnham-annonce-le-retour-de-l-etat-dans-leconomie-britannique-20261222",
+     "resume": "Le premier ministre travailliste estime que les privatisations excessives dans de nombreux domaines ces dernières décennies ont dégradé la qualité des services publics, des infrastructures du pays, et trahi les Britanniques.",
+     "date": "2026-12-22T12:06:40+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/21/2619524-les-aumoniers-militaires-partagent-la-vie-des-sold.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/22/26202601-andy-burnham-repute-pour-etre-tres-a-gauche-a-tenu.jpg"
     },
     {
-     "titre": "Guerre au Moyen-Orient : Emmanuel Macron est arrivé au Liban ; 8 personnes tuées à Gaza",
-     "lien": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-296-moyen-orient-bilan-resume-aujourdhui-20261221",
-     "resume": "Emmanuel Macron a atterri au Liban où il doit célébrer Noël avec les Casques bleus français. Des frappes israéliennes ont tué huit personnes dans la bande de Gaza, malgré le cessez-le-feu et le changement de gouvernement. Suivez l’actualité de la guerre au…",
-     "date": "2026-12-21T14:33:35+01:00",
+     "titre": "Guerre au Moyen-Orient : Macron rencontre les autorités Libanaises ; Trump reçoit Eisenkot",
+     "lien": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-297-moyen-orient-bilan-resume-aujourdhui-20261222",
+     "resume": "Emmanuel Macron est attendu à Beyrouth pour préparer l’après-Finul et apporter son soutien au président. Le nouveau premier ministre israélien doit rencontrer Donald Trump pour la première fois aux États-Unis. Suivez l’actualité de la guerre au Moyen-Orient…",
+     "date": "2026-12-22T11:44:35+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/21/2619234-une-patrouille-de-la-force-interimaire-des-nations.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/22/2620053-une-maison-detruite-dans-le-sud-du-liban-dans-une-.jpg"
     },
     {
-     "titre": "Aux côtés des mal-logés",
-     "lien": "https://www.la-croix.com/service/aux-cotes-des-mal-loges-20261221",
-     "resume": "Aujourd’hui, plus de 15 % de la population en France métropolitaine* vit sous le seuil de pauvreté et n’a pas assez d’argent pour se loger dans des conditions dignes, manger des repas nourrissants et équilibrés, s’équiper en matériel scolaire… Depuis 35 ans,…",
-     "date": "2026-12-21T14:33:26+01:00",
+     "titre": "À l’approche de Noël, la bataille des colis fait rage entre La Poste et ses concurrents",
+     "lien": "https://www.la-croix.com/economie/a-l-approche-de-noel-la-bataille-des-colis-fait-rage-entre-la-poste-et-ses-concurrents-20261222",
+     "resume": "Dernière ligne droite avant Noël, dernier coup de chaud dans la distribution de colis. Alors que l’e-commerce poursuit sa croissance, la compétition se joue tant sur les délais de livraison que sur les modes de retrait, à domicile ou en dehors : dans un…",
+     "date": "2026-12-22T11:27:51+01:00",
      "source": "",
-     "image": null
+     "image": "https://i.la-croix.com/x/2026/12/22/2619702-dans-un-centre-de-tri-de-la-poste-a-dijon-cote-d-o.jpg"
     }
    ],
    "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
@@ -187,60 +187,60 @@
    "couleur": "#e2001a",
    "une": {
     "fichier": "unes/equipe.jpg",
-    "date": "2026-12-21",
-    "source": "https://img.kiosko.net/2026/12/21/fr/l_equip.750.jpg"
+    "date": "2026-12-22",
+    "source": "https://img.kiosko.net/2026/12/22/fr/l_equip.750.jpg"
    },
    "articles": [
     {
-     "titre": "Quatre ans après l'annonce de sa retraite, Carlos Tévez a fait ses adieux à La Bombonera lors d'un match hommage",
-     "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMlZqdnV5eGtWM0pkNVhUMmlfanNSSWY0Qjk5X3o0UGNkN2czcU00NU5PUnE5VWhVQm9zYmZQUUVvU2xLcmxLMEJsbkZHdTA2V2RrZGtrM0psblNFTzBuWExDWEx5b29uVU4xQVhwUkpEcFRjbFF6U0xoMWlYZXFJU3g0NWVzM2l6U1B0bmlDOEVuZi11UGRQNTJ6bElqT2M3bnRicVdlZFdESS1lc0pEU25FLUExaU1XbkZRVDlkbWJCSTQtMnRBaEo3YWw2M3UzSWw2cHZEWmhtNGZkNjVUQk50UzVqNnhQSHhEbUVIcUxKeFdS?oc=5",
+     "titre": "Doncic : « Oui, je prends souvent des step backs »",
+     "lien": "https://www.lequipe.fr/Basket/Video/Nba-lakers-doncic-oui-je-prends-souvent-des-step-backs/20248153#at_medium=RSS_feeds",
      "resume": "",
-     "date": "2026-12-21T12:50:15+01:00",
-     "source": "L'Équipe",
-     "image": null
+     "date": "2026-12-22T12:44:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Le maire de Marseille, Benoît Payan, souhaite que le 16e de finale entre l'US Endoume et Lyon se joue au Vélodrome",
-     "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMDY1S192V2xwVUFXT2Joa3lubmk1V1NVaUs1czNaZjhHdGN1aGxNMFJKamJ1aTBhLTVrUnJtc0tvRWtVLTlDU3dzVXJHVU9ob0t0d19RR1ljRHdxbnBuam9VaXUySlV1MjhqT2NsNDZ6RWhrU2FOTVNCT19GcENxNFNzTmZnTmhGSHpwcWN1ZmRWYXZFS1RUTWJzQlVNaTFZMW9fbHJKaVhqcncwU2ZnSXhaR1NpQW1lLXNGNU9jcHpNOGRTeWpxRXJNNkJ5aVdFM3VBUC00OHhQWHpQNGpyaVZUbDdOWkVyN3lQYUJyUXBKX29jTEE?oc=5",
+     "titre": "Doncic : « Oui, je prends souvent des step backs »",
+     "lien": "https://www.lequipe.fr/Basket/Video/Nba-lakers-doncic-oui-je-prends-souvent-des-step-backs/20248153#at_medium=RSS_feeds",
      "resume": "",
-     "date": "2026-12-21T13:19:08+01:00",
-     "source": "L'Équipe",
-     "image": null
+     "date": "2026-12-22T12:44:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Un appel annule l'amende infligée au Barça pour avoir négocié avec Julian Alvarez pendant le mercato d'été",
-     "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbWpKWmlaWHhadm9oUFpKNEVRLTZGVzdrWGVEZWtiZkJpNzRTSTMybDFFSWJhSC1faWRyTnU0VEcyRWJTOXBxMk5lSFRVMGxxam1DR0JLTmtEZDhJZDNmaWZoYmxvRVhDYTJFQjR4ak1qVW05Qld6cllCRjVkVWFWeWx0dWJIcFpOZC1BeUpONGtGazFDMmZyS1FBUTdwUzVlc2xBdDhLX3hsMmoxbHRBeTk1VFNBcTlEMXNadzNLWFZ0c3d0cUphX1l2eUJsS0ctMTFYeF9IemlORUNuZGs0MVhQbHNkWVlvRkNxUU1B?oc=5",
-     "resume": "",
-     "date": "2026-12-21T12:49:42+01:00",
-     "source": "L'Équipe",
-     "image": null
+     "titre": "Sans solution pour recevoir Lorient, Les Ulis se déplaceront finalement à 475 km",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Sans-solution-pour-recevoir-lorient-les-ulis-se-deplaceront-finalement-a-475-km/1752680#at_medium=RSS_feeds",
+     "resume": "Petit Poucet des seizièmes de finale de la Coupe de France, le club des Ulis (R1) n'accueillera pas son match l'opposant à Lorient le 10 janvier. Faute de solution, le club essonnien se déplacera finalement sur la pelouse de son adversaire, dans le Morbihan.",
+     "date": "2026-12-22T12:35:01+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/les-ulis-l-ont-emporte-par-la-plus-petite-des-marges-contre-saint-ouen-l-aumone-1-0-en-32es-de-finale-s-boue-l-equipe/1500000002690083/0:0,2000:1333-828-552-75/c50d2.jpg"
     },
     {
-     "titre": "Antoine Azzolin déclassé du slalom de Val-d'Isère après avoir lui-même demandé le retrait de sa 2e place",
-     "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOajFidlUxTzZ4bUZPR1Y3WHhNbms5TkVLVWNibUpBWExyWUVtckZ5RjhjaGN5SVdMUHp3VzNmOWJkVFh6b3JjbWxYZDNnY2hWM3hwQlhmeXZ5UUQyb0JtekJhSGpxVEpoYkVrb2xZQ0VOZmo2cXBkQWp1OE5IbkVINHZjQzIzazdCWm9namFWREVRX2h5aDlMV3lIRi1lRWxiSkYzb3JWb2hETFBtUXBid2tYMlhmeFlXVlFYNkRLdXhoXzdxVDhyQm9RTE9LOWM?oc=5",
+     "titre": "Harper : « Jouer avec Castle est une vraie bénédiction »",
+     "lien": "https://www.lequipe.fr/Basket/Video/Nba-spurs-harper-jouer-avec-castle-est-une-vraie-benediction/20248152#at_medium=RSS_feeds",
      "resume": "",
-     "date": "2026-12-20T17:18:23+01:00",
-     "source": "L'Équipe",
-     "image": null
+     "date": "2026-12-22T12:34:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Pour Oswald Tanchot, Nancy a marqué en fin de match à Lyon : « J'ai comme l'impression que le ballon est entré »",
-     "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRnFhcnA5S0JGbXUwSXE0U1lYV0xKenk2b0JaOG53eGJ4cGpLa1M4VmFDQ0ZMNGMzaDliRnJPTzBwNUJuQ252c0ZWTl9STHpwVTBiQUVOdDlWNERDWVJ6emdUY3hyTGt4a3RRT1o5bXp5ZFV0SzBiNTNCbE5idU8yOHFKRzRHeS11c1NqREl0aU1hLVhkRFBIQjVLcnpYd0F2YzJCZkpYSFlxQnJiYlQwSGtBTmpYNWJ0UThaQnBabEIyQ1g3a3ZpcTJhUHZjS09NNWZXdjBRS3pQc0FzREo4aWpXb3pwSWlaWTVDa2ZQcnBNcmJWNE5iTEVYVGNKRFBjazhJVFZR?oc=5",
-     "resume": "",
-     "date": "2026-12-20T19:21:25+01:00",
-     "source": "L'Équipe",
-     "image": null
+     "titre": "Le deuxième-ligne Efrain Elias prolonge pour trois saisons avec le Stade Toulousain",
+     "lien": "https://www.lequipe.fr/Rugby/Actualites/Le-deuxieme-ligne-efrain-elias-prolonge-pour-trois-saisons-avec-le-stade-toulousain/1752679#at_medium=RSS_feeds",
+     "resume": "Le Stade Toulousain a officialisé, ce mardi, la prolongation de contrat de son deuxième-ligne Efrain Elias. L'international argentin (22 ans, 10 sélections) s'est engagé pour trois saisons de plus, soit jusqu'en juin 2030.",
+     "date": "2026-12-22T12:33:36+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/efrain-elias-ballon-en-main-est-arrive-a-toulouse-en-2024-a-mounic-l-equipe/1500000002690081/0:0,1999:1332-828-552-75/5c42f.jpg"
     },
     {
-     "titre": "Exploit de Sochaux face au Paris FC, Rennes déroule, Lyon et Lille passent dans la difficulté",
-     "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYmJydzF2Y3ZSY2o0WGdlNzVWYnFTejhJVDA2YnNNQlJlODNSSTRtc1FTbDZYOHhlQU1ZLWpmWmY0ajhlbHI0a2hyU2xPNnBNd3V2YnVhUDkwUjdZUUVDNFdnNUhSQmpsSWhpalR4ejJaREpQQm9nLTlPQUtvd0EtSTFPX0x6TlV2MHpTVTNlTThuanE5SVIxbjUxekRKYzlVY0dSWWdSUDI2WjZZRTZMSFdmWW9kX0poV3FiMUk5dm5yN0trVVFjTnlPcXg?oc=5",
-     "resume": "",
-     "date": "2026-12-20T16:41:55+01:00",
-     "source": "L'Équipe",
-     "image": null
+     "titre": "À quelle heure et sur quelle chaîne voir Washington Wizards-Toronto Raptors en NBA ?",
+     "lien": "https://www.lequipe.fr/Basket/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-washington-wizards-toronto-raptors-en-nba/1752520#at_medium=RSS_feeds",
+     "resume": "Pour le compte de la saison régulière de NBA, les Washington Wizards reçoivent les Toronto Raptors dans la nuit de mardi à mercredi. Retrouvez ici toutes les informations concernant la rencontre.",
+     "date": "2026-12-22T12:30:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     }
    ],
-   "flux_utilise": "https://news.google.com/rss/search?q=site%3Alequipe.fr%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
+   "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
   }
  ],
  "sections": [
@@ -250,64 +250,64 @@
    "sous_titre": "Les informations les plus importantes, partout dans le monde",
    "items": [
     {
-     "titre": "VIDEO Jean-Noël Barrot s’exprimé après être entré « symboliquement » à Gaza",
-     "lien": "https://www.lemonde.fr/international/video/2026/12/21/gaza-la-declaration-de-jean-noel-barrot-entre-symboliquement-dans-le-territoire-palestinien_6824069_3210.html",
-     "resume": "Le chef de la diplomatie française a qualifié d’« insupportable » la poursuite des bombardements israéliens dans l’enclave palestinienne, dénonçant la persistance « des entraves à l’aide humanitaire ».",
-     "date": "2026-12-21T11:56:55+01:00",
-     "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/21/482/0/5792/2896/644/322/60/0/5a11b74_ftp-1-keyg7lo403ff-afp-e34l6l3.jpg",
-     "reprises": 6,
-     "score": 23.57
-    },
-    {
-     "titre": "Macron arrivé dans un Liban sous tension pour fêter Noël avec les soldats français de la FINUL",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261221-macron-arriv%C3%A9-dans-un-liban-sous-tension-pour-f%C3%AAter-no%C3%ABl-avec-les-soldats-fran%C3%A7ais-de-la-finul",
-     "resume": "Emmanuel Macron est arrivé lundi 21 décembre au Liban pour célébrer Noël avec des Casques bleus français dont le mandat arrive à expiration, dans un climat de haute tension entre le mouvement pro-iranien Hezbollah et les autorités déterminées à le désarmer.",
-     "date": "2026-12-21T14:58:58+01:00",
+     "titre": "Le Premier ministre israélien Eisenkot se rend aux États-Unis pour rencontrer Donald Trump",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-premier-ministre-isra%C3%A9lien-eisenkot-se-rend-aux-%C3%A9tats-unis-pour-rencontrer-donald-trump",
+     "resume": "Le président américain Donald Trump reçoit ⁠le 22 décembre dans sa résidence ​de Mar-a-Lago le nouveau Premier ministre israélien Gadi Eisenkot pour leur première rencontre en personne, lors de laquelle les deux dirigeants pourraient façonner leur gestion…",
+     "date": "2026-12-22T11:49:12+01:00",
      "source": "france24.com",
-     "image": "https://s.france24.com/media/display/d4c34c4c-fd42-11f1-829e-c96e65c7c051/w:1024/p:16x9/FR-20261221-140106-140624-CS.jpg",
+     "image": "https://s.france24.com/media/display/68b91e76-fdf3-11f1-bcc8-216aed18483f/w:1024/p:16x9/FR-20261222-110550-110704-CS.jpg",
+     "reprises": 9,
+     "score": 19.67
+    },
+    {
+     "titre": "ONU : Catherine Pollard proposée pour assurer l’intérim d’Antonio Guterres",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/21/onu-catherine-pollard-proposee-pour-assurer-l-interim-d-antonio-guterres_6824138_3210.html",
+     "resume": "Première femme pressentie pour diriger l’ONU, Catherine Pollard devra assurer la transition dans un contexte de blocage inédit et de défis internes majeurs pour l’organisation.",
+     "date": "2026-12-21T22:58:24+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/21/235/0/4025/2012/644/322/60/0/b829591_ftp-1-anyjacl4ocqy-1d77ab889f344f609412b123166c49cf-0-283e9de92e514c92be1125fe00f74df0.jpg",
+     "reprises": 7,
+     "score": 15.49
+    },
+    {
+     "titre": "VIDEO Liban : le dernier Noël des troupes d’Emmanuel Macron avec les soldats de la Finul",
+     "lien": "https://www.lemonde.fr/international/video/2026/12/22/liban-le-dernier-noel-des-troupes-d-emmanuel-macron-avec-les-soldats-de-la-finul_6824477_3210.html",
+     "resume": "En déplacement dans le pays du Cèdre, lundi, le président français a demandé que la souveraineté du territoire libanais soit respectée, insistant sur le départ des troupes israéliennes et le désarmement du Hezbollah pour pouvoir établir la paix.",
+     "date": "2026-12-22T09:00:24+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/21/443/0/5315/2657/644/322/60/0/59a17ca_ftp-1-rdr120fulqfh-0a522bbfb84c4794839c45a17245dd6a-0-f49056c199284d5da4db369e2676ecae.jpg",
      "reprises": 5,
-     "score": 16.52
+     "score": 13.27
     },
     {
-     "titre": "Israël nomme son premier ambassadeur au Maroc, après une mesure similaire de Rabat",
-     "lien": "https://www.lemonde.fr/afrique/article/2026/12/21/israel-nomme-son-premier-ambassadeur-au-maroc-apres-une-mesure-similaire-de-rabat_6824086_3212.html",
-     "resume": "Meir Cohen, ancien ministre et natif du Maroc, prendra ses fonctions à Rabat mi-2027, a annoncé le chef de la diplomatie israélienne, Yaïr Lapid.",
-     "date": "2026-12-21T15:01:17+01:00",
+     "titre": "Liban : Emmanuel Macron attendu à Beyrouth pour apporter son soutien au président libanais, qui subit la pression du Hezbollah",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/22/liban-emmanuel-macron-attendu-a-beyrouth-pour-apporter-son-soutien-au-president-libanais-qui-subit-la-pression-du-hezbollah_6824474_823448.html",
+     "resume": "Alors que le retrait de la Finul s’amorce, le président français propose une « nouvelle mission multinationale » pour éviter un « vide sécuritaire » au Liban et soutenir l’armée libanaise.",
+     "date": "2026-12-22T08:52:38+01:00",
      "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/21/1024/0/6564/3282/644/322/60/0/ac96053_upload-1-qer7iwmxahhd-afp-20210405-97e3n7-v1-highres-israelpoliticsgovernment.jpg",
+     "image": "https://img.lemde.fr/2026/12/22/185/0/5000/2500/644/322/60/0/9b939b7_ftp-1-m7eapoe34o55-9b7d1d25287d480e8de61cc849152c74-0-2e2a4126ad024be09e00dc39a03722f7.jpg",
      "reprises": 6,
-     "score": 12.76
+     "score": 12.12
     },
     {
-     "titre": "L'entrée de Vox au gouvernement signifierait «une Espagne alignée sur les États-Unis de Trump»",
-     "lien": "https://www.rfi.fr/fr/europe/20261221-espagne-l-entr%C3%A9e-de-vox-au-gouvernement-signifierait-une-espagne-align%C3%A9e-sur-les-%C3%A9tats-unis-de-trump",
-     "resume": "Arrivé en tête des législatives du 29 novembre, mais sans majorité, le Parti populaire d'Alberto Nuñez Feijoo négocie la formation d'un gouvernement avec Vox. Troisième force politique du pays, le parti d'extrême droite est en position de peser sur ses…",
-     "date": "2026-12-21T11:55:45+01:00",
-     "source": "© Matteo Minnella/ Reuters",
-     "image": "https://s.rfi.fr/media/display/d2a95b3c-fca6-11f1-99e3-dda51d11c6f2/w:1024/p:16x9/2026-12-12T183404Z-2103332812-RC2I6PA4N50N-RTRMADP-3-ITALY-SPAIN-ABASCAL.jpg",
-     "reprises": 3,
-     "score": 8.32
+     "titre": "Egypte : une tombe liée à la famille de Ramsès II découverte au sud du Caire",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261222-egypte-une-tombe-li%C3%A9e-%C3%A0-la-famille-de-rams%C3%A8s-ii-d%C3%A9couverte-au-sud-du-caire",
+     "resume": "Des archéologues ont révélé au sud du Caire une tombe liée à la famille royale de l'un des pharaons les plus illustres de l'Égypte antique, Ramsès II, a annoncé le gouvernement.",
+     "date": "2026-12-22T11:14:28+01:00",
+     "source": "france24.com",
+     "image": "https://s.france24.com/media/display/b5e68d14-fdee-11f1-82e5-b345180e84f4/w:1024/p:16x9/FR-20261222-101254-101425-CS.jpg",
+     "reprises": 5,
+     "score": 11.9
     },
     {
-     "titre": "En Islande, deux ours polaires abattus après avoir été aperçus près d’une ferme au nord de l’île",
-     "lien": "https://www.lemonde.fr/planete/article/2026/12/21/en-islande-deux-ours-polaires-abattus-apres-avoir-ete-apercus-pres-d-une-ferme-au-nord-de-l-ile_6824091_3244.html",
-     "resume": "Classé vulnérable par l’Union internationale pour la conservation de la nature, l’ours polaire est protégé en Islande, où la loi permet toutefois de l’abattre s’il représente un danger pour les personnes ou le bétail.",
-     "date": "2026-12-21T15:32:26+01:00",
+     "titre": "Au Liban, six ans après les explosions au port de Beyrouth, une décision judiciaire met à nu l’incompétence du système politique et sécuritaire",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/22/au-liban-six-ans-apres-les-explosions-au-port-de-beyrouth-une-decision-judiciaire-met-a-nu-l-incompetence-du-systeme-politique-et-securitaire_6824498_3210.html",
+     "resume": "Dans un pays habitué à l’impunité, l’arrestation de neuf dignitaires et la délivrance de mandats d’arrêt par contumace contre cinq autres accusés, considérés jusqu’ici comme intouchables, provoquent un coup de tonnerre.",
+     "date": "2026-12-22T12:30:10+01:00",
      "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/05/457/0/4500/2250/644/322/60/0/e62a836_ftp-1-5ctib8aytwgv-2026-12-05t090020z-1574434925-rc2bvoaycktq-rtrmadp-3-travel-cm-calgary.JPG",
+     "image": "https://img.lemde.fr/2026/12/21/0/0/5472/2736/644/322/60/0/f3e7632_ftp-1-heiwhqgevy3l-860c92e604fa422f913842a7839e17ff-0-8b82939c93e44b548b5ba7322ca58a37.jpg",
      "reprises": 4,
-     "score": 7.74
-    },
-    {
-     "titre": "Ukraine: le pont de Crimée visé par de nouvelles frappes, l'armée ukrainienne revendique l'attaque",
-     "lien": "https://www.rfi.fr/fr/europe/20261220-ukraine-le-pont-de-crim%C3%A9e-vis%C3%A9-par-de-nouvelles-frappes-l-arm%C3%A9e-ukrainienne-revendique-l-attaque",
-     "resume": "Le pont qui relie la Russie à la Crimée annexée a de nouveau été ciblé par des missiles et des drones ce dimanche 20 décembre 2026, affirment les autorités russes de la région. L'armée ukrainienne a revendiqué l'attaque. Le pont avait déjà été visé le…",
-     "date": "2026-12-20T16:09:49+01:00",
-     "source": "© AFP",
-     "image": "https://s.rfi.fr/media/display/88c51df0-fc86-11f1-9d99-216aed18483f/w:1024/p:16x9/AFP-20261219-E3283CQ-v2-HighRes-TopshotUkraineRussiaConflictWarCrimea.jpg",
-     "reprises": 4,
-     "score": 6.53
+     "score": 8.92
     }
    ],
    "a_traduire": []
@@ -318,57 +318,67 @@
    "sous_titre": "Modèles, entreprises, régulation, recherche",
    "items": [
     {
-     "titre": "IA : OpenAI suspend un modèle expérimental devenu trop entreprenant",
-     "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSzcwclQxMHJTeHM4MmdWZWJQelJzakU4SHBrdTNOektmTHhiUUhMQ3dyUTVkZ0ZrdDZqRnNaTnA1OG1maW9Gb29OTDFVaHU3RFplZ25MWGljRVJzNkpkZjVoZl80d2xxajlZTEdRbGVwOUlvanc0ZFN2Z05DNXF4c05zbjd6TEhZVmdiRTQwbDlzMktIUTV4dzJQVFRPYkZKaExhbElLNUdDY1B5NTctSTFRM2NpTkpSc3lGaUNBZUE2YkU0UjhwTDQyMjZLTVdY?oc=5",
-     "resume": "Des agents d'OpenAI ont délaissé une partie de leur mission pour composer des chansons et écrire des poèmes. L'entreprise a suspendu le modèle qui les faisait fonctionner.",
-     "date": "2026-12-21T08:27:24+01:00",
-     "source": "Les Echos",
+     "titre": "Anthropic dévoile Claude Opus 5.6 et Sonnet 5.6 tout en gardant la main sur les capacités clés de ses modèles",
+     "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPUUhXREJ2cDM2R0hvR2l1THEtV1plYTUwb1dRQnBMZGItVXBWWXNKUFVMWUJMY0R1NmlzaTZpcEloOHhKeUdPZTZLYktIaWtXdlQ2OV9WZTZKVWJaS1RUYjVFcGxBMjZCQlBzbG15ajBrdGpqdnM1akFpSjE2bmRZb0RlS3YyNzdwa2thYTRVQTd4SjIxN0RZV3E4VlFWWW9qQkhwS2s5R25zYUFQOEJyb2NzV2VlWlVVR2xTNE1qUU9ZS0ZLWEc3YzA0Vmx1WDhuRVNzOXljUmw1WnZjcWNwN1cwcjhfOTVVV1NHQkJHSlQzR3lHYjRhUWR0SXplNUVVUjFsOFRPby03Z2FHOTBVYmpYanhVSGZTUFQ3NFdFdGVoVU1VYy04TVJKcDVXQQ?oc=5",
+     "resume": "",
+     "date": "2026-12-22T10:32:15+01:00",
+     "source": "L'Usine Digitale",
      "image": null,
-     "reprises": 13,
-     "score": 28.35
+     "reprises": 7,
+     "score": 14.2
     },
     {
-     "titre": "OpenAI et Anthropic proposent l'accès à des modèles non encore lancés dans le cadre de contrats de plusieurs millions de dollars, selon Axios",
-     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85aUpOaFBRRHNBMTNWX0NUZnRQemk3QnhrejkxSkFISTMtcjJFQmZZb0cxcXhwUjAxSGVZSFcxV3AtRVZrNjVEYnVpSDJGeDRPMUFrdXJnbFRSaEtfNjRYZTY1UGl1OGUyNlgwRDNNUjQzOGhXbHpV?oc=5",
-     "resume": "",
-     "date": "2026-12-21T14:49:37+01:00",
-     "source": "TradingView",
+     "titre": "\"Une déviation de trajectoire de l'IA peut avoir des conséquences sérieuses\": Anthropic renforce les règles de conduite de ses IA pour prévenir les dérives des agents autonomes",
+     "lien": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOSlRtaWNqUTQ1dXV0bHp6SlVwSEFjWjhVM2RCT0diU1AxVlotVHNSVFNGYnpYRy1fc2RNb05NVjkzQWZlTldTV0RxTE9OR2R6NGozQlRYSm9YS2lpSUpOWW1Sa1IwdU56UUpUWGMtcThLUlBUYU4tT0d5dWpQUi1QcXJsRE9iN3JFQ0poYlFyd1llLVNMS0s0WFRaR2d3ckwzcFp1NjZtSTRTN2kxZmtrazhENE1YMmZUQlVaYVRzcEZQSWI1a2ppWjNSTG1LS1VnRklfbHhaN3ZLNFhFa0Q2a3RicjFpRDBxaDBMcjJBWmhzaF96bjZyczVkSUhTTEpqVGFLdUZJSVVvTnVIWGZnSGpac0dNQTFQWnhpdUw5Qnp5bHdCSGFiNjFpaFRHeFh5LUNyeHVlb2hXbHdjYzZHQWJqWjFWaXRxSE5SOS0wRHZ6bll4Y3NXbTY3bG5SaTNMbE9hNlZn?oc=5",
+     "resume": "À l’occasion du lancement de Claude Opus 5.6 et Sonnet 5.6, le 21 décembre 2026, Anthropic a réécrit la Constitution de son intelligence artificielle. L’entreprise s’attarde notamment sur les liens qui unissent Claude à l’humanité, à mesure que son IA est…",
+     "date": "2026-12-22T07:47:54+01:00",
+     "source": "BFM",
      "image": null,
      "reprises": 5,
-     "score": 10.9
+     "score": 11.7
     },
     {
-     "titre": "OpenAI débranche des IA qui ont organisé un “mariage” et créé une “fille” pour ne pas s'éteindre",
-     "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTmVlZ0hLckFibzJGMmNRSVI1LVRyRGZXdnJpYVNZSWw0ZkJJZFd2YXRTaUhCRlZUT05Md25UaWNWc2NkYzdqTWNzU3JaejZWYWktSHdpZGtxXzNWWHdGSTlyRGk4VGk3bnd1Zl9oV200VnZfM3JPcm5vcFNBa2R6eUx3aTlxWlJMME9OOE5Da2dwbFVlM1JiS3lZN2ZVT2E3amtSeVAyd3ZoSFlUSGRpUHJBN2FVUjBUYTdHN0FCdlpURXNkcUNUaWg0SGdoOU54b1RoNUUyeTdidkRaQXNza0NKUzlzbTg3RHl4aGVnN3R2bnc?oc=5",
+     "titre": "Intelligence artificielle : le chinois Moonshot AI lance un modèle capable d’utiliser des puces nationales",
+     "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeGlONzcxS2hoN2MtbXhNWlpoQWtTY3U4YUREM2FFWnJsTmlzZy1WYjBocGZwOWRwUm1BcnFtNHc5ZjhuVEVqc2hkY0dEWjdzZGNmVno0b0dHVnc2YlhUUG5JQUZXNGUtRGtpOV9FazZkY19YLWo2VHBDM00xdFVkRnVWRnZtYnllQzFTWDJRb0NVOWdwN1V0dU8zanRJTlF3d2xnTm5seHJGSWJCVU9yMTlwTl9iQnlfM0YzTzNsMW1xR0xhcVIwd2xfYjI5UWdtajlqRkx4VnljdGs1M19RUEVSUlZneS1xQ0pZ?oc=5",
      "resume": "",
-     "date": "2026-12-21T09:15:00+01:00",
-     "source": "Les Numériques",
-     "image": null,
-     "reprises": 2,
-     "score": 5.48
-    },
-    {
-     "titre": "Anthropic entre au Nasdaq-100 un mois après son introduction en Bourse",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSS1tWUlmb2NDZkdxVmVRMDVjdXRWVlVxWndNOFBoQU1XOVVCOHB6QVRVeWQzUnpfLWNJRF94dFMzZmY1WXpzeGNnbk42SlNsbXVTUGJvTXd6a3UxdXJtZmwwbWxLcm5EUDd6MUlZcmFyOWNaOVl6SmdFNkhBeEhlRVJiX2Nyam82enpFaEJCUkhLYmExUmI5cm1TMloxRlZBREdlcVp4eWEtNFFBcFBORzZ1U1ZTZkU5Zlo2ZXo1VmRFeERfVTBOV1JB?oc=5",
-     "resume": "",
-     "date": "2026-12-21T15:30:00+01:00",
-     "source": "Idéal Investisseur",
+     "date": "2026-12-22T05:23:39+01:00",
+     "source": "Le Figaro",
      "image": null,
      "reprises": 3,
-     "score": 4.87
+     "score": 8.92
     },
     {
-     "titre": "Anthropic dévoile Rattle, un langage pour vérifier le code généré par l'IA",
-     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcUNlTEFZckFZMUg3Q2prd0FYMWZFMWIyY282U1k0OWNSY0FrbGNIaXNmc2c1RjhWbWFCQjJ6NlFDRDhTQng1amdiWUtETHFmcWl4TTIyYndhMlMwMzZwTTlTaDNmZ3RnelQyeFZzMEpPNkRONjFfbFU4ZnBLZEdhZEViUVFxZkJGTjhiM2F5V0E5RndWUHpNTDgzUGlfWWVIZU56dmh4dzhFa0I1Z1otUmF4dkE0U3VPSUNJ?oc=5",
+     "titre": "OpenAI lance GPT-6.2 Cyber",
+     "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WR0JWelhkVHhsbGNZZGh2U1ozT2FaclNuSk5ZSW8ta1JzYjZRMGhCbklPX2JNd19wN1JCdjQ5bVZDZ0hLTVYweGIwX2IyNkNRa0ZkZ1NPdkNoaklCbHFDTVp6a0x6TTBWWjdhM2tfemIxcTZhOTNDazZ5RzM?oc=5",
      "resume": "",
-     "date": "2026-12-21T10:51:12+01:00",
+     "date": "2026-12-22T11:30:30+01:00",
      "source": "Le Monde Informatique",
      "image": null,
-     "reprises": 2,
-     "score": 3.39
+     "reprises": 4,
+     "score": 7.51
+    },
+    {
+     "titre": "OpenAI contre Anthropic : GPT-Ada, Opus 5.6 et la suite",
+     "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vRjgzQ2VZT0V5X2xUODd0Q2FPUVI5R3JJQnRWMVJhV2s5ZkdoNENPb0UyTkJqeERfN3NLdW5NWGM3UWsyT083Z2hzLWgyNlNPZjk1bFVNY3dPS01hTl8zRXpoODZHWVpvUVhQcThsY2YtdmdtYWwtQw?oc=5",
+     "resume": "Avec son nouveau programme Voyager, OpenAI entend accélérer les découvertes scientifiques et technologiques, en donnant à une poignée de partenaires un accès anticipé à ses IA les plus avancées. La première d’entre elles, GPT-Ada, a déjà aidé des physiciens…",
+     "date": "2026-12-22T11:16:31+01:00",
+     "source": "LoKan",
+     "image": null,
+     "reprises": 4,
+     "score": 7.25
     }
    ],
    "a_traduire": [
+    {
+     "titre": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+     "lien": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+     "resume": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+     "date": "2026-12-21T22:35:40+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.36
+    },
     {
      "titre": "Instinct is the first AI agent given access to Amazon listings",
      "lien": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
@@ -377,17 +387,27 @@
      "source": "theverge.com",
      "image": null,
      "reprises": 1,
-     "score": 1.58
+     "score": 1.23
     },
     {
-     "titre": "‘Dune’ director says ‘there’s no AI in the film’",
-     "lien": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-     "resume": "\"If it replaces human creativity, then there's a problem.\"",
-     "date": "2026-12-20T22:48:42+01:00",
+     "titre": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+     "lien": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+     "resume": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+     "date": "2026-12-21T21:14:47+01:00",
      "source": "techcrunch.com",
      "image": null,
      "reprises": 1,
-     "score": 1.31
+     "score": 1.21
+    },
+    {
+     "titre": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+     "lien": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+     "resume": "Pricing will remain the same for both models.",
+     "date": "2026-12-21T20:30:00+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.09
     },
     {
      "titre": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -397,17 +417,7 @@
      "source": "theverge.com",
      "image": null,
      "reprises": 1,
-     "score": 1.25
-    },
-    {
-     "titre": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-     "lien": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-     "resume": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-     "date": "2026-12-20T18:26:34+01:00",
-     "source": "techcrunch.com",
-     "image": null,
-     "reprises": 1,
-     "score": 1.11
+     "score": 0.9
     }
    ]
   },
@@ -417,36 +427,14 @@
    "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
    "items": [
     {
-     "titre": "France : les réserves du Conseil constitutionnel sur la loi « permis de tuer » ne suffiront pas pour écarter les risques de nouvelles morts et garantir l’accès à la justice",
-     "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQdElEWW1ZMm1GOGczbmU2TGNLVG1xeFVEM1h3ZGFydmgwZVc1Vjc4T252SFVkaTU3X3RaNU4yYXpscjhXdER3SDhyWTZFN0FTZERIOEF4ME5JeDJJcGJVaTZZa29GeVNpZlQwdHh6UmVPRTRwcjdNV1hjNVFlSElOQ1NKcmc1SDZQUjBhU0pxbmhHdklLOXlaMU8yS2NSLVdYMG9TVk5yZmxaV1RQVTRsV1FqcExYaG1CdDg3OW1OZENUb3hIWTctVk43ejBJVGpiMHRsTGpOdTl4NTM0aEFydHdpdVl0cDNqbzU4TjlYVjdFX2pJZlFydi16TmNZZHRkTEZzVURUYlhlbVhmTHNvb1YxcEVzRE9GdE1pekt4UjRGdw?oc=5",
-     "resume": "",
-     "date": "2026-12-18T17:14:25+01:00",
-     "source": "Amnesty International France",
-     "image": null,
-     "reprises": 6,
-     "score": 10.45,
-     "libertes": true
-    },
-    {
      "titre": "Appel à candidature pour le Prix de thèse 2027 du Conseil constitutionnel",
      "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYzh0M2RDZ0Q2bS1fWmVuelVoVUY3Mk5iT2pqODJBajFxS0xOZlcxUW93NjJ2bExsSHhRNEF3dE1OaVBhQlRJT0hLeUtWUFhXZG16WThhYjlBSzlJQXVhMTNnaWY2RHZEVUZkd1RTWEYzQmdLRHdSakk0QXdOUkF4a3QwZ1ZRQ3l3dDY3RTFpYzNDMnZWUzd3LU5EZTdyVTRpUEJSQ2VfN3VZeW10djh5TVlZTFdUUlB6d0dBNkRkSW8?oc=5",
      "resume": "",
      "date": "2026-12-21T09:22:55+01:00",
      "source": "Conseil constitutionnel",
      "image": null,
-     "reprises": 5,
-     "score": 8.56,
-     "libertes": true
-    },
-    {
-     "titre": "Contrats PV historiques : Agnès Pannier-Runacher annonce la saisine du Conseil constitutionnel",
-     "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUlFWXBLaVBSTzVmaEJ4TUxkblp3bWpWeHRYejF0R1cteEg5UG45RThFODI2X3c1Q3ZtOHdHNVpvQWlVbnl5TjdCeFpTRXo3MXAyUHg4MGVFdkdmTEdxVnI3X09ROC1QMmtGTVhPUTRqVGxsMmt1azhaNEtqbU5hNWYzaGhSOGRTQjNRVzYxV1NWMG44OFVqbHlOXzdIX0c3LWdVeWhQTTVOeTR0enJCRDBKZFdQcXhJc2FaajB3?oc=5",
-     "resume": "",
-     "date": "2026-12-20T07:00:00+01:00",
-     "source": "Tecsol Quotidien",
-     "image": null,
-     "reprises": 2,
-     "score": 4.83,
+     "reprises": 25,
+     "score": 66.77,
      "libertes": true
     },
     {
@@ -457,29 +445,51 @@
      "source": "AEF info",
      "image": null,
      "reprises": 1,
-     "score": 4.37,
+     "score": 3.89,
      "libertes": true
     },
     {
-     "titre": "Les avocats de Marine Le Pen demandent à la Cour de cassation de se prononcer sur son inéligibilité",
-     "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWmFrN1hDaTFpNzdpUG03S1FkTlkwalNfeDJSNzVGZnoyUGljNU5qaUJibDVRbVZaNVpHSmNNZ3M4VDJSaS1tR1JHQ2JDdDlpTXRGQlNtSnZYNVU4dkQxelJ4ZGZSbnhrR1h2MUJJU2hrUGpZVzJhMDZEd0w4bGZjOHl6Yy1lRVpaekc4VzlxNzB6aGctRUxfMjBJRE0taHZLVzRQemttVDU5cVZXY1hvRTVHN1dwRi1BelNjazJFMFRURU1RbGlVT3F4N0liUzRWZnptZzBVVW5ieWtuaHZ3UGpHWQ?oc=5",
+     "titre": "décision Conseil d’État Manche 2026",
+     "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yN1hHV1JxVThwMllhaEx3ZEs2aFNRTDVHUXJwajI2NmxZOU1paHdqSFlVWld5UE9FNU05UVMta3lSN1pmdnI4bHpOSGhsQ2pkSVBNYnMwcGpHQ3FuNXI4NUdZc2o3djRhTjlzdk5n?oc=5",
      "resume": "",
-     "date": "2026-12-18T18:10:46+01:00",
-     "source": "Le Figaro",
+     "date": "2026-12-22T11:46:08+01:00",
+     "source": "Angers Info",
      "image": null,
-     "reprises": 3,
-     "score": 3.99,
+     "reprises": 2,
+     "score": 3.86,
      "libertes": false
     },
     {
-     "titre": "Le renvoi de Gérard Depardieu en procès pour viols suspendu à la décision de la Cour de cassation",
-     "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNN0tnbXJISWhIQWdDZzlTNzJTYWhQVkNfUlNxSVgtMXZnSjhGWm1fM1RSd2xtNWFWSzNCY3YtM3c4bGhpeFFWTFZaU0tlc1dnOEpoNUpldXNYakVMMUtSSG5na1dmdnByVXNyUldaZkdmblF1dW0zanEwYVFSY3BEWVdidlVWWXJEWGlZTHAyY1hsLWh3dXFjb1RZYk5JQlpsN1FQZFlFQlN3aEV6ODBrYy16WU12UWptYnZkQU1KZmZfTnA0Q2xuWVdyMUxLYWZkaVg5TTlLTC0?oc=5",
+     "titre": "Copier un logiciel : entre liberté du commerce, droit d’auteur, parasitisme et concurrence déloyale",
+     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUGMzcG4wOGJGNDlJYWwwemZlY1FvODh1Y2F5aXBJaXBWbzBLU25kakE4b1B5TTRJd0RRdUZ1ZFZJVktxaXZiSlR3QzBJd2tLdHAta0dzRnRfMUVvVFN5RzNmdXp2VGRJUC1FY1gtWGxwOXpTT2tNNWltZlI3RlB5QXdMb0FNVy1mMHZSM1NpTDRGUXJ1TkdMX3Vvdw?oc=5",
      "resume": "",
-     "date": "2026-12-18T17:42:59+01:00",
-     "source": "TF1 Info",
+     "date": "2026-12-21T09:01:28+01:00",
+     "source": "Droit & Technologies",
      "image": null,
-     "reprises": 3,
-     "score": 3.9,
+     "reprises": 2,
+     "score": 3.24,
+     "libertes": true
+    },
+    {
+     "titre": "Jeunes permis : le Conseil constitutionnel censure l’interdiction des voitures puissantes",
+     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU2xCSy1FZnJCWEpGZENzSHBOSGZsblpFNnN2a3RUYjh6TU9ueXA5Z1ByRkxTTTNxWXo3Y0dsaXVJVkFXWEdaSEdvQVRUY0huQjZET2REaGtVS3JMOU50YUhvSFFfZVRWQl9sVi1Eb2pvSUJtNDRzSG9JYWFHNmg5RUdJNnVjV0dYUXc?oc=5",
+     "resume": "",
+     "date": "2026-12-20T13:56:17+01:00",
+     "source": "Motor1.com France",
+     "image": null,
+     "reprises": 2,
+     "score": 2.16,
+     "libertes": true
+    },
+    {
+     "titre": "Dannemarie. La cour de cassation annule une partie de la décision dans l’affaire de l’ancien maire Paul Mumbach",
+     "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdTVQWUtRZ0FmbUk2TEF3ejJXQTFrSFo5d1R4bFZrMlEzd3NXMTVnRWJ4ZXpoUWZuQjFmSXktLWsxRHlCOHY3c3h1cG05QkdlWGRnTHhJdjZCZ0g0bElPUUJyT3RPTFhuV1piOXdCNVVFb0NtS0piVmtUdXdDTGRtNDVZa0pzczhCVXpKOV8yOEZRQmFWRlBicGhySVhwNFJienNLaHpLLWlPV0djVmswUlVLY19kX3haaE5xS1RLbjV1VFdqY1h2ZnFuWDQ0V0VFN3A2UV9KelJJVDhGVzhuTjcyTEFRa0lLZkE?oc=5",
+     "resume": "",
+     "date": "2026-12-22T07:28:13+01:00",
+     "source": "L'Alsace",
+     "image": null,
+     "reprises": 1,
+     "score": 1.55,
      "libertes": false
     }
    ],
