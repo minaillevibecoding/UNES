@@ -1,0 +1,479 @@
+{
+ "date": "2026-12-23",
+ "genere": "2026-12-23T12:48+01:00",
+ "journaux": [
+  {
+   "id": "figaro",
+   "nom": "Le Figaro",
+   "couleur": "#163860",
+   "une": {
+    "fichier": "unes/figaro.jpg",
+    "date": "2026-12-23",
+    "source": "https://static.milibris.com/thumbnail/issue/fdb28fdb-593b-4a02-8e31-99615903cb05/front/catalog-cover-large.jpeg"
+   },
+   "articles": [
+    {
+     "titre": "EN DIRECT - Mort de Clint Eastwood : le monde du cinéma rend hommage au géant d’Hollywood",
+     "lien": "https://www.lefigaro.fr/cinema/en-direct-mort-de-clint-eastwood-le-monde-du-cinema-rend-hommage-au-geant-d-hollywood-20261223",
+     "resume": "L’acteur et réalisateur américain s’est éteint ce mardi à l’âge de 96 ans. Des westerns de Sergio Leone à Million Dollar Baby, en passant par L’Inspecteur Harry, il aura marqué plus de six décennies de cinéma.",
+     "date": "2026-12-23T12:43:56+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/23/d5c53ba22a9235d7b5aade92227f197c280ddd152c4e50807e433d0c69005cc6.jpg"
+    },
+    {
+     "titre": "Clint Eastwood, portrait d’un cinéaste populaire à rebours de l’époque : «Tout le monde est secrètement fatigué du politiquement correct»",
+     "lien": "https://www.lefigaro.fr/culture/clint-eastwood-est-il-facho-portrait-d-un-cineaste-populiste-20241109",
+     "resume": "L’acteur et réalisateur est mort mardi à 96 ans. Une analyse binaire de son œuvre voudrait classer le réalisateur comme un homme de droite qui aurait peu à peu viré à gauche. C'est faire l'impasse sur le caractère populiste de son cinéma. L’analyse…",
+     "date": "2026-12-23T12:43:51+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2994x1684_crop/2024/10/29/a998c981bada419c5a43b04d16b29e498b28876d2d7e005d09440c6fb586ab8f.jpg"
+    },
+    {
+     "titre": "Mort de Clint Eastwood : Gran Torino, Sully, Million Dollar Baby… Classement de ses films les plus regardés à la télévision",
+     "lien": "https://tvmag.lefigaro.fr/programme-tv/actu-tele/mort-de-clint-eastwood-gran-torino-sully-million-dollar-baby-classement-de-ses-films-les-plus-regardes-a-la-television-francaise-20261223",
+     "resume": "Le monde du cinéma est endeuillé par la disparition du cinéaste américain, mardi en Californie à l’âge de 96 ans. Découvrez les longs métrages qui ont réuni le plus de téléspectateurs sur le petit écran en France ces dernières années.",
+     "date": "2026-12-23T12:09:11+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/23/8186e6143313f869598563d0785091bf25fa76878e178dc206a30b57fb6b435c.jpg"
+    },
+    {
+     "titre": "Mort de Clint Eastwood : déprogrammations, rediffusions… Où voir et revoir ses films à la télévision et sur les plateformes",
+     "lien": "https://tvmag.lefigaro.fr/programme-tv/actu-tele/mort-de-clint-eastwood-deprogrammations-rediffusions-ou-voir-et-revoir-ses-films-a-la-television-et-sur-les-plateformes-20261223",
+     "resume": "L’acteur et réalisateur s’est éteint mardi en Californie à l’âge de 96 ans. Il laisse derrière lui une immense filmographie, dont de nombreux chefs-d’œuvre. Arte, TF1 et Paris Première bouleversent leur grille pour lui rendre hommage.",
+     "date": "2026-12-23T12:19:13+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/23/f6aa2c70d79ef8c643e69f01b9f252aff6f8681608f8b85fce0aa29bf7eb2afa.jpg"
+    },
+    {
+     "titre": "Mort de Clint Eastwood : la presse mondiale salue le règne de plus «d’un demi-siècle d’une légende hollywoodienne»",
+     "lien": "https://www.lefigaro.fr/culture/mort-de-clint-eastwood-la-presse-mondiale-salue-le-regne-de-plus-d-un-demi-siecle-d-une-legende-hollywoodienne-20261223",
+     "resume": "REVUE DE PRESSE - L’acteur et réalisateur américain est mort mardi 22 décembre en Californie à l’âge de 96 ans. Multirécompensé, il laisse derrière lui une œuvre considérable, des westerns de Sergio Leone à Million Dollar Baby.",
+     "date": "2026-12-23T10:57:51+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1999_crop/2026/12/23/b657d200745d08ea8eb81d9995cc520c6f29d82b32b146ae0f7a437408716ead.jpg"
+    },
+    {
+     "titre": "Présidentielle 2027 : David Lisnard dénonce «ceux qui, désormais regardent vers moi et perdent leur temps à émettre des réserves»",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-denonce-ceux-qui-desormais-regardent-vers-moi-et-perdent-leur-temps-a-emettre-des-reserves-20261223",
+     "resume": "«Je ne laisserai jamais dire que ceux qui ont travaillé avec Emmanuel Macron sont radioactifs», a assuré Bruno Le Maire auprès du Figaro.",
+     "date": "2026-12-23T10:27:21+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/23/6a75473eb260341b009fd1e2b877cfe1e4c9267437a7dfdd79ce630831f89bf9.JPG"
+    }
+   ],
+   "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+  },
+  {
+   "id": "monde",
+   "nom": "Le Monde",
+   "couleur": "#111111",
+   "une": null,
+   "articles": [
+    {
+     "titre": "EN DIRECT, mort de Clint Eastwood : « C’était un loup solitaire, mais il avait un langage commun avec ses acteurs et son équipe », déclare Steven Spielberg",
+     "lien": "https://www.lemonde.fr/culture/live/2026/12/23/en-direct-mort-de-clint-eastwood-hilary-swank-l-actrice-de-million-dollar-baby-salue-la-bienveillance-l-humilite-et-la-grace-discrete-du-geant-d-hollywood_6824844_3246.html",
+     "resume": "L’acteur et cinéaste américain, connu pour ses rôles de cow-boy, de flic brutal ou de vieillard faussement misanthrope, est mort mardi 22 décembre à l’âge de 96 ans. Il comptait plus d’une centaine de films à son actif, dont certains ont remporté les plus…",
+     "date": "2026-12-23T10:07:22+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/23/1191/0/4724/2362/644/322/60/0/7494725_upload-1-emvm5pmtftfh-1227812552.jpg"
+    },
+    {
+     "titre": "« On l’a changée de lycée à contrecœur, mais les blocus ne finissaient jamais » : ces familles qui font le choix du privé pour leur enfant à la suite du mouvement lycéen",
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/23/on-l-a-changee-de-lycee-a-contrec-ur-mais-les-blocus-ne-finissaient-jamais-ces-familles-qui-font-le-choix-du-prive-pour-leur-enfant-a-la-suite-du-mouvement-lyceen_6824836_3224.html",
+     "resume": "Des parents d’élèves de lycées bloqués ont pris la décision de tenter d’inscrire leur enfant dans un établissement privé pour préserver sa scolarité. Souvent d’accord avec les revendications des élèves, ils disent agir à rebours de leurs idéaux, avec leur «…",
+     "date": "2026-12-23T05:45:03+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/22/287/0/2126/1063/644/322/60/0/2d5c927_upload-1-pl3ojsi6uycs-le-monde.jpg"
+    },
+    {
+     "titre": "A Eilat, sur les traces de Gadi Eisenkot, l’enfant des périphéries d’Israël devenu premier ministre",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/23/a-eilat-sur-les-traces-de-gadi-eisenkot-l-enfant-des-peripheries-d-israel-devenu-premier-ministre_6824806_3210.html",
+     "resume": "Rien ne prédestinait ce fils d’immigrés juifs marocains élevé dans un quartier populaire d’Eilat, dans l’extrême sud d’Israël, à diriger le gouvernement israélien. L’ancien chef d’état-major incarne l’ascension sociale et politique des Mizrahis, longtemps…",
+     "date": "2026-12-23T05:15:00+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/22/685/0/5778/2889/644/322/60/0/f6d87d2_upload-1-2ietj2pgdzir-ll-eilat-eisenkot-55.jpg"
+    },
+    {
+     "titre": "Edouard Philippe, rattrapé par un conflit social au Havre, tente de reprendre la main",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/23/edouard-philippe-rattrappe-par-un-conflit-social-au-havre-tente-de-reprendre-la-main_6824851_823448.html",
+     "resume": "Le candidat Horizons à l’élection présidentielle avait confié à ses équipes la gestion de la grève des fonctionnaires territoriaux, qui réclament une augmentation des salaires depuis plus d’un mois et ont cessé la collecte des ordures pendant dix jours. Il a…",
+     "date": "2026-12-23T09:25:15+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/11/25/666/0/8000/4000/644/322/60/0/dc22bed_upload-1-rtqe1spjuvhf-jmug261125055.jpg"
+    },
+    {
+     "titre": "Les sangliers prolifèrent et ravagent les cultures, semant la discorde entre agriculteurs et chasseurs",
+     "lien": "https://www.lemonde.fr/planete/article/2026/12/23/les-sangliers-proliferent-et-ravagent-les-cultures-semant-la-discorde-entre-agriculteurs-et-chasseurs_6824838_3244.html",
+     "resume": "Au sortir d’un été trop sec et trop chaud pour leurs exploitations, les agriculteurs font face depuis l’automne aux dégâts des sangliers sur leurs parcelles. Les destructions provoquées par cette espèce proliférante sont à la charge de fédérations de chasse…",
+     "date": "2026-12-23T06:00:00+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/22/148/0/5938/2969/644/322/60/0/47de06c_upload-1-coy6u5cqnh4m-maxnewsspecialtwo822264.jpg"
+    },
+    {
+     "titre": "« Roma Elastica » : le crépuscule d’une actrice dans une Rome rétro-futuriste",
+     "lien": "https://www.lemonde.fr/culture/article/2026/12/22/roma-elastica-le-crepuscule-d-une-actrice-dans-une-rome-retro-futuriste_6824553_3246.html",
+     "resume": "Marion Cotillard et Noémie Merlant forment un duo percutant dans ce film sophistiqué et sauvage de Bertrand Mandico.",
+     "date": "2026-12-22T19:00:12+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/16/0/290/3400/1700/644/322/60/0/4bb500f_upload-1-zk2xagdlmrsb-still-4-roma-elastica-2026-atelier-de-production-redibis-film-dugong-films-arte-france-cine-ma-provence-studios-my-unity-production-kinology.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+   "id": "croix",
+   "nom": "La Croix",
+   "couleur": "#c8102e",
+   "une": {
+    "fichier": "unes/croix.jpg",
+    "date": "2026-12-23",
+    "source": "https://img.kiosko.net/2026/12/23/fr/lacroix.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "« Si Versailles m’était filmé » sur France 5 : un écrin magique du cinéma",
+     "lien": "https://www.la-croix.com/culture/si-versailles-m-etait-filme-sur-france-5-un-ecrin-magique-du-cinema-20261223",
+     "resume": "De la galerie des glaces aux jardins, le palais construit par Louis XIV a servi de décor à plus de 130 films, d’une grande diversité de styles. Tour d’horizon avec ce documentaire à voir mercredi 23 décembre à 22 h 40 sur France 5 et sur france.tv.",
+     "date": "2026-12-23T12:31:05+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/23/2620257-tournage-de-la-mini-serie-franklin-dans-la-cour-du.jpg"
+    },
+    {
+     "titre": "Guerre en Ukraine : frappes russes avant la trêve ; Zelensky dénonce la « cruauté insensée » de Moscou",
+     "lien": "https://www.la-croix.com/international/ukraine-russie-jour-1764-point-conflit-ukrainien-poutine-aujourdhui-20261223",
+     "resume": "La Russie a lancé de nombreuses frappes moins de 48 heures avant un cessez-le-feu pour les Noël, privant 330 000 foyers d’électricité. Moscou assure avoir abattu plus de 800 drones ukrainiens. Retrouvez l’actualité de la guerre en Ukraine du mercredi 23…",
+     "date": "2026-12-23T12:29:11+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/23/2620889-des-secouristes-eteignent-un-incendie-apres-une-at.jpg"
+    },
+    {
+     "titre": "Les vitraux de Notre-Dame et le diable",
+     "lien": "https://www.la-croix.com/a-vif/les-vitraux-de-notre-dame-et-le-diable-20261223",
+     "resume": "Alors que des accusations de satanisme ont jailli contre les vitraux de Notre-Dame, Jean de Saint-Cheron se demande s’il faut rire ou pleurer. Il rappelle que l’arme du diable par excellence, c’est le mensonge, la calomnie, qui instille son poison dans les…",
+     "date": "2026-12-23T12:28:57+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/04/21/2415678-jean-de-saint-cheron-ecrivain-et-chroniqueur-pour-.jpeg"
+    },
+    {
+     "titre": "Mort de Maradona : après le verdict, le soulagement de la famille",
+     "lien": "https://www.la-croix.com/international/mort-de-maradona-apres-le-verdict-le-soulagement-de-la-famille-20261223",
+     "resume": "Six professionnels de santé ont été condamnés mardi 22 décembre 2026 pour leur rôle dans la mort de l’idole argentine. La famille est soulagée, la défense annonce un recours.",
+     "date": "2026-12-23T12:28:52+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/23/2621027-dalma-et-giannina-maradona-filles-de-diego-armando.jpg"
+    },
+    {
+     "titre": "« Nous devons changer de logiciel pour dépasser le catéchuménat »",
+     "lien": "https://www.la-croix.com/a-vif/nous-devons-changer-de-logiciel-pour-depasser-le-catechumenat-20261223",
+     "resume": "Baptême, confirmation, eucharistie : et après ? Le père Arnaud Toury s’interroge sur la façon d’accompagner les adultes en quête de foi, bien au-delà de la seule réception des sacrements.",
+     "date": "2026-12-23T12:00:29+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/23/2620905-une-catechumene-a-notre-dame-de-paris-illustration.jpg"
+    },
+    {
+     "titre": "À l’Opéra de Kiev, danser sous les bombes : « Les gens ont besoin d’émotions artistiques »",
+     "lien": "https://www.la-croix.com/international/a-l-opera-de-kiev-danser-sous-les-bombes-les-gens-ont-besoin-demotions-artistiques-20261223",
+     "resume": "En ce cinquième hiver de guerre en Ukraine, l’Opéra de Kiev, deux semaines après une attaque meurtrière, a repris ses représentations, et tente de panser ses plaies. À l’image d’une population qui refuse de plier face à l’agression russe.",
+     "date": "2026-12-23T11:51:55+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/23/2620547-des-citoyennes-ukrainiennes-devant-l-opera-de-kiev.JPG"
+    }
+   ],
+   "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
+  },
+  {
+   "id": "equipe",
+   "nom": "L'Équipe",
+   "couleur": "#e2001a",
+   "une": {
+    "fichier": "unes/equipe.jpg",
+    "date": "2026-12-23",
+    "source": "https://img.kiosko.net/2026/12/23/fr/l_equip.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "À quelle heure et sur quelle chaîne voir Philadelphia 76ers-Houston Rockets en NBA ?",
+     "lien": "https://www.lequipe.fr/Basket/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-philadelphia-76ers-houston-rockets-en-nba/1752652#at_medium=RSS_feeds",
+     "resume": "Pour le compte de la saison régulière de NBA, les 76ers de Philadelphie reçoivent les Rockets de Houston. Retrouvez ici toutes les informations concernant la rencontre.",
+     "date": "2026-12-23T12:20:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Tiger Woods à l'heure du choix pour sa saison 2027",
+     "lien": "https://www.lequipe.fr/Golf/Actualites/Tiger-woods-a-l-heure-du-choix-pour-sa-saison-2027/1752866#at_medium=RSS_feeds",
+     "resume": "Tiger Woods doit indiquer ce mercredi s'il souhaite activer une « exemption » sur le PGA Tour, liée à ses gains en carrière, qui lui garantirait d'y concourir pendant un an sans avoir à remplir les critères sportifs habituellement exigés. Un choix…",
+     "date": "2026-12-23T12:10:15+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "« Il nous laissait jouer au rugby sans interruption » : quand Matt Damon incarnait François Pienaar, capitaine des Boks 1995, dans le film « Invictus » de Clint Eastwood",
+     "lien": "https://www.lequipe.fr/Rugby/Article/Grand-recit--il-nous-laissait-jouer-au-rugby-sans-interruption-quand-matt-damon-incarnait-francois-pienaar-capitaine-des-boks-1995-dans-le-film-invictus-de-clint-eastwood/1752864#at_medium=RSS_feeds",
+     "resume": "Disparu mardi, Clint Eastwood racontait dans « Invictus » comment Nelson Mandela avait misé sur les Springboks pour tenter de souder l'Afrique du Sud autour de la Coupe du monde de rugby 1995. Avant sa sortie, en 2009, « L'Équipe » avait rencontré François…",
+     "date": "2026-12-23T12:00:37+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/francois-pienaar-capitaine-des-springboks-1995-et-matt-damon-qui-l-incarne-dans-invictus-s-moore-alamy-stock-photo-icon-sport/1500000002690544/0:0,2000:1333-828-552-75/730b9.jpg"
+    },
+    {
+     "titre": "Pourquoi il faut regarder « La bascule », notre première série documentaire",
+     "lien": "https://www.lequipe.fr/Football/Video/Documentaire-pourquoi-il-faut-regarder-la-bascule-notre-premiere-serie-documentaire/20248191#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-23T12:00:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "« Le tir arrive » : comment Zaccharie Risacher a pris une nouvelle dimension avec les Dallas Mavericks",
+     "lien": "https://www.lequipe.fr/Basket/Article/-le-tir-arrive-comment-zaccharie-risacher-a-pris-une-nouvelle-dimension-avec-les-dallas-mavericks/1752863#at_medium=RSS_feeds",
+     "resume": "Arrivé l'été dernier à Dallas, Zaccharie Risacher s'était d'abord fait une place par sa défense. Depuis cinq matches, l'ancien numéro un de la Draft 2024 brille aussi en attaque, avec 15,6 points de moyenne à 64 % aux tirs, une éclosion que son entraîneur…",
+     "date": "2026-12-23T11:57:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Et si le vrai héros de « Maman j'ai raté l'avion » n'était pas Macaulay Culkin ?",
+     "lien": "https://www.lequipe.fr/Respire/Va-savoir/Actualites/Et-si-le-vrai-heros-de-maman-j-ai-rate-l-avion-n-etait-pas-macaulay-culkin/1751868#at_medium=RSS_feeds",
+     "resume": "Vous l'avez vu 100 fois et êtes incollable sur le film de Noël culte. Mais saviez-vous que la soeur du héros cachait dans son placard une sacrée collection de médailles et deux billets pour les Jeux Olympiques ?",
+     "date": "2026-12-23T11:54:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/hillary-wolf-saba-en-bas-a-gauche-avec-sa-celebre-famille-de-cinema-notamment-macaulay-culkin-en-haut-a-droite/1500000002679143/0:0,1500:1000-828-552-75/64c98.jpg"
+    }
+   ],
+   "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
+  }
+ ],
+ "sections": [
+  {
+   "id": "monde",
+   "titre": "Actualité principale",
+   "sous_titre": "Les informations les plus importantes, partout dans le monde",
+   "items": [
+    {
+     "titre": "EN DIRECT, guerre en Ukraine : le premier ministre ukrainien dénonce des attaques russes « cyniques et perfides » contre les infrastructures civiles",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-ministre-ukrainien-denonce-des-attaques-russes-cyniques-et-perfides-contre-les-infrastructures-civiles_6823647_3210.html",
+     "resume": "Des bombardements nocturnes russes ont fait au moins dix morts dans le pays, à quelques heures de la trêve de Noël.",
+     "date": "2026-12-23T11:24:57+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/23/306/0/6000/3000/644/322/60/0/2baf8ac_ftp-1-yn9w5lpknxv0-e3b2b5bbc7c2483dbfaefb8d30030597-1-13e7b5001ffe4dd7af4e2da8e86dcf1f.jpg",
+     "reprises": 9,
+     "score": 37.47
+    },
+    {
+     "titre": "Gadi Eisenkot met en garde l’Iran, Donald Trump écarte une reprise de la guerre",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/23/gadi-eisenkot-a-dit-a-donald-trump-que-l-iran-paierait-un-prix-tres-lourd-s-il-utilisait-des-armes-non-conventionnelles_6824857_3210.html",
+     "resume": "Lors de cette visite, qui constituait la première du dirigeant israélien aux Etats-Unis, les deux hommes ont convenu de s’opposer au développement d’armes chimiques par l’Iran.",
+     "date": "2026-12-23T10:05:51+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/23/236/0/5616/2808/644/322/60/0/0f9fcfa_ftp-1-grlaaaubxnaf-42feddebd1584eceb1e54dedecb9bcf9-0-c8a2a52be04244f29e1bf95de44317c4.jpg",
+     "reprises": 6,
+     "score": 28.68
+    },
+    {
+     "titre": "Clint Eastwood, acteur et réalisateur à la carrière hors norme, est mort",
+     "lien": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-acteur-et-realisateur-a-la-carriere-hors-norme-est-mort_6824734_3382.html",
+     "resume": "Le géant du septième art, mort mardi 22 décembre, à l’âge de 96 ans, laisse l’une des œuvres les plus marquantes de l’histoire du cinéma américain. Il fut notamment récompensé pour « Impitoyable » et « Million Dollar Baby », pour lesquels il reçut les Oscars…",
+     "date": "2026-12-23T03:08:32+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/01/12/911/0/2836/1418/644/322/60/0/76c7726_upload-1-zy6dwhopyeb4-clint-eastwood-043.jpg",
+     "reprises": 6,
+     "score": 16.59
+    },
+    {
+     "titre": "Liban : des partisans du Hezbollah bloquent des routes dans Beyrouth, notamment celle menant à l’aéroport",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/23/liban-routes-bloquees-et-fumees-a-beyrouth-la-mobilisation-du-hezbollah-s-intensifie_6824856_3210.html",
+     "resume": "Le Liban s’est engagé à désarmer le mouvement chiite. Le Hezbollah est mobilisé contre la décision du gouvernement de saisir une juridiction pénale spéciale après la saisie d’une demi-tonne d’explosifs lui appartenant.",
+     "date": "2026-12-23T10:05:03+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/23/519/0/6000/3000/644/322/60/0/1173699_ftp-1-umjbyomtirhi-3843fd98f6574757b323d4b28bfc64e7-0-003957716b81482bb543c636c02db309.jpg",
+     "reprises": 6,
+     "score": 12.92
+    },
+    {
+     "titre": "Explosion en Serbie : le bilan passe à 20 morts, la Russie dément toute implication",
+     "lien": "https://www.france24.com/fr/europe/20261222-explosion-en-serbie-le-bilan-passe-%C3%A0-20-morts-la-russie-d%C3%A9ment-toute-implication",
+     "resume": "La déflagration survenue le 12 décembre dans une usine d'explosifs de Baric, en Serbie, a fait 20 morts et environ 1 800 blessés, selon un nouveau bilan du ministère de l'Intérieur mardi. Alors que selon le New York Times, des drones lancés sur ordre du…",
+     "date": "2026-12-22T23:27:51+01:00",
+     "source": "© Aleksa Stankovic, AFP",
+     "image": "https://s.france24.com/media/display/beed0ef4-fd41-11f1-9e32-dda51d11c6f2/w:1024/p:16x9/7f2031deb0b525f6cd182bf27efdbd7299e2dad1.jpg",
+     "reprises": 5,
+     "score": 12.9
+    },
+    {
+     "titre": "Condamnations pour la mort de Diego Maradona : l’impossible justice pour la mort d’un « dieu »",
+     "lien": "https://www.lemonde.fr/sport/article/2026/12/23/condamnations-pour-la-mort-de-diego-maradona-l-impossible-justice-pour-la-mort-d-un-dieu_6824802_3242.html",
+     "resume": "La justice argentine a condamné, mardi, les principaux accusés de l’équipe soignante de l’ancienne star du football argentin, mort en 2020, à des peines allant de trois à dix ans de prison. Un verdict salué par un peuple orphelin de son icône.",
+     "date": "2026-12-23T05:00:01+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/22/701/0/5160/2580/644/322/60/0/451e2b9_ftp-1-say5uzywnkkl-2026-12-22t165608z-1694342550-up1emcm17h4mh-rtrmadp-3-argentina-maradona-court.JPG",
+     "reprises": 5,
+     "score": 9.71
+    }
+   ],
+   "a_traduire": []
+  },
+  {
+   "id": "ia",
+   "titre": "Intelligence artificielle",
+   "sous_titre": "Modèles, entreprises, régulation, recherche",
+   "items": [
+    {
+     "titre": "Les prédictions 2027 autour de l’intelligence artificielle semblent délirantes, mais il faut les prendre très au sérieux",
+     "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUmhQbnVRTkFRTzNrYnVRMENkMDNiZEhIdnVObUk5MHFqamIxalNXWGo4UVY3TGI5SGdib25sWGlSU1FtU0hfMVM0bmpVN2J5NVpBVW91ZUUtLWxmNUhBblhiaU5veVZ3RnlyRWhaQVFZb05pdVFjOUpWZU80eGdMTHZhOF93RDd5WXJwVTZFSVd5cjFOMVZzakI0eHNDTkduQ3NyUl9oNWN3em9nRFZUOXhScHFBMmVxZlFSYzB5RUlHenpxNk54ZW9jRU1sUVJVVktmQm1yc2JSVmFIVzNNR3F0QV83eEExUDUzMlV5R1lwN3hUOF9HWWhNbmVjajZQelM3ag?oc=5",
+     "resume": "",
+     "date": "2026-12-23T05:30:06+01:00",
+     "source": "Le Temps",
+     "image": null,
+     "reprises": 5,
+     "score": 13.3
+    },
+    {
+     "titre": "Intelligence artificielle : le risque chinois ne menace pas Nvidia et les équipementiers de la même manière",
+     "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNclJ1eXAzcFF2QUxTNnFHaTZ5d3F1azBuMFFGeHJ1WmJRbzFhX1hiX3ROcUdHSS1qSDctVDRCMDVxRnF2bXloa2hCZHNXeVFmTlRjZm1xQnlRSFIzX2hjUzYtSkRZcE1MYzd1X1U4MWhQbGFRVlRjY1RhbFBLUVNNTFh1MFY0cXpENTJVOVBUZE1oRDZzMWE0WDRNUnhrVG5HdjdRTWVSR0ROUEpidDlXWkk1NHpab0hkX1NvS0NnbzhTNmdfWXpDcm1pVVROWG5BRnJvNEZDSi1jQXBzM2dYUV9XMkdWQXAySEdnZEZIbEM4UnFBdjhv?oc=5",
+     "resume": "",
+     "date": "2026-12-23T10:56:00+01:00",
+     "source": "Idéal Investisseur",
+     "image": null,
+     "reprises": 6,
+     "score": 10.35
+    },
+    {
+     "titre": "Des analystes indépendants ont eu carte blanche et 100 millions de dollars de puissance de calcul pour passer les IA d'Anthropic au crible: ils alertent sur des dérapages de plus en plus difficiles à détecter",
+     "lien": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQc2Y3ZWNxa1ZDX3RETE1sNE9DWW9GVDZYcElIdWpzUW9BNk9wUzlNYmo3SnU5Tk9zUi11OE5BM0hGc3RSMllGd204Y2VpQXhpYWZOT2U1LXc4YWkzYXIwVURnRXdlbzA0cWw2NWxxZDJsWjNFcVcwTWRxUTlGY05YNEFDVVg2OFVSQnN2TXVBd25xNlE5MExDOHRvWnpab01MWm5qVVY0Umx4SlhCa1JxX3djOW5uelNPOXEwSHZCMWM4dEN4VVhLT2lSWkVhNUI3dW9IZUJsZS1Ja1JHZjFMQW9PbDQtbXRwVGVGeFRyWmx3bEpHTmtreG5aUmhWMzE3aGVLeFpROHRvQnZpMU5GdE5MV3lrZi04Z080NGxWVXNHdEQyU3M3cXBPaVJWRDdBN1V5MmhjSGNyQ0U3emdzZ2FLdzc1QUdYaThzamhka0dnanFldTJQYWhkcEVNbm1mQ2RvZ2Vuek9hSV8xNWxzaVZ3eHFrb2VqSVZKM0F3alk5aW9ycEdTUkdvTVo1UDlEZEFN?oc=5",
+     "resume": "Pendant deux mois et demi, les évaluateurs de METR ont eu accès aux coulisses d’Anthropic, presque comme des salariés. Ils ont lu ce que les IA se disent entre elles et glissé plus de 1 600 fausses attaques dans le système de surveillance, pour voir si…",
+     "date": "2026-12-23T07:02:55+01:00",
+     "source": "BFM",
+     "image": null,
+     "reprises": 3,
+     "score": 5.27
+    },
+    {
+     "titre": "« Époque formidable » ou « slop » : Anthropic publie d'un seul coup 222 notes de Claude sur la cryptographie et laisse les experts démêler le vrai du flou",
+     "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxOV0pzckZwQk1yN3BhcExiM3lrQmVKdE05U294U2pJSFlQWF9nNXMzd2ZURDVkdjZDWldsZmN0NVpKdUI2Tmd3UHQ0Zkc4LS1FNmVxS2RkNk0zODNZYkxxUFY3Y3g3ejZkczZ5ZDJuYmw0ZERGWHpERFJmNTQyeVdJNkp1cDBRRWNqR0tBWVRxQXlOa0hMbkh5Y05pRHh6aHowMWxtWGdHSTg3ZE9uS0hEWTRvUUM1aEF3SHRGU0tCNG96OFhCZ1pucUpYeTVkVWxuX21LT1M4OF9fekZ2SXd1ZzhTc0dvVmNrMUQ2bTBoU1hsZnZGTnZ4YmNndmw4STRsckw3MlFNRkdfclhoMmF0X0FnMFFtakZXbHh2dUhR?oc=5",
+     "resume": "Anthropic a publié d'un bloc des travaux signés par son IA Claude. Leur volume dépasse ce que les spécialistes peuvent relire à court terme.",
+     "date": "2026-12-23T10:56:42+01:00",
+     "source": "Numerama",
+     "image": null,
+     "reprises": 2,
+     "score": 3.53
+    },
+    {
+     "titre": "Des agents IA d’OpenAI font spontanément de l’art, s’inventent une progéniture et se marient, un (trop) beau conte de Noël",
+     "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNTNLbWhpdEYwZnBKdE1hb2VBWW9mX3U2OGNwVXVaZDhIUG1nd1BuRDhMc0N1TnZFcGRqdXRqQ05aTm9qMi1aWW5UWWJXZW14QkNoNHRLUnVnTGVRa19EMHF4V01RQ29tSXI0eVZNckJkWDY1TklqS0NLNjRqaU03VVhmdG1La2c2YklKYUpYd2FnM0FSSzl4RldWOXRJaHM2ZmNOWm10SGRkYmczNHd1LUExcXRRWlBUcFBja2FBWkdzcFRGQW1nMzBzWm1CZzczb1MydWRwZFg1Q3o2UUlWcEx4UTNUNVd4NG5oekJoNzlRUGg2SWNGV2cweGNZVlhiWVNCcXozaw?oc=5",
+     "resume": "",
+     "date": "2026-12-23T07:45:00+01:00",
+     "source": "MacGeneration",
+     "image": null,
+     "reprises": 1,
+     "score": 3.24
+    }
+   ],
+   "a_traduire": [
+    {
+     "titre": "Mathematicians challenge OpenAI to show its receipts",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+     "resume": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even…",
+     "date": "2026-12-22T20:43:10+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.33
+    },
+    {
+     "titre": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+     "lien": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+     "resume": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+     "date": "2026-12-22T17:41:50+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.28
+    },
+    {
+     "titre": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+     "lien": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+     "resume": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+     "date": "2026-12-22T14:33:18+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.1
+    }
+   ]
+  },
+  {
+   "id": "droit",
+   "titre": "Actualité juridique",
+   "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
+   "items": [
+    {
+     "titre": "Appel à candidature pour le Prix de thèse 2027 du Conseil constitutionnel",
+     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYzh0M2RDZ0Q2bS1fWmVuelVoVUY3Mk5iT2pqODJBajFxS0xOZlcxUW93NjJ2bExsSHhRNEF3dE1OaVBhQlRJT0hLeUtWUFhXZG16WThhYjlBSzlJQXVhMTNnaWY2RHZEVUZkd1RTWEYzQmdLRHdSakk0QXdOUkF4a3QwZ1ZRQ3l3dDY3RTFpYzNDMnZWUzd3LU5EZTdyVTRpUEJSQ2VfN3VZeW10djh5TVlZTFdUUlB6d0dBNkRkSW8?oc=5",
+     "resume": "",
+     "date": "2026-12-21T09:22:55+01:00",
+     "source": "Conseil constitutionnel",
+     "image": null,
+     "reprises": 39,
+     "score": 97.71,
+     "libertes": true
+    },
+    {
+     "titre": "Analyses du Conseil d’État du 1er au 15 décembre 2026",
+     "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaS1CQ0tYcHRZTTJzSTBlZ251MWE1UTlCX2NOT1lYVWhGTlQzaV9abXg4UFdVWXJWaFdKQkZ5ZGNhVloxNVNyLVl2U1lCOFRUNHVhcTJuUGJfdjlnUF9YX2tHZHNoN3hZWGwxZDdOazlMS2FPeExidjlyc1VsQldTS0xaRzdnSS1MaWQ2cXhvNXlIN1U5NVMzcVUxYjdLaEY3Zml5bmZkcVFxdE5XbVJ2dkVmeDhxQ3loc1p6eVdreV9mUEZxa3lac2dyOUtJcVZUcWtxS2pXb0hmUFprZUhwbmxIX3lzZURpdmM0NjhoMlRIMGxFa3Zlb2pVdnl0UmE0V244S3FqWmNwcVN1dTVLRFFIV2hLZw?oc=5",
+     "resume": "",
+     "date": "2026-12-22T15:52:05+01:00",
+     "source": "Conseil d'État",
+     "image": null,
+     "reprises": 3,
+     "score": 5.26,
+     "libertes": false
+    },
+    {
+     "titre": "Une compagnie de théâtre grenobloise dénonce une atteinte à sa liberté d'expression lors d'un spectacle à La Mure",
+     "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUndLUmRYWTkwcUFIZjVHbkRTajh0RW9OUXdkb2tKWTRaWlkzaF9pMkxrdlhkX1pXR1pHdXpZalFPM0hZSm5NODljWEphTFA3eldyMmthWVpvd0Y0QlZlMi1YNnNnUGo5d2JoQWJCMGk5LUFmdmtpM3FVZ3dIdEl1UUtRdW1uUmRfdGc5YmQ0UmtxTnpORXlzRGkxY0w0QVUwOVJ0ck8wUDdkWGgxdVFxbVZkS3JSdE16Y1FSWlcxcmpPbDBuSUU4SGZRQWlDeF9BWVB2TjBEYldZbk5PaUIzUTFuYjVJbGVKOXc?oc=5",
+     "resume": "",
+     "date": "2026-12-23T11:59:45+01:00",
+     "source": "Grenoble Mag",
+     "image": null,
+     "reprises": 2,
+     "score": 3.94,
+     "libertes": true
+    },
+    {
+     "titre": "Charlie Hebdo, la liberté d’expression et nous",
+     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYm9jaFZtdU1Pa3F5ckthX0pwNDg1R0V6QW02Y1hmUGxhOUJ5bjR1WTFEOFRFWjlIWF9ibDJkZmNoR1E2MDRtZW13WElTczd1SE5YME10a29aYWp1VzhFM0lzX2Mta2k4WlBzWEZpbC1wVGNsV19mclpoM19DTTFFTUdoZmFvUjBaRXFBRkVPRTNPLVVIWGFxVFppU28?oc=5",
+     "resume": "",
+     "date": "2026-12-22T12:38:00+01:00",
+     "source": "Finance et Investissement",
+     "image": null,
+     "reprises": 2,
+     "score": 3.13,
+     "libertes": true
+    },
+    {
+     "titre": "L'impossibilité de produire en justice un justificatif après le contrôle Urssaf est contraire au droit équitable (CEDH)",
+     "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNY0ozb09xbzQybkVLWURmOFRnYURlWlBmSmNfSUdOQTk1TFdzSEdrN1B0dlczWVV1QVU0aWpET2NuS2tuQi1WUzJfc2dyUG4yMnh0c2JRd1lBOWtPUkZYS1F6OHRSQmQ0Q3lieGo4ZDV0czBVNF9UcnlhS1F0c2x3SENDWlM3em92UjUxWlVuRUpOdUhvVWsxWFZqNGFIRWF1bWlUNF9KVVFxOTJ2Wmlrb1pTV3o0QXJMSldqMWM3VzNJWEVMTWNzUGdCajlEZ0xkLU1MTmN2dHk2V01TZWIwWkVpQTlmRjhEY3c?oc=5",
+     "resume": "",
+     "date": "2026-12-21T14:00:00+01:00",
+     "source": "AEF info",
+     "image": null,
+     "reprises": 1,
+     "score": 3.11,
+     "libertes": true
+    },
+    {
+     "titre": "Karla Planter défend la liberté d'expression après qu'un étudiant universitaire a été impliqué dans des poursuites judiciaires concernant une œuvre littéraire.",
+     "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSWM2MkpiQXVPZDhRb3hzenJBLVFhSjBZN1l6NkZnS3pYQmljM2lUOU9uUXVRY0dHalR6N1cyOS1sLXBXOXdYbTR0VkxsRzBZUFFPQ0xmaVlYMzhETHJJV2Fra0tNci1lcWJLWUZPcnhzaFFlb29FY2w3ZElSMFNoS0tQQTYxUk40MU5BSHc1WnNBTW5abjlhdjRYYVlCcURjMk83cGRSZ0h6Sk9FbzlQSHd4QTNCY240MkE?oc=5",
+     "resume": "",
+     "date": "2026-12-22T23:37:23+01:00",
+     "source": "Universidad de Guadalajara (UDG)",
+     "image": null,
+     "reprises": 2,
+     "score": 2.82,
+     "libertes": true
+    }
+   ],
+   "a_traduire": []
+  }
+ ]
+}
