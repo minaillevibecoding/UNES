@@ -1,0 +1,479 @@
+{
+ "date": "2026-12-24",
+ "genere": "2026-12-24T12:55+01:00",
+ "journaux": [
+  {
+   "id": "figaro",
+   "nom": "Le Figaro",
+   "couleur": "#163860",
+   "une": {
+    "fichier": "unes/figaro.jpg",
+    "date": "2026-12-24",
+    "source": "https://static.milibris.com/thumbnail/issue/75fb66de-cc85-4384-82c9-d1737dc2fe7c/front/catalog-cover-large.jpeg"
+   },
+   "articles": [
+    {
+     "titre": "EN DIRECT - Présidentielle 2027 : «Cette droite-là n’est pas la mienne», Henri Guaino ne se retrouve pas dans la candidature de David Lisnard",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-les-dates-avancees-d-une-semaine-une-decision-saluee-par-la-plupart-des-partis-sauf-lfi-et-les-ecologistes-20261224",
+     "resume": "L’ancien député des Yvelines, qui se revendique parmi les «derniers gaullistes», n’adhère pas au projet du maire de Cannes, notamment sur l’école et la Sécurité sociale.",
+     "date": "2026-12-24T12:55:02+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2985x1990_crop/2026/12/24/28caed98e4354f5ff9fc5ecdd36f72d7faf3074b9a72d600afc088d71e662f83.jpg"
+    },
+    {
+     "titre": "Présidentielle 2027 : «Accueillons l’enfant du pays», Teddy Riner organise son premier meeting en Guadeloupe samedi",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-accueillons-l-enfant-du-pays-teddy-riner-organise-son-premier-meeting-en-guadeloupe-samedi-20261224",
+     "resume": "Crédité de moins de 2 % des intentions de vote à la présidentielle de 2027, le quintuple champion olympique de judo tentera de relancer sa campagne samedi 26 décembre au Gosier, en Guadeloupe, sa terre natale.",
+     "date": "2026-12-24T12:44:25+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/24/0d440f6680fba5cf46094c4e9006a58ec8aa97b81b51f03be64cf3e50b6b2b2a.jpg"
+    },
+    {
+     "titre": "«Tout Cubain doit savoir tirer et tirer bien» : à La Havane, les civils se préparent à un assaut américain",
+     "lien": "https://www.lefigaro.fr/international/tout-cubain-doit-savoir-tirer-et-tirer-bien-a-la-havane-les-civils-se-preparent-a-un-assaut-americain-20261224",
+     "resume": "REPORTAGE - Les Forces armées révolutionnaires mènent des entraînements dans les quartiers les plus stratégiques et mobilisent les étudiants pour des exercices de tir.",
+     "date": "2026-12-24T10:54:00+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2847x1602_crop/2026/12/24/04e3ae8ece7c80085400e3a074aaaa92bebbff1edccfc0c8086ffc0b203bbd39.jpg"
+    },
+    {
+     "titre": "«On a fait nos petits exercices là, et on repart» : depuis le Liban, Emmanuel Macron a appelé le youtubeur Tibo InShape",
+     "lien": "https://www.lefigaro.fr/politique/on-a-fait-nos-petits-exercices-la-et-on-repart-depuis-le-liban-emmanuel-macron-a-appele-le-youtubeur-tibo-inshape-20261224",
+     "resume": "Le président de la République et le premier influenceur de France avaient passé deux jours ensemble à Noël dernier, sur la base militaire française d’Abu Dhabi.",
+     "date": "2026-12-24T12:12:49+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/24/59d864cc960f7a8149fb09b4bcd6bc76a8df0eff95f585a70d0a7fb0ec5ab70a.jpg"
+    },
+    {
+     "titre": "Bébés défenestrés à Pantin : un des deux nourrissons est décédé, sa sœur toujours en soins intensifs",
+     "lien": "https://www.lefigaro.fr/faits-divers/bebes-defenestres-a-pantin-un-des-deux-nourrissons-est-decede-20261224",
+     "resume": "Une enquête est en cours pour homicide volontaire sur mineur de moins de 15 ans et tentative d’homicide aggravé. Le suspect doit être auditionné dans la matinée.",
+     "date": "2026-12-24T09:43:25+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/24/9d2218839bef48021e6432fcffe8eced9795721fb9f28d07586c9e02a1cdc18d.JPG"
+    },
+    {
+     "titre": "Harry Potter : dans les secrets de la nouvelle formule magique de la série pharaonique de HBO Max",
+     "lien": "https://tvmag.lefigaro.fr/programme-tv/series/harry-potter-dans-les-secrets-de-la-nouvelle-formule-magique-de-la-serie-pharaonique-de-hbo-max-20261224",
+     "resume": "DÉCRYPTAGE - En transposant en série les aventures du petit sorcier de J.K. Rowling, HBO Max a tout repris de zéro et façonné un imaginaire fertile que les fans pourront découvrir vendredi 25 décembre dès 9 heures.",
+     "date": "2026-12-24T12:51:15+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1689_crop/2026/12/22/49744d01138c1a370b45e7d66eb938a3173cd4e09f27bdfe4eee875ac857173e.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+  },
+  {
+   "id": "monde",
+   "nom": "Le Monde",
+   "couleur": "#111111",
+   "une": null,
+   "articles": [
+    {
+     "titre": "Avant la présidentielle 2027, les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion",
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/24/avant-la-presidentielle-2027-les-catholiques-s-appretent-a-traverser-un-noel-tumultueux-entre-frictions-et-desir-de-communion_6825067_3224.html",
+     "resume": "Le dernier Noël du double quinquennat d’Emmanuel Macron intervient dans un moment politique intense chez les catholiques. La liesse autour de la visite en France du pape Léon XIV en septembre a laissé place à un mouvement social et une campagne électorale…",
+     "date": "2026-12-24T11:24:59+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/22/135/0/4370/2185/644/322/60/0/ffafe25_upload-1-grdoxwjvuqqz-serprix-hd.jpg"
+    },
+    {
+     "titre": "EN DIRECT, guerre en Ukraine : Moscou accuse Kiev d’avoir violé la trêve de Noël avec des attaques de drones et des tirs d’artillerie",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-a-prolonger-la-treve-de-noel-et-a-ne-pas-reprendre-les-combats_6823647_3210.html",
+     "resume": "« Malgré l’annonce du cessez-le-feu à l’occasion du Noël catholique, les forces armées ukrainiennes continuent d’effectuer des tirs d’artillerie et des frappes avec des drones contre les positions de nos forces », a affirmé le ministère de la défense russe.…",
+     "date": "2026-12-24T09:24:37+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/23/751/0/4500/2250/644/322/60/0/ce4e4e4_ftp-1-zot7n7uc2bcu-2026-12-23t193457z-1640748566-rc2vdpathuy1-rtrmadp-3-ukraine-crisis-christmas-ceasefire.JPG"
+    },
+    {
+     "titre": "Piratage de la commission de la carte de presse : l’homme suspecté du piratage sera jugé, mais l’enquête se poursuit sur les diffuseurs des données volées",
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/24/piratage-de-la-commission-de-la-carte-de-presse-l-homme-suspecte-du-piratage-sera-juge-mais-l-enquete-se-poursuit-sur-les-diffuseurs-des-donnees-volees_6825076_3224.html",
+     "resume": "Au moins deux personnes sont suspectées d’avoir participé à la fuite de données de l’instance qui délivre chaque année leur carte aux journalistes professionnels, rendue publique lundi 21 décembre. Le premier est soupçonné d’être le pirate. Selon nos…",
+     "date": "2026-12-24T12:23:45+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/10/0/0/6000/3000/644/322/60/0/47251c2_upload-1-raszf5x0vfbo-afp-20261105-d6j78zl-v2-highres-francesocialdemo.jpg"
+    },
+    {
+     "titre": "Pour passer à la VIᵉ République, Jean-Luc Mélenchon assume le recours contesté à l’article 11 de la Constitution",
+     "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html",
+     "resume": "S’il est élu président, le candidat insoumis envisage de convoquer un référendum via cet article du texte fondamental. Une voie de passage contestée par une large majorité des constitutionnalistes interrogés par « Le Monde », et par le Conseil…",
+     "date": "2026-12-24T06:30:08+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/05/1333/0/8000/4000/644/322/60/0/d34fa85_upload-1-reydj8rpusdm-jmug261205066.jpg"
+    },
+    {
+     "titre": "Bébés défenestrés à Pantin : l’une des jumelles est morte, un homme a été placé en garde à vue",
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/24/bebes-defenestres-a-pantin-l-une-des-jumelles-est-morte-un-homme-a-ete-place-en-garde-a-vue_6825063_3224.html",
+     "resume": "L’autre jumelle est toujours en soins intensifs, et l’homme soupçonné, passé à tabac après les faits, sera entendu par les enquêteurs dans la matinée.",
+     "date": "2026-12-24T10:38:28+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/09/07/191/0/3000/1500/644/322/60/0/a0e6c10_upload-1-i5uqxsjx0rjq-frame-1272.jpg"
+    },
+    {
+     "titre": "Les bonnes affaires de la famille Trump, entre mélange des genres et enrichissement personnel",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/24/melange-des-genres-conflit-d-interets-enrichissement-personnel-les-bonnes-affaires-de-la-famille-trump-sous-surveillance-a-la-veille-de-noel_6825043_3234.html",
+     "resume": "Plusieurs enquêtes de la presse américaine racontent, chacune à sa façon, comment la confusion qui règne entre la figure du président et celle du magnat des affaires est savamment entretenue, à son bénéfice et à celui de ses proches.",
+     "date": "2026-12-24T06:00:04+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/23/936/0/5616/2808/644/322/60/0/4062dd4_ftp-1-242lqcoppcke-2026-12-23t220000z-1922458792-rc2xdpa15anf-rtrmadp-3-usa-trump.JPG"
+    }
+   ],
+   "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+   "id": "croix",
+   "nom": "La Croix",
+   "couleur": "#c8102e",
+   "une": {
+    "fichier": "unes/croix.jpg",
+    "date": "2026-12-24",
+    "source": "https://img.kiosko.net/2026/12/24/fr/lacroix.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "Covid-19 : faut-il craindre le variant « Perijove » qui se propage en France ?",
+     "lien": "https://www.la-croix.com/sante/covid-19-faut-il-craindre-le-variant-perijove-qui-se-propage-en-france-20261224",
+     "resume": "Un nouveau variant du Covid-19, surnommé « Perijove », progresse en Europe et en Amérique. L’Organisation mondiale de la santé (OMS) a rappelé, mercredi 23 décembre 2026, que les vaccins restaient efficaces contre les formes graves de la maladie.",
+     "date": "2026-12-24T12:19:40+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/24/2621767-l-organisation-mondiale-de-la-sante-a-rappele-merc.jpg"
+    },
+    {
+     "titre": "À Madagascar, la chute du parrain du litchi n’a pas amélioré la vie des cueilleurs",
+     "lien": "https://www.la-croix.com/economie/a-madagascar-la-chute-du-parrain-du-litchi-n-a-pas-ameliore-la-vie-des-cueilleurs-20261224",
+     "resume": "Un an après l’arrestation de l’homme d’affaires Mamy Ravatomanga, qui dominait l’exportation du litchi malgache, les quotas ont été redistribués entre exportateurs. Mais ceux qui cueillent et trient le fruit des fêtes en voient peu les effets.",
+     "date": "2026-12-24T12:03:41+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/24/2621744-marolahy-19-ans-cueille-des-litchis-a-marovola-mad.JPG"
+    },
+    {
+     "titre": "Guerre en Ukraine : la trêve est entrée en vigueur… Le point à la mi-journée",
+     "lien": "https://www.la-croix.com/international/ukraine-russie-jour-1765-point-conflit-ukrainien-poutine-aujourdhui-20261224",
+     "resume": "Une trêve de 48 heures est entrée en vigueur entre la Russie et l’Ukraine, négociée sous l’égide des États-Unis. Volodymyr Zelensky a appelé à l’étendre « sans interruption » jusqu’à la date du Noël orthodoxe, le 7 janvier. Retrouvez l’actualité de la guerre…",
+     "date": "2026-12-24T11:59:18+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/24/2621632-des-personnes-parmi-les-decombres-apres-une-frappe.jpg"
+    },
+    {
+     "titre": "« Ce Noël solidaire, c’était peut-être le moment de changer »",
+     "lien": "https://www.la-croix.com/societe/ce-noel-solidaire-c-etait-peut-etre-le-moment-de-changer-20261224",
+     "resume": "Après une année de bouleversements personnels, Marc Dieudonné, 48 ans, s’est engagé pour coordonner son premier Noël solidaire à la paroisse de Sainte-Marie des Batignolles, à Paris.",
+     "date": "2026-12-24T11:28:49+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/23/2621368-marc-dieudonne-organise-repas-solidaire-a-sainte-m.jpg"
+    },
+    {
+     "titre": "La matière du riz, entre fusion et oblation",
+     "lien": "https://www.la-croix.com/religion/la-matiere-du-riz-entre-fusion-et-oblation-20261224",
+     "resume": "Des femmes, des hommes et des dieux. Dans toute l’Asie, le riz a une forte charge symbolique. La façon de le cuire et de le consommer, explique notre chroniqueur Benoît Vermander, est propre à chaque civilisation.",
+     "date": "2026-12-24T11:27:42+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/10/02/2549220-jesuite-professeur-de-sciences-religieuses-a-l-uni.jpg"
+    },
+    {
+     "titre": "Crise à l’ONU : le sortant, l’intérimaire et l’inconnu",
+     "lien": "https://www.la-croix.com/international/crise-a-l-onu-le-sortant-linterimaire-et-linconnu-20261224",
+     "resume": "Dans sa chronique DIPLO-FOCUS, Thomas Hofnung revient sur la situation préoccupante des Nations unies. Incapable de désigner un nouveau secrétaire général, le Conseil de sécurité s’est rabattu sur une solution provisoire, reflétant les profondes divisions de…",
+     "date": "2026-12-24T10:58:55+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/04/09/24037932-thomas-hofnung-chef-de-service-monde-a-la-croix.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
+  },
+  {
+   "id": "equipe",
+   "nom": "L'Équipe",
+   "couleur": "#e2001a",
+   "une": {
+    "fichier": "unes/equipe.jpg",
+    "date": "2026-12-24",
+    "source": "https://img.kiosko.net/2026/12/24/fr/l_equip.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "« Une accumulation de violences et d'incivilités » : les Championnats de futsal suspendus un mois en Seine-et-Marne",
+     "lien": "https://www.lequipe.fr/Futsal/Actualites/-une-accumulation-de-violences-et-d-incivilites-les-championnats-de-futsal-suspendus-un-mois-en-seine-et-marne/1753044#at_medium=RSS_feeds",
+     "resume": "Le district de football de Seine-et-Marne a suspendu le temps d'un mois l'ensemble des compétitions seniors de Division 1 et 2 en réponse à « une accumulation de violences et d'incivilités » que dénonce Philippe Collot, son président.",
+     "date": "2026-12-24T12:18:14+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/les-competitions-reprendront-le-16-janvier-dans-le-departement-v-joly-l-equipe/1500000002690968/0:0,2000:1333-828-552-75/86b24.jpg"
+    },
+    {
+     "titre": "Wembanyama : «C'est dur de récupérer des petits rhumes»",
+     "lien": "https://www.lequipe.fr/Basket/Video/Nba-spurs-wembanyama-c-est-dur-de-recuperer-des-petits-rhumes/20248246#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-24T12:15:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Doriane Pin va disputer les 24 heures de Daytona en LMP2 avec United Autosports",
+     "lien": "https://www.lequipe.fr/Sport-auto/Actualites/Doriane-pin-va-disputer-les-24-heures-de-daytona-en-lmp2-avec-united-autosports/1753043#at_medium=RSS_feeds",
+     "resume": "Trois ans après sa dernière participation, Doriane Pin sera à nouveau au départ des 24 Heures de Daytona (30-31 janvier) dans la catégorie LMP2, au sein de l'équipe américaine United Autosports.",
+     "date": "2026-12-24T12:14:42+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/doriane-pin-va-revenir-a-daytona-pour-une-seconde-participation-e-garnier-l-equipe/1500000002690966/0:0,2000:1333-828-552-75/4f9e7.jpg"
+    },
+    {
+     "titre": "Qui a volé la vague ? La mystérieuse disparition d'un mythe du surf",
+     "lien": "https://www.lequipe.fr/explore/wf171-qui-a-vole-la-vague/#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-24T12:08:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Facon, un Noël en solitaire au milieu de l’Atlantique Sud",
+     "lien": "https://www.lequipe.fr/Voile/Video/Anatole-facon-s-apprete-a-passer-noel-seul-au-milieu-de-l-atlantique-sud/20248244#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-24T12:07:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Stade Rochelais : Dillyn Leyds, touché au pectoral, sera absent trois mois",
+     "lien": "https://www.lequipe.fr/Rugby/Actualites/Stade-rochelais-dillyn-leyds-touche-au-pectoral-sera-absent-trois-mois/1753042#at_medium=RSS_feeds",
+     "resume": "Le Stade Rochelais a annoncé la blessure au pectoral de son polyvalent arrière Dillyn Leyds. Touché face aux Saracens en Coupe des champions, le joueur d'origine sud-africaine manquera trois mois de compétition.",
+     "date": "2026-12-24T12:01:27+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/dillyn-leyds-est-l-un-des-capitaines-du-stade-rochelais-l-hahn-l-equipe/1500000002690957/0:0,2000:1333-828-552-75/79970.jpg"
+    }
+   ],
+   "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
+  }
+ ],
+ "sections": [
+  {
+   "id": "monde",
+   "titre": "Actualité principale",
+   "sous_titre": "Les informations les plus importantes, partout dans le monde",
+   "items": [
+    {
+     "titre": "EN DIRECT, guerre en Ukraine : Moscou accuse Kiev d’avoir violé la trêve de Noël avec des attaques de drones et des tirs d’artillerie",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-a-prolonger-la-treve-de-noel-et-a-ne-pas-reprendre-les-combats_6823647_3210.html",
+     "resume": "« Malgré l’annonce du cessez-le-feu à l’occasion du Noël catholique, les forces armées ukrainiennes continuent d’effectuer des tirs d’artillerie et des frappes avec des drones contre les positions de nos forces », a affirmé le ministère de la défense russe.…",
+     "date": "2026-12-24T09:24:37+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/23/751/0/4500/2250/644/322/60/0/ce4e4e4_ftp-1-zot7n7uc2bcu-2026-12-23t193457z-1640748566-rc2vdpathuy1-rtrmadp-3-ukraine-crisis-christmas-ceasefire.JPG",
+     "reprises": 9,
+     "score": 37.0
+    },
+    {
+     "titre": "En Tanzanie, au moins huit morts et onze disparus dans des crues provoquées par le phénomène El Niño",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/23/en-tanzanie-au-moins-huit-morts-et-onze-disparus-dans-des-crues-provoquees-par-le-phenomene-el-nino_6824917_3210.html",
+     "resume": "Des précipitations particulièrement intenses touchent le pays d’Afrique de l’Est depuis plusieurs semaines, et avaient déjà causé la mort de sept personnes à Dar es-Salaam.",
+     "date": "2026-12-23T19:58:10+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/17/750/0/4500/2250/644/322/60/0/e37a5df_ftp-1-29hndghcvauq-afp-e2ul434.jpg",
+     "reprises": 7,
+     "score": 16.4
+    },
+    {
+     "titre": "Aux Etats-Unis, un juge donne un répit aux réfugiés somaliens en suspendant leur expulsion voulue par l’administration Trump",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-un-juge-donne-un-repit-aux-refugies-somaliens-en-suspendant-leur-expulsion-voulue-par-l-administration-trump_6824965_3210.html",
+     "resume": "Quelque 4 400 personnes n’ayant pas obtenu le statut de résident permanent devaient quitter le pays d’ici à la mi-février sous peine d’expulsion. Ils ont à présent jusqu’au 8 janvier pour présenter leurs arguments et « prévenir tout préjudice irréparable »,…",
+     "date": "2026-12-24T02:26:58+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/16/939/0/5638/2819/644/322/60/0/1718f8d_ftp-1-supgmgoreijx-362f4fc7ad5d44ae8e692f2ea477f7f4-1-b02dbdc98e5a411f9ba9e738202db57f.jpg",
+     "reprises": 4,
+     "score": 11.89
+    },
+    {
+     "titre": "ONU : la diplomate guyanienne Catherine Pollard nommée secrétaire générale par intérim",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html",
+     "resume": "Ne parvenant pas à désigner un nouveau secrétaire général permanent, l’Assemblée générale a confirmé le choix par le Conseil de sécurité de cette haute responsable chargée de la gestion de l’organisation.",
+     "date": "2026-12-23T22:04:34+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/23/140/0/4889/2444/644/322/60/0/577766a_ftp-1-1s3afcefw0ig-afp-e3by8gv.jpg",
+     "reprises": 5,
+     "score": 8.0
+    },
+    {
+     "titre": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html",
+     "resume": "« [Cette décision vise à] éviter des interruptions évitables à l’économie, alors que nous cherchons à rebâtir nos industries critiques », a affirmé le secrétaire au Trésor américain, Scott Bessent.",
+     "date": "2026-12-23T23:29:57+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/16/61/0/1984/992/644/322/60/0/3782efb_ftp-1-7hd9kdytoscq-2026-12-16t062549z-703177169-rc2g8patixo8-rtrmadp-3-g20-summit-china.JPG",
+     "reprises": 4,
+     "score": 6.74
+    },
+    {
+     "titre": "Ukraine : entrée en vigueur d'un cessez-le-feu de 48h pour Noël",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261224-ukraine-entr%C3%A9e-en-vigueur-d-un-cessez-le-feu-de-48h-pour-no%C3%ABl",
+     "resume": "Olivier Weber, écrivain voyageur et grand reporter, est en direct de Kiev.",
+     "date": "2026-12-24T10:05:29+01:00",
+     "source": "france24.com",
+     "image": "https://s.france24.com/media/display/be19049a-ff82-11f1-8de7-dda51d11c6f2/w:1024/p:16x9/2026-12-24T084249Z-2132290894-RC2VDPAAXYYV-RTRMADP-3-UKRAINE-CRISIS-CEASEFIRE.jpg",
+     "reprises": 2,
+     "score": 5.02
+    }
+   ],
+   "a_traduire": []
+  },
+  {
+   "id": "ia",
+   "titre": "Intelligence artificielle",
+   "sous_titre": "Modèles, entreprises, régulation, recherche",
+   "items": [
+    {
+     "titre": "Les prédictions 2027 autour de l’intelligence artificielle semblent délirantes, mais il faut les prendre très au sérieux",
+     "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUmhQbnVRTkFRTzNrYnVRMENkMDNiZEhIdnVObUk5MHFqamIxalNXWGo4UVY3TGI5SGdib25sWGlSU1FtU0hfMVM0bmpVN2J5NVpBVW91ZUUtLWxmNUhBblhiaU5veVZ3RnlyRWhaQVFZb05pdVFjOUpWZU80eGdMTHZhOF93RDd5WXJwVTZFSVd5cjFOMVZzakI0eHNDTkduQ3NyUl9oNWN3em9nRFZUOXhScHFBMmVxZlFSYzB5RUlHenpxNk54ZW9jRU1sUVJVVktmQm1yc2JSVmFIVzNNR3F0QV83eEExUDUzMlV5R1lwN3hUOF9HWWhNbmVjajZQelM3ag?oc=5",
+     "resume": "",
+     "date": "2026-12-24T10:47:00+01:00",
+     "source": "Le Temps",
+     "image": null,
+     "reprises": 2,
+     "score": 7.46
+    },
+    {
+     "titre": "OpenAI reprend l’utilisation d’un modèle expérimental d’intelligence artificielle (IA) qui a créé un mariage virtuel et composé des poèmes",
+     "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTFZsYjRQV0JrNldEM1NUYjZ2WGRHWXhSRDgyLWFvOUNoejVMRTFkcE9DZ3Z0SVZVWmF4Vm5aWEMyUGNPNFpWcV9faUtYNkdYVmZJQTFlaElXNWxTN0NpTGFLa3RUUnlHZ19lX3lieWRPcl9saGE1UWFBZ2RBa0lKbU52VGNWTFd2c0J3bXBjMkRQZXFxTHRhRlFtZDNBU0RqVzdlb2UwOGZ0STFWRnNqQ3ZTS1NjZFNmbWlDZ1BBMUpyZWdwUEgxV1luZU9HY2RqeGYtNnE1SWZsV0RBcjNhSFljTVlyX0ljLUE0?oc=5",
+     "resume": "OpenAI a dévoilé les œuvres des agents qui s'étaient mariés au lieu d'optimiser une puce. Son enquête montre que le modèle n'en était pas à sa première romance.",
+     "date": "2026-12-24T10:07:29+01:00",
+     "source": "Zonebourse Suisse",
+     "image": null,
+     "reprises": 2,
+     "score": 3.79
+    },
+    {
+     "titre": "Une « bibliothèque d’or » des maths : après la polémique sur l’hypothèse de Riemann, un chercheur épaulé par Anthropic veut rendre vérifiable tout le savoir connu d’ici un an",
+     "lien": "https://www.numerama.com/tech/2407803-une-bibliotheque-dor-des-maths-apres-la-polemique-sur-lhypothese-de-riemann-un-chercheur-epaule-par-anthropic-veut-rendre-verifiable-tout-le-savoir-connu-dici-un-an.html",
+     "resume": "Un mois après la preuve de l'hypothèse de Riemann livrée en 17 millions de lignes de code, Anthropic a publié le récit d'un chantier encore plus volumineux. Son auteur assure que les maths produites par l'IA peuvent devenir fiables et compréhensibles.",
+     "date": "2026-12-24T10:18:59+01:00",
+     "source": "numerama.com",
+     "image": null,
+     "reprises": 1,
+     "score": 3.27
+    },
+    {
+     "titre": "\"Les personnes ayant utilisé l'IA doivent préciser dans quelle mesure elles y ont eu recours\": en Corée du Sud, bientôt des droits d'auteur pour des chansons créées avec l'IA",
+     "lien": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNMWlBa1dMdmtCQXo0MVpOYjBSa052cnZkbDlxeWQtR2RfRW54QVBiSlpaOWRwLUU3LWs4X2g4WVB0UWtCNWh2VlBnQnpyM0xtX1VlUTViZEx6eERGTkVwajR2UTBzZ3dQQk13b3gxTEJaekQ0SGoxOV9iVjgtTV9LUE92Qm0wRUl6aVBJLTNTcmtCS0JmTmFpTnNhaEpTY2k4dmFjRXNjN1JxYkw0SVFvRGZuaTNuWFhrQnI4SGhEenNxWHh4ZnZwZjFkQmNOcHVHYVpIcnlHVWdYTF9iNnhoS0x1ODdDOTVDUFpxdU8yS0h2Vk9WRWRoaWhLMGNDMDhOUm96bkRkWXRfT1VMUDNMNVBLYkoyVk1RNmNkcXJpeEJJak1xS1dZTDdjTlJLaHZPbng2MWpaQmhmSExyOWJZaXFxaWd2NDFZTXJ5V1BiVFJJVkplN2xGNFlOM1lPRzBrX2c?oc=5",
+     "resume": "",
+     "date": "2026-12-24T09:32:59+01:00",
+     "source": "BFM",
+     "image": null,
+     "reprises": 2,
+     "score": 3.08
+    },
+    {
+     "titre": "FOBO : quand l’IA fait craindre aux jeunes de devenir obsolètes",
+     "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWWNkc0dPc3F4RnN5bXQ1aG10WFQzNndJVHAzUUxWelQxTUNFbGdacjhJS0dLZ1VQSnAwU25kZlRRZDZRWFRnTnBNZVhia1B0WFdFZmFIWXlPbnQ0VnByOXhBRlRlWWNhbklqQzUzRE9yWEpYbGZxd2tpRFlwclg1OFBUNzcwN0dCejl6ZnFxVVNDdlNvcDR1bEdhQVJUOUlwVDhCMGNxLVNpSHJhdDhKUXY4OFBTaGpzbzdtdHBXaHNxbUJSN0F5cEdPWldCb0pPMkI4bUtraWprZw?oc=5",
+     "resume": "Alors que l’intelligence artificielle divise Hollywood, et que Denis Villeneuve vient d’assurer que Dune 3 ne contient aucune IA, Kevin Feige se montre plus ouvert. Le président de Marvel Studios estime que l’arrivée de l’IA dans le MCU est inévitable… mais…",
+     "date": "2026-12-24T10:23:32+01:00",
+     "source": "Atlantico",
+     "image": null,
+     "reprises": 2,
+     "score": 3.01
+    }
+   ],
+   "a_traduire": [
+    {
+     "titre": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+     "lien": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+     "resume": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+     "date": "2026-12-23T23:19:38+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.37
+    },
+    {
+     "titre": "Claude is refusing to do a ton of math now",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+     "resume": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude…",
+     "date": "2026-12-23T16:13:22+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.25
+    },
+    {
+     "titre": "Inside Anthropic, AI agents run the show and humans try to catch up",
+     "lien": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+     "resume": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+     "date": "2026-12-23T19:51:10+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.18
+    }
+   ]
+  },
+  {
+   "id": "droit",
+   "titre": "Actualité juridique",
+   "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
+   "items": [
+    {
+     "titre": "Budget 2027 : de la gauche à la droite, les recours se multiplient devant le Conseil constitutionnel",
+     "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaDBlMFY0aFBWTU8wY29OZGhDb0ZpNEp6aGhUZVZ4Q0MtVlJWemxkYVBMaDNEa3FuTjhyZjVYTDRmV1Y0c212LU4tck5XdGJZRXNsZnhHVzRBQjhqVzdVWGtneXBBdjNjajB6aU1fM3lObzRzcVRoNVBTbWlsR3gxOEwtLTJTS19DRmo3ZzNWOF8wUUxNLU15X0lNZ0UySXJrT1VRZFBQNTgtWXpkMm1RWTV0UUFvUmx6RlExeVhGanNnRk1EMFBXRWZlejVtMzdVcXR4dldtVEQtZ00?oc=5",
+     "resume": "",
+     "date": "2026-12-21T16:56:00+01:00",
+     "source": "tv5monde",
+     "image": null,
+     "reprises": 43,
+     "score": 106.3,
+     "libertes": true
+    },
+    {
+     "titre": "Mort d' Adama Traoré : que peut changer la décision de la Cour européenne des droits de l'homme ?",
+     "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdEd1WEJTR2tZNVZ2YzEtZGoyVEVGT1VoZUQ4OG5fUkNlUlk1QXBleTRtWWxSM1ZMSWFyYUVnMXhQTThINTk2SjZBeEhDM2I3TFNqcEV1eDRMOFprY3FuT2gtTmZyTm03M3NTZk1sSy1QbFhRQTNIYXJYYTNhNHdpMkJnOGZZTE02aEdWU0QxdW92NHY3MVhUa3JrMzVWOF91TkhtMVVudGRjZGZkeUdtSXY0ZW5JcER2aHdZRjAwSlcwMGg4T1l0YWI0NTMwYmlJLVRJMTJONmtWYzI0QU5maENxbl9iUFVrSXFyMkh0SnUyWjFpTldGbHBLYnBwWXhFdFRwYw?oc=5",
+     "resume": "",
+     "date": "2026-12-23T18:49:05+01:00",
+     "source": "France 3 Régions",
+     "image": null,
+     "reprises": 4,
+     "score": 12.57,
+     "libertes": true
+    },
+    {
+     "titre": "Analyses du Conseil d’État du 1er au 15 décembre 2026",
+     "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaS1CQ0tYcHRZTTJzSTBlZ251MWE1UTlCX2NOT1lYVWhGTlQzaV9abXg4UFdVWXJWaFdKQkZ5ZGNhVloxNVNyLVl2U1lCOFRUNHVhcTJuUGJfdjlnUF9YX2tHZHNoN3hZWGwxZDdOazlMS2FPeExidjlyc1VsQldTS0xaRzdnSS1MaWQ2cXhvNXlIN1U5NVMzcVUxYjdLaEY3Zml5bmZkcVFxdE5XbVJ2dkVmeDhxQ3loc1p6eVdreV9mUEZxa3lac2dyOUtJcVZUcWtxS2pXb0hmUFprZUhwbmxIX3lzZURpdmM0NjhoMlRIMGxFa3Zlb2pVdnl0UmE0V244S3FqWmNwcVN1dTVLRFFIV2hLZw?oc=5",
+     "resume": "",
+     "date": "2026-12-22T15:52:05+01:00",
+     "source": "Conseil d'État",
+     "image": null,
+     "reprises": 7,
+     "score": 12.3,
+     "libertes": false
+    },
+    {
+     "titre": "Une compagnie de théâtre grenobloise dénonce une \"atteinte à la liberté d'expression\" après un spectacle à La Mure",
+     "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPaTByZHE1SUlGcm5TTjdqTG5oaW52TF9Cb3Rac1JzRDVfTWhXZHNzMEJlVmVkLWxhdk9yUzVEdG9RMFA2WHRCeVhuLUp6N2NPSUJKMDlEY2s4OS1xSlpKMERRS2VraVZkUDRuTmE0cFlTblJUR1phLVkwNmxyeGI0b0hhY3phX0tLc0lRLUhHNFktNmdaSXBBbVNvY2RDVTRKenFKenMzTENRaThkSURHVGJLeTF3emdfNmlmN25fYy1MeUhEd0NwRGQta0FFLVJ5WUI1YXlPNnQ4b0R3Wnp4ejNkYUlTVXIyTGxpREJXWUxwNVdmelY1cUp1aGtOY18wTXFzOUF0NmtBc2w2NGtpRmZ0YVkwQ0dKMFE?oc=5",
+     "resume": "",
+     "date": "2026-12-23T15:33:52+01:00",
+     "source": "France 3 Régions",
+     "image": null,
+     "reprises": 4,
+     "score": 7.94,
+     "libertes": true
+    },
+    {
+     "titre": "Suspension de la décision de la fermeture de la Maison des Lézards à Nîmes : le Conseil d’État rejette le pourvoi du département du Gard",
+     "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNT1hsczZBS0FOVkllQ085bWVBY3FHZHQ5U1hEaXowTzVjaG1lRkN2YXdFVVlheGpvU0NMUGdySHhBY2w4ejNjWlJteVIyNzA0eVJXWWlaX1diRDZpVXhNeVEtMFdHSWltM2g4NWtuQkxfb1V4Q0lFd082YUlGZlRiUFh0b1hxM1JyS2lWV0lYc3FKUXhCS3JyMHJ6MHA3a3UtdHEwMjJjZVFHMEllY2Z1RG1DcDRXZnJGZ1U3WktTdWZvRDFsZTMxc29YcWFJWlhOcjBPZHFHYWg0MDBxNjRaanpxRk1DRDRxVk1aWXpFWGhGdzNRYjdYQ3RBTFZyZVFTSDVZdHEwVDU2Mm0zZjVj?oc=5",
+     "resume": "",
+     "date": "2026-12-23T17:40:00+01:00",
+     "source": "Midi Libre",
+     "image": null,
+     "reprises": 4,
+     "score": 7.09,
+     "libertes": false
+    },
+    {
+     "titre": "CHOSE PUBLIQUE| Commande Publique : Subvention Ou Marché Public ? Le Conseil D’État Précise Les Critères De Distinction",
+     "lien": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNaXA5UFNhbTBvM2c3YmtlSGZCd18zUnZoUENET3d6MXJHSnYtUDBDdzYxaXFfRFM3aVRRWlNCSUlwN2diYk9TZmZsbTN2VVJNMXZfejlqSnVSNW1IR05vSWU0Q0JHX0FqS0E4dHdFQ2V4V09OazFYWTQ1WTlrUGhLeDR2ZFNEOElxaDRUVkpQSDVnN1ppVXV2Q2EwWkJjQXJ1b21WWkZxczU1aE8wd3Z4cEtsUVZ0MS0zZkpuY1cxcm90cXdhbWxyOUtoVVNwODg5eEZfSEx4SVRmUXlwcDZ4VFNYdkVrRFFlQi1JeDkxOFFQeVduZGU3MDR6bDl4bGo1aGZ5OXN3Z0hZTXNTXy1aQXIwRjZCcDJPSE1rblI0LVBoOEViSmxXV3BBWQ?oc=5",
+     "resume": "",
+     "date": "2026-12-23T16:59:34+01:00",
+     "source": "Legal 500",
+     "image": null,
+     "reprises": 3,
+     "score": 4.36,
+     "libertes": false
+    }
+   ],
+   "a_traduire": []
+  }
+ ]
+}
