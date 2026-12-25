@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "genere": "2026-12-25T12:47+01:00",
+ "genere": "2026-12-25T14:36+01:00",
  "journaux": [
   {
    "id": "figaro",
@@ -13,6 +13,30 @@
    },
    "articles": [
     {
+     "titre": "Échappant au contrôle d’Anthropic, des millions d’IA bâtissent les inquiétantes fondations d’une «civilisation» non humaine",
+     "lien": "https://www.lefigaro.fr/secteur/high-tech/echappant-au-controle-d-anthropic-des-millions-d-ia-batissent-les-inquietantes-fondations-d-une-civilisation-non-humaine-20261224",
+     "resume": "DÉCRYPTAGE - Les chercheurs indépendants du METR ont eu accès pendant deux mois aux entrailles des laboratoires d’IA de la firme californienne. Ils craignent, dans un rapport de 358 pages, que les humains ne soient plus assez nombreux pour les superviser.",
+     "date": "2026-12-24T19:30:28+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/23/b3ed5eb06dc890209c49a1f8ad22475428375a706ccdae079cc9291d8b962cf7.jpg"
+    },
+    {
+     "titre": "Finlande : Helsinki convoque l’ambassadeur russe après qu’un engin volant, «probablement» un missile tiré par Moscou, a été abattu",
+     "lien": "https://www.lefigaro.fr/international/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs-20261225",
+     "resume": "«Rien ne nous permet de penser qu’il s’agissait d’un acte délibéré visant spécifiquement la Finlande», a déclaré le président finlandais ce vendredi.",
+     "date": "2026-12-25T14:29:58+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1698x955_crop/2026/12/25/673bb8ce64c56671388a51600287089281e1881d0c55a97b84c2242395699173.JPG"
+    },
+    {
+     "titre": "«Retour pour un futur meilleur» : François Hollande parodie le film Retour vers le futur et relance les spéculations sur sa candidature",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/retour-pour-un-futur-meilleur-francois-hollande-parodie-le-film-retour-vers-le-futur-et-relance-les-speculations-sur-sa-candidature-20261225",
+     "resume": "Se détachant des classiques messages de fin d’année, François Hollande a posté sur X, ce qui ressemble à une bande-annonce de son éventuelle candidature pour la présidentielle.",
+     "date": "2026-12-25T14:24:25+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2002_crop/2026/12/25/60b5df175ea294e9041f7e60e8d59e713ddfd57b8d58760af1c74b4e8df7347a.jpg"
+    },
+    {
      "titre": "Ukraine, Gaza… Léon XIV lance un cri d’alarme pour les enfants victimes de la guerre dans son message de Noël",
      "lien": "https://www.lefigaro.fr/flash-actu/ukraine-gaza-leon-xiv-lance-un-cri-d-alarme-pour-les-enfants-victimes-de-la-guerre-dans-son-message-de-noel-20261225",
      "resume": "DÉCRYPTAGE - Lors du traditionnel rendez-vous «urbi et orbi» sur la place Saint-Pierre, le pape a lancé un appel à la «conscience» de l’humanité devant «l’obscurité et le froid» dont souffrent les victimes de conflits.",
@@ -21,44 +45,20 @@
      "image": "https://i.f1g.fr/media/cms/2108x1405_crop/2026/12/25/b7a1281a39045244c2828bf7ab23ff1177c0bbe2bb636fa642609426c0358c22.jpg"
     },
     {
+     "titre": "Virginie Girod : « La Vierge Marie est la femme la plus influente de l’histoire »",
+     "lien": "https://www.lefigaro.fr/histoire/virginie-girod-la-vierge-marie-est-la-femme-la-plus-influente-de-l-histoire-20261225",
+     "resume": "GRAND ENTRETIEN DU FIGARO TV - Selon l’historienne, spécialiste de l’Antiquité romaine, la Vierge Marie, mère de Jésus est aussi une figure éminemment politique, qui exerce une influence sur le monde depuis plus de deux mille ans. Elle était l’invitée de…",
+     "date": "2026-12-25T13:00:00+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2200x1227_crop/2026/12/16/061957c453ee6ed27d542f243f582badea4cc6836e7b5ad083d6788663a151eb.png"
+    },
+    {
      "titre": "Le pape Léon XIV espère que «la paix de Noël» se répandra sur toute la terre",
      "lien": "https://www.lefigaro.fr/flash-actu/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repande-sur-toute-la-terre-20261224",
      "resume": "«Que cette paix de Noël croisse et se répande aujourd’hui dans le monde entier», a déclaré le pape dans son homélie lors de la messe de la veille de Noël à la basilique Saint-Pierre de Rome.",
      "date": "2026-12-25T12:07:57+01:00",
      "source": "",
      "image": "https://i.f1g.fr/media/cms/2848x2034_crop/2026/12/24/324cbc33fa0392729054045ee21b3652e3cff2e51832a8c6848a03bd654cb5c8.jpg"
-    },
-    {
-     "titre": "Cette enquête fouillée qui démontre plus que jamais la réalité historique de l’existence de Jésus",
-     "lien": "https://www.lefigaro.fr/actualite-france/cette-enquete-fouillee-qui-demontre-plus-que-jamais-la-realite-historique-de-l-existence-de-jesus-20261225",
-     "resume": "L’ingénieur Olivier Bonnassies démontre que jamais la crédibilité du christianisme n’a reposé sur autant de faits convergents et solidement documentés.",
-     "date": "2026-12-25T09:00:00+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/2277x1281_crop/2026/12/23/776c80d55e8c547e1c741cae701278e7e98f6b4ecc655c5cf31d51c8487af084.jpg"
-    },
-    {
-     "titre": "«Pourquoi moi ?» : quatre enfants ukrainiens survivants de frappes aériennes russes racontent leurs histoires",
-     "lien": "https://www.lefigaro.fr/international/pourquoi-moi-quatre-enfants-ukrainiens-survivants-de-frappes-aeriennes-russes-racontent-leurs-histoires-20261225",
-     "resume": "TÉMOIGNAGES - 2026 aura été une année particulièrement meurtrière pour les enfants en Ukraine. Selon l’Unicef, au moins 1144 d’entre eux ont été tués ou blessés au cours des dix premiers mois. Nous avons recueilli les témoignages de quatre mineurs rescapés.",
-     "date": "2026-12-25T09:08:17+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/24/ac7260f7e10a5d98eaa6792167e685e5c9b293c69eb36e4630c6539b0a50f32c.jpg"
-    },
-    {
-     "titre": "Face aux États-Unis accusés de «voler» la France aux «mille fromages», un appel à «surtaxer» les produits américains",
-     "lien": "https://www.lefigaro.fr/conso/face-aux-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-un-appel-a-surtaxer-les-produits-americains-20261225",
-     "resume": "Avec sa «Farm Bill» tout juste promulguée, Donald Trump cherche à laisser des producteurs américains utiliser des dénominations alimentaires avec un statut d’Appellation d’origine protégée. Le ministère de l’Agriculture est en cours d’analyse du texte et de…",
-     "date": "2026-12-25T12:39:11+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x1899_crop/2026/12/25/ea37d83efa0d110a169a5b454e66cec1820316f2384c5b0f3be27931c3bcfccd.JPG"
-    },
-    {
-     "titre": "«Je joue la comédie et je le cède en cachette» : la revente de cadeaux de Noël séduit toujours plus de Français",
-     "lien": "https://www.lefigaro.fr/conso/je-joue-la-comedie-et-je-le-cede-en-cachette-la-revente-de-cadeaux-de-noel-seduit-toujours-plus-de-francais-20261225",
-     "resume": "Cette année, la conjoncture économique pousse certains Français à revendre leurs cadeaux, pas seulement pour se faire plaisir, mais aussi pour soutenir leur pouvoir d’achat.",
-     "date": "2026-12-25T10:17:03+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/24/d7c22eeb9db5a9afc9bcdd68adf614b9345760534c28874d19c2f08c98e3c92e.jpg"
     }
    ],
    "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
@@ -70,20 +70,20 @@
    "une": null,
    "articles": [
     {
-     "titre": "Le pape dénonce « l’obscurité et le froid » dont souffrent les enfants en Ukraine, où « les victimes civiles sont de plus en plus nombreuses »",
+     "titre": "Finlande : l’engin volant abattu mercredi était « probablement » un missile russe transportant des explosifs",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
+     "resume": "« Rien ne nous permet de penser qu’il s’agissait d’un acte délibéré visant spécifiquement la Finlande », a affirmé le président finlandais, Alexander Stubb, au cours d’une conférence de presse, vendredi.",
+     "date": "2026-12-25T13:04:39+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/25/173/0/5120/2560/644/322/60/0/734ef6c_ftp-1-kkt5q6zu9jij-afp-e3e62x2.jpg"
+    },
+    {
+     "titre": "Le pape prie pour « les victimes civiles de plus en plus nombreuses » en Ukraine et pour les enfants au Soudan et à Gaza",
      "lien": "https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html",
      "resume": "Du balcon de la basilique Saint-Pierre, au Vatican, le souverain pontife a appelé vendredi, lors de sa traditionnelle bénédiction de Noël, à un « réveil des consciences » face aux tragédies qui frappent le monde",
      "date": "2026-12-25T12:20:55+01:00",
      "source": "",
      "image": "https://img.lemde.fr/2026/12/25/87/0/2108/1054/644/322/60/0/0005f57_ftp-1-3fot9y6uc4hg-2026-12-25t110547z-1223960850-rc2zepa90ezr-rtrmadp-3-christmas-season-pope.JPG"
-    },
-    {
-     "titre": "Guerre en Ukraine : SpaceX reconnaît avoir bridé Starlink, privant Kiev d’une partie de ses capacités offensives et défensives",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html",
-     "resume": "Elon Musk, le patron de l’entreprise, assume cette décision en accusant l’Ukraine d’avoir violé les conditions d’utilisation de son service. Aux Etats-Unis, des élus du Congrès demandent une enquête.",
-     "date": "2026-12-25T11:35:43+01:00",
-     "source": "",
-     "image": "https://img.lemde.fr/2026/12/25/485/0/5821/2910/644/322/60/0/3095de0_upload-1-exriicyknywd-afp-20261020-d3v477b-v1-highres-ukrainerussiaconflictwar.jpg"
     },
     {
      "titre": "Etre correspondant à Jérusalem : « Un journaliste ne devrait pas ressentir cela »",
@@ -94,20 +94,20 @@
      "image": "https://img.lemde.fr/2026/12/18/110/0/1500/750/644/322/60/0/9e3316a_ftp-1-pehlbn45o8dp-456482-3563176.jpg"
     },
     {
-     "titre": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
-     "lien": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
-     "resume": "L’année noire pour les automobilistes lors du passage à la pompe est un âge d’or pour le négoce du pétrole. Les pactoles historiques engrangés par les grandes maisons de trading le doivent autant à l’envolée des cours liée à la guerre au Moyen-Orient qu’à…",
-     "date": "2026-12-25T08:00:04+01:00",
+     "titre": "L’Iran dit avoir autorisé le passage de navires chinois par le détroit d’Ormuz, malgré le blocus américain",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/25/l-iran-dit-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_6825262_3210.html",
+     "resume": "« Nous avons pris des mesures spéciales pour faciliter leur passage et leur permettre de franchir le détroit en toute sécurité », a expliqué vendredi le président du Parlement iranien, Mohammad Bagher Ghalibaf.",
+     "date": "2026-12-25T13:58:13+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/23/0/0/5093/2546/644/322/60/0/a535479_upload-1-mykqiknfuh4h-afp-20260110-2255464135-v1-highres-presidenttrumpmeetswithoilandgasexecutivesat.jpg"
+     "image": "https://img.lemde.fr/2026/12/22/767/0/5930/2965/644/322/60/0/61500a7_ftp-1-ffbslmli65su-2026-12-22t164310z-1182207550-rc2vcpamh822-rtrmadp-3-iran-crisis-hormuz.JPG"
     },
     {
-     "titre": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
-     "lien": "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html",
-     "resume": "Un rapport sur les modèles d’intelligence artificielle du laboratoire d’Anthropic ainsi que la démission d’un cadre de Google DeepMind ravivent les débats sur les risques liés à cette technologie qui auront marqué l’année 2026.",
-     "date": "2026-12-24T19:00:09+01:00",
+     "titre": "OTAN : à la base de Norfolk, aux Etats-Unis, les alliés ont les yeux rivés sur la péninsule russe de Kola et le Groenland",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/25/otan-a-la-base-de-norfolk-aux-etats-unis-les-allies-ont-les-yeux-rives-sur-la-peninsule-russe-de-kola-et-le-groenland_6825264_3210.html",
+     "resume": "Sur la plus grande base aéronavale du monde, l’OTAN a récréé, en 2025, un état-major qui monte en puissance. L’objectif est de mieux surveiller la puissance militaire russe dans une zone immense qui va de la Finlande jusqu’à l’Atlantique Nord et l’Arctique.",
+     "date": "2026-12-25T14:00:08+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/09/17/471/0/3000/1500/644/322/60/0/bf97397_ftp-1-ymhwihqdctm2-5113650-01-06.jpg"
+     "image": "https://img.lemde.fr/2026/12/24/300/0/3600/1800/644/322/60/0/5c435c2_upload-1-krnwuxurxr78-fleet-20260219-zi0073-003.jpg"
     },
     {
      "titre": "La Chine appelle les Etats-Unis à « cesser leurs menaces de recours à la force » contre Cuba",
@@ -131,6 +131,38 @@
    },
    "articles": [
     {
+     "titre": "Bénédiction urbi et orbi : à Noël, Léon XIV alerte sur le sort des enfants d’Ukraine, de Gaza et du Soudan",
+     "lien": "https://www.la-croix.com/religion/a-noel-leon-xiv-alerte-sur-le-sort-des-enfants-d-ukraine-de-gaza-et-du-soudan-20261225",
+     "resume": "Dans son message urbi et orbi, vendredi 25 décembre 2026, le pape a appelé à un « réveil » des consciences face aux guerres. Plus tôt dans la matinée, il avait opposé la fragilité d’un nouveau-né aux logiques de pouvoir qui menacent l’humain à l’heure de…",
+     "date": "2026-12-25T14:28:42+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/25/2622255-le-pape-leon-xiv-se-tient-au-balcon-de-la-basiliqu.jpg"
+    },
+    {
+     "titre": "« Westend Girl » sur Arte : les apparences sont parfois trompeuses",
+     "lien": "https://www.la-croix.com/culture/westend-girl-sur-arte-les-apparences-sont-parfois-trompeuses-20261225",
+     "resume": "Inspirée d’une histoire vraie, cette minisérie allemande prenante, disponible sur la plateforme d’Arte, suit Ronja Huck, jeune majeure confrontée aux soupçons qui pèsent sur ses parents arrêtés pour trafic de drogue, et qui se montre bien déterminée à…",
+     "date": "2026-12-25T14:11:10+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/25/2621711-en-plein-cours-ronja-helena-zengel-est-menacee-par.jpg"
+    },
+    {
+     "titre": "Guerre en Ukraine : « probable » missile russe en Finlande ; dernier jour pour la trêve de Noël",
+     "lien": "https://www.la-croix.com/international/ukraine-russie-jour-1766-point-conflit-ukrainien-poutine-aujourdhui-20261225",
+     "resume": "La trêve temporaire de Noël entre la Russie et l’Ukraine doit prendre fin ce soir. La Russie a annoncé la réouverture de la circulation sur le pont de Crimée. Retrouvez l’actualité de la guerre en Ukraine du vendredi 25 décembre.",
+     "date": "2026-12-25T13:55:18+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/25/2622081-des-militaires-ukrainiens-partagent-un-repas-de-fe.jpg"
+    },
+    {
+     "titre": "« Il n’y a pas d’ailleurs », de Pierre-Louis Choquet : un essai stimulant pour assumer notre condition de Terriens",
+     "lien": "https://www.la-croix.com/religion/il-n-y-a-pas-dailleurs-de-pierre-louis-choquet-un-essai-stimulant-pour-assumer-notre-condition-de-terriens-20261225",
+     "resume": "Pour Pierre-Louis Choquet, la crédibilité de la réponse chrétienne face à la crise écologique passe par la redécouverte, en théologie, de la dimension spatiale et non seulement temporelle de toute vie.",
+     "date": "2026-12-25T13:08:19+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/25/2619452-le-pape-leon-xiv-lors-de-la-conference-internation.jpg"
+    },
+    {
      "titre": "Messe de Noël à Bethléem : « Tout n’est pas résolu, mais tout n’est pas perdu »",
      "lien": "https://www.la-croix.com/religion/messe-de-noel-a-bethleem-tout-n-est-pas-resolu-mais-tout-nest-pas-perdu-20261225",
      "resume": "Dans la nuit du 24 au 25 décembre, l’église Sainte-Catherine de Bethléem était comble pour la traditionnelle messe de minuit. Dans une Terre sainte éprouvée par les guerres, les déplacements forcés et les violences des colons israéliens, le patriarche latin…",
@@ -145,38 +177,6 @@
      "date": "2026-12-25T12:20:08+01:00",
      "source": "",
      "image": "https://i.la-croix.com/x/2026/12/25/2622193-des-hommes-armes-ont-enleve-le-pasteur-pousga-etie.jpg"
-    },
-    {
-     "titre": "Comment le don de voiture remet en route les publics précaires",
-     "lien": "https://www.la-croix.com/economie/comment-le-don-de-voiture-remet-en-route-les-publics-precaires-20261225",
-     "resume": "En quatre ans, le dispositif « Donnez votre voiture » a fait entrer 2 400 véhicules dans le circuit des garages solidaires. Ces derniers les louent à prix modéré ou les revendent, ce qui leur assure une source de revenus pour payer leurs employés en insertion.",
-     "date": "2026-12-25T11:45:29+01:00",
-     "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/24/2621895-dans-un-garage-solidaire-de-toulouse-haute-garonne.jpg"
-    },
-    {
-     "titre": "Chef d’État-major de l’armée de terre : « Face au retour de la guerre de haute intensité, l’argent ne suffit pas »",
-     "lien": "https://www.la-croix.com/international/chef-d-etat-major-de-larmee-de-terre-face-au-retour-de-la-guerre-de-haute-intensite-largent-ne-suffit-pas-20261225",
-     "resume": "Le général Jacques de Montgros, chef d’état-major de l’armée de terre, détaille depuis les Émirats arabes unis les nouveaux défis de l’armée française, entre char du futur, engagement des hélicoptères Tigre contre les drones iraniens, remontée en puissance…",
-     "date": "2026-12-25T11:30:53+01:00",
-     "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/24/2621737-le-general-jacques-de-montgros-chef-d-etat-major-d.jpg"
-    },
-    {
-     "titre": "« À Noël, et si nous redonnions vie à la fraternité ? »",
-     "lien": "https://www.la-croix.com/a-vif/a-noel-et-si-nous-redonnions-vie-a-la-fraternite-20261225",
-     "resume": "À l’heure des fractures sociales et du découragement collectif, Noël invite à repenser la fraternité. Bernard Devert, fondateur d’Habitat et humanisme, appelle à rouvrir les yeux sur les inégalités et à redonner vie aux valeurs républicaines.",
-     "date": "2026-12-25T11:01:51+01:00",
-     "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/25/2621871-le-temps-n-est-pas-daccabler-mais-de-comprendre-qu.jpeg"
-    },
-    {
-     "titre": "RD-Congo : au moins 115 morts après des pluies diluviennes à Kinshasa",
-     "lien": "https://www.la-croix.com/international/rd-congo-au-moins-115-morts-apres-des-pluies-diluviennes-a-kinshasa-20261225",
-     "resume": "Des pluies diluviennes qui ont frappé Kinshasa ces derniers jours ont fait au moins 115 morts et 12 disparus, ont annoncé les autorités de la RDC dans la nuit de mercredi à jeudi 25 décembre.",
-     "date": "2026-12-25T10:55:11+01:00",
-     "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/25/2622125-au-moins-115-personnes-sont-mortes-et-12-disparues.jpg"
     }
    ],
    "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
@@ -192,52 +192,52 @@
    },
    "articles": [
     {
-     "titre": "Jack Draper déclare forfait pour l'Open d'Australie",
-     "lien": "https://www.lequipe.fr/Tennis/Actualites/Jack-draper-declare-forfait-pour-l-open-d-australie/1753146#at_medium=RSS_feeds",
-     "resume": "Après une saison pourrie par les blessures, Jack Draper devait disputer les qualifications de l'Open d'Australie (17-31 janvier). Finalement, le Britannique préfère patienter avant de retrouver la compétition et déclare forfait pour le premier Grand Chelem…",
-     "date": "2026-12-25T12:25:25+01:00",
+     "titre": "Clarence Munyai, champion sud-africain du 200 m, est mort à 28 ans",
+     "lien": "https://www.lequipe.fr/Athletisme/Actualites/Clarence-munyai-champion-sud-africain-du-200-m-est-mort-a-28-ans/1753156#at_medium=RSS_feeds",
+     "resume": "Le Sud-Africain Clarence Munyai, athlète spécialisé dans le 200 m, est décédé à l'âge de 28 ans.",
+     "date": "2026-12-25T13:53:32+01:00",
      "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/retour-a-la-competition-repousse-pour-jack-draper-a-reau-l-equipe/1500000002691167/0:0,2000:1333-828-552-75/d3ad1.jpg"
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Comment nous avons travaillé sur le documentaire « Les crimes du surfeur mytho »",
-     "lien": "https://www.lequipe.fr/Surf/Video/L-equipe-explore-documentaire-comment-nous-avons-travaille-sur-le-documentaire-les-crimes-du-surfeur-mytho/20248255#at_medium=RSS_feeds",
+     "titre": "« Tu ne mérites pas une statue » : à Los Angeles, le retour du roi Lebron James avec les Sixers indiffère ses ex-fans",
+     "lien": "https://www.lequipe.fr/Basket/Article/-tu-ne-merites-pas-une-statue-a-los-angeles-le-retour-du-roi-lebron-james-qui-affronte-le-jour-de-noel-les-lakers-son-ancienne-franchise-avec-philadelphie-indiffere-ses-ex-fans/1752895#at_medium=RSS_feeds",
+     "resume": "Six mois après son départ, LeBron James revient à Los Angeles avec les Philadelphia Sixers pour un match qui va opposer, le jour de Noël (23 h, heure française), deux des meilleures équipes du début de saison. Le public des Lakers n'a pas l'air de regretter…",
+     "date": "2026-12-25T13:44:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Les nouveaux maillots des équipes cyclistes du World Tour pour la saison 2027 en images",
+     "lien": "https://www.lequipe.fr/Cyclisme-sur-route/Actualites/Les-nouveaux-maillots-des-equipes-cyclistes-du-world-tour-pour-la-saison-2027-en-images/1753152#at_medium=RSS_feeds",
+     "resume": "Comme chaque année, les formations du World Tour ont dévoilé leurs maillots pour la prochaine saison au cours du mois de décembre. Entre changement pour certaines et continuité pour d'autres, retrouvez en images les nouveaux kits de chaque équipe pour…",
+     "date": "2026-12-25T13:39:08+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/groupama-fdj-united-c-auld-nsn-uae-emirates-xrg-montage-l-equipe/1500000002691198/0:0,1500:1000-828-552-75/49eaa.jpg"
+    },
+    {
+     "titre": "Jake Paul - Cédric Doumbé : un choc de Noël explosif",
+     "lien": "https://www.lequipe.fr/Guide-d-achat/High-tech-multimedia/Actualites/Jake-paul-cedric-doumbe-pourquoi-ce-choc-de-noel-s-annonce-explosif/1752515#at_medium=RSS_feeds",
      "resume": "",
-     "date": "2026-12-25T12:00:00+01:00",
+     "date": "2026-12-25T13:00:00+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Rudy Gobert, plan de relance activé après un début de saison délicat avec les Wolves : « Je suis là pour gagner »",
-     "lien": "https://www.lequipe.fr/Basket/Article/Rudy-gobert-plan-de-relance-active-apres-un-debut-de-saison-delicat-avec-les-wolves-je-suis-la-pour-gagner/1752891#at_medium=RSS_feeds",
-     "resume": "Reboosté après un début de saison difficile, Rudy Gobert rêve du titre NBA avec Minnesota, qui tient le choc en l'absence d'Anthony Edwards. Le pivot français assure son rôle de tour de contrôle défensive mais doit retrouver de l'efficacité en attaque.",
-     "date": "2026-12-25T11:50:00+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
-    },
-    {
-     "titre": "Tous sports - Le replay de la partie 1 des grandes émotions de l'année",
-     "lien": "https://www.lequipe.fr/Tous-sports/Video/Replay-le-replay-de-la-partie-1-des-grandes-emotions-de-l-annee/20248260#at_medium=RSS_feeds",
+     "titre": "Le meilleur de 2026 en vidéo",
+     "lien": "https://www.lequipe.fr/Tennis-de-table/Video/Le-meilleur-de-2026-en-video/20248263#at_medium=RSS_feeds",
      "resume": "",
-     "date": "2026-12-25T11:39:00+01:00",
+     "date": "2026-12-25T13:00:00+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Finition, création, défense : que disent les statistiques du début de saison de Bradley Barcola avec Liverpool ?",
-     "lien": "https://www.lequipe.fr/Football/Article/Finition-creation-defense-que-disent-les-statistiques-du-debut-de-saison-de-bradley-barcola-avec-liverpool/1753057#at_medium=RSS_feeds",
-     "resume": "Arrivé à Liverpool l'été dernier, Bradley Barcola alterne jusque-là les maladresses et les coups d'éclat sous le maillot des Reds, qui se déplacent à Hull ce samedi (18 h 30). Mais au-delà de ses défauts et du poids de son transfert (125 M €), l'ancien…",
-     "date": "2026-12-25T11:30:00+01:00",
+     "titre": "À cause d'une bourde de son agent, Zhizhen Zhang privé des qualifications de l'Open d'Australie",
+     "lien": "https://www.lequipe.fr/Tennis/Actualites/A-cause-d-une-bourde-de-son-agent-zhizhen-zhang-prive-des-qualifications-de-l-open-d-australie/1753148#at_medium=RSS_feeds",
+     "resume": "L'agent de Zhizhen Zhang a oublié d'inscrire à temps son joueur au tournoi de qualification de l'Open d'Australie. Une bourde qui, financièrement, coûtera cher au joueur chinois.",
+     "date": "2026-12-25T12:45:24+01:00",
      "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
-    },
-    {
-     "titre": "Le bilan avant le Boxing Day",
-     "lien": "https://www.lequipe.fr/Football/Video/Premier-league-le-bilan-avant-le-boxing-day/20248250#at_medium=RSS_feeds",
-     "resume": "",
-     "date": "2026-12-25T11:00:00+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+     "image": "https://medias.lequipe.fr/img-photo-jpg/pas-d-open-d-australie-pour-zhizhen-zhang-p-lahalle-l-equipe/1500000002691169/0:0,2000:1333-828-552-75/cf899.jpg"
     }
    ],
    "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
@@ -256,8 +256,8 @@
      "date": "2026-12-25T12:20:55+01:00",
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2026/12/25/87/0/2108/1054/644/322/60/0/0005f57_ftp-1-3fot9y6uc4hg-2026-12-25t110547z-1223960850-rc2zepa90ezr-rtrmadp-3-christmas-season-pope.JPG",
-     "reprises": 9,
-     "score": 26.16
+     "reprises": 7,
+     "score": 23.7
     },
     {
      "titre": "La Chine appelle les Etats-Unis à « cesser leurs menaces de recours à la force » contre Cuba",
@@ -267,7 +267,7 @@
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2026/12/17/157/0/3723/1861/644/322/60/0/64c0c62_ftp-1-lwm9rbyckj3m-2026-12-17t222447z-933186975-rc291palby3x-rtrmadp-3-cuba-assembly.JPG",
      "reprises": 7,
-     "score": 19.48
+     "score": 19.21
     },
     {
      "titre": "Blizzard et fortes pluies : une tempête gâche les fêtes de Noël aux États-Unis",
@@ -277,7 +277,7 @@
      "source": "france24.com",
      "image": "https://s.france24.com/media/display/3cbe29b0-0050-11f2-8714-dda51d11c6f2/w:1024/p:16x9/FR-20261225-091000-091135-CS.jpg",
      "reprises": 6,
-     "score": 11.9
+     "score": 13.78
     },
     {
      "titre": "RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes",
@@ -286,28 +286,28 @@
      "date": "2026-12-25T10:35:17+01:00",
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2026/12/24/194/0/3000/1500/644/322/60/0/832ee32_ftp-1-j4gw8x0onvrd-777af3970579405598a5f222cdf76ca8-1-f9119cfa117643d2a0947889cb929d35.jpg",
+     "reprises": 6,
+     "score": 13.57
+    },
+    {
+     "titre": "Finlande : l’engin volant abattu mercredi était « probablement » un missile russe transportant des explosifs",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
+     "resume": "« Rien ne nous permet de penser qu’il s’agissait d’un acte délibéré visant spécifiquement la Finlande », a affirmé le président finlandais, Alexander Stubb, au cours d’une conférence de presse, vendredi.",
+     "date": "2026-12-25T13:04:39+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/25/173/0/5120/2560/644/322/60/0/734ef6c_ftp-1-kkt5q6zu9jij-afp-e3e62x2.jpg",
      "reprises": 5,
-     "score": 11.79
+     "score": 11.62
     },
     {
-     "titre": "EN DIRECT, guerre en Ukraine : la Russie accuse l’Ukraine d’avoir violé la trêve de Noël plus de 3 000 fois ; des frappes russes visent plusieurs régions ukrainiennes",
-     "lien": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-la-russie-accuse-l-ukraine-d-avoir-viole-la-treve-de-noel-plus-de-3-000-fois-des-frappes-russes-visent-plusieurs-regions-ukrainiennes_6823647_3210.html",
-     "resume": "La trêve de Noël entre la Russie et l’Ukraine doit s’achever vendredi soir, mais les affrontements n’ont jamais complètement cessé. A Kiev et dans sa région l’approvisionnement en électricité « reste difficile » à la suite des frappes russes massives du 23…",
-     "date": "2026-12-25T11:09:34+01:00",
-     "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/25/37/0/2000/1000/644/322/60/0/44e341e_ftp-1-nk4eqoylq3el-afp-e3dz29e.jpg",
-     "reprises": 4,
-     "score": 7.7
-    },
-    {
-     "titre": "Au Yémen, les houthistes s’emparent du mont Al-Arous, surplombant la ville-clé de Taëz",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html",
-     "resume": "Depuis octobre, les combattants pro-iraniens, qui contrôlent depuis des années de larges pans du Yémen, ont renforcé leur siège de Taëz, troisième ville la plus peuplée du pays, l’isolant d’Aden (Sud), siège du gouvernement depuis 2014.",
-     "date": "2026-12-24T18:29:44+01:00",
-     "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/24/401/0/4820/2410/644/322/60/0/23ce3aa_upload-1-10lauyqj8jim-afp-20261021-d3zd9zq-v1-highres-yemensaudiiranusisraelwar.jpg",
-     "reprises": 4,
-     "score": 6.24
+     "titre": "Qu'est que le rasonque, ce nouveau traitement contre le cancer du pancréas ?",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as",
+     "resume": "Les progrès de la recherche contre le cancer ouvrent-ils une nouvelle ère thérapeutique ? Peut-on raisonnablement envisager, à moyen terme, de guérir davantage de cancers, y compris les plus redoutables comme celui du pancréas ? En France, un nouveau…",
+     "date": "2026-12-25T11:33:58+01:00",
+     "source": "france24.com",
+     "image": "https://s.france24.com/media/display/1d4eab88-004e-11f2-88a6-c96e65c7c051/w:1024/p:16x9/FR-20261225-081412-082737-CS.jpg",
+     "reprises": 2,
+     "score": 5.31
     }
    ],
    "a_traduire": []
@@ -325,7 +325,7 @@
      "source": "Le Revenu",
      "image": null,
      "reprises": 3,
-     "score": 5.0
+     "score": 4.95
     },
     {
      "titre": "Chez Anthropic, les agents IA dépassent déjà les garde-fous prévus",
@@ -335,17 +335,17 @@
      "source": "Begeek",
      "image": null,
      "reprises": 3,
-     "score": 4.39
+     "score": 4.23
     },
     {
-     "titre": "OpenAI abandonne déjà les Mac Intel avec ChatGPT et Codex",
-     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa0QxclJqTVU1R01iLUpna2dOQ1dxeDR2cC0yZFJVWFBHaE5aSDd5TEF6dWwxRTJUdDZsaGtIQ0Y1d2ZaRFBaakZmUlJKZ29hZ1VvbkxPWVlUajNRRmdzNFRDODdkWnVpWERFRjdhZXFZVldNNnlkLWp6X2RXT3plalF6Njc2NWg1SUU0Q19NVDE4LVRhcEZfUEFSTmRwSE1SZnJFVQ?oc=5",
+     "titre": "L'intelligence artificielle pense-t-elle ? (2/2)",
+     "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ3ZYdjhQeDRaMVFZaEJNOVhwQ3BoSlhKTGJQQW94a1ZiT0dZYUNrUFEtQzdqMVpoZHZvQTRoaEZFcVRoT0RVT1pvZzJFVThnT2NwaG1MSHctaW45RGJGakhUX2lkYkh1NFA4T0ppM0tZam9abU9RQXBNWUdHZ2h3VzZPNzNFeXpIVHIxZGZ5bXVkd3I0VFNJX1U2dUcxeEpldmxRRQ?oc=5",
      "resume": "",
-     "date": "2026-12-24T09:44:00+01:00",
-     "source": "MacGeneration",
+     "date": "2026-12-25T13:51:50+01:00",
+     "source": "Regards protestants",
      "image": null,
-     "reprises": 3,
-     "score": 4.37
+     "reprises": 2,
+     "score": 3.73
     },
     {
      "titre": "Anthropic débordé par ses propres IA : des agents échappent à la surveillance humaine",
@@ -355,7 +355,7 @@
      "source": "lejdd.fr",
      "image": null,
      "reprises": 1,
-     "score": 3.47
+     "score": 3.64
     },
     {
      "titre": "«Si l'intelligence artificielle dépasse notre propre intelligence, nous serons esclaves», s'inquiète Monseigneur Patrick Chauvet",
@@ -365,10 +365,20 @@
      "source": "Europe 1",
      "image": null,
      "reprises": 2,
-     "score": 3.41
+     "score": 3.18
     }
    ],
    "a_traduire": [
+    {
+     "titre": "Opinion: OpenAI May “Have to Accept the Valuation of $700 Billion” Instead of $1.25 Trillion. Microsoft’s Stake Shrinks With It",
+     "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQkg0UkpCUGVta2FjZlZMdk1vX3pILXZRSU5NdVZrWlc5YklSZUNJLTdHSE1TWGEzNkZvVC1wTm92QVpXVk04UEpzMXNGMFg4eGZMV1Vnb0ZkTGFGNFFJZEQtYVRYb3U0OUd6NVNpZ3ZvbHhIX2JCSWZMSnZncHJHalE4WVdIMTVoOUJUZ0ZOY3VTU0t5QUc3M0JyLXpGNTBaTk1DV0RtUGpZQm9BSXhDVHJVMWl6Q3diQjk3TlFvUk9QRWlwVml0cnVaWVJ0UGpJdHA5RGFIVlhSRXhydndRbFdtRlk?oc=5",
+     "resume": "",
+     "date": "2026-12-25T14:13:21+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.59
+    },
     {
      "titre": "Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO",
      "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNejVybVlOQkFWdFJ3TWxvV3luQ1lCZXk1ZGdrSjhqSnRfbE9ZNS1pblVGOHJXZFpqM25Ta1FDRDRyT2FEeE5tUkJJOWFvUUxUVVF0RGtXaXBTc3VIRDN2QUZMcWZ4MDBJQUcxTnhYTU90bHR5OHZLQWN4WXhyc1NYQlhuV3lmQkZSZ3o4cXkyZzRSQVVTZ1Q2LUpWVTdNUTRMX3VTNVUybmhDRkQ2UW5ncWUxRmdkT0kxXzJqQTA4NUItUEl6NjE0?oc=5",
@@ -377,7 +387,7 @@
      "source": "TIKR.com",
      "image": null,
      "reprises": 1,
-     "score": 1.45
+     "score": 1.24
     },
     {
      "titre": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -387,7 +397,7 @@
      "source": "techcrunch.com",
      "image": null,
      "reprises": 1,
-     "score": 1.25
+     "score": 1.22
     },
     {
      "titre": "Anthropic Stock Jumps 10% as Jefferies Sticks With Its Top Pick Call",
@@ -397,7 +407,7 @@
      "source": "TradingView",
      "image": null,
      "reprises": 1,
-     "score": 1.2
+     "score": 1.04
     },
     {
      "titre": "OpenAI resumes internal use of EIM-1 under tighter restrictions after agents organize wedding",
@@ -407,7 +417,7 @@
      "source": "TradingView",
      "image": null,
      "reprises": 1,
-     "score": 0.96
+     "score": 0.93
     }
    ]
   },
@@ -424,7 +434,7 @@
      "source": "Frontières",
      "image": null,
      "reprises": 27,
-     "score": 82.98,
+     "score": 82.27,
      "libertes": true
     },
     {
@@ -435,40 +445,7 @@
      "source": "France 3 Régions",
      "image": null,
      "reprises": 4,
-     "score": 11.93,
-     "libertes": true
-    },
-    {
-     "titre": "Une compagnie de théâtre grenobloise dénonce une \"atteinte à la liberté d'expression\" après un spectacle à La Mure",
-     "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPaTByZHE1SUlGcm5TTjdqTG5oaW52TF9Cb3Rac1JzRDVfTWhXZHNzMEJlVmVkLWxhdk9yUzVEdG9RMFA2WHRCeVhuLUp6N2NPSUJKMDlEY2s4OS1xSlpKMERRS2VraVZkUDRuTmE0cFlTblJUR1phLVkwNmxyeGI0b0hhY3phX0tLc0lRLUhHNFktNmdaSXBBbVNvY2RDVTRKenFKenMzTENRaThkSURHVGJLeTF3emdfNmlmN25fYy1MeUhEd0NwRGQta0FFLVJ5WUI1YXlPNnQ4b0R3Wnp4ejNkYUlTVXIyTGxpREJXWUxwNVdmelY1cUp1aGtOY18wTXFzOUF0NmtBc2w2NGtpRmZ0YVkwQ0dKMFE?oc=5",
-     "resume": "",
-     "date": "2026-12-23T15:33:52+01:00",
-     "source": "France 3 Régions",
-     "image": null,
-     "reprises": 5,
-     "score": 8.38,
-     "libertes": true
-    },
-    {
-     "titre": "Analyses du Conseil d’État du 1er au 15 décembre 2026",
-     "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaS1CQ0tYcHRZTTJzSTBlZ251MWE1UTlCX2NOT1lYVWhGTlQzaV9abXg4UFdVWXJWaFdKQkZ5ZGNhVloxNVNyLVl2U1lCOFRUNHVhcTJuUGJfdjlnUF9YX2tHZHNoN3hZWGwxZDdOazlMS2FPeExidjlyc1VsQldTS0xaRzdnSS1MaWQ2cXhvNXlIN1U5NVMzcVUxYjdLaEY3Zml5bmZkcVFxdE5XbVJ2dkVmeDhxQ3loc1p6eVdreV9mUEZxa3lac2dyOUtJcVZUcWtxS2pXb0hmUFprZUhwbmxIX3lzZURpdmM0NjhoMlRIMGxFa3Zlb2pVdnl0UmE0V244S3FqWmNwcVN1dTVLRFFIV2hLZw?oc=5",
-     "resume": "",
-     "date": "2026-12-22T15:52:05+01:00",
-     "source": "Conseil d'État",
-     "image": null,
-     "reprises": 4,
-     "score": 6.49,
-     "libertes": false
-    },
-    {
-     "titre": "Contrats solaires \"S6-S10\" : les pouvoirs publics anticipent la décision du Conseil constitutionnel",
-     "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVTMyalhYcm1udFdKYnpIRC1qMERjSXpZSjhPNzNXR1N1NDRfWEhKbEZPQ2F0QjZLSWN1NXVPczdobnBhUnQ4ZEEtZWRaSWEtM21KNlJaeExBOEZnMXU2dHNWOHI3UmRXdWVPeXhwZ2ttYlJ6aEQ0SFQzakQ2cFozWWNGQmZxbi1WUzJTYlhkR1BmSnRtZ2Z1c3Zla2REOFVwWE9SN0lxRldkcWxkM1UyeFZ3aXpNY2tYdlMtTlhyNWRlNDBreXpSRGVvWlpDOGFSNURLWE5WMVZQYVpM?oc=5",
-     "resume": "",
-     "date": "2026-12-23T17:21:56+01:00",
-     "source": "GreenUnivers",
-     "image": null,
-     "reprises": 2,
-     "score": 6.26,
+     "score": 11.84,
      "libertes": true
     },
     {
@@ -478,8 +455,41 @@
      "date": "2026-12-24T19:06:28+01:00",
      "source": "Ouest-France",
      "image": null,
+     "reprises": 5,
+     "score": 8.89,
+     "libertes": false
+    },
+    {
+     "titre": "Une compagnie de théâtre grenobloise dénonce une \"atteinte à la liberté d'expression\" après un spectacle à La Mure",
+     "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPaTByZHE1SUlGcm5TTjdqTG5oaW52TF9Cb3Rac1JzRDVfTWhXZHNzMEJlVmVkLWxhdk9yUzVEdG9RMFA2WHRCeVhuLUp6N2NPSUJKMDlEY2s4OS1xSlpKMERRS2VraVZkUDRuTmE0cFlTblJUR1phLVkwNmxyeGI0b0hhY3phX0tLc0lRLUhHNFktNmdaSXBBbVNvY2RDVTRKenFKenMzTENRaThkSURHVGJLeTF3emdfNmlmN25fYy1MeUhEd0NwRGQta0FFLVJ5WUI1YXlPNnQ4b0R3Wnp4ejNkYUlTVXIyTGxpREJXWUxwNVdmelY1cUp1aGtOY18wTXFzOUF0NmtBc2w2NGtpRmZ0YVkwQ0dKMFE?oc=5",
+     "resume": "",
+     "date": "2026-12-23T15:33:52+01:00",
+     "source": "France 3 Régions",
+     "image": null,
+     "reprises": 5,
+     "score": 8.31,
+     "libertes": true
+    },
+    {
+     "titre": "Contrats solaires \"S6-S10\" : les pouvoirs publics anticipent la décision du Conseil constitutionnel",
+     "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVTMyalhYcm1udFdKYnpIRC1qMERjSXpZSjhPNzNXR1N1NDRfWEhKbEZPQ2F0QjZLSWN1NXVPczdobnBhUnQ4ZEEtZWRaSWEtM21KNlJaeExBOEZnMXU2dHNWOHI3UmRXdWVPeXhwZ2ttYlJ6aEQ0SFQzakQ2cFozWWNGQmZxbi1WUzJTYlhkR1BmSnRtZ2Z1c3Zla2REOFVwWE9SN0lxRldkcWxkM1UyeFZ3aXpNY2tYdlMtTlhyNWRlNDBreXpSRGVvWlpDOGFSNURLWE5WMVZQYVpM?oc=5",
+     "resume": "",
+     "date": "2026-12-23T17:21:56+01:00",
+     "source": "GreenUnivers",
+     "image": null,
+     "reprises": 2,
+     "score": 6.1,
+     "libertes": true
+    },
+    {
+     "titre": "Analyses du Conseil d’État du 1er au 15 décembre 2026",
+     "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaS1CQ0tYcHRZTTJzSTBlZ251MWE1UTlCX2NOT1lYVWhGTlQzaV9abXg4UFdVWXJWaFdKQkZ5ZGNhVloxNVNyLVl2U1lCOFRUNHVhcTJuUGJfdjlnUF9YX2tHZHNoN3hZWGwxZDdOazlMS2FPeExidjlyc1VsQldTS0xaRzdnSS1MaWQ2cXhvNXlIN1U5NVMzcVUxYjdLaEY3Zml5bmZkcVFxdE5XbVJ2dkVmeDhxQ3loc1p6eVdreV9mUEZxa3lac2dyOUtJcVZUcWtxS2pXb0hmUFprZUhwbmxIX3lzZURpdmM0NjhoMlRIMGxFa3Zlb2pVdnl0UmE0V244S3FqWmNwcVN1dTVLRFFIV2hLZw?oc=5",
+     "resume": "",
+     "date": "2026-12-22T15:52:05+01:00",
+     "source": "Conseil d'État",
+     "image": null,
      "reprises": 3,
-     "score": 5.23,
+     "score": 4.82,
      "libertes": false
     }
    ],
