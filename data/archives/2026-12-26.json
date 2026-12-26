@@ -1,0 +1,479 @@
+{
+ "date": "2026-12-26",
+ "genere": "2026-12-26T12:15+01:00",
+ "journaux": [
+  {
+   "id": "figaro",
+   "nom": "Le Figaro",
+   "couleur": "#163860",
+   "une": {
+    "fichier": "unes/figaro.jpg",
+    "date": "2026-12-26",
+    "source": "https://static.milibris.com/thumbnail/issue/99e9cc28-a9af-4105-a8a6-01913dfc9a49/front/catalog-cover-large.jpeg"
+   },
+   "articles": [
+    {
+     "titre": "Sans sucre, sans caféine, au citron ou à la cerise… Pourquoi les géants du soda se sont lancés dans une course à l’innovation",
+     "lien": "https://www.lefigaro.fr/conso/sans-sucre-sans-cafeine-au-citron-ou-a-la-cerise-pourquoi-les-geants-du-soda-se-sont-lances-dans-une-course-a-l-innovation-20261226",
+     "resume": "DÉCRYPTAGE - Sur un marché mature et sous la pression d’une fiscalité accrue, Coca-Cola, PepsiCo ou encore Suntory multiplient les recettes.",
+     "date": "2026-12-26T11:45:00+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/11/27/adba8bbf9ff2a7f9adf16376b8f2ff04a7cf788ca7c684027a8fdc3a0e6f5c86.jpg"
+    },
+    {
+     "titre": "Meurthe-et-Moselle : une battue en cours pour retrouver Joy, 15 ans, disparue depuis jeudi matin",
+     "lien": "https://www.lefigaro.fr/faits-divers/meurthe-et-moselle-une-enquete-ouverte-apres-la-disparition-inquietante-de-joy-valentin-15-ans-20261226",
+     "resume": "L’adolescente a disparu dans la nuit du 23 au 24 décembre. Sa trottinette et sa cigarette électronique ont été retrouvées. Une première battue est organisée ce samedi.",
+     "date": "2026-12-26T11:26:50+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/940x528_crop/2026/12/26/a02b6b29849072d1240c6a5a82cd96d91961838b193e47977f4f920a333243d1.PNG"
+    },
+    {
+     "titre": "LFI run VS Lisnard run : qui gagne le match des joggings politiques du dimanche matin ?",
+     "lien": "https://www.lefigaro.fr/politique/lfi-run-vs-lisnard-run-qui-gagne-le-match-des-joggings-politiques-du-dimanche-matin-20261226",
+     "resume": "REPORTAGE - Les partisans de Jean-Luc Mélenchon et de David Lisnard font campagne en baskets. Nous avons suivi les deux camps et avons tenté de les départager.",
+     "date": "2026-12-26T11:36:43+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2138x1203_crop/2026/12/26/4db8937cdf6951b25fa26bdf03abf5abff899416190befc630f1786e4ea73a10.jpg"
+    },
+    {
+     "titre": "Alpine A390 : 1800 véhicules rappelés pour «risque d’incendie»",
+     "lien": "https://www.lefigaro.fr/societes/alpine-a390-1800-vehicules-rappeles-pour-risque-d-incendie-20261226",
+     "resume": "Un défaut potentiel au niveau de l’onduleur des moteurs arrière a été constaté. Il pourrait potentiellement provoquer une panne immobilisant le véhicule.",
+     "date": "2026-12-26T07:30:29+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/26/10cff53297ea66dc91189800ca3ae44ebba310d5264ff8032e39766e4112e392.jpg"
+    },
+    {
+     "titre": "Oui ou non, le jeûne est-il bon pour la santé ?",
+     "lien": "https://sante.lefigaro.fr/mieux-etre/oui-ou-non-le-jeune-est-il-bon-pour-la-sante-20261226",
+     "resume": "DÉCRYPTAGE - Les Français prennent goût au jeûne. Chacun a sa méthode et ses motivations. Au grand dam d’une partie du corps médical qui n’y voit que charlataneries. Et qui maintient le débat sur les conséquences de cette pratique pour notre santé.",
+     "date": "2026-12-26T07:15:00+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/24/71da3dd5e81d0ba5ac098db65d0fa836dbc9aa3e28b4d681bf3d832e1fc93e6f.jpg"
+    },
+    {
+     "titre": "Chèque, liquide ou virement : faut-il déclarer l’argent reçu à Noël ?",
+     "lien": "https://www.lefigaro.fr/conso/cheque-liquide-ou-virement-faut-il-declarer-l-argent-recu-a-noel-20261226",
+     "resume": "Des règles particulières de fiscalité s’appliquent aux enveloppes reçues sous le sapin de Noël, à certaines conditions.",
+     "date": "2026-12-26T11:09:53+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/26/050e7c377b05c155e8a4861f07bbaec8262a97b8c8331ecf22cc9736bb306d09.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+  },
+  {
+   "id": "monde",
+   "nom": "Le Monde",
+   "couleur": "#111111",
+   "une": null,
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : l’avenir incertain d’Ambroise de Rancourt, artisan de la « normalisation » de Marine Le Pen",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/26/presidentielle-2027-l-avenir-incertain-d-ambroise-de-rancourt-artisan-de-la-normalisation-de-marine-le-pen_6825464_823448.html",
+     "resume": "L’énarque passé par la gauche radicale est dépossédé de son rôle de coordinateur du programme du RN depuis la condamnation en appel de Marine Le Pen. Mis à l’écart, il a aussi été ciblé et perquisitionné dans l’enquête sur les fuites en provenance du…",
+     "date": "2026-12-26T06:00:08+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/25/104/0/1917/958/644/322/60/0/6cd31d1_upload-1-afkrigpuiqtg-afp-20261128-d8vx7nq-v1-highres-filesfrancepoliticspartiesrnjustice.jpg"
+    },
+    {
+     "titre": "EN DIRECT, guerre en Ukraine : la Russie poursuit ses attaques sur l’Ukraine après l’expiration de la première des trois trêves négociées",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html",
+     "resume": "L’administration militaire de Kiev a fait état d’un premier bilan de 11 blessés, et le maire de la capitale ukrainienne, Vitali Klitschko, a rapporté qu’une « infrastructure » avait été touchée, provoquant des coupures d’eau dans une grande partie de la ville.",
+     "date": "2026-12-26T06:25:57+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/26/106/0/1280/640/644/322/60/0/d4e2613_ftp-1-xlfrgy2x076t-afp-e3er9t4.jpg"
+    },
+    {
+     "titre": "Le christianisme, du message de Jésus à une religion universelle, par l’historien Pierre Maraval : la lente élaboration du Nouveau Testament",
+     "lien": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/26/le-christianisme-du-message-de-jesus-a-une-religion-universelle-par-l-historien-pierre-maraval-la-lente-elaboration-du-nouveau-testament_6825470_6038514.html",
+     "resume": "« Les débuts du christianisme » (2/3). Les adeptes du Christ ajoutent à la Bible hébraïque un ensemble d’écrits qui les caractérisent. Selon un processus complexe exposé par le grand historien disparu en 2021, ce recueil sacralise les textes qu’il rassemble…",
+     "date": "2026-12-26T06:00:39+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/21/399/0/2480/1240/644/322/60/0/723293b_upload-1-ybtrdz3zdrrg-image-from-rawpixel-id-8864826-original.jpg"
+    },
+    {
+     "titre": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
+     "resume": "Le cœur de l’activité publicitaire du leader de la recherche en ligne est secoué par l’essor de l’intelligence artificielle. Mais la firme a l’avantage d’être présente sur toute la chaîne de valeur, des puces électroniques aux assistants IA, en passant par…",
+     "date": "2026-12-26T10:00:14+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/04/177/0/5309/2654/644/322/60/0/f402c46_ftp-1-ee5m6xeowrvp-2026-12-04t120812z-641625955-rc2z0pavnpbe-rtrmadp-3-business-ai.JPG"
+    },
+    {
+     "titre": "« Des aliments conformes aux normes peuvent contribuer à une exposition excessive aux polluants »",
+     "lien": "https://www.lemonde.fr/idees/article/2026/12/26/des-aliments-conformes-aux-normes-peuvent-contribuer-a-une-exposition-excessive-aux-polluants_6825484_3232.html",
+     "resume": "Trois responsables associatives alertent, dans une tribune au « Monde », sur le principe qui guide la fixation des teneurs maximales de contaminants dans les aliments, où la protection de la santé n’est pas le seul critère.",
+     "date": "2026-12-26T10:30:04+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/3f43640_upload-1-opxb615xowzg-frame-1248.jpg"
+    },
+    {
+     "titre": "Marion Cotillard à l’affiche dans « Roma Elastica » : « Jouer dans un film de Bertrand Mandico, c’est entrer dans une œuvre d’art »",
+     "lien": "https://www.lemonde.fr/culture/article/2026/12/26/marion-cotillard-a-l-affiche-dans-roma-elastica-jouer-dans-un-film-de-bertrand-mandico-c-est-entrer-dans-une-uvre-d-art_6825463_3246.html",
+     "resume": "L’actrice française, qui incarne une star sur le déclin dans le dernier long-métrage du cinéaste, évoque, dans un entretien au « Monde », l’univers singulier du réalisateur et le vieillissement au cinéma.",
+     "date": "2026-12-26T05:45:02+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/16/156/0/3780/1890/644/322/60/0/4545d36_upload-1-czpp1umuxfdn-condor-3238-32a.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+   "id": "croix",
+   "nom": "La Croix",
+   "couleur": "#c8102e",
+   "une": {
+    "fichier": "unes/croix.jpg",
+    "date": "2026-12-26",
+    "source": "https://img.kiosko.net/2026/12/26/fr/lacroix.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "« Ce qui m’a blessé, ce sont les quotas d’étrangers dans les classes » : en Italie, la vie difficile des enfants d’immigrés",
+     "lien": "https://www.la-croix.com/international/ce-qui-m-a-blesse-ce-sont-les-quotas-detrangers-dans-les-classes-en-italie-la-vie-difficile-des-enfants-dimmigres-20261226",
+     "resume": "Près d’un million d’élèves scolarisés en Italie, la plupart nés dans la péninsule de parents étrangers, n’ont pas la nationalité italienne. Lors des débordements en marge des manifestations du 17 et 18 octobre, ils ont été désignés comme responsables du…",
+     "date": "2026-12-26T11:03:33+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/26/2621079-dans-une-manifestation-contre-le-gouvernement-de-g.jpg"
+    },
+    {
+     "titre": "Loger dans du carton, l’avenir de la construction ?",
+     "lien": "https://www.la-croix.com/planete/loger-dans-du-carton-l-avenir-de-la-construction-20261226",
+     "resume": "Dans l’Yonne, l’entreprise Assembl’IH a lancé son usine de logements, préfabriqués et en carton. Sa première commande pour un bailleur social de la région, prévue pour fin 2027, marquera le passage à grande échelle d’un pari zéro béton.",
+     "date": "2026-12-26T11:02:43+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/26/2622360-l-entreprise-assemblih-ambitionne-de-fabriquer-un-.jpg"
+    },
+    {
+     "titre": "Meurthe-et-Moselle : mobilisation pour retrouver une adolescente disparue",
+     "lien": "https://www.la-croix.com/societe/meurthe-et-moselle-mobilisation-pour-retrouver-une-adolescente-disparue-20261226",
+     "resume": "Population et gendarmerie se mobilisent pour tenter de retrouver une adolescente de 15 ans portée disparue depuis le 24 décembre à Bauzemont, un village de Meurthe-et-Moselle. L’enquête est placée sous la direction du procureur de la République de Nancy.",
+     "date": "2026-12-26T10:59:42+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/26/2622501-france-grand-est-alsace-champagne-ardenne-lorraine.jpg"
+    },
+    {
+     "titre": "Accident sur une voie ferrée de l’Eure",
+     "lien": "https://www.la-croix.com/societe/accident-sur-une-voie-ferree-de-l-eure-20261226",
+     "resume": "Vendredi 25 décembre, en fin d’après midi, un enfant et sa mère ont été grièvement blessés, percutés par deux trains.",
+     "date": "2026-12-26T10:42:02+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/26/2622499-france-region-normandie-ancienne-haute-normandie-s.jpg"
+    },
+    {
+     "titre": "Guerre en Ukraine : reprise des hostilités, tension avec la Finlande. Le point sur la situation du samedi 26 décembre",
+     "lien": "https://www.la-croix.com/international/guerre-en-ukraine-reprise-des-hostilites-le-point-sur-la-situation-du-samedi-26-decembre-20261226",
+     "resume": "La trêve temporaire de Noël entre la Russie et l’Ukraine a pris fin avec brutalité. Les bombardements russes ont repris avec intensité. Retrouvez l’actualité de la guerre en Ukraine du samedi 26 décembre.",
+     "date": "2026-12-26T10:19:42+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/26/2622494-des-secouristes-passent-devant-des-debris-eparpill.jpg"
+    },
+    {
+     "titre": "Sur France Musique, ascension et déchéance de Manon Lescaut",
+     "lien": "https://www.la-croix.com/culture/sur-france-musique-ascension-et-decheance-de-manon-lescaut-20261224",
+     "resume": "Capté en novembre 2026 au Théâtre des Champs-Élysées à Paris, le premier des grands succès lyriques de Giacomo Puccini réunissait la soprano Ailyn Pérez et le ténor Roberto Alagna. Cette nouvelle production de « Manon Lescaut » bénéficiait de la direction…",
+     "date": "2026-12-26T09:00:14+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/24/2605545-mise-en-scene-par-oliver-mears-cette-production-ly.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
+  },
+  {
+   "id": "equipe",
+   "nom": "L'Équipe",
+   "couleur": "#e2001a",
+   "une": {
+    "fichier": "unes/equipe.jpg",
+    "date": "2026-12-26",
+    "source": "https://img.kiosko.net/2026/12/26/fr/l_equip.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "United dernier du Championnat, City sous la menace de sanctions : à Manchester, le Boxing Day de l'angoisse",
+     "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTGl0TUZEaDVRT1VRODRycGFoNlhsQVZvbzg5NTZiTHlocWxqSVd0S2tSSjd6VmFYWUpwWHlrenBod1VxQzQ2NVVlVndrdG1peVMwWk5lRko3Vko4RWMxMlFwNXRFLV9KS2o4WWdTNF8zY19fVEtzVllYMlhNZ0VuZjM5TERPYWpvY1l3NEJ2X3F0U1Y5ZGduRkFZUWRxOU1OUTBxRXhsb25ialUya0ZTNHVySVA0RWRHckd4OG1HRkZQckl2UWlNWGZ4bC1WOEZQak5JYkp1TVJsb3FfX0RaQklGanZXQQ?oc=5",
+     "resume": "",
+     "date": "2026-12-26T11:05:00+01:00",
+     "source": "L'Équipe",
+     "image": null
+    },
+    {
+     "titre": "Paul Seixas, Gabby Williams, Alexis Hanquinquant et Tifany Huot-Marchand sacrés pour la première fois Champions des champions France de L'Équipe",
+     "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOZ1hycFFzWkFVdk5HRzg1V0tZZmZWZEZGMk1XeHJna1lzVVdXNHpyb2JFcHFxbVY5UnAxa3VTUFNxazc2amVWUUUzdFRMUmZ6ajlJb3ZTV0NhWVNVYl9tNEFmaVVvNnV5WTJjTWdjV2RhNVRKaGdCcVI3M1ZSbzQ5VEZQWV9oVWs4N2FOLWtKVWVqalFidmdka0lGeEhrZGw1c0tleE5uand3OFhWN1hzbHJVeUFTcUtYY3d0Tm10eXQ3YWQ0dHRLRElrRGY0dGxEM09RQldTWDZDR200X0xUV3dKTDM4Y2xrSG1lNGUzQ1ZXWGxMbWRFb2lVNUZaVGpuaTJabVQxWlVTWnl4d2pnTVdTb3NLd1BVODR5blFRd1F3UQ?oc=5",
+     "resume": "",
+     "date": "2026-12-26T06:00:00+01:00",
+     "source": "L'Équipe",
+     "image": null
+    },
+    {
+     "titre": "Marin, Moscardo, El Hannach, Ayari, Zague: quel premier bilan pour les joueurs du PSG prêtés cette saison?",
+     "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOTUwdU5LQ0hvaEFUZjZxTU9vVVBHeGpYNlBEb3ktTTJrSTMwTUhfTGVsWW5NWHRad29selloT2UzSFRRd1JaZDYwUm1vbUFPRWY2SnV0V19LbWpLR19EOEpoRW1QQ3hnNUxUeHlKWFMtUlJPZ0xnck8zeGRlb194TG1WYTNWMGljTjNtY1NQTUFSMTh2bmoyX1pvQ0JHc29ZU0N5aFVBamZrU1FyQlJ1WG03NE1KVnNRcjFEeXdKS2xqZnozYkZHbTNJemhtQ2NYbkxWX04wbktPSEt5Q0FmZzg4aDBqdw?oc=5",
+     "resume": "",
+     "date": "2026-12-25T16:52:59+01:00",
+     "source": "L'Équipe",
+     "image": null
+    },
+    {
+     "titre": "Aux basques de Victor Wembanyama tout au long de la rencontre entre les Knicks et les Spurs, Karl-Anthony Towns a-t-il employé une défense trop risquée ?",
+     "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPbXJWVG1ibXRKTHg0V1E4YTFYQms5aTRsN0l5T0FaLUJIZEw4S3JmR3pBcWtWQmFBbWZmMzFuTXk3OWt1VUdvWXY4SEZHUjlsZmk3MWNGLWtfaExmdmU5b0h2ZHJTX1FEQnNnampBa1JJZzh4SWFoWVhwTFRxVnBtMjdMRl9kSnBQeDFTMlVSOHZnTHpNWW5xMXJVNFJKNkRpbEYyT3dhOTdId0JMdnItTlFjMHo3QUJwM2NhcDN2c1MzRnkwMHBjWU5tTmJ6WXNRQ2RvZld2NFUycXNXREREemNkMV9FWHhiNXJTb1N2YnhHTDBxcHYtVmtvMVI1THpFdXFFUk1mNzZxR2RocElMN3VlRUFNazRJNFNMOHE5OVFncWVfaFE?oc=5",
+     "resume": "",
+     "date": "2026-12-25T23:35:26+01:00",
+     "source": "L'Équipe",
+     "image": null
+    },
+    {
+     "titre": "Une tenue inadéquate portée pour Noël : la maladresse de Bruno Rodrigues, tout juste recruté par Grêmio",
+     "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNam1JYnAxVU4tSHhDdmhuNFNGekk2QnQ4cFBaY2drV09HdWpRdjc0T3B2X29mLWk5WjVZanItQm50QlJuRmttd2Vxc2NFdlpOR3huLWpDU1FuYnR1elh4UzB2YXd0UGxmRk4yLVBhU0NDNGN1WmNBeDdralpVR2tVcE43aDlQbHJYTUlUTk1fSlM2SE9GeWEySWcwa211Skp3SFB4NmNkcklYUkNpeXU2M0N1TkRLNjZFcWxPLUh6QUs5YXFHVHM1aUpodGhmV2J5bGdaZXF6Y21HNHMxNG5paGZQaTY?oc=5",
+     "resume": "",
+     "date": "2026-12-25T18:09:30+01:00",
+     "source": "L'Équipe",
+     "image": null
+    },
+    {
+     "titre": "Le judoka français Dayyan Boulemtafes et son frère sauvent la vie de deux skieurs emportés par une avalanche",
+     "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdk9ETF9zcGt3cnM5MlVjd1N1NFFtRFBKQWlOUm5WYmdJdk5GcWRkRHRjeVZESGZWS1RHaEVIanVUV2VqOVk5WTVieFItWTlwaG9PWEZYYXdVdnFlUmpIQ1pwM3FnRUxxQUdJdXJXNl9vY1ItNmcyS2ttV3JkcUFlelgydkp3SVNYSzUzSU1FTHdpdmRRUmV4dVdqS0w5b2Yxc3dDYVJsWHBlU2NObTllOWk3ZE1ibEZESEZRODRST2F6UGdNLXNBVlY2YWpZT3kwaTlhcFItUTVKRGRFN0YxeUhMLVpfZXY5VVdn?oc=5",
+     "resume": "",
+     "date": "2026-12-25T15:30:42+01:00",
+     "source": "L'Équipe",
+     "image": null
+    }
+   ],
+   "flux_utilise": "https://news.google.com/rss/search?q=site%3Alequipe.fr%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
+  }
+ ],
+ "sections": [
+  {
+   "id": "monde",
+   "titre": "Actualité principale",
+   "sous_titre": "Les informations les plus importantes, partout dans le monde",
+   "items": [
+    {
+     "titre": "EN DIRECT, guerre en Ukraine : la Russie poursuit ses attaques sur l’Ukraine après l’expiration de la première des trois trêves négociées",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html",
+     "resume": "L’administration militaire de Kiev a fait état d’un premier bilan de 11 blessés, et le maire de la capitale ukrainienne, Vitali Klitschko, a rapporté qu’une « infrastructure » avait été touchée, provoquant des coupures d’eau dans une grande partie de la ville.",
+     "date": "2026-12-26T06:25:57+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/26/106/0/1280/640/644/322/60/0/d4e2613_ftp-1-xlfrgy2x076t-afp-e3er9t4.jpg",
+     "reprises": 13,
+     "score": 30.15
+    },
+    {
+     "titre": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
+     "resume": "Des pluies torrentielles se sont abattues sur la capitale dans la soirée de mercredi 23 décembre. Elles ont provoqué inondations et éboulements et ont fait au moins 115 morts, selon un bilan provisoire. Le gouvernement appelle à la vigilance car de nouveaux…",
+     "date": "2026-12-26T11:56:45+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/24/250/0/3000/1500/644/322/60/0/22daef6_ftp-1-lbnu3f30bdzu-949bd67d3c98476da56b623d13cfdf28-0-1dc3570c7e4b44f9b53a3a192e3aba1f.jpg",
+     "reprises": 7,
+     "score": 23.94
+    },
+    {
+     "titre": "Missile russe abattu en Finlande : nouveau signe de la menace qui plane sur les pays européens",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html",
+     "resume": "La destruction par l’armée de l’air finlandaise, le 23 décembre, d’un missile de croisière vraisemblablement russe qui avait violé l’espace aérien du pays, est une première pour un membre de l’OTAN.",
+     "date": "2026-12-25T20:45:02+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/23/218/0/2599/1299/644/322/60/0/b9bb0e3_ftp-1-zrtpxs2nxnfh-6fe1992c874e46c0ab741f0273fb3a49-0-ca9c01b44db74c1ca1b2988fc8977063.jpg",
+     "reprises": 5,
+     "score": 17.38
+    },
+    {
+     "titre": "En Equateur, au moins 17 morts après des inondations et des glissements de terrain liés à El Niño",
+     "lien": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
+     "resume": "Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays.",
+     "date": "2026-12-26T00:04:39+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/21/520/0/6000/3000/644/322/60/0/9787bb5_ftp-1-iwacrb5jhfjd-2026-12-21t040140z-1010652633-rc2rbpam0zks-rtrmadp-3-ecuador-floods.JPG",
+     "reprises": 6,
+     "score": 11.49
+    },
+    {
+     "titre": "\"C'est l'obscurité et le froid que subissent les enfants de Gaza\" : le pape appelle à la paix pour Noël",
+     "lien": "https://www.franceinfo.fr/monde/vatican/pape-francois/c-est-l-obscurite-et-le-froid-que-subissent-les-enfants-de-gaza-le-pape-appelle-a-la-paix-pour-noel_8344361.html#xtor=RSS-3-%5Bmonde%5D",
+     "resume": "Des millions de fidèles, dans le monde entier, l'attendaient : le pape Léon XIV a adressé un message de paix aux 1,4 milliard de catholiques dans le monde, vendredi 25 décembre, depuis le balcon de la basilique Saint-Pierre de Rome.",
+     "date": "2026-12-25T16:22:36+01:00",
+     "source": "franceinfo.fr",
+     "image": "https://www.franceinfo.fr/pictures/nhYEQorFw_USJjt3_a0yxPrYK5Q/0x128:1340x881/432x243/filters:format(jpg)/2026/12/25/6b2e78daa8e70019088212.png",
+     "reprises": 6,
+     "score": 9.23
+    },
+    {
+     "titre": "Au Brésil, au moins 14 morts dans l’incendie d’une maison de retraite",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/26/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_6825478_3210.html",
+     "resume": "Les flammes, éteintes depuis, ont gagné le premier étage du bâtiment, vendredi. La municipalité de Porto Belo n’a pas précisé si les victimes étaient toutes des pensionnaires de l’établissement.",
+     "date": "2026-12-26T08:45:02+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/26/241/0/1200/600/644/322/60/0/52b9ed6_ftp-1-vl4kt0fqahue-afp-e3ep6g3.jpg",
+     "reprises": 3,
+     "score": 8.24
+    }
+   ],
+   "a_traduire": []
+  },
+  {
+   "id": "ia",
+   "titre": "Intelligence artificielle",
+   "sous_titre": "Modèles, entreprises, régulation, recherche",
+   "items": [
+    {
+     "titre": "Intelligence artificielle : des agents autonomes échappent au contrôle d'Anthropic",
+     "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV3BxV2pNNTBVblF2ZEI1c3V4dWwyTVM2VVpCNHg0cXhkNEZXOGNwSFBKb0ZBYWh1Q3didDl2VzZXc0pObm16TnJXT3dndWhoYXRrc0N2U0owWENCYTQ4eXZtN1gyc3pXUDctYWt6SGwwRW5yZTVGeGdxakdqWEZTNV9mckl5QnNXem9WM20xVmhfWmoybm5GQTViNmNqTzI1SFlCUHp2TFYwVnhVMWZXUlpoOGtjYVdO?oc=5",
+     "resume": "",
+     "date": "2026-12-25T20:52:05+01:00",
+     "source": "CNews",
+     "image": null,
+     "reprises": 3,
+     "score": 6.56
+    },
+    {
+     "titre": "Les dérapages des modèles d’IA de pointe d’Anthropic de plus en plus difficiles à détecter",
+     "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOcDNFSnNiQ1llOWZjd3RwSmxOWTQ2NElPY25zTzZxbWRudXp4V0k3ek96OG9IUktGb2wwbDlKZWpzY084UVdKWWk0SFpQdHlnVWkzQklDUUlKVnBnaThzcVZHaVdwcER2U0hpc1lnTWJsVmNRLUpvR3lUQzF5VDBDLXpCN1c5dE9SM2NqcE81XzZyZV9mNWZaMWNZb3ZRRnBtcnhFcms1UFhmSTBCV1BwZENVRDBlRVAxX0ViMlBHNlRwaVIzQUM3V003VmJCTzhweVRYVHR6TmI1OWswZjFBM1lrN2RMdFRfclVjREpQYUVSZw?oc=5",
+     "resume": "",
+     "date": "2026-12-26T11:54:58+01:00",
+     "source": "Le Monde.fr",
+     "image": null,
+     "reprises": 1,
+     "score": 3.96
+    },
+    {
+     "titre": "Anthropic, le champion autoproclamé de l'IA responsable, face à ses contradictions",
+     "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVEg1TVlOa2FzTWFzazJKM0NSMFVaMTdhUzF4RzVBa1Zyd2dkQUpTYkdfTl9uazk3Y2pyMFc5TXVIWXlJZzNJcDJUYjZRbFRoNzRoZl9aZGlFZElyZkF3VjE1aHNYOWtnSF91VkcyZldLQ2djeGZNSkFDLWljMzdfYmlUTmpPUGU5LUpoNkpsQ0toMk5ET29OclpIZDVZaW92eGhEOENKUUhUREd6RWJ6N0g0UWxWbmJVTGdiMXplZkRuc0dTNVM1a191UVNONEtXM0d4T2N6ckdIa1UwZVhYOU9POA?oc=5",
+     "resume": "",
+     "date": "2026-12-26T09:45:08+01:00",
+     "source": "Les Echos",
+     "image": null,
+     "reprises": 1,
+     "score": 3.96
+    },
+    {
+     "titre": "France Inter. . Sur l'usage quotidien de l'intelligence artificielle, l'historien Antoine Lilti conseille d'abord de savoir la mettre de côté, autant par esprit critique que pour son coût environnemental. Mais ce qui inquiète le plus le titulaire de la chaire Histoire des Lumières au Collège de France est ailleurs : \"l'appropriation privée par des grandes boîtes de la tech \"d'outils dont personne ne sait vraiment comment ils fonctionnent. Il était l'invité du \"Grand entretien\" de France Inter ➡️ https://l.franceinter.fr/8ss",
+     "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZUw4VmlpeG5DakxDOEhrbWpDVWwxSkxuXzZBeGJ5VnNTbmVPektPNTR2MWJkdi1Td1dUeHVEcGs5d3FIdXdCOHkxYWJ3dHN3cWExODVzUXVKY1pWeTdJU0U1dXNrc0IyQWNMZmQxY2hDc1NIbUt1dTc3YXJUN3A4RzRWdERZSnYtYTR3aXlnY2gxWUJpLTRlOXp3cFB3c1hnb2lBUXlPeXZBbmtwSTBrTmREelNVVlVTdURETkFZRHpfZWpTM3QtU3VIRHk1aDFPenpkSmtjUWdsa3c?oc=5",
+     "resume": "",
+     "date": "2026-12-26T12:00:25+01:00",
+     "source": "Facebook",
+     "image": null,
+     "reprises": 2,
+     "score": 3.3
+    },
+    {
+     "titre": "Secrétaire, assistant juridique, traducteur ou développeur web, agent logistique...: ces métiers que l’intelligence artificielle menace",
+     "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYXo1YVMxbURjT3BDVmlzeDFnal9mZU9zRkdQaXRTV2t1cU5vbTByWVVUNjlYU0xuRmhsY0k0NlNRQ0QxVHFCeGVhZThyOG9DdnRVSE9YV21mMzhJY2lXQ3lMX0hMOFl6U29CcTUtcEkxOTlZQmVYX2tLT2liOEFPZVViR3c4TDRiRkVaSFVveE5IanZ3S1NZbGkzMUdfY1EyMUdmY3NNaVFhQy1fME40WHJCUUFZNDVRRjhSZWZkMlRuR0pQNm5LRVctYVo0c3Y3U1ZoYkhOU0lmdw?oc=5",
+     "resume": "",
+     "date": "2026-12-26T09:12:59+01:00",
+     "source": "Charente Libre",
+     "image": null,
+     "reprises": 2,
+     "score": 3.11
+    }
+   ],
+   "a_traduire": [
+    {
+     "titre": "2026 was the year AI pace-quitting became a thing",
+     "lien": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "resume": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+     "date": "2026-12-26T00:25:29+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.4
+    },
+    {
+     "titre": "Sam Altman: OpenAI Has “Substantially Slowed” Its Capability Gains. That’s a Problem for Microsoft",
+     "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42UlRsMVA1WXFzWlpiMnBLVExESXdtTVNBZ0sxMmlRTW5iVzNkVk1NQ3ZVX2MtTzJNNDQ5UDVuRmZCajVCM0sxX1p1dFZfSmFvc0NvTkFNVWttY19CUkJsdU1jLV81VS1KU3JNeA?oc=5",
+     "resume": "",
+     "date": "2026-12-25T20:52:30+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.21
+    },
+    {
+     "titre": "Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO",
+     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR3VrellsNTEwQXkyY0w3Y292UVNrY21rZXdCNmNubXRER1hqVjlWcHBPNDJ2eENCMm1GTkFBQ09ZeUxGRXVDYnRoXzRlY0JTMzNKei1neXVyLW5TVXFSWWNqNFZSb2JPckkwNjJMQjZHb3dpNWVJTDdDWWdDdWdSRldoNjloRWFqR053ME5wMV9ZaVZuZG1iSU5LeVFBRGI2LVhDMnF1WWtic3I4clA2YXlVSDdZZ1JsWnRPSzMyWmpnTmVTaXc?oc=5",
+     "resume": "",
+     "date": "2026-12-25T20:52:30+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.11
+    }
+   ]
+  },
+  {
+   "id": "droit",
+   "titre": "Actualité juridique",
+   "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
+   "items": [
+    {
+     "titre": "Budgets 2027 : le RN saisit le Conseil constitutionnel",
+     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeDFkajVfcXFLUzNjaFFvTGhlUG9XQmFQNnpEcjllcjBqb2lDNGtCM3Z3ZlJzRUQ0QzUwOFFmN08yd1lreU5obmlIQVFiZ09hZEp2TWJTTm9namNQdEN6dW9VdnBYMGpIZUpTcGdzRGpXNnU3d0FqbnpzcU52ZFdoWkdoNGxrb1hpOEFpUDBjQ01LYnhFQ0E?oc=5",
+     "resume": "",
+     "date": "2026-12-25T09:07:37+01:00",
+     "source": "Arab News FR",
+     "image": null,
+     "reprises": 13,
+     "score": 47.44,
+     "libertes": true
+    },
+    {
+     "titre": "Pêche dans le Finistère : pourquoi le chalut à quatre panneaux reste interdit dans certaines zones malgré la décision du Conseil d’État",
+     "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQaHJEamlvRmFqbnJhRWRRWjNvSkRHSzA1ekx0ZU5TUzZveFdhWnZqR1JPOVRBNkFWNmliV0p0ZS1tcTNfNy16QlZjQWVmM0N2QktqQnU5LVFoWG1RUk41RTdhQ0hNR2UyMU5WU19aaVFiOHE3ZEZob21GZWdUVmhyOXMybjZnaFRtYlE5cVJXMVBORU1rZXppZkxPU2JkNzFwUkxmQWVVWWlkM0pITEsyb0M5ZVZYRFh3QTRDbGlnanU3SVNkaHRId2FZN0JRVzRDVHpyUThEMExQWmwtb0JzeFR6X1VqdzlNeGJSX25pVFQ5bFAxVUM3TTBoN0JKOTlrbVZhSGEtRExwVWIyUlhkOU0wNHB3VmxXbGdNTWZZSEdZQkU3M1FjYkQ0UU9SS3M1?oc=5",
+     "resume": "",
+     "date": "2026-12-24T19:06:28+01:00",
+     "source": "Ouest-France",
+     "image": null,
+     "reprises": 7,
+     "score": 12.99,
+     "libertes": false
+    },
+    {
+     "titre": "Contrats solaires de 2006 à 2010 : leur arrêt contesté devant le Conseil constitutionnel",
+     "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY1diYm00VU5qSnlOMEhFTEtWbmR1RWxKYjk4RndaZTJNc2JOY1RVc05GMXpzRGRCYXpnMmlrLWRnc2hxRUFCVTAtWjUweTZRNmRqY3BfV2RZeU45ejIwV1NkcU5kem5HUl9HU1hrekJrcHNkdEFib2lERGxLN2l4WTBNdW53OFV0SlFXNURVVXBMY3kzUGNhZVhaWXVBRUlZYVlBNU9TWFRjcTZ5cWozTkVyeU91OTUt?oc=5",
+     "resume": "",
+     "date": "2026-12-24T09:00:00+01:00",
+     "source": "L'Echo du Solaire",
+     "image": null,
+     "reprises": 4,
+     "score": 9.65,
+     "libertes": true
+    },
+    {
+     "titre": "Mort d' Adama Traoré : que peut changer la décision de la Cour européenne des droits de l'homme ?",
+     "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdEd1WEJTR2tZNVZ2YzEtZGoyVEVGT1VoZUQ4OG5fUkNlUlk1QXBleTRtWWxSM1ZMSWFyYUVnMXhQTThINTk2SjZBeEhDM2I3TFNqcEV1eDRMOFprY3FuT2gtTmZyTm03M3NTZk1sSy1QbFhRQTNIYXJYYTNhNHdpMkJnOGZZTE02aEdWU0QxdW92NHY3MVhUa3JrMzVWOF91TkhtMVVudGRjZGZkeUdtSXY0ZW5JcER2aHdZRjAwSlcwMGg4T1l0YWI0NTMwYmlJLVRJMTJONmtWYzI0QU5maENxbl9iUFVrSXFyMkh0SnUyWjFpTldGbHBLYnBwWXhFdFRwYw?oc=5",
+     "resume": "",
+     "date": "2026-12-23T18:49:05+01:00",
+     "source": "France 3 Régions",
+     "image": null,
+     "reprises": 3,
+     "score": 7.39,
+     "libertes": true
+    },
+    {
+     "titre": "Décision n° 2026-1226 QPC du 16 octobre 2026",
+     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53WjhiRzhSWkZkanZpRVNSdGRkVDVEYzZuT3BhQ2V2bG9UQ0tJMktyN1FDU2FiMDBGRm1NdGYtZWtuRVlteVF1YkR1bE53bTZEZm9RbWNKZmJRdE5LTDMwNGJyMWdwNmR3a0lHVUZqSTdhanlSdmdv?oc=5",
+     "resume": "",
+     "date": "2026-12-24T16:48:53+01:00",
+     "source": "Conseil constitutionnel",
+     "image": null,
+     "reprises": 1,
+     "score": 3.45,
+     "libertes": true
+    },
+    {
+     "titre": "À Aubervilliers, le maire bloque la construction de 58 logements : le Conseil d'État lui donne tort",
+     "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSUhYZ1k4aGxSY1hpSTZlR1YxRFNPSm82R2hmOUpOdHhySm4yUGhUTW1fRTZLZkVDTTByUDhXelR3cU5CUzd6azFoeE1XSWc5MTlxbEo2WDcxZTBEaU4xVDdibWFLb3ZuM3NrazdfV2o2N3pDRTNDbllWYWgzWktCQWRBTEo2WmpqQXFObWRpTktOTzJrdUNFYTJZQkFOc0FGUGkxaGZHNXJEMzJ3aWtlVFY4Tk9rNEtMX2NzMlc0Vk5CUF9wNVNPNXBlOXFvU05jMTZxeTZPcmdhclcxSjNhb09VVjFkcUJZUFVCREtzLVFMQQ?oc=5",
+     "resume": "",
+     "date": "2026-12-26T07:36:01+01:00",
+     "source": "Actu.fr",
+     "image": null,
+     "reprises": 2,
+     "score": 3.22,
+     "libertes": false
+    }
+   ],
+   "a_traduire": []
+  }
+ ]
+}
