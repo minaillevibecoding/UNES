@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-27",
+ "genere": "2026-12-27T12:25+01:00",
+ "journaux": [
+  {
+   "id": "figaro",
+   "nom": "Le Figaro",
+   "couleur": "#163860",
+   "une": {
+    "fichier": "unes/figaro.jpg",
+    "date": "2026-12-26",
+    "source": "https://static.milibris.com/thumbnail/issue/99e9cc28-a9af-4105-a8a6-01913dfc9a49/front/catalog-cover-large.jpeg"
+   },
+   "articles": [
+    {
+     "titre": "« Chez les de Gaulle, tout le monde est libre de faire de la politique » : du RN à Dominique de Villepin, les descendants du général éparpillés",
+     "lien": "https://www.lefigaro.fr/elections/presidentielles/chez-les-de-gaulle-tout-le-monde-est-libre-de-faire-de-la-politique-du-rn-a-dominique-de-villepin-les-descendants-du-general-eparpilles-20261227",
+     "resume": "RÉCIT - Symbole de l’éclatement de la droite et de la tentation d’un rapprochement avec le Rassemblement national, les descendants du général de Gaulle engagés en politique se dispersent et soutiennent Bruno Retailleau ou Dominique de Villepin, quand…",
+     "date": "2026-12-27T08:00:00+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/25/b3e76438b981016a2186d53968976290605b9a8d30ced7dd55e4ea8ec3d7e0d4.jpg"
+    },
+    {
+     "titre": "Charles de Gaulle : la maison du général à Colombey classée monument historique",
+     "lien": "https://www.lefigaro.fr/culture/patrimoine/charles-de-gaulle-la-maison-du-general-a-colombey-classee-monument-historique-20261227",
+     "resume": "Le domaine de la Boisserie, en Haute-Marne, faisait jusqu’alors l’objet de tractations en vue de son rachat par l’État ou le département.",
+     "date": "2026-12-27T12:04:45+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/27/2670654a1b5e282793527482e57715a5f05a7af8d61fd6a2032d3624d1279c09.jpg"
+    },
+    {
+     "titre": "En Meurthe-et-Moselle, Joy, 15 ans, est toujours introuvable, la piste accidentelle «privilégiée», le canal va être «vidé progressivement»",
+     "lien": "https://www.lefigaro.fr/faits-divers/en-meurthe-et-moselle-joy-15-ans-est-toujours-introuvable-la-piste-accidentelle-privilegiee-20261227",
+     "resume": "La jeune fille avait quitté la maison familiale de Bauzemont, un village de 150 habitants situé à une quarantaine de kilomètres de Nancy, vers 3 heures du matin le 24 décembre.",
+     "date": "2026-12-27T11:09:44+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/27/128889584c8352bc880c3ad8e813a2e85527b46a1cd0f1926d0e06408abfdc47.JPG"
+    },
+    {
+     "titre": "«Tenter la Floride ?» : au Texas, les conservateurs gagnés par l’idée d’un nouvel exode après la victoire démocrate",
+     "lien": "https://www.lefigaro.fr/international/tenter-la-floride-au-texas-les-conservateurs-gagnes-par-l-idee-d-un-nouvel-exode-apres-la-victoire-democrate-20261227",
+     "resume": "LA BASCULE DU TEXAS (4/4) - L’État républicain, devenu démocrate pour la première fois depuis 31 ans après les élections de mi-mandat, était devenu un refuge pour les conservateurs.",
+     "date": "2026-12-27T10:04:11+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/24/64cc422bda0025799304b8dc28c5da10908aadb1459149982fefebe4588fed3d.jpg"
+    },
+    {
+     "titre": "Frappes israéliennes au Liban, le président dénonce une «dangereuse escalade»",
+     "lien": "https://www.lefigaro.fr/international/frappes-israeliennes-au-liban-le-president-denonce-une-dangereuse-escalade-20261227",
+     "resume": "Beyrouth a pointé une violation de l’accord avec Jérusalem après la frappe israélienne qui a tué samedi un chef militaire du Hezbollah près de Beyrouth et celle menée dimanche matin dans l’est du Liban.",
+     "date": "2026-12-27T11:57:19+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/27/8920d9e68a6e9a36237cd1e7061c3995e1f706eb537c351b6ec9817af2dd3b34.JPG"
+    },
+    {
+     "titre": "Après la mort de son chef militaire, le Hezbollah lève le blocage de l'aéroport de Beyrouth",
+     "lien": "https://www.lefigaro.fr/flash-actu/apres-la-mort-de-son-chef-militaire-le-hezbollah-leve-le-blocage-de-l-aeroport-de-beyrouth-20261227",
+     "resume": "Les funérailles du combattant de 55 ans sont prévues en début d’après-midi dans un quartier populaire de la banlieue sud de la capitale libanaise.",
+     "date": "2026-12-27T11:59:10+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2005_crop/2026/12/27/dd0b5d29eac3c4a02a9aadb8a3f20aa53bba0a82b53aae5b82f680c484bf3f1f.JPG"
+    }
+   ],
+   "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+  },
+  {
+   "id": "monde",
+   "nom": "Le Monde",
+   "couleur": "#111111",
+   "une": null,
+   "articles": [
+    {
+     "titre": "Menace russe : visualisez comment l’Europe fortifie ses frontières à l’Est",
+     "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/menace-russe-visualisez-comment-l-europe-fortifie-ses-frontieres-a-l-est_6825593_4355770.html",
+     "resume": "A la lisière de la Russie et de la Biélorussie, les clôtures et les barbelés érigés historiquement pour bloquer les migrants se doublent désormais de fossés antichars et d’obstacles destinés à freiner une éventuelle offensive russe.",
+     "date": "2026-12-27T05:30:10+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/01/725/0/7008/3504/644/322/60/0/675bfa1_ftp-1-s16d2knvutgn-2026-12-01t093345z-1094329888-rc2wyoa7po3f-rtrmadp-3-ukraine-crisis-estonia.JPG"
+    },
+    {
+     "titre": "Au Liban, le Hezbollah annonce la mort de son chef militaire, Bilal Abou Issa, dans un bombardement d’Israël au sud de Beyrouth ; l’est du pays également touché par des frappes",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html",
+     "resume": "Le mouvement islamiste a précisé que Bilal Abou Issa, 55 ans, avait rejoint ses rangs au milieu des années 1980 et en avait pris le commandement militaire en 2025.",
+     "date": "2026-12-27T06:02:32+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/26/500/0/6000/3000/644/322/60/0/c66147d_ftp-1-yd1flem5uyhf-d3f9401296f1415abeb224ab9b55b0f3-0-0318308dfe4a4765b6824a4b41722dd8.jpg"
+    },
+    {
+     "titre": "Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne",
+     "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html",
+     "resume": "Le candidat à l’Elysée a tenu son premier meeting de campagne dans son archipel natal, samedi soir, où il espère récolter de nombreux parrainages.",
+     "date": "2026-12-27T06:55:29+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/26/509/0/4402/2201/644/322/60/0/37d040e_ftp-1-nzi4xm5kkigr-afp-e3fh7t4.jpg"
+    },
+    {
+     "titre": "« Nous, associations d’anciens combattants issues de la Résistance et de la déportation, n’acceptons plus la présence de personnes dont nos parents ou grands-parents ont combattu les idées »",
+     "lien": "https://www.lemonde.fr/idees/article/2026/12/27/nous-associations-d-anciens-combattants-issues-de-la-resistance-et-de-la-deportation-n-acceptons-plus-la-presence-de-personnes-dont-nos-parents-ou-grands-parents-ont-combattu-les-idees_6825856_3232.html",
+     "resume": "Dans une tribune au « Monde », Jacques David et Jean-Pierre Raynaud, responsables d’associations défendant la mémoire des morts de la Résistance, s’indignent de la présence du RN lors de l’hommage national à Ginette Kolinka. Ils demandent que les…",
+     "date": "2026-12-27T08:00:07+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/09/296/0/3541/1770/644/322/60/0/8fa7d4c_ftp-1-uprgf5q2whnn-e6d97e212fec41708d25db1e925cdb0b-0-d00f92eb01ff40dcb190578243eb86eb.jpg"
+    },
+    {
+     "titre": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
+     "resume": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, fermeront définitivement leurs portes dimanche à 19 heures.",
+     "date": "2026-12-27T10:56:13+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/26/102/0/8098/4049/644/322/60/0/455648e_ftp-1-9tsa5ler2uxd-afp-e3ez79f.jpg"
+    },
+    {
+     "titre": "Les romans préférés des lecteurs du « Monde » en 2026",
+     "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/les-romans-preferes-des-lecteurs-du-monde-en-2026_6825663_4355770.html",
+     "resume": "« Nous aussi », « L’Inconnue du quai de Javel », « Les Lieux souterrains »… Voici les romans qui vous ont le plus marqués au cours de l’année.",
+     "date": "2026-12-27T06:00:23+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/22/250/0/3000/1500/644/322/60/0/be127ec_upload-1-arxlpyl2wgq1-roman.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+   "id": "croix",
+   "nom": "La Croix",
+   "couleur": "#c8102e",
+   "une": {
+    "fichier": "unes/croix.jpg",
+    "date": "2026-12-27",
+    "source": "https://img.kiosko.net/2026/12/27/fr/lacroix.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "« Vacciner » les arbres : ces recherches qui promettent de sauver les forêts",
+     "lien": "https://www.la-croix.com/planete/vacciner-les-arbres-ces-recherches-qui-promettent-de-sauver-les-forets-20261227",
+     "resume": "À l’heure où les forêts sont fragilisées par les parasites et les maladies, des chercheurs travaillent à stimuler ou renforcer les systèmes immunitaires des arbres en leur inoculant des virus affaiblis, ou des bactéries protectrices. Des expérimentations aux…",
+     "date": "2026-12-27T11:49:16+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/27/2598725-des-frenes-atteints-par-la-chalarose-une-maladie-f.jpg"
+    },
+    {
+     "titre": "Comment les châteaux misent sur les fêtes pour redorer leur blason et attirer un nouveau public",
+     "lien": "https://www.la-croix.com/culture/comment-les-chateaux-misent-sur-les-fetes-pour-redorer-leur-blason-et-attirer-un-nouveau-public-20261224",
+     "resume": "Si l’hiver représentait auparavant la période des travaux de restauration des châteaux, de nombreux établissements s’emparent désormais de période de Noël pour proposer une programmation spéciale, faire venir un public nouveau, plus familial, et optimiser…",
+     "date": "2026-12-27T11:04:11+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/25/2616501-le-chateau-de-la-roche-guyon-est-le-monument-le-pl.jpg"
+    },
+    {
+     "titre": "Israël : scènes de chaos à Tel-Aviv et racisme débridé lors de nouvelles manifestations antigouvernementales",
+     "lien": "https://www.la-croix.com/international/israel-scenes-de-chaos-a-tel-aviv-et-racisme-debride-lors-de-nouvelles-manifestations-antigouvernementales-20261227",
+     "resume": "De nouvelles émeutes ont eu lieu à Tel-Aviv, samedi soir 26 décembre 2026, après la manifestation antigouvernementale à l’appel de Benyamin Netanyahou, désormais chef de l’opposition. Des slogans racistes ont accompagné les affrontements avec la police qui a…",
+     "date": "2026-12-27T10:54:03+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/27/26227382-une-manifestation-antigouvernement-a-deferle-dans-.jpg"
+    },
+    {
+     "titre": "Guerre au Moyen-Orient : le Liban dénonce une « escalade » après une série de frappes israéliennes",
+     "lien": "https://www.la-croix.com/international/guerre-au-moyen-orient-le-president-libanais-denonce-une-dangereuse-escalade-apres-les-frappes-israeliennes-20261227",
+     "resume": "Le président libanais Joseph Aoun a condamné dimanche 27 décembre 2026 la frappe qui a tué la veille, près de Beyrouth, Bilal Abou Issa, chef militaire du Hezbollah, et celles menées dans la matinée dans l’est du Liban. Le mouvement pro-iranien, lui, a levé…",
+     "date": "2026-12-27T10:52:27+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/27/2622747-des-membres-des-forces-de-securite-et-des-pompiers.jpg"
+    },
+    {
+     "titre": "Sauge, romarin, thym… Des tisanes gourmandes pour éliminer les excès des fêtes",
+     "lien": "https://www.la-croix.com/art-de-vivre/sauge-romarin-thym-des-tisanes-gourmandes-pour-eliminer-les-exces-des-fetes-20261225",
+     "resume": "En ces temps de fêtes, les infusions ont la cote, aussi bien pour reposer l’organisme que pour accompagner les repas sainement. Sauge officinale servie à l’apéritif ou infusion de romarin ajoutée dans un bourguignon : notre chroniqueuse Noémie Vialard vous…",
+     "date": "2026-12-27T08:30:13+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/25/2622311-legeres-et-saines-les-tisanes-sont-pleines-de-qual.jpeg"
+    },
+    {
+     "titre": "« La messe au cœur de nos vies », de Gaspard Craplet : une plongée dans le sens de l’eucharistie",
+     "lien": "https://www.la-croix.com/religion/la-messe-au-cour-de-nos-vies-de-gaspard-craplet-une-plongee-dans-le-sens-de-l-eucharistie-20261225",
+     "resume": "Un prêtre de la Société Saint-Jean-Marie Vianney propose une plongée accessible et fervente dans le sens de la messe, entre récit initiatique et théologie vivante, pour dépasser l’idée d’un simple rite dominical.",
+     "date": "2026-12-27T08:00:22+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/25/2619406-dans-l-ouvrage-la-messe-au-cour-de-nos-vies-gaspar.jpeg"
+    }
+   ],
+   "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
+  },
+  {
+   "id": "equipe",
+   "nom": "L'Équipe",
+   "couleur": "#e2001a",
+   "une": {
+    "fichier": "unes/equipe.jpg",
+    "date": "2026-12-27",
+    "source": "https://img.kiosko.net/2026/12/27/fr/l_equip.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "Bonne excuse ou gêne réelle ? le courant d'air, la nouvelle terreur du Championnat du monde de fléchettes",
+     "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOTkNKZ2JzVmVNTHZlOGN1dHhlY3hRYktKVjVkUWI4SmZEOHhVZ1lWdk9yYXRhenhweDhDTXhUZFZVWndYRHVUenZEd0E0R0FGY3ZTUUtKdlFhcjd3MGtxN1BqME1xYVlMcHlHMXBrSTJQZkFka01CTHp6c3dDc0pObnhINGVwMVlFQXRFVE92UmU5WVRqQ0c0a1U3TUc0ZU5EU3VkcDFVTW0tMFJzT0lPU3dNaS12QUJVSHRNczdpSS00Ykk1OVB2bzktNEdBV3RIa01WSm11RUFKOE82SDF3OTJkUGRLcnIxOXFpUHFfOExaWEZHa29USmFQazdGaXFJMzVZTEtRN19TMXpIZlMtZQ?oc=5",
+     "resume": "",
+     "date": "2026-12-27T05:20:00+01:00",
+     "source": "L'Équipe",
+     "image": null
+    },
+    {
+     "titre": "Mercato : pour pallier la longue absence du Ballon d'Or Harry Kane, le Bayern Munich réfléchit à recruter Marcus Rashford",
+     "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaVYxanVVdHpkdWNLbEp5enAwME5xYlhVNlBBZkt4bTFoSEZtNVMwSERKWF9rX0JsZjVxWk1Kc3U1YmhYSkR4NTVYNTRSZ0E0VC1OZHkydmJHX25BSDBHX1NUVk54RThaWHY3VXcxemIzSURxMmNxclhaWG8xU3p1VTlEZmxDbGFSdFZOUjhOamF6dnZPNUswYkVzY1kxTHBWbTM3WVZ2NDk4YUl0NEZ4UWlsNUg3SG1qaDJJVkdQMzgxSmU3ZWFBTDg2WUNkZVFLc0VDRGZHS2VvTGRYRzdBeXhYbnppdi1qLUdoTkU5QWR0S3NmbDFvdTlCUVVjUQ?oc=5",
+     "resume": "",
+     "date": "2026-12-26T21:32:00+01:00",
+     "source": "L'Équipe",
+     "image": null
+    },
+    {
+     "titre": "Alexandre Sarr, de très loin le Français le plus performant cette nuit en NBA",
+     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR2ZrRF9lYW5wSkFxcVNYcDNZT2NBX1FRMVFrdUpxR09FYlJNSGl3OW9leVRQbUFNQVVvSGxFcDluVHRaVVZXNnA1bElZVlFvSWNmTmxsbVNCd2VGVjRpM1hsOTBCVTJYZllQZEVRbzhaTVBDbUd3VnB0M2hGNi04WG5rc0tEQ0pzRnVxZXM5WkgtRENqbXJpSEdJQkQ4TWNsdFV4V2RYcTNITHU3Vk9kZ285dEJpNnFIdEZzS09HSklkU2RS?oc=5",
+     "resume": "",
+     "date": "2026-12-27T09:01:14+01:00",
+     "source": "L'Équipe",
+     "image": null
+    },
+    {
+     "titre": "Le directeur sportif du Bayer Leverkusen Simon Rolfes envisage de prêter Eliesse Ben Seghir cet hiver : « Il doit jouer »",
+     "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWFNyUFo1MXM5ZGhQMGJ2dkJaZFhjbmtUMXc3SGpPT2NfNm5qQlZod3BzWDY5OUd5MXFBSkNZSUl1N0VGR000X1Zrbm5VQWg5SlBEMnpkZC1KTzdNLWZPcDF3XzU2aWFCV19zVE90N0xjU1FVSmd1X2plcVR6YWU4OFpDaUx1TEZyb1lHOHZiUTgyUE5oTXUzSDdYcklMY19VUGJHZXgxUjEycVl0WFJYejc1TW1kWjBrVU9qaGRRX21GdlFxTl9Fekg5TjhlZ05aMm9WaEdBWWZndll3d2wtSy1weW9KZjNTZ205WWRsNy12NlA4QnlfWWp3?oc=5",
+     "resume": "",
+     "date": "2026-12-26T21:08:01+01:00",
+     "source": "L'Équipe",
+     "image": null
+    },
+    {
+     "titre": "Ancienne participante aux Jeux Olympiques et désormais alitée 22 heures par jour : le calvaire de Beth Dobbin, touchée par une maladie dévastatrice",
+     "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNeFN5ZngxZGJLRzBOajl1YTJrWVhwZHdoQ0haUkIwcU15U084cS1Xd2NfYkpJOFYzUE94c2M5VDRfb19PRGRiMXYtVVFKRTE3VXV1YXBhQUZmcG5icmVNV2FScU1IWXNDb1IxRjFwNmVSdktjWldkRmZvSkJYNUI5NWZqMUtjSGdNZFl5djFHMm1DQUZVelVpTVhoSlpLSXZ0WUNKOG5HeFNBVHZQRWVTb0l1Y2NwWExOT29ENkVYOUpSQmVwTk9HMEFzNERpY3NEM0w1RHdYVGNqWmRFRmhUZXhaZ2JHOWQzb3ZfZnpuaVhTd055YUtVNWYxaXhBeVZfVXdfOGh5ZUJOeHFMcEZCeHF3?oc=5",
+     "resume": "",
+     "date": "2026-12-26T19:45:15+01:00",
+     "source": "L'Équipe",
+     "image": null
+    },
+    {
+     "titre": "Dégagement contré et improbable cafouillage : le but gag de Notts County contre Cambridge en vidéo",
+     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVDItR2sybG1DU1BwVTIxM3MtVWxUOHdNN2QtRl80ZkxrTjV0UEduTGpPb2Q2SUxqNzY1b0xRZHpWd0FMYUFjWVhPRDNfX2FramlNOEFTYUdvbkRDYWRWbENtN0swNGNERm5STEN6MThRcmxURkt0TXJXdXpnRnlkVDlhSFhQSEdsWkxvVTcwc2QwUzE2MDVIaHNzVTJ3c0RyMUpGMkZJOWJfYld4WUM4Q3kzNXhLaFI5elNWV0tLdkMtcmd1d0VQSVowYWlINFoxRVE?oc=5",
+     "resume": "",
+     "date": "2026-12-26T19:19:52+01:00",
+     "source": "L'Équipe",
+     "image": null
+    }
+   ],
+   "flux_utilise": "https://news.google.com/rss/search?q=site%3Alequipe.fr%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
+  }
+ ],
+ "sections": [
+  {
+   "id": "monde",
+   "titre": "Actualité principale",
+   "sous_titre": "Les informations les plus importantes, partout dans le monde",
+   "items": [
+    {
+     "titre": "Au Liban, le Hezbollah annonce la mort de son chef militaire, Bilal Abou Issa, dans un bombardement d’Israël au sud de Beyrouth ; l’est du pays également touché par des frappes",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html",
+     "resume": "Le mouvement islamiste a précisé que Bilal Abou Issa, 55 ans, avait rejoint ses rangs au milieu des années 1980 et en avait pris le commandement militaire en 2025.",
+     "date": "2026-12-27T06:02:32+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/26/500/0/6000/3000/644/322/60/0/c66147d_ftp-1-yd1flem5uyhf-d3f9401296f1415abeb224ab9b55b0f3-0-0318308dfe4a4765b6824a4b41722dd8.jpg",
+     "reprises": 15,
+     "score": 49.0
+    },
+    {
+     "titre": "Au Cameroun, une bousculade avant un concert de Tiakola provoque la mort d’au moins neuf personnes",
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html",
+     "resume": "Le concert du rappeur français a de nouveau fait l’objet d’un mouvement de foule, samedi à Yaoundé, une semaine après l’interruption de son précédent spectacle à Abidjan.",
+     "date": "2026-12-27T10:42:49+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/27/375/0/3000/1500/644/322/60/0/c80b802_ftp-1-bo9j6zy6urym-afp-e3fj7gp.jpg",
+     "reprises": 9,
+     "score": 17.99
+    },
+    {
+     "titre": "Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel-Aviv, contre le gouvernement Eisenkot",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html",
+     "resume": "Plusieurs milliers de personnes ont répondu au nouvel appel à descendre dans la rue lancé par l’ancien premier ministre Benyamin Nétanyahou. La police a annoncé que 31 de ses agents avaient été blessés et que 29 émeutiers avaient été interpellés, dans la…",
+     "date": "2026-12-27T00:45:21+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/26/922/0/5532/2766/644/322/60/0/47f08d2_ftp-1-a2z53q3jqh86-d68636c13b934f8896ea8bc4531503a1-0-685037608ae94b36b17f93a9608075cb.jpg",
+     "reprises": 6,
+     "score": 17.35
+    },
+    {
+     "titre": "Cuba : l’armée américaine repositionne une vingtaine d’avions ravitailleurs en Floride, accroissant la pression sur La Havane",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
+     "resume": "Ces mouvements interviennent alors que les spéculations se multiplient sur une possible opération américaine. Le président cubain, Miguel Diaz-Canel, a de son côté affirmé samedi que, en cas d’attaque lancée par les Etats-Unis, son pays ne se rendrait pas.",
+     "date": "2026-12-26T22:50:27+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/26/426/0/3777/1888/644/322/60/0/4b780db_ftp-1-mwrqjdjathnd-afp-e3fb4ct.jpg",
+     "reprises": 6,
+     "score": 13.04
+    },
+    {
+     "titre": "Guerre en Ukraine : Moscou a utilisé des « missiles balistiques nord-coréens contre une centrale électrique à Kiev », selon Volodymyr Zelensky. Retrouvez les informations du 20 au 26 décembre.",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html",
+     "resume": "« Les Russes n’ont aucun problème pour obtenir des missiles balistiques de leurs partenaires. Alors que nous, en Ukraine, avons malheureusement encore des problèmes d’approvisionnement en intercepteurs antibalistiques », a déploré sur X le président ukrainien.",
+     "date": "2026-12-26T20:54:47+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/26/219/0/5305/2652/644/322/60/0/819502f_ftp-1-zs5flj1divuz-afp-e3et29h.jpg",
+     "reprises": 5,
+     "score": 8.14
+    },
+    {
+     "titre": "« StravaLeaks » : les déplacements privés de Vladimir Poutine localisables grâce aux données sportives de ses gardes du corps",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html",
+     "resume": "Malgré la guerre en Ukraine et les précédentes révélations du « Monde » sur les failles de l’application sportive Strava, des gardes du corps du président russe continuent d’alimenter leur profil personnel. Ils révèlent ainsi des informations sur les…",
+     "date": "2026-12-27T12:00:13+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/22/61/0/1920/960/644/322/60/0/a2446d2_upload-1-ckn1yybzaxsc-strava-villas-poutine-sans.png",
+     "reprises": 2,
+     "score": 6.26
+    }
+   ],
+   "a_traduire": []
+  },
+  {
+   "id": "ia",
+   "titre": "Intelligence artificielle",
+   "sous_titre": "Modèles, entreprises, régulation, recherche",
+   "items": [
+    {
+     "titre": "Amazon négocierait l'accès des agents de Meta et OpenAI",
+     "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQXk0bmc3NDROUnlPZlR4M0dOTFVobXlOclF5N1k2cjdDTHAweHFqU3RYN0hBZmt3bERxWU1CTXVFamhSUkhub2RfVHM0TVpyVjVSUXFUcTRMUUgwamhBeXBMZEpWUTFtSmpaOV9wcjNCRjBlVXdnc2lsN0hwVHZlWDVzNEF2QmJpY1lyWTRrZw?oc=5",
+     "resume": "",
+     "date": "2026-12-26T17:07:03+01:00",
+     "source": "Brief IA",
+     "image": null,
+     "reprises": 2,
+     "score": 3.67
+    },
+    {
+     "titre": "OpenAI annonce la formule complète de Birch et Swinnerton-Dyer",
+     "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcFR1bTI3UW1GZXFRS0tHMnVsd0oyeG5SbWRkTElIRkYxY01lWGMzZWNLaFM4c2xObmZScmRfVXpWLTJLZmU2MWw0aTlLSXMzeWwxX0JKSkh4SWoydG4wbU5ycm8tcERMRmpoelFkTFZuRzcwTWM0N196VDFCcDR1RWVuVjdsYzhqT3h2S0c3OGZ1REhmcTh1akZFZmNJdw?oc=5",
+     "resume": "",
+     "date": "2026-12-27T10:34:31+01:00",
+     "source": "Pasquale Pillitteri",
+     "image": null,
+     "reprises": 2,
+     "score": 3.56
+    },
+    {
+     "titre": "Le patron de Mistral tacle Anthropic, Claude publie 222 notes de cryptographie d'un coup et des agents d'OpenAI se prennent pour des poètes : on vous raconte la semaine Cyberguerre",
+     "lien": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPZFNQNnoyQXRuc0VUOXZ0b2tKS3JPMndkUVNlOFp3Ny1IY3FFQjcxRkdnUnlZY3lrQWlGTWZ6SUlKLUZvM0p2cERhWEdyQnhwNUVleUxzTnRkU1lLTmJXbFlvS0NQbG82Ny1peHV4YlR0RDZsQnZ4NlZkR2FaWHkwSFNfd0lPWkJialRaaDYwOEZkQ0V2dnNzOFR1WVJLeWd2UGJBcTVkcE5ZaENINlR2SFVFcjBXMEtSU1RqbmYtdFdUV3JSUTJQQ1pNWkl5bm4zalBIQXl0M1V3RHJ3QmpRX3Z3OHNHekVPdjBJNFFMSFZ6cW04LTR0TVlZMFg1dkM2c3huOUhwcW53T1Fvc0p6UExkQ1pSVDFxZFZja0pVZDNjRlNpaDRPX1UwckU5eTJIemxiNFhJY1NQUEw4dGl0OEo1Ny1tMFdL?oc=5",
+     "resume": "",
+     "date": "2026-12-27T10:30:00+01:00",
+     "source": "Numerama",
+     "image": null,
+     "reprises": 2,
+     "score": 3.2
+    },
+    {
+     "titre": "Mistral AI : une équipe d’une dizaine de chercheurs pour mettre l’IA au service de la physique et des mathématiques",
+     "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFhVcmUzUzBOSlBwVVBDdmU1TWNuQlBtQXluc3dFOHJrYWZyWEwzZE5QQ2p6Qmg3SWFXanZ2U1VaQnllRDk4YTE2d2lxM2dCeWFsRVBaT1lxTy1Kd0xYMUxJdUNJbjQzMENORERUN29ySFEzcXJ0N0tNeEZBd3pUMUdySGVBTGJsQldrWTkzS0lSOGxlVDFETGlscVZRVW9yX2lkT2ZnNlBKWVhISUk4NkVSZC1rZjgtQzJJX1l5ZEtBZnJRdmZIZmQxbEo?oc=5",
+     "resume": "OpenAI affirme que son IA a démontré un problème mathématique vieux de plus de 60 ans. SpaceX a rattrapé le Super Heavy, le propulseur du Starship, juste après le 16e lancement de la fusée. Mistral veut mettre ses IA les plus avancées entre les mains de tous…",
+     "date": "2026-12-26T13:00:00+01:00",
+     "source": "Revue économique de France",
+     "image": null,
+     "reprises": 2,
+     "score": 3.01
+    },
+    {
+     "titre": "Study finds AI chatbots abandon safe medical advice when users push back",
+     "lien": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+     "resume": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+     "date": "2026-12-26T19:25:12+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.32
+    }
+   ],
+   "a_traduire": [
+    {
+     "titre": "Musk: SpaceX’s AI Is “1/2 the Age of Anthropic.” Anthropic Briefly Passed SpaceX. Can Grok Catch Up?",
+     "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ1d5LVBWSXJ1dlZKNEx2SXZHbmc2a0xueThXUmtqQ3otRmhaaENXWW1LNnFrR0NEcGxEVGpua2ZKQ3dSLTY4MjR2SmI4cHprc0h2azNBMC1HM2tXMGZrOFctLUNOYmdGLU0xZ1ZFS2M3MDYxT1ZKVVNQLWN4VjB5b3hQUUdtUVp1NkpJUURFUENiTF81aDZ4Y0FBenRIWi1MU0tUbE5TdF95Z1I3a08wQ3ptUjU5WHpDQW5sTjM0bw?oc=5",
+     "resume": "",
+     "date": "2026-12-27T07:35:25+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.52
+    },
+    {
+     "titre": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+     "lien": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "resume": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+     "date": "2026-12-26T22:30:32+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.37
+    },
+    {
+     "titre": "Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta?",
+     "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTTNfT2Q2V2NRWmdrUFk5Z1owOFp1bW1XYldjOUpjM0FIMUN6NUJ5bUh0UzN4eGotVEkzV2lacXFjMWY5Qm8zeEp3QW1zQkpaYk8wdUZHS0dpYmtGM05FRTdxSTJtU2VCY3BfRHozYjdPWWVYeGRVWU03NGFMRjY0T2hfdUFEdWpqNDM4WXQ0R1hBRnF4NndxcHh2OFNUMm1qbGxDa2dad2U1Sk0wUVJZUTY3TFNtUnJuU3NmelpFdkJsb3B4Y3dfYQ?oc=5",
+     "resume": "",
+     "date": "2026-12-26T17:38:06+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.16
+    },
+    {
+     "titre": "Openai's Ai agents were supposed to work. Instead, they started writing poetry and getting married",
+     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY2RTUGZFdTlaVVpxekRWcWhjZ3Y0LUQ1ZzZWQW1DYlJCOHZ0RVAxNnBwV3FLTlY0THFaOGRkVWVIMFgxOWk2ekRUaFJWaXdsdWRPUkYySTVZR1lYWmJoXzFZNzU2TUN4UjI5bE5GNUJRQTZkRUNCN2RremcxV004NER2b09RdGotSF9SczhXcDVMQWNBaVFOYTlodzBhYnVmb3RpYUt6THlDQlVQU2JBTw?oc=5",
+     "resume": "",
+     "date": "2026-12-26T00:34:57+01:00",
+     "source": "lnt.ma",
+     "image": null,
+     "reprises": 1,
+     "score": 0.46
+    }
+   ]
+  },
+  {
+   "id": "droit",
+   "titre": "Actualité juridique",
+   "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
+   "items": [
+    {
+     "titre": "France : le Conseil d'État annule le maintien de la Géorgie sur la liste des \"pays d'origine sûrs\"",
+     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUGF1c3NkZnpHenBEbTlZVzk4QlNVMkEtV2RSRGlVbURTbXl4cjNIMGVTb054cGJwbFVfclZLeWVfU1NxSHFXQ2t4YVIzRkl1Vi1CU0dMRmp1VHV0LUM5VVNJWC1ZOXYyTGxjRXlMeHdfdHJ0V25LZkpyOWtmRHQyNWZDZjNJTGdXVHZpd1NpV1luN2hfRU90X05IOVdYd282MHdBYkVqdU05Z2N3dFlCV3Z5d2Rsemg1LWxQMl9ReFplNHg3RGRxQlFuNFdORTE5dHc?oc=5",
+     "resume": "",
+     "date": "2026-12-24T14:40:03+01:00",
+     "source": "InfoMigrants",
+     "image": null,
+     "reprises": 2,
+     "score": 6.83,
+     "libertes": false
+    },
+    {
+     "titre": "Photovoltaïque : cinq saisines au Conseil constitutionnel pour tenter de sauver les contrats S06 et S10",
+     "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTXNzREV6dGhlM29RNDQzUWpHYjk4eEJ4Y29rWjVxdDZ2UEJOUS1WU0JmYVgtX2J3S1oyV1BaNk43Vm02LV8wOVlibC1ISXhhODRKcjF0ckFmcVZrSUZCSzN1V2NNWGN4c1hXa1JBTXg5TER2SHNsb0FZZVRMblZmR2dYRXpiM3R5dTJZX0dGVm9uc1ZKUnhLdjJwM1p3OTRtUnhYNDZ4ajRwMmktbzdOYlVwY2RNbnZORWdEckNTRUJOVElaZVBndlpuS2dFU3F5d0FZ?oc=5",
+     "resume": "",
+     "date": "2026-12-26T21:31:05+01:00",
+     "source": "Action agricole Picarde",
+     "image": null,
+     "reprises": 2,
+     "score": 5.7,
+     "libertes": true
+    },
+    {
+     "titre": "Relaxe annulée par la Cour de cassation : se défendre devant la cour d'appel de renvoi et faire confirmer sa relaxe",
+     "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWTRGOGZWVjVMVzFLVXJHWFpocllkUF9mc25FalMxVGV0N3Q1YmtiNUZQQVZRVHV4ZnY5UHZRNlNZLVBfd1NTQ3VNaU9uUzEyVGlPdU5qLXJRZmIyX2I1RWdaUTJMWjI5Tk1jSTE1ZXNRcEFrU21hc2hUM0k2X2JqUHo4SWFaOV9mYjhldW01QlJ1NTVRdVlmNnM0LUxKNndHbWxfYWx3?oc=5",
+     "resume": "",
+     "date": "2026-12-26T15:20:00+01:00",
+     "source": "Hassan KOHEN",
+     "image": null,
+     "reprises": 2,
+     "score": 4.07,
+     "libertes": false
+    },
+    {
+     "titre": "Aulnay-sous-Bois : le Conseil d’État confirme la dissolution de la mosquée Attaqwa",
+     "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPbmlPOGtTSzhTaTh6TnJSQjhSSUpqazBIWm4xYmc1djgxQlFXcmlhN2VIRm9EaHFjTUN0RXJFRXBtUmc5bXNoOUtCU0NwRFlIWV9TYWdLdHNiNjNISjk0S1pDWUJ5NjRjUHFYeUtadWd2WGVPOTRGLS1uSU5JTnA3WEczMXc3WHQ2S2lSeU1oNm1fOW9QVGNISW13VjZCSmZraHdDMlFCVGx0QkFwbEJsRUdodllBSGRLWmJmbV9Nbk5jdlV4VnBvak16MS04TGMxZnRTbWcxWmRuX3FkVUZEVWMxV2Z4LXNha1N0RFYxUmxIZGY3WkgycVpHTEFvdVZJR2VYT01qd3ZZWmZm?oc=5",
+     "resume": "",
+     "date": "2026-12-27T08:00:00+01:00",
+     "source": "Valeurs actuelles",
+     "image": null,
+     "reprises": 2,
+     "score": 3.35,
+     "libertes": false
+    },
+    {
+     "titre": "Décision n° 2026-1226 QPC du 16 octobre 2026",
+     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53WjhiRzhSWkZkanZpRVNSdGRkVDVEYzZuT3BhQ2V2bG9UQ0tJMktyN1FDU2FiMDBGRm1NdGYtZWtuRVlteVF1YkR1bE53bTZEZm9RbWNKZmJRdE5LTDMwNGJyMWdwNmR3a0lHVUZqSTdhanlSdmdv?oc=5",
+     "resume": "",
+     "date": "2026-12-24T16:48:53+01:00",
+     "source": "Conseil constitutionnel",
+     "image": null,
+     "reprises": 1,
+     "score": 3.27,
+     "libertes": true
+    },
+    {
+     "titre": "Budgets 2027 : le RN saisit le Conseil constitutionnel",
+     "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeDFkajVfcXFLUzNjaFFvTGhlUG9XQmFQNnpEcjllcjBqb2lDNGtCM3Z3ZlJzRUQ0QzUwOFFmN08yd1lreU5obmlIQVFiZ09hZEp2TWJTTm9namNQdEN6dW9VdnBYMGpIZUpTcGdzRGpXNnU3d0FqbnpzcU52ZFdoWkdoNGxrb1hpOEFpUDBjQ01LYnhFQ0E?oc=5",
+     "resume": "",
+     "date": "2026-12-25T09:07:37+01:00",
+     "source": "Arab News FR",
+     "image": null,
+     "reprises": 2,
+     "score": 2.93,
+     "libertes": true
+    }
+   ],
+   "a_traduire": []
+  }
+ ]
+}
