@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-28",
+ "genere": "2026-12-28T14:41+01:00",
+ "journaux": [
+  {
+   "id": "figaro",
+   "nom": "Le Figaro",
+   "couleur": "#163860",
+   "une": {
+    "fichier": "unes/figaro.jpg",
+    "date": "2026-12-28",
+    "source": "https://static.milibris.com/thumbnail/issue/16c1e3c9-dc39-4c24-a91d-0ae92a9f91c1/front/catalog-cover-large.jpeg"
+   },
+   "articles": [
+    {
+     "titre": "Comprendre l’attaque contre Cuba grâce aux cartes",
+     "lien": "https://www.lefigaro.fr/fig-data/comprendre-l-attaque-a-cuba-en-cartes-20261228/",
+     "resume": "<strong>CARTES</strong> - Dans la nuit du 27 au 28 décembre, des F-35 américains ont frappé le port de La Havane, à Cuba. Donald Trump affirme avoir détruit un programme de drones et de missiles qui menaçait, selon lui, les États-Unis. Du chantier naval de…",
+     "date": "2026-12-28T12:34:04+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/28/552b735c900f213dc38c0da0660e33d5f1beea3de9c437fecc3658c6196523e6.jpg"
+    },
+    {
+     "titre": "Approuvez-vous la frappe américaine contre le régime cubain ?",
+     "lien": "https://www.lefigaro.fr/international/approuvez-vous-la-frappe-americaine-contre-le-regime-cubain-20261228",
+     "resume": "",
+     "date": "2026-12-28T11:33:12+01:00",
+     "source": "",
+     "image": null
+    },
+    {
+     "titre": "EN DIRECT - Attaques à La Havane : l’ambassade américaine à Cuba demande à tous ses ressortissants de «se mettre à l’abri»",
+     "lien": "https://www.lefigaro.fr/international/en-direct-cuba-les-etats-unis-lance-une-premiere-frappe-a-la-havane-et-menacent-d-une-attaque-plus-puissante-20261228",
+     "resume": "Les États-Unis ont frappé des cibles militaires dans le port de La Havane en pleine nuit, cherchant à éliminer un «important programme de drones», a annoncé lundi Donald Trump, avant que le gouvernement cubain n’assure qu’il «répondra avec force» à toute…",
+     "date": "2026-12-28T14:38:03+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2200x1650_crop/2026/12/28/14a3ea814060b13502bd056d857af580a8b5ae488da16bec6ccb6db9f55f3c8e.jpg"
+    },
+    {
+     "titre": "Attaques américaines à Cuba : Emmanuel Macron déplore une «violation du droit international» et appelle Washington à la «retenue»",
+     "lien": "https://www.lefigaro.fr/politique/attaques-americaines-a-cuba-emmanuel-macron-deplore-une-violation-du-droit-international-et-appelle-washington-a-la-retenue-20261228",
+     "resume": "Le président de la République s’est exprimé quelques heures après les frappes américaines qui ont visé le port de La Havane, à Cuba. Il y voit une violation du droit international et déplore une «ingérence militaire».",
+     "date": "2026-12-28T13:28:58+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/28/a01212cfe64d5bb2adef12b1efddc0a989babd3388e0a251c9f0a53d95a32e74.JPG"
+    },
+    {
+     "titre": "«La patrie ou la mort, nous vaincrons!» : un haut responsable cubain affiche sa fermeté face aux attaques américaines",
+     "lien": "https://www.lefigaro.fr/international/la-patrie-ou-la-mort-nous-vaincrons-un-haut-responsable-cubain-affiche-sa-fermete-face-aux-attaques-americaines-20261228",
+     "resume": "Alors que les tensions entre Cuba et les États-Unis s’intensifient, le vice-ministre cubain des Affaires étrangères, Carlos Fernández de Cossío, a affiché la détermination du régime à défendre sa souveraineté face aux menaces de Donald Trump.",
+     "date": "2026-12-28T12:51:02+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1988_crop/2026/12/28/e8757c87279edf31e7e49b5a976a73b19462217b0f688eb0e9218ce06172bba8.JPG"
+    },
+    {
+     "titre": "Attaques américaines contre Cuba: ce que l’on sait du dispositif militaire déployé par les États-Unis autour de l’île",
+     "lien": "https://www.lefigaro.fr/international/attaques-americaines-contre-cuba-ce-que-l-on-sait-du-dispositif-militaire-deploye-par-les-etats-unis-autour-de-l-ile-20261228",
+     "resume": "La semaine dernière, des exercices militaires ont eu lieu autour de la base américaine de Guantánamo. Mais des données de trafic montrent que le dispositif aérien, maritime et terrestre est plus important que prévu.",
+     "date": "2026-12-28T11:28:38+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2000x1126_crop/2026/12/28/4c83b443a4fb9670f43e4facf248da86c9d6e0287387010236b64bce822aa906.JPG"
+    }
+   ],
+   "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+  },
+  {
+   "id": "monde",
+   "nom": "Le Monde",
+   "couleur": "#111111",
+   "une": null,
+   "articles": [
+    {
+     "titre": "EN DIRECT, Cuba : Emmanuel Macron dénonce une « violation du droit international » et appelle les Etats-Unis à la « retenue »",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-le-president-miguel-diaz-canel-affirme-que-l-attaque-americaine-a-fait-un-blesse-et-que-l-armee-est-en-etat-d-alerte-maximale_6826037_3210.html",
+     "resume": "L’armée américaine a détruit une installation militaire et un chantier naval dans le port de La Havane, selon Donald Trump, lequel menace Cuba d’une « attaque beaucoup plus puissante » en cas de riposte. « Cuba n’a ni acquis ni développé d’armement offensif…",
+     "date": "2026-12-28T12:35:17+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/28/484/0/4239/2119/644/322/60/0/2218fd6_ftp-1-7ocsg7saxgd4-6d3bbe4cf32e43638ff98808598f3152-0-7cbcfe45f67544adae3fb98986ff235e.jpg"
+    },
+    {
+     "titre": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
+     "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html",
+     "resume": "Le projet porté par le Rassemblement national pour compléter le régime par répartition inquiète les professionnels du logement et de la formation professionnelle, dont les fonds seront mis à contribution.",
+     "date": "2026-12-28T05:00:03+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/11/17/320/0/4896/2448/644/322/60/0/029fd29_ftp-1-dkvs6c6rnaal-2026-11-17t102500z-1113961993-rc2mpoanx0aw-rtrmadp-3-france-politics-lepen.JPG"
+    },
+    {
+     "titre": "En Bade-Wurtemberg, les robots chinois à l’assaut de la construction mécanique allemande",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/28/en-bade-wurtemberg-les-robots-chinois-a-l-assaut-de-la-construction-mecanique-allemande_6826056_3234.html",
+     "resume": "Le chinois Estun s’est installé dans les locaux laissés vacants par Bosch, à Schwäbisch Gmünd. C’est le reflet d’un renversement : en 2026, pour la première fois, l’Allemagne devrait importer plus de machines industrielles de Chine qu’elle n’en a exportées.",
+     "date": "2026-12-28T13:38:29+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/25/667/0/4000/2000/644/322/60/0/ae914c7_upload-1-sjmlah8r4ct4-abaca-944243-002.jpg"
+    },
+    {
+     "titre": "Dix ans après l’onde de choc des vidéos tournées en abattoirs par L214 : « On avait une mobilisation exceptionnelle, mais, une fois l’émotion publique retombée, ça n’a plus suivi »",
+     "lien": "https://www.lemonde.fr/planete/article/2026/12/28/dix-ans-apres-l-onde-de-choc-des-videos-tournees-en-abattoirs-par-l214-on-avait-une-mobilisation-exceptionnelle-mais-une-fois-l-emotion-publique-retombee-ca-n-a-plus-suivi_6826026_3244.html",
+     "resume": "En 2015 et 2016, une série d’enquêtes de l’association a conduit à une rare mobilisation politique sur les conditions d’abattage des animaux. Si la vidéosurveillance se déploie davantage, la volonté d’imposer la transparence s’est étiolée.",
+     "date": "2026-12-28T06:00:09+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/23/954/0/5721/2860/644/322/60/0/ade1a05_upload-1-ralqxelnxo1i-dsc07723.jpg"
+    },
+    {
+     "titre": "« Les binationaux sont tissés dans l’histoire nationale, de Charles Aznavour à Gisèle Halimi, de Leïla Slimani à Zinedine Zidane »",
+     "lien": "https://www.lemonde.fr/idees/article/2026/12/28/les-binationaux-sont-tisses-dans-l-histoire-nationale-de-charles-aznavour-a-gisele-halimi-de-leila-slimani-a-zinedine-zidane_6826055_3232.html",
+     "resume": "Avec la campagne présidentielle ressurgit le thème de la déchéance de nationalité pour les binationaux qui ne se montreraient pas « loyaux » à la République, ce qui reviendrait à instituer deux catégories de Français : ceux dont la nationalité est…",
+     "date": "2026-12-28T13:30:02+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/089b84e_upload-1-b9t4vsrdamnz-frame-985.jpg"
+    },
+    {
+     "titre": "Matéo, 22 ans, paludier, 1 500 euros par mois : « Je n’ai pas l’impression de travailler, j’ai le sentiment d’être plus libre en plein air »",
+     "lien": "https://www.lemonde.fr/campus/article/2026/12/28/mateo-22-ans-paludier-1-500-euros-par-mois-je-n-ai-pas-l-impression-de-travailler-j-ai-le-sentiment-d-etre-plus-libre-en-plein-air_6826025_4401467.html",
+     "resume": "« La bonne paye ». Chaque semaine, « Le Monde » parle d’argent avec les jeunes. Que signifie « bien gagner sa vie » ? Comment se projettent-ils dans l’avenir ? Cette semaine, Matéo Tougeron raconte son métier passion dans les salines de Guérande, découvert…",
+     "date": "2026-12-28T06:00:10+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/03/19/709/0/4252/2126/644/322/60/0/710547b_upload-1-pb5jbynzyran-salaire2-1-le-monde.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+   "id": "croix",
+   "nom": "La Croix",
+   "couleur": "#c8102e",
+   "une": {
+    "fichier": "unes/croix.jpg",
+    "date": "2026-12-28",
+    "source": "https://img.kiosko.net/2026/12/28/fr/lacroix.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "DIRECT. Frappes américaines sur Cuba : Macron demande la « retenue » ; la population appelée à manifester",
+     "lien": "https://www.la-croix.com/international/cuba-donald-trump-annonce-que-les-etats-unis-ont-frappe-le-port-de-la-havane-20261228",
+     "resume": "Les États-Unis ont mené une frappe « de précision » contre le port de La Havane, a affirmé Donald Trump, menaçant Cuba d’une riposte « bien plus puissante » en cas de réponse. Emmanuel Macron a appelé les États-Unis à la « retenue ». Suivez l’actualité de…",
+     "date": "2026-12-28T14:39:51+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/28/2623279-smoke-billows-from-a-warehouse-of-a-cuban-navy-bas.jpg"
+    },
+    {
+     "titre": "Le retour raté de Sheikh Hasina au Bangladesh porte le pays à ébullition",
+     "lien": "https://www.la-croix.com/international/le-bangladesh-en-ebullition-a-la-veille-du-retour-annonce-de-sheikh-hasina-20261227",
+     "resume": "L’ancienne première ministre a tenté de rentrer au Bangladesh, lundi 28 décembre 2026, malgré la condamnation à mort qui l’y attend, faisant monter d’un cran la tension entre ses partisans et les autorités. Elle a été refoulée à la frontière, Dacca…",
+     "date": "2026-12-28T13:46:33+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/27/2622886-des-membres-du-parti-national-du-bangladesh-bnp-ma.jpg"
+    },
+    {
+     "titre": "« Attendez-vous toujours le Messie ? »",
+     "lien": "https://www.la-croix.com/a-vif/attendez-vous-toujours-le-messie-20261228",
+     "resume": "En cette période de Noël, une lectrice a interrogé notre chroniqueuse Abigail Assor sur l’attente du Messie chez les juifs. Une idée qui a longtemps fait lever les yeux au ciel de la romancière.",
+     "date": "2026-12-28T13:44:37+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/11/01/2576320-abigail-assor-est-ecrivaine-et-chroniqueuse-pour-l.jpg"
+    },
+    {
+     "titre": "Guerre au Moyen-Orient : quatre morts à Gaza ; l’Iran sollicité par les États-Unis pour négocier",
+     "lien": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-303-moyen-orient-bilan-resume-aujourdhui-20261228",
+     "resume": "Quatre personnes sont mortes à Gaza dans des tirs israéliens dont une fillette de 11 ans. L’Iran indique avoir reçu un « message » des États-Unis pour entamer des négociations. Suivez l’actualité de la guerre au Moyen-Orient, ce lundi 28 décembre.",
+     "date": "2026-12-28T13:44:36+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/28/2623213-a-gaza-quatre-personnes-ont-ete-tuees-par-des-tirs.jpg"
+    },
+    {
+     "titre": "Cinéma : 3 chiffres d’une année 2026 record pour les salles",
+     "lien": "https://www.la-croix.com/culture/cinema-3-chiffres-d-une-annee-2026-record-pour-les-salles-20261228",
+     "resume": "L’année cinéma 2026, qui va sans doute battre le record de fréquentation des salles depuis la crise sanitaire, signe le retour des films américains porteurs et le succès de nombreux films français, notamment les adaptations de livres ou BD et les films…",
+     "date": "2026-12-28T13:24:28+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/28/26227992-trois-genres-de-films-sont-plebiscites-les-films-h.jpg"
+    },
+    {
+     "titre": "Grippe aviaire : la France perd son « statut indemne » après la détection d’un nouveau foyer",
+     "lien": "https://www.la-croix.com/economie/grippe-aviaire-la-france-perd-son-statut-indemne-apres-la-detection-d-un-nouveau-foyer-20261228",
+     "resume": "Un foyer de grippe aviaire confirmé jeudi dans les Deux-Sèvres a conduit à l’euthanasie de 20 000 volailles à Neuil-les-Aubiers samedi. La France perd ainsi son statut indemne, retrouvé quelques heures seulement auparavant, indique la FNSEA lundi 28 décembre.",
+     "date": "2026-12-28T12:33:24+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/28/2623371-un-nouveau-foyer-de-grippe-aviaire-a-ete-detecte-a.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
+  },
+  {
+   "id": "equipe",
+   "nom": "L'Équipe",
+   "couleur": "#e2001a",
+   "une": {
+    "fichier": "unes/equipe.jpg",
+    "date": "2026-12-28",
+    "source": "https://img.kiosko.net/2026/12/28/fr/l_equip.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "Xabi Alonso demande des excuses de la part de Wesley Fofana : « Il doit s’excuser pour ses erreurs »",
+     "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV2lhbDE5dmFUYlp5S0djNDRLTXhHQmIyUFN3WS1ZSkFlaVRXVGQ1a21sMTlwaC11TUlZN2oyNXBqODU1VFBqdm9oTElYS1lvVldGTjB5eWx5T1JGUGpMY040Vmc5MEFIS1Y3M2tmeHl1MVRTSGxyMnhfMHhoTUUxTXFBQjlBUmh0MUxkd1R3eTNxT2tHajNmSkhIZlBmeDhrdW1UMXp1a1RCdnJXZnlmenpjbzZWRG9FNEM3b1ROeVl5LWs2WFpwbg?oc=5",
+     "resume": "",
+     "date": "2026-12-27T19:18:04+01:00",
+     "source": "L'Équipe",
+     "image": null
+    },
+    {
+     "titre": "Qualification pour les play-offs en C1, remontée vers les premières places en L1 : le menu de début d'année de Lille s'annonce copieux",
+     "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPMTU2X1RLcndUeWdiMmhJcnlrQ0stdW5RSVJKTnMyUjEtWHIwcmtZbXlLQ1hlMnNxd1FDbXl5Rk5Za0xQdThxQ2s3UmR2Q0RlYUtkUzZyYnVvZVprcEdsRS1jTDBwRXVFOXpvS09iUlAzdzM5WDB4OXZkSGpMYm0weFZOQ05oZU5SMHhkaUtMdWdfbmJNdl9ZN091THY1b2RzOFlha3FXOGFhTmdXLUwtMlA4OHNLdG01TDZ0QVU3UEFHOGhrZXh1MU5xY3Z1S2hmSnZtYWR4eE5odkM0V0FyRTkyOVJORjZOSFdCcUF6Qm5malI1NHptaHVaRFJvaGo3OThnNGxpTlZKTHFHbUNv?oc=5",
+     "resume": "",
+     "date": "2026-12-28T06:30:00+01:00",
+     "source": "L'Équipe",
+     "image": null
+    },
+    {
+     "titre": "Wout Van Aert après sa victoire à Namur : « C'était fantastique »",
+     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRHBDcXI3eDc3Qk9zV1BkQ3FZUVFBajRqR3ZpaTdJNmdYZU5lV0Y1bUVBMlphSjltaTMxaEN2RWhDWlg4Xzlqdk13MGtGOGJaUVBSYzJDaWlmNENPZ3hlR2N3SkU5OVBpTGcwc0xJMUtudnlvN0FFbXQtWDJmakRCTWl5VTBsaUUxQm53NHFwNTlBWXFyUUNmYWRlYWVDNmpuNkxFTDlId0JGanR6Mkt0YW1UVQ?oc=5",
+     "resume": "",
+     "date": "2026-12-27T18:18:34+01:00",
+     "source": "L'Équipe",
+     "image": null
+    },
+    {
+     "titre": "Encore des blessés et un mercato à bien négocier : l'OL veut oublier la fin de l'année 2026",
+     "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSFc2LXl0QjRtVFJtSDdGMGhhWDRHUkRrR3hBVzdaeDdGQ2FlNTJFWUxyUGRwN2MzOTFBU2UxNy15MHNWZjY4Mk93OHVqY0FqeXhsbjRsblI4T0JjcURveDRYVjhBbHlqUHJidWtYUDdGZGZJcmdqX1BSY1BzUGU4UGYxTmV5TXNCZ2lJOWFSalUwV05pQVluSWhWcHVZa2owcFdaLVZWSzFyQS1jSHhTZHNGalh1Y19fVm1KVXFZWTF2RlVDejBYUXBkWWxYT0RsMFUyVmV3TTBiMDl0TndRRWtIc3BaTjdoUjd4eTZ5WEpUREU?oc=5",
+     "resume": "",
+     "date": "2026-12-28T05:55:00+01:00",
+     "source": "L'Équipe",
+     "image": null
+    },
+    {
+     "titre": "Engins pyrotechniques lancés, parquet en feu et report : la rocambolesque finale de la Coupe de Turquie entre Galatasaray et Fenerbahçe stoppée en plein match",
+     "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPT0JKSTlfaTlGU3FndmYxOHRtTlIxZko4ZXFSRHluUXVLdGphQlFxZ3BqTUFKYklzNlFuanFoWmZmNjBvSmdiMENrME9odUhlSnBEREpoek5UdjQyVHM1OGtlN2dCcUp4dk1tSzNZdFFycHZpSXlIdmNDMXhKaHVvXzZ1TVFfaXFaUDlLcHM3ZkZkMlA2NG1UeEJsekN1Tk1UT1RjVGdiVDdBb0pLcXpLcmYtSGtVek5wQmJBVEE0cnprblkxdjZQNl9URE5RdFIxMDhqNnpSOUFiY05xckdXSVdDYnItVUdVSXJ0ZDhtaUZLMTZxNEctT1pQNnIyYjVNdExoR2xCV3Qyc3Z0R1ZQQ0RfMUlkdDIyUjhid0xqUWpPTlJzNGZKaUlFdW0?oc=5",
+     "resume": "",
+     "date": "2026-12-27T22:38:59+01:00",
+     "source": "L'Équipe",
+     "image": null
+    },
+    {
+     "titre": "Mikel Arteta après la défaite d'Arsenal face au PSG en finale de Ligue des champions : « le moment le plus douloureux que j'ai vécu »",
+     "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOTDF2c3VscFZqZ0pIOURRNzVnM2YwM1lMQTZRYm1qd0VNYUhzOVJKU3dVV1R6cHdLelFFN1BDeXVmeE9lV19GaXNQSDRVRDg5NDQwWVM4NnRtX3FiTVhJVjFhYWUwOERTWXA4b3BqUDhkMENKTFdmeFNobGxEaEZZSTFPZDV5U1NxVHB6NTVhX3I2X1hmS0NnOXVoZGRFRy1Lbk9NWWNMZUNuOF9OeEM3OUVPZ3Z6OGRONV9qNGtmSXhpUS14czBnNlhjeXQxdXVEWTBzdkUyWUMzRDNxb1JtNFQ1eWIzdHRMUG00Z0tGTWZzb2JDWHdFdmxhdVZjRDh5V3dtbDUxWQ?oc=5",
+     "resume": "",
+     "date": "2026-12-27T20:58:26+01:00",
+     "source": "L'Équipe",
+     "image": null
+    }
+   ],
+   "flux_utilise": "https://news.google.com/rss/search?q=site%3Alequipe.fr%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
+  }
+ ],
+ "sections": [
+  {
+   "id": "monde",
+   "titre": "Actualité principale",
+   "sous_titre": "Les informations les plus importantes, partout dans le monde",
+   "items": [
+    {
+     "titre": "Bombardements des Etats-Unis à Cuba : les images vérifiées",
+     "lien": "https://www.lemonde.fr/international/video/2026/12/28/bombardements-des-etats-unis-a-cuba-les-images-verifiees_6826058_3210.html",
+     "resume": "Les Etats-Unis ont lancé une frappe « de précision » contre une installation militaire à Cuba, a annoncé lundi Donald Trump. « Le Monde » a authentifié plusieurs images de cette attaque.",
+     "date": "2026-12-28T14:20:18+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/28/624/0/3164/1582/644/322/60/0/8f77581_upload-1-v7rp67d1bgxm-8dc66f8-ftp-1-js5wkdnvxjqf-2026-12-28t084909z-1177661354-rc2wgpaftpvo-rtrmadp-3-cuba-crisis-usa-copie02.jpg",
+     "reprises": 20,
+     "score": 113.87
+    },
+    {
+     "titre": "A Leverkusen, en Allemagne, un mort et des dizaines de personnes portées disparues après l’effondrement d’un immeuble",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/28/en-allemagne-11-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble_6826045_3210.html",
+     "resume": "L’immeuble s’est écroulé tôt dans la matinée, et les secours ont pu sauver trois personnes des décombres. « Nous ne pouvons absolument rien dire sur la cause » de l’explosion, a déclaré le maire de Leverkusen.",
+     "date": "2026-12-28T10:21:54+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/28/298/0/5500/2750/644/322/60/0/65dc95a_ftp-1-aqotfgksnqba-2026-12-28t065013z-1883720970-rc2ugpah6ss6-rtrmadp-3-germany-collapse.JPG",
+     "reprises": 3,
+     "score": 6.74
+    },
+    {
+     "titre": "L'armée libanaise ouvre une enquête après de puissantes explosions à Beyrouth",
+     "lien": "https://www.france24.com/fr/moyen-orient/20261228-armee-libanaise-enquete-explosions-beyrouth-hezbollah",
+     "resume": "Les puissantes explosions qui ont secoué, tôt lundi matin, la banlieue sud de Beyrouth, fief du mouvement pro-iranien Hezbollah, ont été provoquées par un incendie, selon l'armée libanaise. Une enquête a été ouverte.",
+     "date": "2026-12-28T14:16:04+01:00",
+     "source": "© Anadolu via AFP - Houssam Shbaro",
+     "image": "https://s.france24.com/media/display/1d57d2b2-02bf-11f2-8b3e-c96e65c7c051/w:1024/p:16x9/AFP-20261228-AA-28122026-3100973-v1-HighRes-3PowerfulExplosionsRockBeirutasSout.jpg",
+     "reprises": 3,
+     "score": 6.0
+    },
+    {
+     "titre": "Bangladesh : Sheikh Hasina, ancienne première ministre exilée en Inde, dit s’être vu interdire l’entrée dans son pays",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/28/bangladesh-sheikh-hasina-ancienne-premiere-ministre-exilee-en-inde-declare-vouloir-rentrer-dans-son-pays-pour-retablir-la-democratie_6826039_3210.html",
+     "resume": "L’ancienne dirigeante de 79 ans, condamnée à mort par contumace pour crimes contre l’humanité dans son pays, affirme depuis plusieurs mois vouloir rentrer au Bangladesh. Elle est apparue publiquement à un poste-frontière pour la première fois depuis son…",
+     "date": "2026-12-28T08:39:37+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/28/181/0/6648/3324/644/322/60/0/cdd2a21_ftp-1-nzy5lrqxbpzo-08fa3fbb33aa430892dad80c4b7e4676-1-91ff2b8c113b4ba3aca58d4c7746a0dc.jpg",
+     "reprises": 3,
+     "score": 5.27
+    },
+    {
+     "titre": "Liban: après les frappes israéliennes, le Hezbollah reprend sa mobilisation",
+     "lien": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-apr%C3%A8s-les-frappes-isra%C3%A9liennes-le-hezbollah-reprend-sa-mobilisation",
+     "resume": "Après un répit de plusieurs mois, l’aviation israélienne a mené une série de raids dans l’est du Liban et dans le sud de Beyrouth, samedi 26 et dimanche 27 décembre, tuant notamment le chef militaire du Hezbollah, Mohammad Ali Charaf. Juste après la fin des…",
+     "date": "2026-12-28T12:34:49+01:00",
+     "source": "Anadolu via AFP - HOUSSAM SHBARO",
+     "image": "https://s.rfi.fr/media/display/04b43eba-02a8-11f2-be08-c96e65c7c051/w:1024/p:16x9/AFP-20261227-AA-27122026-3100272-v1-MidRes-HezbollahSupportersSuspendRoadBlocka.jpg",
+     "reprises": 3,
+     "score": 5.16
+    },
+    {
+     "titre": "En Serbie, le candidat des étudiants Radomir Saicic élu président",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261228-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
+     "resume": "En Serbie, Radomir Saicic, candidat soutenu par la Liste étudiante, a remporté dimanche l'élection présidentielle anticipée dès le premier tour avec 86,6 % des voix. Un scrutin marqué par une très faible participation, autour de 33 %, après deux années de…",
+     "date": "2026-12-28T11:30:17+01:00",
+     "source": "france24.com",
+     "image": "https://s.france24.com/media/display/a22663da-02a8-11f2-8bc1-b345180e84f4/w:1024/p:16x9/FR-20261228-081556-081715-CS.jpg",
+     "reprises": 3,
+     "score": 4.79
+    }
+   ],
+   "a_traduire": []
+  },
+  {
+   "id": "ia",
+   "titre": "Intelligence artificielle",
+   "sous_titre": "Modèles, entreprises, régulation, recherche",
+   "items": [
+    {
+     "titre": "IA : victime d'une cyberattaque, la pépite française Mistral assure avoir maîtrisé l'incident",
+     "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSG5YUjdZMldFcV9yMC1GdWdJMzlYMXpNcDJULUpydEowTHo5d0RkSng3bzNSRDRkMk1lci13REhzUXJwb0h6ZDl6U2JqSzVmWDRiOWdVMkRaVUo0cDlHREJnamhZbHNJS3BwNHJCTEpic1F2M1RRNkN1b1ZWa1prMTJyaF9MVFNGdnBDWWVHeW1YU2owTDNKd2pyX2puRzU2UmF2WkdYSENNdUJPaUt3a0lVMHpmOFVxQ3RZcmZWLUhYbG01LUgyNDZPQjFleUxzbUR2YU1NLUl5VlVNbmx2MV82Z19UQVk0UDVRWnlKM3U1b3ZhSk56Q0F3?oc=5",
+     "resume": "Mistral AI a informé par mail certains de ses clients d'une intrusion dans Vibe, son assistant IA. Du code, des documents et des identifiants ont pu être consultés début novembre.",
+     "date": "2026-12-28T11:51:53+01:00",
+     "source": "La Tribune",
+     "image": null,
+     "reprises": 13,
+     "score": 26.22
+    },
+    {
+     "titre": "Claude Desktop a peut-être surveillé votre système en profondeur, mais Anthropic a une bonne excuse",
+     "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPWTI4MGZnY0dhbzFBd3hMcFc0bHVBRnBFMmI0WjNaMnVDNEFNejJmeTY2VUZGUFpKSW9Ed0pocTRheFhkUkdROEpNdzZQRUpxWFdWR3Q4aUw2YUF3ZmFSWWczdzZFMjVvQUVGMGk5TFozeFVVTHN5dDNZdjJxZHZ5akRNWWplbnh5eUtEV3JIUDJBa0FvQnRnRkpDaW5TaDhqYzJ5amNxNV9qRHBBUDFWcHB0U2dXRWl0WlpWbUhRcE55NG1NVndScWhYVjcyQkkxcGFuV2JfTlp5N3BBSGJUVVd2VW1tNF85WTNCYkM5a1ZBOXNnSk1rMmdRZmNuaHJOVnJsWVU5X2gzMllWM3kzRVFLbXFvUEU?oc=5",
+     "resume": "Un module chiffré intégré à Claude Desktop pouvait relever des informations sur l'ordinateur de certains utilisateurs. Anthropic affirme avoir voulu repérer les fermes de comptes et les revendeurs d'accès, et dit avoir mis fin à l'expérience.",
+     "date": "2026-12-28T11:04:00+01:00",
+     "source": "Les Numériques",
+     "image": null,
+     "reprises": 6,
+     "score": 13.34
+    },
+    {
+     "titre": "Cybersécurité : Mistral reconnaît une intrusion dans certains environnements de travail de son IA",
+     "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWS1DLVdvZmpnQkNyWmRoRE5aRHVlZTFiQ1NVUF85VVpsM2trb0U3VTBaV2ZBNEQxRE9XYWthYUJNRmJBSlNUM0RkQjBTT2FjVlMzeVhjaFNaWEstVkFMRWZzeXJuaU1IVDlEb0NnejdvNGktb3FfSDFaY2Z5V2JCSFkyYThFUUxqTVl0OW1weTFFNUxHY2JkU20zN3RfUUlsNFVqZnpiNGtOYk1fUHB1bVR5bm5kUGxWTzBmSG9VMEYtc3RCUkVpbFJkY3lGWFd2a1BjZjRxQnc4clVwZjQ0N19uYVQ2SjE4OUE?oc=5",
+     "resume": "",
+     "date": "2026-12-28T10:56:00+01:00",
+     "source": "Le Revenu",
+     "image": null,
+     "reprises": 5,
+     "score": 9.81
+    },
+    {
+     "titre": "OpenAI : un ralentissement confirmé avant l'IPO ?...",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONmlYTzMyLU5kdHY5Rk5WRHJ2OXc5SXFwNzV1aHBjWjV2WF81TmFtZm4zZWVmc2s5VGk4bjZpeE52SUs1a1NSS3pvWE44TThhdHQ4cFQxdW1kTzNIWWpycWlwR3NPOWEtQWxZZzVnbVpEbkQtaG5POEE0NHNMbnFjR3ctNl9sVkRaRUs0Q2xpU1JYZFc40gGaAUFVX3lxTE9MQXc4V2h4d2tnb2N3eUszNElibkRoNlB6bHlERW5QOWcyMlA4ZWZ3WWtOdUxLS0NWZ3dIbERSNHRQWHVNRUpRQ1FsN1hsT1kzaVpzeVZ6enV6ckVRRklIclcwc2dZcVVFT2VVckg3bE9VVWxwMDBxWW9DX2ZHY1AzcXdVXzdWeW5YbGlwTmFBM09SdmtZYlFybFE?oc=5",
+     "resume": "",
+     "date": "2026-12-28T08:09:00+01:00",
+     "source": "Fortuneo",
+     "image": null,
+     "reprises": 3,
+     "score": 4.81
+    },
+    {
+     "titre": "Cyberattaque contre Mistral AI : enquête en cours à la section cybercriminalité du parquet de Paris",
+     "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPMkFobDRuc3JYUjRIUW9OdThPZmtXeU9RQldTa2dQWnhiekZKbHFHRUx6MlNEMVcyOHhBWExrN01vM2dvYlJhcUxxVGdFQmJSUzdhTnY4eEJ4UVdSYTdlc2hSOU1sU3BzTmhkbUFuYVBSNVBibVRxd3pVNV95bS1tUm5mUzdlb3J5eHM5Q3NJaUo0VnJVb2Q0NEh6bTRPU0xmS3hnVlF4dnZhZEtON1VKM0Y2QndaUjlXblM5aUkwcXFFOVBVU2VyNUpmYXFpTlR1ajdjdkh5bnBEekN2cV9iYWVmRzVpTU01UjI5LXhjNDVJa0hFT21heHpuTXNzd1pEUENhdUZ3ZnJVdw?oc=5",
+     "resume": "",
+     "date": "2026-12-28T08:06:00+01:00",
+     "source": "Libération",
+     "image": null,
+     "reprises": 1,
+     "score": 3.38
+    }
+   ],
+   "a_traduire": [
+    {
+     "titre": "Bad News for Anthropic: The Top 20 Models Are Interchangeable for Companies, per Kai-Fu Lee",
+     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeTlVRGxYN05LVGdSakRzM2FWbm5ZelVMbk5qT3ljckRKc1ROOTVMX1VNQWQ1S1BHLXJmNU16OVhZX1EwNWJNNFpmSzFZdUdSLWpybmZPQ2tXNHNHN21aTUJVcW9PellPMUQ2Yng5ampiRnhZWWI4RUxfdWl2Snh0Rl9sVTVTZk5fTGFTVkZaLWlxemlBYUg1eDNYQlJ6dGZZZWpRU1dla1NlcFhJM3owTGQ2a0JEVlNWSldn?oc=5",
+     "resume": "",
+     "date": "2026-12-28T13:55:00+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.59
+    },
+    {
+     "titre": "The AI race to where?",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+     "resume": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing…",
+     "date": "2026-12-28T13:00:00+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.57
+    },
+    {
+     "titre": "Anthropic Is “the Riskiest Superintelligence Company,” per David Sacks. That’s a Problem for Its Valuation",
+     "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSVpxTHdWanRaQ0xPSkxSdnBrVVZPaHFheXVGYlF5bXdaU0dmcXp1VU9RU3oyMHFEU3hRcXJJQnZPVmJKbEpWWmpGV2dCd3JuaFZfY3g0bmdEdExlNFRUVjluaVZTenlWTFhzMzBzQkpBOWdqUVRDTVR1Skl6UmJpdnM4XzhCNjRZdXFHRHRvSkJ2bkVwaVpiWDRUNnI5M0txaFgxbndwX0QySVR6VUg3OUFUQml1QWRPd21PNHhUWHE3QmlDR0VlMWRoRQ?oc=5",
+     "resume": "",
+     "date": "2026-12-28T11:56:48+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.42
+    },
+    {
+     "titre": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+     "lien": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "resume": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+     "date": "2026-12-27T20:32:22+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.3
+    }
+   ]
+  },
+  {
+   "id": "droit",
+   "titre": "Actualité juridique",
+   "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
+   "items": [
+    {
+     "titre": "Avocat commis d'office absent ou jamais désigné, vous avez été condamné sans défense : faire annuler le jugement, jusqu'à la CEDH",
+     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWE80eXJWcm51ZmoxVWFoeW1fN2pvV2dySU1iSTZtY3NINHpVRTZPSEY2TnJlVHZxN0hKUHBXN0x0b3NsN3o0WURNMTJ1eS1ycnkybDZRMzFhNDhpNmtTYXZoU2JWdUY5SGlyY3Rqa20yWXNwdWZ2cTRldjY1cFVZZFU5c01vd3I3dVhMVGNodWhFYXRud01LdUFhLTNJMEMwUHhjbDJQN1M3OFhxMDZfRV9n?oc=5",
+     "resume": "",
+     "date": "2026-12-26T14:08:00+01:00",
+     "source": "Hassan KOHEN",
+     "image": null,
+     "reprises": 1,
+     "score": 11.11,
+     "libertes": true
+    },
+    {
+     "titre": "La Cour de cassation l'a tranché : un jour de congé payé compte dans le calcul de vos heures sup",
+     "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVTNSUHdrS3dBUzRuSmg3NEpYV0ZOb0U2bndIbXdOQVR6RkZpQ2w1TWgzMGhEcGxkRFpRVmNqa1dKMXdIOC04RV9QbU90d19VdndMMjBBZndVdTJBcmpBR1UtbzhfZ0NKRVFKSDNMTmtYWklUWURnbjRFRGxadDJpQXAtck9oUXRTZExkS1JSbjhaMkE?oc=5",
+     "resume": "",
+     "date": "2026-12-28T12:08:03+01:00",
+     "source": "Selectra",
+     "image": null,
+     "reprises": 2,
+     "score": 4.0,
+     "libertes": false
+    },
+    {
+     "titre": "Licenciement confirmé en appel après avoir perdu aux prud'hommes : se pourvoir en cassation et saisir la CEDH",
+     "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTU82UFZQbGkycldfTUl2X2Eyc2JfdnV1ZE13Nkd0Rm5zbUZVcHBnZzVvcHE1X3NHUkhiS1E3S2FRakFLX2RaS3V4X01UeTY5eGVBNmg0TnZTSDBxSFZMZ2FlTFlQTjZyRmtfdWhZS0h6d2JNTTdhMHNibWZ0WDJrM2pZa0VXdm45ZTdYOGxlVUhYT2hEanZYMExKWWJRMlV3WUNPQktzVQ?oc=5",
+     "resume": "",
+     "date": "2026-12-27T22:52:00+01:00",
+     "source": "Hassan KOHEN",
+     "image": null,
+     "reprises": 1,
+     "score": 3.78,
+     "libertes": true
+    },
+    {
+     "titre": "Abdelilah Benkirane et la liberté d’expression",
+     "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQS1FUDlzQ1NIY1BkTjd6Z25vNFExOC16NzhFTEpyWTk5VGVJTG9BbzdwN1lJZkw0UHhxd29XZURiWnBwdC1zTnlQZDNYUW5zOFBqbjU2dW4wU0ZDU0NnSkdqRkN1eGpHRXJ6VldhUnplMDFBQ0hoMjkzSjdFTmZPYkk5Mi00ZHc0?oc=5",
+     "resume": "",
+     "date": "2026-12-27T16:39:00+01:00",
+     "source": "Medias24",
+     "image": null,
+     "reprises": 2,
+     "score": 3.62,
+     "libertes": true
+    },
+    {
+     "titre": "A69 : \"une autoroute pour les riches\", des opposants saisissent la Cour européenne des droits de l'homme contre un péage jugé \"discriminatoire\"",
+     "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPcEJQQ21aMzczMjgxV29rSWpZVm0tRlh4TEMta2VIREtEVXlkT0JLdkxYQkZqSTlCV083ZUc2d1c0aVBhejFuY2gyZzRJOVB2QTR0by1HM3c3dWlDRVF4bnVIYkswMVlwWV83ekRGM2lpZ292b1NCc1NkVDhIMXlUSEhTZGhnYU1YMkpFdjBWd0RLR2kyZ3ZtUG5OZlc5OUgyUFJHOWJtWHM4eTh2Zjh0cE9sbE50RnJJdVdPMzBjY09WUjhVUjRTOGVFX2UtTDUtaE5UVDNHbkh6ZmRLbTZiaHJxZWM0S213M2VIZ0w4OWh3Qi1LYk5xV1hld0J5eGN2VC1oXzNXaE12LXBoTWtQV2pfNUhiZWdFUzlTY1J2WGx3WFFtRzhVTE42b2ZOeVk1QlZLVQ?oc=5",
+     "resume": "",
+     "date": "2026-12-28T06:00:02+01:00",
+     "source": "France 3 Régions",
+     "image": null,
+     "reprises": 1,
+     "score": 1.53,
+     "libertes": true
+    },
+    {
+     "titre": "L'Alliance des ONG sahraouies condamne la répression des libertés fondamentales dans les camps de Tindouf",
+     "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPd0tkcERrbmh0S2NOODBKYnYxM2xiU3gyWkJHaFF2RE1seS16S3NZSGhTTmstUFhZWWxSZ2k1TUxTNWNEOVFoRzdMbTFMZUtUUkI1ZHBUUEpjTEt0UkVCemZNSS1DeEtxZ2hzZHJlSDhQclpNanlrZEhOTjhpWG1wWHdZamdLZTBkQnQwWG5PT1VkeVNVd2o3YzMybTlQc25PUEhqcHBUV2REVDI1eHZCd3hoYUlLUktLVjhwQ1dRWE1zUEZjUE1YNVBlbm9BSlluc1hlQThkclpqeVZOYVpYdTNGUnpnZWZDbGsyTURmQQ?oc=5",
+     "resume": "",
+     "date": "2026-12-27T16:59:12+01:00",
+     "source": "Atalayar",
+     "image": null,
+     "reprises": 1,
+     "score": 1.42,
+     "libertes": true
+    }
+   ],
+   "a_traduire": []
+  }
+ ]
+}
