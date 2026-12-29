@@ -1,0 +1,469 @@
+{
+ "date": "2026-12-29",
+ "genere": "2026-12-29T14:02+01:00",
+ "journaux": [
+  {
+   "id": "figaro",
+   "nom": "Le Figaro",
+   "couleur": "#163860",
+   "une": {
+    "fichier": "unes/figaro.jpg",
+    "date": "2026-12-29",
+    "source": "https://static.milibris.com/thumbnail/issue/ccfe3c90-5f84-40a3-b871-156955ae492f/front/catalog-cover-large.jpeg"
+   },
+   "articles": [
+    {
+     "titre": "EN DIRECT - Frappes américaines sur Cuba : Manuel Cuesta, figure de la dissidence, emprisonné après l’attaque",
+     "lien": "https://www.lefigaro.fr/international/en-direct-frappes-americaines-a-cuba-l-ile-communiste-sous-la-menace-de-nouvelles-attaques-20261229",
+     "resume": "Manuel Cuesta, âgé de 63 ans, a été interpellé par des agents de la sécurité d’État à son domicile d’Alamar, à l’est de la capitale.",
+     "date": "2026-12-29T13:54:35+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/b74abfd949f3d39b9e19caabf45ab3837db8ec5cf66bbc355090fb334ac528a4.jpg"
+    },
+    {
+     "titre": "Cuba : le dissident politique Manuel Cuesta Morúa arrêté, dénonce un collectif d’opposition",
+     "lien": "https://www.lefigaro.fr/international/cuba-le-dissident-politique-manuel-cuesta-morua-arrete-denonce-un-collectif-d-opposition-20261228",
+     "resume": "L’opposant politique et historien a été arrêté ce lundi 28 décembre 2026 par les autorités cubaines, indique dans un communiqué le Conseil pour la transition démocratique à Cuba, une instance qu’il dirige depuis début 2026.",
+     "date": "2026-12-28T18:53:34+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/28/8ebb1dd44a2a577c212ff89208cfe26dd1bc322f3cbd7ff86c2a13af101ed3e0.JPG"
+    },
+    {
+     "titre": "Pourquoi les États-Unis ont toujours été obsédés par Cuba",
+     "lien": "https://www.lefigaro.fr/international/pourquoi-les-etats-unis-ont-toujours-ete-obsedes-par-cuba-20261228",
+     "resume": "ANALYSE - Placée sur une route géostratégique et commerciale clé, l’île a toujours été perçue comme d’intérêt vital à Washington.",
+     "date": "2026-12-28T20:43:13+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/28/437f7efda4b3acf2e81f94c6220ea01989b17726bfbff4a238082d3896199dc0.jpg"
+    },
+    {
+     "titre": "Marco Rubio, le consul d’Amérique latine qui se rêvait président de Cuba",
+     "lien": "https://www.lefigaro.fr/international/marco-rubio-le-consul-d-amerique-latine-qui-se-revait-president-de-cuba-20261228",
+     "resume": "PORTRAIT - Le secrétaire d’État américain, également conseiller à la sécurité nationale, est le principal architecte de la politique de Washington en Amérique latine.",
+     "date": "2026-12-29T08:14:04+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/28/4b0ea8f9a126e4fc6dc5284a154b7a1a2a321b00c5ab87d063216de5e2d161c7.jpg"
+    },
+    {
+     "titre": "Frappes américaines à Cuba : les images satellites des dégâts sur les bâtiments militaires du régime castriste",
+     "lien": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-les-images-satellites-des-degats-sur-les-batiments-militaires-du-regime-castriste-20261229",
+     "resume": "AVANT/APRÈS – Les frappes menées par Donald Trump ont détruit ou endommagé une demi-douzaine d’installations du port de La Havane. Le président américain a affirmé qu’il pourrait aller «jusqu’au bout» contre l’île communiste.",
+     "date": "2026-12-29T13:12:39+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/29/459a29a4fac6284384532994fbb18b19bbfa50752d0d1eecbc15e924896ac666.jpg"
+    },
+    {
+     "titre": "Cuba : l’ancien président Raúl Castro aurait ordonné à sa famille de le tuer s’il était capturé par les États-Unis",
+     "lien": "https://www.lefigaro.fr/international/cuba-l-ancien-president-raul-castro-aurait-ordonne-a-sa-famille-de-le-tuer-s-il-etait-capture-par-les-etats-unis-20261229",
+     "resume": "Selon The Telegraph, l’ancien chef d’État redoute de connaître le sort du Vénézuélien Nicolás Maduro, aujourd’hui détenu dans une prison de New York.",
+     "date": "2026-12-29T12:17:43+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/29/71b40b62ab2eb131b3250d10db83955fc3304a9c8fab1d803673613c5ca2ec9f.JPG"
+    }
+   ],
+   "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+  },
+  {
+   "id": "monde",
+   "nom": "Le Monde",
+   "couleur": "#111111",
+   "une": null,
+   "articles": [
+    {
+     "titre": "A Cuba, l’administration Trump engagée dans une nouvelle errance stratégique",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/29/a-cuba-l-administration-trump-engagee-dans-une-nouvelle-errance-strategique_6826246_3210.html",
+     "resume": "Les frappes américaines sur le port de La Havane, lundi 28 décembre, ont peu de chances de mettre un terme à la vieille obsession de Washington pour l’île. Malgré leur supériorité militaire, les Etats-Unis avancent sans objectifs clairs face à un régime…",
+     "date": "2026-12-29T12:29:22+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/28/0/0/7891/3945/644/322/60/0/85ef018_ftp-1-d1a6ntzu08sl-afp-e3j88g7.jpg"
+    },
+    {
+     "titre": "Guerre en Ukraine : près de cinq ans après le début de l’offensive russe, l’armée de Vladimir Poutine peine à recruter",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/29/guerre-en-ukraine-pres-de-cinq-ans-apres-le-debut-de-l-offensive-russe-l-armee-de-vladimir-poutine-peine-a-recruter_6826190_3210.html",
+     "resume": "La Russie multiplie les enrôlements forcés en tout genre : migrants, étudiants, détenus et autres personnes vulnérables ou manipulables. Ce recrutement sous la menace et le chantage est devenu une activité lucrative. Mais, sur le front, les officiers se…",
+     "date": "2026-12-29T06:00:03+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/10/16/0/8061/4030/644/322/60/0/97a3e5a_ftp-1-1blwmav3smtd-c7917914e6194148a951ef0c0789809d-0-58e0c74d21d5414799375e32d959694b.jpg"
+    },
+    {
+     "titre": "2026, l’année où le « modèle allemand », bousculé par la concurrence chinoise, a basculé",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html",
+     "resume": "Attaqué par la Chine dans ses bastions industriels, l’ex-champion européen des exportations revoit ses certitudes sur le libre-échange, l’endettement public et le rôle de l’Etat. Quatre ruptures majeures ont marqué, en 2026, la transformation de son modèle…",
+     "date": "2026-12-29T06:00:27+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/28/604/0/7199/3599/644/322/60/0/9fea748_upload-1-bs737h1zg7qv-2026-07-01t124054z-1782909651-dpaf260701x99x925284-rtrfipp-4-car-industry-manufacturing-factory-production-bmw-automotiveparts-prod.JPG"
+    },
+    {
+     "titre": "Pourquoi l’accès au cannabis médical est toujours bloqué, trois ans après son inscription dans le droit commun",
+     "lien": "https://www.lemonde.fr/societe/article/2026/12/29/pourquoi-l-acces-au-cannabis-medical-est-toujours-bloque-trois-ans-apres-son-inscription-dans-le-droit-commun_6826225_3224.html",
+     "resume": "Faute de textes d’application, la généralisation de ces médicaments ne s’est pas concrétisée. Patients et soignants peinent à comprendre ce parcours réglementaire qui n’en finit pas, alors que l’expérimentation était un succès.",
+     "date": "2026-12-29T09:59:52+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/28/195/0/4653/2326/644/322/60/0/70ae053_upload-1-x5dv0y9nm5bn-afp-20220108-9vt6ae-v2-highres-france2022politicselectioneelv.jpg"
+    },
+    {
+     "titre": "Au Guatemala, trente ans après les accords de paix, la difficulté d’entretenir la mémoire de la guerre civile",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/29/au-guatemala-trente-ans-apres-les-accords-de-paix-la-difficulte-d-entretenir-la-memoire-de-la-guerre-civile_6826186_3210.html",
+     "resume": "Le « conflit armé interne » a opposé, de 1960 à 1996, le régime autoritaire guatémaltèque aux guérillas. Les familles de victimes exigent de l’Etat qu’il fasse le nécessaire pour rechercher les disparus et ne pas laisser cette période sombre de l’histoire du…",
+     "date": "2026-12-29T05:30:03+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/21/416/0/5000/2500/644/322/60/0/38f4d61_upload-1-oxukddhvkb8f-2612-gtm-30yrspeaceaccords-009.JPG"
+    },
+    {
+     "titre": "A Crest (Drôme), un collectif d’habitants a réduit le nombre de voitures dans la ville",
+     "lien": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/29/comment-on-a-reduit-le-nombre-de-voitures-dans-notre-ville-grace-a-l-autopartage_6826192_6125299.html",
+     "resume": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité.",
+     "date": "2026-12-29T06:00:15+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/18/215/0/3543/1771/644/322/60/0/4bd4232_upload-1-ngz0llgnykjd-b0014943-3543pix-print.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+   "id": "croix",
+   "nom": "La Croix",
+   "couleur": "#c8102e",
+   "une": {
+    "fichier": "unes/croix.jpg",
+    "date": "2026-12-29",
+    "source": "https://img.kiosko.net/2026/12/29/fr/lacroix.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "Un « cadeau anonyme pour Léon XIV » : qui est Max, le chiot blanc du Vatican qui affole les réseaux sociaux ?",
+     "lien": "https://www.la-croix.com/religion/un-cadeau-anonyme-pour-leon-xiv-qui-est-max-le-chiot-blanc-du-vatican-qui-affole-les-reseaux-sociaux-20261229",
+     "resume": "Depuis le dimanche 27 décembre, les images d’un chiot blanc, qui aurait été adopté par Léon XIV, a fait le tour des réseaux sociaux, poussant le Vatican à démentir. L’animal a bien été offert au pape, mais celui-ci l’a confié aux soins de la Maison…",
+     "date": "2026-12-29T13:38:31+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/29/2624110-cette-photographie-publiee-le-29-decembre-2026-par.jpg"
+    },
+    {
+     "titre": "Covid long : lancement de la plateforme permettant l’information et le suivi des malades",
+     "lien": "https://www.la-croix.com/sante/covid-long-lancement-de-la-plateforme-permettant-l-information-et-le-suivi-des-malades-20261229",
+     "resume": "Cinq ans après le vote de la loi, un décret paru mardi 29 décembre au Journal officiel concrétise la création d’une plateforme nationale de suivi du Covid long. Deux millions de Français étaient concernés en 2022, selon Santé publique France.",
+     "date": "2026-12-29T12:54:34+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/29/2624138-un-decret-paru-mardi-29-decembre-2026-au-journal-o.jpg"
+    },
+    {
+     "titre": "DIRECT. Frappes américaines sur Cuba : réunion d’urgence de l’ONU à 16 h... Le point à la mi-journée",
+     "lien": "https://www.la-croix.com/international/direct-attaques-americaines-trump-cuba-usa-attaque-info-aujourdhui-20261229",
+     "resume": "Une réunion d’urgence du conseil de sécurité de l’ONU se tiendra à 16 heures, au lendemain du bombardement américain du port de La Havane sur ordre de Donald Trump et qui a détruit une installation militaire. Suivez l’actualité du mardi 29 décembre 2026…",
+     "date": "2026-12-29T12:49:53+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/29/2623912-le-president-cubain-miguel-diaz-canel-a-rejoint-un.jpg"
+    },
+    {
+     "titre": "Taïwan : Donald Trump continue de donner des gages aux revendications de la Chine",
+     "lien": "https://www.la-croix.com/international/taiwan-donald-trump-continue-de-donner-des-gages-aux-revendications-de-la-chine-20261229",
+     "resume": "Dans une publication sur son réseau Truth Social, dimanche 27 décembre, Donald Trump a explicitement fait référence à Taïwan comme faisant partie de la Chine. Ces propos font suite à d’autres déclarations ces dernières semaines qui donnent des gages aux…",
+     "date": "2026-12-29T12:18:37+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/29/2623675-sur-truth-social-donald-trump-a-publie-n-oubliez-p.jpg"
+    },
+    {
+     "titre": "Guerre en Ukraine : un échange de 700 prisonniers prévu ; frappes mortelles sur Zaporijjia",
+     "lien": "https://www.la-croix.com/international/ukraine-russie-jour-1770-point-conflit-ukrainien-poutine-aujourdhui-20261229",
+     "resume": "Kiev et Moscou ont annoncé un échange de 700 prisonniers dans la semaine. Des frappes russes sur Zaporijjia ont fait trois morts et huit blessés. Retrouvez l’actualité de la guerre en Ukraine du mardi 29 décembre.",
+     "date": "2026-12-29T12:04:26+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/29/2623919-des-militaires-ukrainiens-circulant-sur-une-route-.jpg"
+    },
+    {
+     "titre": "Un garçon de 11 ans devient le chef spirituel du bouddhisme mongol, au risque d’irriter Pékin",
+     "lien": "https://www.la-croix.com/un-garcon-de-11-ans-devient-le-chef-spirituel-du-bouddhisme-mongol-au-risque-d-irriter-pekin-20261229",
+     "resume": "À Oulan-Bator, un enfant de 11 ans a été intronisé mardi 29 décembre comme le 10e Jetsun Dhampa Khutughtu, chef spirituel du bouddhisme mongol. Cette cérémonie historique est susceptible d’accentuer la tension diplomatique avec Pékin.",
+     "date": "2026-12-29T11:59:15+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/29/2624084-un-garcon-de-11-ans-est-intronise-10e-jetsun-dhamp.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
+  },
+  {
+   "id": "equipe",
+   "nom": "L'Équipe",
+   "couleur": "#e2001a",
+   "une": {
+    "fichier": "unes/equipe.jpg",
+    "date": "2026-12-29",
+    "source": "https://img.kiosko.net/2026/12/29/fr/l_equip.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "Mercato : le Real Madrid prête son jeune milieu Thiago Pitarch à Santander",
+     "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNVUyREhBdXJXZmFxMml0X2JuT2VRZ29RQ3h5eVB4ZHdjUkJhb19icFZObndiVG1LVVJuYWlhZGxFSDY3TW5DUm1Dd0ROR01fZlFEUDI1MXZtb0NVV2xjcjJHYXZTaXJ2aWxMN3NKS3NDVHF5R2xjMHpyWVd3Q3VYamZPSkg1QWxuSk1GRkp2c3lEdy0tU29YMUFiczJHM21qcFMyUmVtaWVvWVA0NXR2bl9QZWZaTW5lWE5QR2lTZkU?oc=5",
+     "resume": "",
+     "date": "2026-12-29T11:44:30+01:00",
+     "source": "L'Équipe",
+     "image": null
+    },
+    {
+     "titre": "L'OL parvient à vérouiller son plus grand espoir : Adil Hamdani devrait signer pro jusqu'en 2030",
+     "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ1FBNXpLWm8xNjVaajV0MmMyVnY5Y05jbEtpWnJ4UmxnaVhwYmxBMXFCd1c3bzFUdld1YVdGUXFnMmkwb2Qwd2RrOTlMVllablVPY1FnTGNXeGlDQTNDMEdaZFpuQTN5LWEwd1lSQkdQbkEtRXdPYUNpQmd2SW5lOTdmMVdFX0hRZHNLZ1MtaG1WRmdwVFhheW5BRzBxOXZvOGliaTUxb3NBZG1uc3hWZnNNZUo5SmdrNEpTcDZSMlV5UWo2QlZCaXoyVF9TSEotbTJTOWoyM3Fxb1lCNlJV?oc=5",
+     "resume": "",
+     "date": "2026-12-29T11:10:44+01:00",
+     "source": "L'Équipe",
+     "image": null
+    },
+    {
+     "titre": "L'OM va retrouver les chemins de l'entraînement au complet, avant de se déplacer à Brest en Ligue 1",
+     "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQN2VlQ0tzTHBQN3o5dHIzTU5Edjg5ZjBqM1dmbHN0MUcwM2l0OVZCck52eDVybEk4c21XbkRwNEVLWFZWNnhsOUlLeEFCSzZNY3FnQXIxQUh0WEJJUUxWZmt2V0Rhak5CMjYzcnVUdmxicnZGSGJZSkI4MWNMX0x4dzJ2NXJqcFdhSzNOWGFrcU5obklSVWZZWHJuZEJkekphSk5qdDU4bUEzVUZMbTMwVEJEZUxfWWJPczZXM3hpVUZPaDhkaTZqY2xLX2I1R0p0ZFlzYWUzdnMzaVVhczZPYm5COA?oc=5",
+     "resume": "",
+     "date": "2026-12-28T19:46:34+01:00",
+     "source": "L'Équipe",
+     "image": null
+    },
+    {
+     "titre": "Premier succès en géant pour Zrinka Ljutic à Gosau",
+     "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQckpGeHFYQ2FJclpVTjViMVZURzJpaE5uQmZlN29wdjZXSkl3MVFWdVVuSzhqN1VEdXI1dnRFdE9OZ3FnM0JpSXI0em1SRUNkcUNndmh2Yi1fVXNEckltOVRieUJaX215MS1YRnY1c2hNOWVTY2k4UC1MNjh6RFpmZmNaYW5nOXZoc0JkWGhWZldqZEVPOEpSU21IMHA?oc=5",
+     "resume": "",
+     "date": "2026-12-28T14:14:52+01:00",
+     "source": "L'Équipe",
+     "image": null
+    },
+    {
+     "titre": "Pranav Venkatesh prive Magnus Carlsen d'un septième titre mondial en parties rapides",
+     "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOGhJVlktc25DeE9lSTBvSVNOSFRoSklOY3pUOVZUbzYySDhGdHN2QU4tekFrbGtCNlF1VW9sMDlLUkFzN3Y2UHhzOWswQnlLekwwdGdiblM4V2Y2UUF3VGd6bFNqZ21SNEZhcXBfMlZzeG5SZDY4ZmFyY3hha09RS1NrLUdzUW0wTDRJc09qVFdMdTlwNC1MN0FNMlV2akI2b0trRnRZaldPdkw2MmRSMTg1RTlQVldUenlzTVdSNktCV3p5ekpRYlZxYU5KZw?oc=5",
+     "resume": "",
+     "date": "2026-12-28T22:25:44+01:00",
+     "source": "L'Équipe",
+     "image": null
+    },
+    {
+     "titre": "Benjamin Toniutti, double champion olympique, de retour à Sète la saison prochaine",
+     "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT1p6cTd5TUFQOC1EUTdZQnc0cC1yeGFEY3UzdUZ0LXh2OUpQS2JRTEtZR01iNGw5YVBfVzI0ME1UNGVpd05naEJuc0NDODVHZWotVUY0eU5SUF9QelYyb0tIQjViSUg3dUpYM0hYM0ZhVEttN2NlMEgtX1RWT2dvY3JENGlmalgydnF0bzVaNXlZN21kZ2hMSlk4UmdJNFNzY3hORDM0Nzh2Um5Bd2RYQ2tFdTJCQXEtSUZqN002R2ZWOWpIUll2aEJxRzU5dnM?oc=5",
+     "resume": "",
+     "date": "2026-12-28T17:08:29+01:00",
+     "source": "L'Équipe",
+     "image": null
+    }
+   ],
+   "flux_utilise": "https://news.google.com/rss/search?q=site%3Alequipe.fr%20when%3A1d&hl=fr&gl=FR&ceid=FR:fr"
+  }
+ ],
+ "sections": [
+  {
+   "id": "monde",
+   "titre": "Actualité principale",
+   "sous_titre": "Les informations les plus importantes, partout dans le monde",
+   "items": [
+    {
+     "titre": "EN DIRECT, Cuba : le dialogue entre la Russie et les Etats-Unis se poursuivra malgré l’attaque à La Havane, dit le porte-parole du Kremlin",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-le-dialogue-entre-la-russie-et-les-etats-unis-se-poursuivra-malgre-l-attaque-a-la-havane-dit-le-porte-parole-du-kremlin_6826037_3210.html",
+     "resume": "Dmitri Peskov a souligné, mardi, que la communication entre la Russie et les Etats-Unis se poursuivrait malgré la condamnation par Moscou des bombardements américains à Cuba.",
+     "date": "2026-12-29T13:11:27+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/29/58/0/4776/2388/644/322/60/0/5e38f2d_ftp-1-i3z4gwtxcrel-c16636e1921241e895fba15ac80ded8b-0-9b83108a85ea44aca9cd498c21e95d1c.jpg",
+     "reprises": 22,
+     "score": 89.99
+    },
+    {
+     "titre": "Frappes américaines à Cuba : en Europe, des réactions prudentes ; à Moscou et Pékin, des condamnations non dénuées d’arrière-pensées",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/29/frappes-americaines-a-cuba-en-europe-des-reactions-prudentes-a-moscou-et-pekin-des-condamnations-non-denuees-d-arriere-pensees_6826187_3210.html",
+     "resume": "Tout en appelant au respect du droit international, Paris, Berlin et Londres se sont gardés de condamner explicitement, lundi, l’attaque menée par Washington contre La Havane. La Chine et la Russie ont, de leur côté, dénoncé cette nouvelle entreprise…",
+     "date": "2026-12-29T05:39:30+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/28/1246/0/7475/3737/644/322/60/0/b22c4be_ftp-1-xzganwlyvs9k-afp-e3jd9nr.jpg",
+     "reprises": 4,
+     "score": 14.66
+    },
+    {
+     "titre": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque russe à Zaporijia s’alourdit, des coupures d’électricité dans plusieurs régions d’Ukraine",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-russe-a-zaporijia-s-alourdit-des-coupures-d-electricite-dans-plusieurs-regions-d-ukraine_6825724_3210.html",
+     "resume": "Un bombardement russe à Zaporijia a fait trois morts, selon l’administration régionale, et cinq personnes ont été blessées lors de cette attaque.",
+     "date": "2026-12-29T10:37:58+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/29/262/0/5712/2856/644/322/60/0/9488789_ftp-1-aexcvbjo7vmm-afp-e3kw263.jpg",
+     "reprises": 4,
+     "score": 11.04
+    },
+    {
+     "titre": "DIRECT - Une figure de la dissidence cubaine emprisonnée après l'attaque américaine",
+     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-frappes-am%C3%A9ricaines-sur-cuba-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-tiendra-une-r%C3%A9union-d-urgence",
+     "resume": "Le président ⁠états-unien Donald Trump a annoncé lundi 28 décembre que l'armée ⁠américaine ​avait mené ​une frappe « de précision » contre Cuba, détruisant toutes ​les ‌armes offensives ⁠de l'île. Alors que le chef de l'État américain a dit ne pas prévoir…",
+     "date": "2026-12-29T05:53:15+01:00",
+     "source": "© Jose Luis Magana / AP",
+     "image": "https://s.rfi.fr/media/display/9010c8be-036d-11f2-8cbf-dda51d11c6f2/w:1024/p:16x9/AP26363121017334.jpg",
+     "reprises": 2,
+     "score": 6.6
+    },
+    {
+     "titre": "L'Ukraine et la Russie annoncent un nouvel échange de 700 prisonniers",
+     "lien": "https://www.rfi.fr/fr/europe/20261229-l-ukraine-et-la-russie-annoncent-un-nouvel-%C3%A9change-de-700-prisonniers",
+     "resume": "C'est un nouvel échange de prisonniers entre la Russie et l'Ukraine. La nouvelle était attendue, mais elle a été confirmée par Kiev et Moscou. L'échange doit avoir lieu mercredi 30 décembre. Au total, ce sont 700 prisonniers de part et d'autre, qui pourront…",
+     "date": "2026-12-29T13:54:36+01:00",
+     "source": "© AFP",
+     "image": "https://s.rfi.fr/media/display/00949f76-f9d6-11f1-92a0-216aed18483f/w:1024/p:16x9/AFP-20261216-E2P76WF-v1-MidRes-UkraineRussiaConflictWar.jpg",
+     "reprises": 3,
+     "score": 5.54
+    },
+    {
+     "titre": "Bangladesh: «On ne peut pas interdire un parti qui a mené l’indépendance», estime le fils de Sheikh Hasina",
+     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261229-bangladesh-on-ne-peut-pas-interdire-un-parti-qui-a-men%C3%A9-l-ind%C3%A9pendance-estime-le-fils-de-sheikh-hasina",
+     "resume": "L’ex-Première ministre du Bangladesh, condamnée à mort dans son pays, a été refoulée à la frontière lundi 28 décembre. Sheikh Hasina, condamnée à mort par contumace pour la répression des manifestations de l’été 2024, à l'origine de la mort de plus de 1 400,…",
+     "date": "2026-12-29T12:34:15+01:00",
+     "source": "AFP - RAHMAN ASAD",
+     "image": "https://s.rfi.fr/media/display/2c323cf0-0378-11f2-bfca-dda51d11c6f2/w:1024/p:16x9/AFP-20240111-34DX9KR-v1-MidRes-BangladeshVoteHasina.jpg",
+     "reprises": 3,
+     "score": 4.61
+    }
+   ],
+   "a_traduire": []
+  },
+  {
+   "id": "ia",
+   "titre": "Intelligence artificielle",
+   "sous_titre": "Modèles, entreprises, régulation, recherche",
+   "items": [
+    {
+     "titre": "Anthropic désactive un outil de surveillance caché dansClaude Desktop après sa découverte par des développeurs",
+     "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRUdQX2FYUDR5YTBhU0d4TjY0Vjh2bkhVWXVPZEZPQ1BvenBLVzJZaHFXUUk3RWVCZDZQR3VNVDN3MkRwc2tKV095SzVBU0dDSFZtcjVsckxPM0h0OElFNjZkaVFHYWg3NnBycXdPRXlsT3dvekdQWG9sNUJBTGRKTlJpanh5WjE1ZGp0NExMWWV6QVduQWNmcWdXWjZhYmlwNnUyT0RuMzBlWEV3MXJVX3NtZTA1MGlKMlhfQ29EdTcwZlBYeERGdlBzMEk4NkhDVUtOUDlpUWFlRXlzMXpPeVZHbjRkNFRpczNWdGRWcEh5RDBqUFpzdy1mVVJTQjA?oc=5",
+     "resume": "Un jour après avoir confirmé l'existence d'Umber Finch, l'ingénieur Addy Osmani assure n'avoir joué aucun rôle dans son lancement. Anthropic, de son côté, reconnaît que l'outil allait trop loin et s'engage à effacer les informations recueillies.",
+     "date": "2026-12-29T12:32:24+01:00",
+     "source": "Le Monde Informatique",
+     "image": null,
+     "reprises": 11,
+     "score": 23.21
+    },
+    {
+     "titre": "Avec Codex Cloud, OpenAI permet de prototyper une app iPhone sans Xcode",
+     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdVBpWC1rRDdXNC1MMExleUExcUNzbXpiSUZiZGVNVkdneTBOV1JsV0lXVnhkaHoxMEpOcHZQWmF4eURTWHFSOE5fWHh6YnFkX1ZrSXd5TjBuOEZ4SXd4Mkc1Z2VMQVZrQXNPU3VNcGlFYTYwTXZzZmotZWZqS2w5Y3Q1d2RMVEowUmpxNnI1dmF5RUg2T01TaFRYQQ?oc=5",
+     "resume": "OpenAI a annoncé le 28 décembre 2026 que Codex Cloud, son agent de programmation intégré à ChatGPT, sait créer des applications iPhone et iPad et les afficher dans un aperçu interactif, y compris depuis un téléphone. Il faut encore un Mac pour les installer,…",
+     "date": "2026-12-29T10:13:56+01:00",
+     "source": "Next.ink",
+     "image": null,
+     "reprises": 4,
+     "score": 7.86
+    },
+    {
+     "titre": "Cancer, maladies rares : comment l'intelligence artificielle accélère la recherche de nouveaux traitements",
+     "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOMjhSa3VYNzVWWFNYVkwxZXljNWsyQ2k1aEJ4X3ZELWZ2QzBRZlp0S0k5M3Z5a1hIVDFEWk9PMnBDeFNwODZmX0xjYnhycV96Mmh5cWlCTjN3c3RkT0dXdjNUNTdHenZvNzNoaXhUQjgwRUVWUEl4MGYyVi0wcHg3S3pjcDhvZkVvWDRBaG81c1dTMENkcDJVN2dKbmZaOG4ybDdEOFlhaVJrNlRTY0xtelEybGR6d2pzeXNFNkNFbUpSQmRDbzFJX3VMZ1phYTlabEYyQXJXZDJOd3lfWnloZzJJcWtpNzRXTWhMVWVWd05SVzRJWkhaOFZ4eXNMRXNOeHc?oc=5",
+     "resume": "",
+     "date": "2026-12-29T08:15:16+01:00",
+     "source": "Franceinfo",
+     "image": null,
+     "reprises": 4,
+     "score": 7.34
+    },
+    {
+     "titre": "OpenAI multiplie les resets des compteurs de Codex : comment être alerté à temps",
+     "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVHdUREExTUU0V1BuSmdfVmZaQmxBM1RLWlFDZXl6bzB1MnV4ZFdsRTh2a19RcVZCcUJidGxockdMRkpiandSUnVyaEVqVGJDTGJlOHR1TERibUtMODdqOHZvSi1PS3kzVTJjcHBqQVdRZWpzblpXUnlkTk5vOHh2LTBCbUJ5ZnlIRk10bUVLRzB4bTMtTUwyM0FsOURfeEtLdXJJRGh0ajBBTV9wdGZhTXVzbXFfMXVNbnNGTkVDOUdCanI4Ukc0ZVloNUNVVzY2ejNj?oc=5",
+     "resume": "OpenAI a rechargé les quotas d'utilisation de Codex pour la troisième fois en trois jours. Un cadeau de Noël apprécié des développeurs, mais dont la date de fin n'a pas été donnée.",
+     "date": "2026-12-29T11:00:00+01:00",
+     "source": "MacGeneration",
+     "image": null,
+     "reprises": 3,
+     "score": 6.74
+    },
+    {
+     "titre": "L’infrastructure, nouveau défi de l’intelligence artificielle : neuf tendances qui redéfiniront les priorités des DSI en 2027",
+     "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQndJQ3hReU5tT2lYYUFjOXBaMHduNUJOZ0k3M0N1QjM2RlN0Smk5eDJ1aTBWaGNYNTd4dXpUd2gtaE1qNGlCcFZxRVEwcjlnMXJLVjZTLTdCRmVOYkptaFl1NGx2a3p1T2QtaHZqWkxDUExYN0pOUDdXU09BU3hfb1BvR25QTVdOcWp1Tkh4OHZVZmVrTHdWTk9EeHBMX3N0YmptcWxMNnJtajk2dDhjbE1NN3JWUFgxQjBKNTZtclR4dTdyS2g0amUxZldGX1NPQkJURg?oc=5",
+     "resume": "",
+     "date": "2026-12-29T09:10:00+01:00",
+     "source": "DCmag",
+     "image": null,
+     "reprises": 3,
+     "score": 4.8
+    }
+   ],
+   "a_traduire": [
+    {
+     "titre": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+     "resume": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is…",
+     "date": "2026-12-28T16:13:10+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.24
+    },
+    {
+     "titre": "The AI race to where?",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+     "resume": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing…",
+     "date": "2026-12-28T13:00:00+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.05
+    }
+   ]
+  },
+  {
+   "id": "droit",
+   "titre": "Actualité juridique",
+   "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
+   "items": [
+    {
+     "titre": "Budget 2027 : les décisions du Conseil constitutionnel très attendues ce mercredi",
+     "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTGJkR1ZWM1BoX1R5ckVwQ3hJM05YQkoyZmE2SUdPVTBXVzByRko5Zm9CcjZSbGNyQTl1QWJ2ek1mN2J0eGNGVlp0U01xN3RHS1RxU1dDRnItWVZOclJOSHRuZ2l2cGhvdTF1UmpVZG9sazdPeXpHelFWWFc0akMzVlVWVDh4SENEdGx3ZmdHN2RCdkdWYW5XY1drRXljOGxYamo4YkloYjN3Y21GeEZzWElKU0NRWk8waXhxRUt6b2RNUE1Ic2VRdHFPSkpTdw?oc=5",
+     "resume": "",
+     "date": "2026-12-29T09:49:00+01:00",
+     "source": "Le Revenu",
+     "image": null,
+     "reprises": 11,
+     "score": 23.38,
+     "libertes": true
+    },
+    {
+     "titre": "Le Conseil d’État rejette le recours contre la dissolution de l’association gestionnaire de la mosquée Attaqwa",
+     "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZUlpeWlEa0J6OS1WSkQtUjlrUVZ1c2VlVWExaUtxVWhHS0pnem5vc2kxYTZnM0hIU1dTNlV4WHBCM0h1Z2JUbk9HMkp5d3RMOW55YlJDMDdULWkzWk5yOUo5dlViR0VTZnVaQy1WeUdsRHEwdm5IeHZEY2pEdl9ET2gxZ3hxWDVGNHRnbmlLcU1aU3RSRG1yZkxkQVVVTENzR1NEZUozVF9KajZFXzJkMEZnUTRmSURkdVBXcXc1dC04cTlpVUE1dWN1U3BFa0VHTDBHUl9zTQ?oc=5",
+     "resume": "",
+     "date": "2026-12-28T05:53:03+01:00",
+     "source": "خبرگزاری بین المللی قرآن",
+     "image": null,
+     "reprises": 5,
+     "score": 8.09,
+     "libertes": false
+    },
+    {
+     "titre": "Avocat commis d'office absent ou jamais désigné, vous avez été condamné sans défense : faire annuler le jugement, jusqu'à la CEDH",
+     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWE80eXJWcm51ZmoxVWFoeW1fN2pvV2dySU1iSTZtY3NINHpVRTZPSEY2TnJlVHZxN0hKUHBXN0x0b3NsN3o0WURNMTJ1eS1ycnkybDZRMzFhNDhpNmtTYXZoU2JWdUY5SGlyY3Rqa20yWXNwdWZ2cTRldjY1cFVZZFU5c01vd3I3dVhMVGNodWhFYXRud01LdUFhLTNJMEMwUHhjbDJQN1M3OFhxMDZfRV9n?oc=5",
+     "resume": "",
+     "date": "2026-12-26T14:08:00+01:00",
+     "source": "Hassan KOHEN",
+     "image": null,
+     "reprises": 1,
+     "score": 7.68,
+     "libertes": true
+    },
+    {
+     "titre": "Municipales à Harfleur : l’élection du maire d'extrême droite Tony Leprêtre annulée par le Conseil d'État",
+     "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQNEN2eHQyNjlkeTlydFB5cjhyVnc2SjMtV3pGRkJtZENRcHI4OEJfbGVVNjBKbEpJSWZHb2tNaTlOTExVaG8xLXVjaTV4eU1LV2VoUmc4aHdfMEcxWGJEWnlFYWltOXpvX1luaGptZnhGeWs5ckhZeFpFN19temtWV1E0SHhGNmhCVEpCc1JDdTM4a3Z4WFczY3ZaRUJXWkZLUk51WFk2clNiQ2o2M21iaFlYd3MwWE4zMklyc2pCN0JBRkxkUW96N3otVjIyN29VaERFOXU0VTFJZW8yb1hnQW9YaFBWM082ZG0xQVd5el9yakhZdHZmdEsyNU1zb29qekw1czFvNUNjdW9SemtDdkc0dw?oc=5",
+     "resume": "",
+     "date": "2026-12-28T17:00:36+01:00",
+     "source": "France 3 Régions",
+     "image": null,
+     "reprises": 4,
+     "score": 6.34,
+     "libertes": false
+    },
+    {
+     "titre": "Ouahbi veut revoir les conditions de saisine de la Cour de cassation",
+     "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNlpzNEZRQmdWT1dZMUlmVDJkZzdWM2FBdnlHc0N3TE1VOTJ6cjVhQ0hfdUN0RUc2SHVhazdURzdHdm1pWlVfVHpzeUdnWTZvZlk2cDVJVjgzem1EUkg2MDBzVF84NERMMHpvbXh3X29hSGhqcDV5WkVQT0taOTBvR0xwSkFoX2NUU2tjT1ZWVWt2SjhWeHFqUEZ5WFNvcjh4UG5GVDc4ZG1QeFI5Nnc?oc=5",
+     "resume": "",
+     "date": "2026-12-29T12:36:00+01:00",
+     "source": "Medias24",
+     "image": null,
+     "reprises": 2,
+     "score": 3.94,
+     "libertes": false
+    },
+    {
+     "titre": "Péage trop cher sur l’A69 : la Cour européenne des droits de l’homme saisie",
+     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTDVIYlExZXk5ZUJTS1o0VUxNeGwzTVBrandBdkVMckx5Ry1NRl84eEVZUXBZdXpONkpaTEFZUXJJLV92QWh2bTViWWtWZDY5ZnhtOGVKZzdSZENnUXNHVW1tQmFlYTl1dmJhaGJGVzFOOUl3b3lUcVdrRmt3YmtTVjU1ZVZ4MkV2cWQ2V2FnX0Y0QVRpeURGRDJSWTRwaTAxaFlWMUtJZzhNTDdJMXJXYmRR?oc=5",
+     "resume": "",
+     "date": "2026-12-28T17:00:00+01:00",
+     "source": "Autonews",
+     "image": null,
+     "reprises": 2,
+     "score": 3.83,
+     "libertes": false
+    }
+   ],
+   "a_traduire": []
+  }
+ ]
+}
