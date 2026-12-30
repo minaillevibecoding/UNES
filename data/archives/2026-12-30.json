@@ -1,0 +1,499 @@
+{
+ "date": "2026-12-30",
+ "genere": "2026-12-30T13:15+01:00",
+ "journaux": [
+  {
+   "id": "figaro",
+   "nom": "Le Figaro",
+   "couleur": "#163860",
+   "une": {
+    "fichier": "unes/figaro.jpg",
+    "date": "2026-12-30",
+    "source": "https://static.milibris.com/thumbnail/issue/cdf9497e-e71a-43e6-9d80-1c8f26d3a793/front/catalog-cover-large.jpeg"
+   },
+   "articles": [
+    {
+     "titre": "Cyberattaques : Sébastien Lecornu va sommer ses ministres d’accélérer la «sécurisation des systèmes informatiques de l’État»",
+     "lien": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-sebastien-lecornu-va-sommer-ses-ministres-d-accelerer-la-securisation-des-systemes-informatiques-de-l-etat-20261230",
+     "resume": "Matignon va fixer pour chaque ministère, dès janvier, des priorités pour sécuriser les outils des administrations, qui doivent désormais passer avant le développement de nouvelles fonctionnalités.",
+     "date": "2026-12-30T13:08:36+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/30/980fe91a8d490033d453e2a398574c18842934875e13567b5e48f080e9027a65.JPG"
+    },
+    {
+     "titre": "«Peu de ministères sont au niveau requis» : face à l’intensification des cyberattaques, les inquiétantes failles de l’État",
+     "lien": "https://www.lefigaro.fr/conjoncture/l-etat-a-la-peine-pour-proteger-ses-administrations-contre-les-cyberattaques-20261229",
+     "resume": "DÉCRYPTAGE - Plan d’investissement, loi spécifique, unité de cyberdéfense… Alors que les intrusions se multiplient, et que les ministères sont trop souvent visés, le gouvernement cherche la parade dans un contexte budgétaire tendu.",
+     "date": "2026-12-30T10:43:04+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/29/e2fac285b464e1c3ad2f5d43ebd8174e1e6a888e6571dd97422ed115efeaa2c6.jpg"
+    },
+    {
+     "titre": "Les sites de l’Assemblée nationale et des élections législatives à leur tour piratés",
+     "lien": "https://www.lefigaro.fr/politique/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates-20261230",
+     "resume": "Les deux sites officiels sont inaccessibles. Le pirate serait le même que celui qui a revendiqué mardi le vol de données au cadastre français, selon le site spécialisé FrenchBreaches.",
+     "date": "2026-12-30T08:05:04+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/318b5f3610299d3e0b030972e1faa8bf72f73e8cbfc3a986715f34270425432f.JPG"
+    },
+    {
+     "titre": "Russie : une frappe ukrainienne fait 10 morts et 27 blessés dans la région de Koursk",
+     "lien": "https://www.lefigaro.fr/international/russie-une-frappe-ukrainienne-fait-10-morts-et-27-blesses-dans-la-region-de-koursk-20261230",
+     "resume": "La guerre continue de faire rage entre l’Ukraine et la Russie, à quelques heures d’une trêve pour le Nouvel an. Les autorités russes ont annoncé la mort de 10 personnes après une frappe ukrainienne visant l’oblast de Koursk, frontalier de l’Ukraine.",
+     "date": "2026-12-30T12:11:50+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2000x1338_crop/2026/12/30/ea09b8d023351350a566a4f7e8cea3519937be4df063423c9a0766de3cd26a49.JPG"
+    },
+    {
+     "titre": "Guerre en Ukraine : plus de 50 missiles et 350 drones lancés par Moscou, affirme Zelensky",
+     "lien": "https://www.lefigaro.fr/international/guerre-en-ukraine-plus-de-50-missiles-et-350-drones-lances-par-moscou-affirme-zelensky-20261230",
+     "resume": "La Russie a de nouveau attaqué plusieurs régions d’Ukraine dans la nuit de mardi à mercredi, visant principalement les infrastructures énergétiques. Alors qu’une trêve du Nouvel an doit débuter dans quelques heures, le président ukrainien craint d’autres…",
+     "date": "2026-12-30T11:27:52+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/050dcd21250afb97b1c5d413e4527972d3baa6572e032d26d1944570fd0ed310.JPG"
+    },
+    {
+     "titre": "Guerre en Ukraine : 77 mineurs évacués, 146 toujours bloqués sous terre après des frappes russes",
+     "lien": "https://www.lefigaro.fr/international/guerre-en-ukraine-223-mineurs-bloques-sous-terre-apres-des-frappes-russes-sur-le-reseau-electrique-20261230",
+     "resume": "Des frappes russes contre les infrastructures énergétiques ukrainiennes ont provoqué d’importantes coupures d’électricité, notamment à Kryvy Rig et à Kharkiv.",
+     "date": "2026-12-30T10:14:53+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/30/b98393357ce519bc7fa6435b9ad24271ed21691d3d460e9d0b5bcffe443b0bd6.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+  },
+  {
+   "id": "monde",
+   "nom": "Le Monde",
+   "couleur": "#111111",
+   "une": null,
+   "articles": [
+    {
+     "titre": "Bombardements américains à Cuba : au Conseil de sécurité de l’ONU, les Etats-Unis rejouent, de manière peu crédible, la crise des missiles de 1962",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-au-conseil-de-securite-de-l-onu-les-etats-unis-rejouent-de-maniere-peu-credible-la-crise-des-missiles-de-1962_6826556_3210.html",
+     "resume": "Au cours d’une réunion d’urgence convoquée à la demande de La Havane par la Chine et la Russie, Washington a tenté de justifier, mardi, ses frappes contre l’île communiste. Une mise en scène qui évoque un remake désolant d’un célèbre épisode de la guerre…",
+     "date": "2026-12-30T06:00:20+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/29/0/0/6230/3115/644/322/60/0/e882da2_ftp-1-6axisel76ui5-2026-12-29t161724z-1786385031-rc2shpa3hang-rtrmadp-3-cuba-crisis-usa-un.JPG"
+    },
+    {
+     "titre": "Alain Jérôme, présentateur emblématique des « Dossiers de l’écran », est mort",
+     "lien": "https://www.lemonde.fr/disparitions/article/2026/12/30/alain-jerome-presentateur-emblematique-des-dossiers-de-l-ecran-est-mort_6826583_3382.html",
+     "resume": "Le journaliste, devenu une figure populaire du petit écran en animant l’émission de débat de 1967 à 1995, est mort le 29 décembre, à l’âge de 90 ans.",
+     "date": "2026-12-30T12:42:28+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2025/04/09/692/0/2332/1166/644/322/60/0/83bb2a4_sirius-fs-upload-1-jiyww4p3076t-1744227678440-grk3618541.jpg"
+    },
+    {
+     "titre": "Pourquoi la Russie lorgne la Lettonie, l’Estonie et la Lituanie : « Dans le narratif russe, quand vous lui avez appartenu une fois, vous devez encore lui appartenir »",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/30/pourquoi-la-russie-lorgne-la-lettonie-l-estonie-et-la-lituanie-dans-le-narratif-russe-quand-vous-lui-avez-appartenu-une-fois-vous-devez-encore-lui-appartenir_6826553_3210.html",
+     "resume": "« Les Baltes dans le viseur de Moscou » (1/3). Riga, Tallinn et Vilnius sont les plus exposés aux menaces et attaques hybrides russes parmi les membres de l’UE et de l’OTAN. Pour avoir été occupés par l’Union soviétique et s’en être libérés dès la fin des…",
+     "date": "2026-12-30T06:00:11+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/04/02/323/0/6000/3000/644/322/60/0/5a80e81_upload-1-ggqyfvr1eydx-00027-narva-estonia-01apr2026.jpg"
+    },
+    {
+     "titre": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel",
+     "lien": "https://www.lemonde.fr/idees/article/2026/12/30/presidentielle-2027-l-inquietante-offensive-contre-la-constitution-et-le-conseil-constitutionnel_6826577_3232.html",
+     "resume": "Marine Le Pen et David Lisnard – et, dans une moindre mesure, Jean-Luc Mélenchon – multiplient les propositions pour passer outre le texte de 1958 et contestent le travail des juges constitutionnels. Un combat qui signe une régression démocratique.",
+     "date": "2026-12-30T12:00:02+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/11/163/0/4724/2362/644/322/60/0/50fb0ef_upload-1-lvejnidb4zvo-mmagnin-lheure-de-verite-david-lisnard-2.jpg"
+    },
+    {
+     "titre": "Dans la tech, le difficile retour sur terre des licornes françaises",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/30/dans-la-tech-le-difficile-retour-sur-terre-des-licornes-francaises_6826555_3234.html",
+     "resume": "La fin de l’argent facile a rebattu les cartes de la French Tech. Certaines « pépites » pourraient ne plus valoir qu’une fraction de leur valorisation passée.",
+     "date": "2026-12-30T06:00:26+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/25/0/0/5510/2755/644/322/60/0/ff64fb9_upload-1-qqcqhupog4mc-afp-20220615-32ck3rt-v1-highres-francetechnologyitfairvivatech.jpg"
+    },
+    {
+     "titre": "« You Can See Everything », une immersion dans l’univers d’Elizabeth Holmes : l’info-spectacle en pleine action",
+     "lien": "https://www.lemonde.fr/culture/article/2026/12/29/you-can-see-everything-une-immersion-dans-l-univers-d-elizabeth-holmes-l-info-spectacle-en-pleine-action_6826286_3246.html",
+     "resume": "Trente-quatre jours avant son incarcération, la fondatrice de la start-up Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite les réalisateurs Nathan Fielder et Lance Oppenheim à filmer son quotidien. Le tournage,…",
+     "date": "2026-12-29T18:30:00+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/14/310/0/5973/2986/644/322/60/0/472c7e5_ftp-1-32qnq607xiur-c1db266a5a554691b9b2f24c9263a703-1-b65f748b215840a28e8ce1e9c723e835.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+   "id": "croix",
+   "nom": "La Croix",
+   "couleur": "#c8102e",
+   "une": {
+    "fichier": "unes/croix.jpg",
+    "date": "2026-12-30",
+    "source": "https://img.kiosko.net/2026/12/30/fr/lacroix.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "Philippe Bihouix : « La technologie est arrimée à tout ce qu’il y a de pire sur le plan environnemental »",
+     "lien": "https://www.la-croix.com/a-vif/philippe-bihouix-la-technologie-est-arrimee-a-tout-ce-qu-il-y-a-de-pire-sur-le-plan-environnemental-20261230",
+     "resume": "Avec le dessinateur Vincent Perriot, l’ingénieur Philippe Bihouix signe une bande dessinée aussi trépidante que documentée sur les fausses promesses de la Silicon Valley. Promesses que ce pionnier de la low tech (des techniques plus sobres et durables)…",
+     "date": "2026-12-30T12:14:07+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/30/2596865-l-ingenieur-philippe-bihouix-appelle-a-demeler-le-.jpg"
+    },
+    {
+     "titre": "Une bonne résolution paradoxale",
+     "lien": "https://www.la-croix.com/a-vif/une-bonne-resolution-paradoxale-20261230",
+     "resume": "Notre chroniqueur Jean de Saint-Cheron a découvert avec émerveillement le texte d’un moine bourguignon du XIIe siècle, dont les mots lui ont rappelé des vers de Charles Péguy, et surtout ce paradoxe étonnant que l’Évangile peine à nous faire admettre : plus…",
+     "date": "2026-12-30T12:13:47+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/10/06/2554007-jean-de-saint-cheron-ecrivain-et-chroniqueur-pour-.jpg"
+    },
+    {
+     "titre": "Dans les quartiers populaires, du porte-à-porte pour reconnecter les citoyens et lutter contre l’abstention",
+     "lien": "https://www.la-croix.com/politique/dans-les-quartiers-populaires-du-porte-a-porte-pour-reconnecter-les-citoyens-et-lutter-contre-l-abstention-20261230",
+     "resume": "L’association VoisinMalin, qui veut créer des ponts entre les citoyens et les institutions, a démarré en décembre une campagne axée sur la citoyenneté. Un enjeu crucial en cette année électorale, alors que le taux d’abstention avoisine les 60 % dans les cités.",
+     "date": "2026-12-30T11:50:20+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/29/2623219-les-membres-de-l-association-voisinmalin-rencontre.JPG"
+    },
+    {
+     "titre": "Prêtre agressé dans le Cher : dans les paroisses, le défi de l’accueil des personnes fragiles psychologiquement",
+     "lien": "https://www.la-croix.com/religion/profanation-a-saint-pierre-de-rome-dans-les-paroisses-le-defi-de-l-accueil-des-personnes-fragiles-psychologiquement-20251015",
+     "resume": "Le 27 décembre à Saint-Amand-Montrond (Cher), un prêtre a été agressé par un homme en pleine messe. Dans son message, l’archevêque de Bourges, Mgr Sylvain Bataille, a indiqué que celui-ci était en « situation de grande fragilité psychologique ». De tels…",
+     "date": "2026-12-30T11:44:27+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2025/10/15/2225602-une-messe-de-reparation-dans-l-eglise-notre-dame-d.jpg"
+    },
+    {
+     "titre": "Guerre en Ukraine : échange de frappes avant la trêve du Nouvel an ; 10 morts en Russie",
+     "lien": "https://www.la-croix.com/international/ukraine-russie-jour-1771-point-conflit-ukrainien-poutine-aujourdhui-20261230",
+     "resume": "Quelques heures avant la trêve du Nouvel An, la Russie a lancé dans la nuit plus de 50 missiles et 350 drones sur l’Ukraine. À Kryvyï Rig, au centre du pays, 223 mineurs se sont retrouvés bloqués sous terre. Suivez l’actualité de la guerre en Ukraine ce…",
+     "date": "2026-12-30T11:43:38+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/30/2624680-un-pompier-combat-un-feu-dans-une-station-essence-.jpg"
+    },
+    {
+     "titre": "Incendie de Crans-Montana : ce que le drame a changé en France pour les établissements de nuit",
+     "lien": "https://www.la-croix.com/societe/incendie-de-crans-montana-ce-que-le-drame-a-change-en-france-pour-les-etablissements-de-nuit-20261230",
+     "resume": "L’incendie du bar Le Constellation à Crans-Montana, en Suisse, avait fait 41 morts dans la nuit du Nouvel An 2026. Un drame qui a conduit à renforcer le contrôle des normes de sécurité imposées aux établissements festifs en France.",
+     "date": "2026-12-30T11:35:47+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/30/2621232-des-portraits-de-victimes-accroches-sur-la-devantu.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
+  },
+  {
+   "id": "equipe",
+   "nom": "L'Équipe",
+   "couleur": "#e2001a",
+   "une": {
+    "fichier": "unes/equipe.jpg",
+    "date": "2026-12-30",
+    "source": "https://img.kiosko.net/2026/12/30/fr/l_equip.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "Les meilleurs antivols vélo électrique",
+     "lien": "https://www.lequipe.fr/Guide-d-achat/Equipement-velo/Actualites/Les-meilleurs-antivols-velo-electrique-pour-proteger-un-vae-en-ville/1753468#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-30T13:00:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "L'homme à l'origine des menaces envers Di Maria et sa famille pour son retour à Rosario condamné à dix ans de prison",
+     "lien": "https://www.lequipe.fr/Football/Actualites/L-homme-a-l-origine-des-menaces-envers-di-maria-et-sa-famille-pour-son-retour-a-rosario-condamne-a-dix-ans-de-prison/1753833#at_medium=RSS_feeds",
+     "resume": "Quatre mois après le premier procès d'un supporter rival, poursuivi pour des menaces visant Angel Di Maria et sa famille, un nouvel homme a été jugé lundi 28 décembre. Présenté comme le chef d'un groupe ultra de Newell's Old Boys, il a été condamné à dix ans…",
+     "date": "2026-12-30T12:57:50+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/angel-di-maria-a-quitte-le-benfica-en-2025-pour-retrouver-son-club-formateur-rosario-central-b-papon-l-equipe/1500000002693091/0:0,2000:1333-828-552-75/d7be7.jpg"
+    },
+    {
+     "titre": "Maresca satisfait de la « très bonne » prestation de Rulli",
+     "lien": "https://www.lequipe.fr/Football/Video/Premier-league-manchester-city-maresca-satisfait-de-la-tres-bonne-prestation-de-rulli/20248446#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-30T12:47:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "« Les nanas, c'est marche ou crève » : le MMA est-il vraiment un sport de mascu ?",
+     "lien": "https://www.lequipe.fr/Mma/Article/-les-nanas-c-est-marche-ou-creve-le-mma-est-il-vraiment-un-sport-de-mascu/1752793#at_medium=RSS_feeds",
+     "resume": "Les femmes sont de plus en plus nombreuses à entrer en cage. Mais leur volonté croissante d'enfiler gants et protège-tibias n'empêche pas sexisme et misogynie de sévir dans les salles. Avec, en trame de fond, une radicalisation du discours antiféministe sur…",
+     "date": "2026-12-30T12:39:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "À quelle heure et sur quelle chaîne voir le World Team Challenge de Biathlon ?",
+     "lien": "https://www.lequipe.fr/Biathlon/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-le-world-team-challenge-de-biathlon/1753818#at_medium=RSS_feeds",
+     "resume": "Le World Team Challenge, compétition annuelle qui oppose dix duos, se disputera ce mercredi 30 décembre à Gelsenkirchen, en Allemagne. Lou Jeanmonnot et Fabien Claude représenteront la France.",
+     "date": "2026-12-30T12:30:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/lou-jeanmonnot-a-remporte-la-mass-start-au-grand-bornand-le-13-decembre-2026-s-boue-l-equipe/1500000002693059/0:0,2000:1333-828-552-75/13cc5.jpg"
+    },
+    {
+     "titre": "Des clous sur les routes espagnoles contre les cyclistes",
+     "lien": "https://www.lequipe.fr/Respire/Tendances/Actualites/Des-clous-sur-la-route-et-des-tags-go-home-les-cyclistes-pros-et-amateurs-crispent-la-population-en-espagne/1753678#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2026-12-30T12:05:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    }
+   ],
+   "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
+  }
+ ],
+ "sections": [
+  {
+   "id": "monde",
+   "titre": "Actualité principale",
+   "sous_titre": "Les informations les plus importantes, partout dans le monde",
+   "items": [
+    {
+     "titre": "Bombardements américains à Cuba : au Conseil de sécurité de l’ONU, les Etats-Unis rejouent, de manière peu crédible, la crise des missiles de 1962",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-au-conseil-de-securite-de-l-onu-les-etats-unis-rejouent-de-maniere-peu-credible-la-crise-des-missiles-de-1962_6826556_3210.html",
+     "resume": "Au cours d’une réunion d’urgence convoquée à la demande de La Havane par la Chine et la Russie, Washington a tenté de justifier, mardi, ses frappes contre l’île communiste. Une mise en scène qui évoque un remake désolant d’un célèbre épisode de la guerre…",
+     "date": "2026-12-30T06:00:20+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/29/0/0/6230/3115/644/322/60/0/e882da2_ftp-1-6axisel76ui5-2026-12-29t161724z-1786385031-rc2shpa3hang-rtrmadp-3-cuba-crisis-usa-un.JPG",
+     "reprises": 11,
+     "score": 56.6
+    },
+    {
+     "titre": "Guerre en Ukraine : Kiev attaquée quelques heures avant la trêve de nouvel an",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261230-guerre-en-ukraine-kiev-attaqu%C3%A9e-quelques-heures-avant-la-tr%C3%AAve-de-nouvel-an",
+     "resume": "Des frappes russes sur Kiev et sa région ont fait un mort et deux blessés mercredi matin, quelques heures après une mise en garde du président ukrainien, Volodymyr Zelensky, contre une attaque massive de la Russie avant la trêve de nouvel an.",
+     "date": "2026-12-30T11:26:40+01:00",
+     "source": "france24.com",
+     "image": "https://s.france24.com/media/display/cc1cae72-043a-11f2-ba8f-59ec80bf33d0/w:1024/p:16x9/FR-20261230-110051-110243-CS.jpg",
+     "reprises": 3,
+     "score": 7.25
+    },
+    {
+     "titre": "DIRECT - En Russie, au moins une dizaine de morts dans une frappe ukrainienne dans la région de Koursk",
+     "lien": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes",
+     "resume": "Des frappes russes ont fait au moins un mort et plusieurs blessés en Ukraine dans la nuit du mardi 29 au mercredi 30 décembre 2026, à quelques heures de l'entrée en vigueur de la trêve du Nouvel An. Plusieurs villes ukrainiennes sont également privées…",
+     "date": "2026-12-29T23:46:36+01:00",
+     "source": "© Reuters",
+     "image": "https://s.rfi.fr/media/display/45cd6a60-0411-11f2-8ce4-dda51d11c6f2/w:1024/p:16x9/2026-12-29T133314Z-252974592-RC2LHPAMN9FU-RTRMADP-3-UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA.jpg",
+     "reprises": 3,
+     "score": 6.17
+    },
+    {
+     "titre": "La Turquie renonce aux S-400 russes, à l'origine d'un différend avec Washington",
+     "lien": "https://www.france24.com/fr/asie-pacifique/20261230-la-turquie-renonce-aux-s-400-russes-%C3%A0-l-origine-d-un-diff%C3%A9rend-avec-washington",
+     "resume": "La Turquie a confirmé, mercredi, avoir renoncé à son système de défense antimissile russe S-400, dont l'achat en 2017 avait provoqué la colère de Washington. En représailles, les États-Unis avaient exclu Ankara du programme d'avions de combat F-35 et lui…",
+     "date": "2026-12-30T11:33:04+01:00",
+     "source": "©  Ministère turc de la Défense via AP",
+     "image": "https://s.france24.com/media/display/c32c6906-043a-11f2-b396-59ec80bf33d0/w:1024/p:16x9/AP26364303778597.jpg",
+     "reprises": 3,
+     "score": 5.95
+    },
+    {
+     "titre": "L’Europe ferme une partie de ses marchés aux produits issus de terres déforestées, une mesure phare du pacte vert",
+     "lien": "https://www.lemonde.fr/planete/article/2026/12/30/l-europe-ferme-une-partie-de-ses-marches-aux-produits-issus-de-terres-deforestees-une-mesure-phare-du-pacte-vert_6826484_3244.html",
+     "resume": "A compter du 30 décembre, le règlement européen contre la « déforestation importée » entre en vigueur, après deux ans de reports et d’allègements arrachés sous la pression de la droite européenne et de plusieurs pays producteurs.",
+     "date": "2026-12-30T05:00:07+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/29/247/0/6058/3029/644/322/60/0/522c292_upload-1-g8u1hvwxu0dg-afp-20261223-e3b33t4-v1-highres-filesbrazileuclimatedeforestationagriculturecat.jpg",
+     "reprises": 3,
+     "score": 5.41
+    },
+    {
+     "titre": "La Corée du Sud accuse la Corée du Nord d’avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record",
+     "lien": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html",
+     "resume": "Outre le piratage spectaculaire de Binance, le FBI accuse Pyongyang d’avoir « agressivement ciblé des personnes travaillant dans les secteurs des cryptomonnaies et du Web3, en recourant à des techniques trompeuses d’ingénierie sociale ».",
+     "date": "2026-12-30T06:04:35+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2026/12/30/0/0/7977/3988/644/322/60/0/d8e3b13_upload-1-9oey2resln9i-2026-11-04t034248z-137470403-rc2qgoa5hrpg-rtrmadp-3-finance-crypto-binance-northkorea.JPG",
+     "reprises": 3,
+     "score": 5.24
+    }
+   ],
+   "a_traduire": []
+  },
+  {
+   "id": "ia",
+   "titre": "Intelligence artificielle",
+   "sous_titre": "Modèles, entreprises, régulation, recherche",
+   "items": [
+    {
+     "titre": "Chez Meta, le patron de la branche IA qualifie les humains d’«attardés» qui seront remplacés par l’IA",
+     "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOZWZhUEZ2SUJsTkJpZlRWd00wMkRqSDZLVW9BWkJyYmJ2WGFIc2x6UUhmcFJldVBGQWVlY0ZmdXdCVElnTXNIMlJNTmY4QnVka3dGVUYyRk80eXJKUThJZ2JuYmV6ZnUycm9DMzNnYkZXY21MREZNTnJvV1FkV3FqMUFoWDg1M1QyN050dmxLeXFHdjhqMTZ0TXN3bkRQUWFjXzVhN2o2MXU3M19TalFtS25ldm5RcWd3aUg4T1lIUGVmSTZaTWVVQi1tRnFSdEVVVnd5azJRbWowTFdtTVlKZjJlVnFPYl9YM2RLVjdoU08yYzBaT2RJaXVlRDlRVUNVaEhHOTZMTHJyVnlRYzVz?oc=5",
+     "resume": "Alexandr Wang, le directeur de l'IA de Meta, a présenté ses excuses le 29 décembre après la publication par le New York Times d'un enregistrement privé. Devant des patrons de start-up, il y explique que l'intelligence artificielle va tous les remplacer et…",
+     "date": "2026-12-30T09:21:00+01:00",
+     "source": "Libération",
+     "image": null,
+     "reprises": 12,
+     "score": 24.34
+    },
+    {
+     "titre": "« Dans ‘‘Dune’’, Frank Herbert affirme que l’intelligence artificielle est dangereuse » : comment la saga imagine l’évolution d’un genre humain sans IA",
+     "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUnRiSEVaSUcxOTVPWTd4dnljWFJLTFJWN0trbkttbVZjTjBCUktMaEtXOXdLTGs1VVBNMjE4VU12X0xnZ0wtLWgzRmJGQV8tNTlmZ3d6NmpITS1fLWtGVkpqNm9wT3M5Q09WUVFlRTFKU2ZodXd1VFJtYnJOenVqT1hPMUc0YWJlSGNFdEFkRjlsaFpack5yS05jNVppdi1XMnJydnB5cHl0TXBOdG4wZEhfZnpscUdoUkNJWGwzeVlNX3dSQVRLNzdVeDRUemdCSFprT1FtazZjQVRONWVTY2ZuclR0c3RhZE40RmZsbE1XUjg?oc=5",
+     "resume": "",
+     "date": "2026-12-30T11:24:30+01:00",
+     "source": "L'Humanité",
+     "image": null,
+     "reprises": 4,
+     "score": 7.07
+    },
+    {
+     "titre": "Avec leurs projets « Vellum » et « Panama », Meta et Anthropic détruisent massivement des livres pour entraîner leurs IA",
+     "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNcXBpN1RLZEc4V1BURVVTemF2Qy1LdUNQMXFZQnZsWXhsbFNnRzhGS0VYVUlPcjZVc1RTMGlnU2R3QkJOQlQzV2tIazEyX0gwX0FtR044SWsxeF9qNk5xQ0gxM2U2eXFGUWtUS3FfZHFuYUFQSExzc0N3RlJKUXNzTzZwUGZWOThaZUZwQkpiU3BDYVRnbUZibnJJS3l0NHZnUGxHYUNTLXh6Wi15a2pXd25sd1lBVGVYcHJpZHN4Y3Z4c2F1bnlZWFUxOXJxSHZCaEtsb0JaeFNOdEZzNVRGbUZWT0lfc2ZSNU9ub1BUZk9VTEV3d0xPaC1KYUNEZTFVV0pLZF9tVUExYzh1M3oyWm9JWEhPdXIwaEZLSVE1OEtLdEJNc0E4?oc=5",
+     "resume": "",
+     "date": "2026-12-30T05:45:10+01:00",
+     "source": "Ouest-France",
+     "image": null,
+     "reprises": 2,
+     "score": 6.83
+    },
+    {
+     "titre": "Oracle s'endette, Broadcom prête, OpenAI en profite",
+     "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQckFKdXptS1FlSUJuMzcyVzU5RHg2eEpfWTdfSFBRbHJPbzZxbTV6LWxTQzk3NzhHYmdYRXdhM2xYRE9MbHI4dFB3S2htaFFGeDdEd3FyUVNzSTI2ajZoREY3YTRwenQtcGZ1TkptMVRFZ1QxX2xFa2xUbVRIb1RmanZrc2prUmpxLXF6YjBuRlB2SjhNSHNCTzh4aVBNdE5HQ21VLTdIa3JObmkydm0yQUswdFRHN1RIVEhSRWpUX2Fna0RFeGtaWkJ2b1p6SWNycFVxcHlIb1RQZFVzMUI0YUwtNkNzTUFBU2pZLUNNaXJRbnFtYnJPWWp6c0JiWEk?oc=5",
+     "resume": "",
+     "date": "2026-12-30T11:13:00+01:00",
+     "source": "Bourse Direct",
+     "image": null,
+     "reprises": 3,
+     "score": 5.16
+    },
+    {
+     "titre": "Codex Cloud : OpenAI veut simplifier la création d’applications iOS depuis un iPhone",
+     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRXI3YlRlVUNwajBHSzVCWmJ6bHJPZUUyQ2h4QlQtQkpJNEwwdUJOa2VleURQRmNkSkxZS18zUGxVSzRRNG9KNnJ6ZFpHUlA2QVFlMXZvaTd0RDV5bHQ3YmJYTm9jRnRBZGdvMkNMMFQtd2pGQjFPdkxXUW5UWXFlTkxOTXhIZzltcy1oV1M1RUFoWWRkOW5FQ3hJWXVBdXJTMDlXd1ZVM1AtcF9kUzZjeG1zajFJYjYxcGw4?oc=5",
+     "resume": "",
+     "date": "2026-12-30T06:25:26+01:00",
+     "source": "01net.com",
+     "image": null,
+     "reprises": 3,
+     "score": 4.12
+    }
+   ],
+   "a_traduire": [
+    {
+     "titre": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+     "lien": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+     "resume": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+     "date": "2026-12-30T01:02:26+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.4
+    },
+    {
+     "titre": "Jim Cramer Picks SpaceX and Anthropic as His Top AI Stocks for 2027",
+     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSmJ6UkVDekJHSERfS0pnOFJzODYxenZWTi1RSl9VR2FneVNuYWtQU0xRdlc5WUhITDI0SUFPdHY4VWhuLVAtXzRqVlNBN2EzU1pEV3pvNmJkc0lIbjZUNG9VSk5SUHBPZl9teWhGb0lKSEJidWRLWklJOXVxbTYyeFNSMDN5RmF5cUtXS3pLUlZ5RGRYeWw0WWI4NFoyNFcyZV9aZ2Y5VUllOEc1U0NUVGljRDc2VTJqVVRsT2FqVXVlc2NC?oc=5",
+     "resume": "",
+     "date": "2026-12-29T15:24:59+01:00",
+     "source": "TradingView",
+     "image": null,
+     "reprises": 1,
+     "score": 1.24
+    },
+    {
+     "titre": "PlayStation has been training AI on your personal data for months",
+     "lien": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+     "resume": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including…",
+     "date": "2026-12-29T14:57:14+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.23
+    },
+    {
+     "titre": "Anthropic Lost ‘One Big Bucket’ of Trust Over Hidden Claude Tool, Crowdstrike CEO Says",
+     "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMnlvVHA5bVdUYjVTczRPOEVrc1BtUDF6Mk5DTWxjQzExUWtIV1hmR192UDU5VkRMNGlBTGFYNDZFcGxSZ2ZESmRqNGJFQjlPUlU0NjktM3lCdE4tbWNScXZUNldqcnYtU2xsU0t3emFjTUJINzZWeUMxN2dya18xU3QzS09md0RZSjNXX0RrbjJ3aHFaN3h1bDdnNjZkeWZoNlV0ai11c2g3ekdLWlByOUg2a2VhMzNscURrVExFdkZnNkVONFV0aGdNZGxWT2c2eUw2eWphdEk?oc=5",
+     "resume": "",
+     "date": "2026-12-29T17:18:27+01:00",
+     "source": "TradingView",
+     "image": null,
+     "reprises": 1,
+     "score": 1.14
+    },
+    {
+     "titre": "AI will get cheaper to use, and pricier to build, in 2027",
+     "lien": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+     "resume": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+     "date": "2026-12-29T16:45:00+01:00",
+     "source": "techcrunch.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.13
+    }
+   ]
+  },
+  {
+   "id": "droit",
+   "titre": "Actualité juridique",
+   "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
+   "items": [
+    {
+     "titre": "Budget 2027 : onze recours vont être examinés par le Conseil constitutionnel ce 30 décembre",
+     "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYlcweGM1T1Z5dG55T0xkMm9SdWdfdW0zU0g3c2xLYWx5SjZlNWViMEtqbUgtUVZxMDhhRnBDdEY4ZC0wVzRRU25RY1pIVXltNEx5bElpR0IxT3lpY2NaekVxNjZBZTg5aGpSWDdmSnFMeW5YU0FoTlhtaU1PcWRGVG1KN1NrTWJkcXh0MFRWTm10TGVhb3pBdDA2cm9MR1VVSnVNVDk3Sk9yUEkyUWdqb3pOWTlUeXN1NzNOekRZWUlXY01nVHBmd01SakVFWE12RldzQm1CZnZDZw?oc=5",
+     "resume": "",
+     "date": "2026-12-30T11:10:59+01:00",
+     "source": "franceinfo",
+     "image": null,
+     "reprises": 26,
+     "score": 89.54,
+     "libertes": true
+    },
+    {
+     "titre": "Tribune collective / Loi « permis de tuer » validée par le Conseil constitutionnel : un nouvel affaiblissement de l’État de droit",
+     "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZXZDQ1J1Z1dwOXNzalZpNVg3OVlITklqRUJiQzNyR2NhVGhwVUdCV25CQUR1MEs4ZkxPN0xaMVFldUVJdWdnUmI5Ny1KWlZnOGtybE5hUGh2TEZmOG40bVFyUmZwbnBETUZkOWt5WVFWaWdPY29Wd1FrSDgyVjBNQXFSQVJNU2NyMDMyZHdINDVQZjczV250a1ZpWGk3RUVoTFFFV04yQ2NsdFVWWEVVRWdZTE9iN1RxcHNiVVpCZ3VCVldMb0RnMzhRMVp6T3Z5aEx1bVlVOEVudkRkYi1KeWNBOVRyVW83S2NyYXJEVHBoSFdWcmw2U0FGcFhzRk41X2c?oc=5",
+     "resume": "",
+     "date": "2026-12-29T16:52:46+01:00",
+     "source": "CGT État",
+     "image": null,
+     "reprises": 3,
+     "score": 7.73,
+     "libertes": true
+    },
+    {
+     "titre": "Marine Le Pen attend la Cour de cassation avant la présidentielle 2027",
+     "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOaEx1RDViZ0VQWnV0SC1XSzR3S2dIQ3JSYTdMLV9VUGR5NlNLamphNTZJMU1zelp2WkhzNjNCeTc0eXRPU045RHNuS3dlVEk3QVp5MXpqR1Zob2dldnZwZ3VVNkxoQXF6em1Oa0s3cnctTkVMSXZIeC1YWkk1eXphSGxmMjFKODhSVkxJbTNzTmN5VDFrTmdnTXhpdlRCTk9zejFRbHhTZXBwY3JEYXFRak9nOUVwX0RWUk5ZYkJRbzZkN19TUG5mSUJZNE45RjFkS3pRVUFscG0zQkMtOGJzX1BZOVBIZlladHZHZ3ZuRnBwR2FpOXhEblo3RGF2N1FSeHV5SGh3aE1TcDl2MHR3bzc1bFNpUV9Hcy1uN1gxUFhzUQ?oc=5",
+     "resume": "",
+     "date": "2026-12-30T09:28:00+01:00",
+     "source": "Nice-Matin",
+     "image": null,
+     "reprises": 2,
+     "score": 3.72,
+     "libertes": false
+    },
+    {
+     "titre": "Pension alimentaire : cet arrêt de la Cour de cassation qui autorise votre enfant de 18 ans à vous réclamer directement une aide en justice",
+     "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOOTdGYVZGZG9VUjAtM0h4U0FrNFNxZGpsaW02WmdCeVFDU29LWXdheE9wbkFCY2hyZXEtbGNXTTRmQjVYdUs4bTBLLW9uY0JFS2loTlNsUlJyQXZ4YkZaQTNabHd5WWhiS19JcFFtYV9ma3RUWWZsQWcwSG5udlJCandjS0lsNmRCcG5jMHhiZmFqQ2VwM3l0blpkWFVvSk9OU1otZU9NeTM5MnNXcmxUa2QzOGJ4cy1fTzY0X2Nvd0txNmxlTmFyOVFwbHpLNE9sREYzWVo2bEZxbF9hbk91T1VQTnlJLWhSX0VpQzFtUW5pMGhwSnNNcjE4TWg1d3hR?oc=5",
+     "resume": "",
+     "date": "2026-12-29T18:08:40+01:00",
+     "source": "Bourse Inside",
+     "image": null,
+     "reprises": 2,
+     "score": 3.7,
+     "libertes": false
+    },
+    {
+     "titre": "Péage trop cher sur l’A69 : la Cour européenne des droits de l’homme saisie",
+     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTDVIYlExZXk5ZUJTS1o0VUxNeGwzTVBrandBdkVMckx5Ry1NRl84eEVZUXBZdXpONkpaTEFZUXJJLV92QWh2bTViWWtWZDY5ZnhtOGVKZzdSZENnUXNHVW1tQmFlYTl1dmJhaGJGVzFOOUl3b3lUcVdrRmt3YmtTVjU1ZVZ4MkV2cWQ2V2FnX0Y0QVRpeURGRDJSWTRwaTAxaFlWMUtJZzhNTDdJMXJXYmRR?oc=5",
+     "resume": "",
+     "date": "2026-12-28T17:00:00+01:00",
+     "source": "Autonews",
+     "image": null,
+     "reprises": 2,
+     "score": 3.44,
+     "libertes": false
+    },
+    {
+     "titre": "À Beausoleil, l’inéligibilité du conseiller municipal Livio Orsi confirmée par le Conseil d’État",
+     "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOV0hLblA0ZFN0dWg2YXFjTE1KRlI3cDZESl96eUp1WGhabTZ4NHAyd1hvdl9Kd3U1d29VT01jR1d6XzZGWGx3OXNmMUYyWlc1ejljakJwVm5zbTFPMURCRkQzQ3U2bjg5YmJDTnl5NEFybFppdTdLX0RQT2NIMzBZa2FlYlA4UW9qdmoyOFpTMDRtczZyeVVkNDJRUndrSWlzb3o4b1c4cHJ4VWRyeDBGZG9QaDBPenNTX2VxUE5OQVI3Y3VhSl8tQVZINDA0ZVBjcnMyZmh2Uzk3XzNMbHBUMzhR?oc=5",
+     "resume": "",
+     "date": "2026-12-28T16:17:34+01:00",
+     "source": "Nice-Matin",
+     "image": null,
+     "reprises": 2,
+     "score": 2.52,
+     "libertes": false
+    }
+   ],
+   "a_traduire": []
+  }
+ ]
+}
