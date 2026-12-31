@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "genere": "2026-12-31T13:42+01:00",
+ "genere": "2026-12-31T15:22+01:00",
  "journaux": [
   {
    "id": "figaro",
@@ -13,36 +13,28 @@
    },
    "articles": [
     {
-     "titre": "Cyberattaques : le site des impôts mis hors ligne «par précaution» jusqu’au matin du lundi 4 janvier",
-     "lien": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-le-site-des-impots-mis-hors-ligne-par-precaution-jusqu-au-matin-du-lundi-4-janvier-20261231",
-     "resume": "Le fisc précise que des «mesures de tolérance» sont prévues concernant des démarches de paiement concernées par la fermeture.",
-     "date": "2026-12-31T12:55:43+01:00",
+     "titre": "Tempête Éric : Sébastien Lecornu appelle à la «plus grande prudence» sur les routes au retour du réveillon",
+     "lien": "https://www.lefigaro.fr/meteo/tempete-eric-sebastien-lecornu-appelle-a-la-plus-grande-prudence-sur-les-routes-au-retour-du-reveillon-20261231",
+     "resume": "Alors que 56 départements ont été placés en vigilance orange à l’approche de la tempête Éric, attendue vendredi 1er janvier sur l’Hexagone, le premier ministre a exhorté jeudi les Français à limiter leurs déplacements.",
+     "date": "2026-12-31T14:08:44+01:00",
      "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/dfb19fa6c167ce64ec5e6ae93d51a521091cd333810f1004b809f9081410ba4c.JPG"
-    },
-    {
-     "titre": "Pannes, cyberattaques… Quelle somme d’argent liquide faut-il vraiment garder chez soi pour faire face à une crise ?",
-     "lien": "https://www.lefigaro.fr/conjoncture/pannes-cyberattaques-quelle-somme-d-argent-liquide-faut-il-vraiment-garder-chez-soi-pour-faire-face-a-une-crise-20261231",
-     "resume": "Face à la multiplication des cyberattaques, une responsable de la BCE a récemment recommandé de conserver une réserve de liquidités de précaution chez soi. Mais combien, au juste ?",
-     "date": "2026-12-31T07:00:00+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/e4daf69197e17d0381d9e7d1c2b46cdbc9a9ed111f81b8724639b729328bef4d.jpg"
-    },
-    {
-     "titre": "Quels sont les risques encourus par les propriétaires après le piratage du site du cadastre ?",
-     "lien": "https://immobilier.lefigaro.fr/article/quels-sont-les-risques-encourus-par-les-proprietaires-apres-le-piratage-du-site-du-cadastre-20261231",
-     "resume": "Dans la nuit du 23 au 24 décembre, le service de consultation du plan cadastral a été piraté. Les premières investigations menées ont identifié un vol des comptes utilisateurs, de la documentation portant sur les parcelles, les locaux et les noms des…",
-     "date": "2026-12-31T10:32:37+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/30/00810d096229f2bee4422cf7c33e5154c10e100e2f95c9c394a4b05de9a38c44.jpg"
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/31/d091327cdf96e6e6a9dc26d4a33724a792630bfeb85fbd1addae08b13b7f4470.JPG"
     },
     {
      "titre": "Tempête Eric : trains interrompus, aéroports surveillés et conduite difficile... Les transports lourdement perturbés le 1er janvier",
      "lien": "https://www.lefigaro.fr/conjoncture/tempete-eric-trains-interrompus-aeroports-surveilles-et-conduite-difficile-les-transports-lourdement-perturbes-ce-1er-janvier-20261231",
      "resume": "Dans plusieurs régions, la SNCF a choisi d’interrompre totalement la circulation des trains ce vendredi, tandis que d’importantes perturbations sont attendues sur le reste du réseau ferroviaire. Le ministre des Transports appelle également à la prudence sur…",
-     "date": "2026-12-31T12:49:06+01:00",
+     "date": "2026-12-31T15:07:23+01:00",
      "source": "",
      "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/31/b93f92a11f2248f56251930eeb6dfe8c761ffb551cbecf359e9b58231f933eb9.JPG"
+    },
+    {
+     "titre": "Un mois de pluie en 48 heures : face à la tempête Éric, la Gironde se prépare à un réveillon sous haute vigilance",
+     "lien": "https://www.lefigaro.fr/bordeaux/un-mois-de-pluie-en-48-heures-face-a-la-tempete-eric-la-gironde-se-prepare-a-un-reveillon-sous-haute-vigilance-20261231",
+     "resume": "La Gironde ne serait pas épargnée par la tempête Éric et ses pluies diluviennes. Des vents jusqu’à 120 km/h sont annoncés sur le littoral, vendredi, et des inondations sont à craindre.",
+     "date": "2026-12-31T14:40:57+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/0c461ebd4cd18708df6e52d67335f9f3487471405d6b0b8f91c9d587f609deb6.JPG"
     },
     {
      "titre": "Tempête Eric : une grande partie du pays en vigilance orange vendredi, toute l’Île-de-France concernée",
@@ -53,12 +45,20 @@
      "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/31/4a8f2bc828433ce79dade51a1cc627c59e17fc1c63b3f1532e823102afc9582b.JPG"
     },
     {
-     "titre": "«Je l’ai supplié», le récit accablant de la veuve du gardien de Santos Diógenes contre le pilote du bateau après le tragique accident au Brésil",
+     "titre": "«Je l’ai supplié», le récit accablant de la veuve du gardien de Santos, Diógenes, contre le pilote du bateau après le tragique accident au Brésil",
      "lien": "https://www.lefigaro.fr/sports/football/je-l-ai-supplie-le-recit-accablant-de-la-veuve-du-gardien-de-santos-diogenes-contre-le-pilote-du-bateau-apres-le-tragique-accident-au-bresil-20261231",
      "resume": "RÉCIT - Maria Clara, l’épouse de Diógenes, joueur de football qui a péri avec sa mère, son fils et sa nounou lors d’un chavirage, a publié le récit du drame et accuse le pilote dans un témoignage à charge.",
-     "date": "2026-12-31T10:43:11+01:00",
+     "date": "2026-12-31T14:52:08+01:00",
      "source": "",
      "image": "https://i.f1g.fr/media/cms/622x350_crop/2026/12/31/71d4d7aa06f1dcb09f8aa38cc7fbf71a4c6ae428efefc3cb85a9373b62e75257.jpg"
+    },
+    {
+     "titre": "Ukraine : un enfant tué à Kharkiv dans une frappe russe en pleine trêve du Nouvel An, selon le maire",
+     "lien": "https://www.lefigaro.fr/international/ukraine-un-enfant-tue-a-kharkiv-dans-une-frappe-russe-en-pleine-treve-du-nouvel-an-selon-le-maire-20261231",
+     "resume": "Un enfant a été tué et deux membres de sa famille blessés dans une frappe de drone russe à Kharkiv, ce jeudi 31 décembre, selon le maire de la ville ukrainienne, en pleine trêve du Nouvel An.",
+     "date": "2026-12-31T14:54:21+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2067_crop/2026/12/31/caa3db16848faa961b4a33b119af2680e6beeb1bf307d1144af050c95c759ad8.JPG"
     }
    ],
    "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
@@ -70,12 +70,12 @@
    "une": null,
    "articles": [
     {
-     "titre": "Les derniers vœux d’Emmanuel Macron, un président de la République en quête d’avenir",
-     "lien": "https://www.lemonde.fr/politique/article/2026/12/31/les-derniers-v-ux-d-emmanuel-macron-un-president-en-quete-d-avenir_6826853_823448.html",
-     "resume": "Le chef de l’Etat adressera, jeudi 31 décembre, un dernier message à la nation. Un rendez-vous délicat pour un président de la République sortant, qui n’exclut pas de se porter candidat à un troisième mandat dans cinq ans.",
-     "date": "2026-12-31T06:00:18+01:00",
+     "titre": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html",
+     "resume": "Le trésorier du Rassemblement national, Kévin Pfeffer, vient d’envoyer un courrier à des dizaines de banques françaises pour solliciter un prêt. La situation pourrait contraindre la candidate à ajuster sa campagne et à décaler certains événements.",
+     "date": "2026-12-31T14:00:02+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/10/19/386/0/5000/2500/644/322/60/0/862822a_upload-1-2xbupen442dr-2026-10-18-paris-pol-lemonde-17oct-jour-apres-128.JPG"
+     "image": "https://img.lemde.fr/2026/12/25/0/0/6000/3000/644/322/60/0/1190f88_upload-1-qrapg1rqnlrl-cbi1363080.jpg"
     },
     {
      "titre": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
@@ -83,15 +83,15 @@
      "resume": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le Sud-Ouest vers la mi-journée, selon Météo-France.",
      "date": "2026-12-31T10:20:45+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/20/856/0/5659/2829/644/322/60/0/748b7e3_ftp-1-t3fgvxpvicmf-2026-12-20t140637z-1152112969-rc2obpaqdaty-rtrmadp-3-europe-weather-france.JPG"
+     "image": "https://img.lemde.fr/2026/12/31/807/0/6000/3000/644/322/60/0/aab5529_ftp-1-kyqfjov3q0ow-afp-e3q727l.jpg"
     },
     {
-     "titre": "Administration fiscale : le site des impôts fermé jusqu’au 4 janvier à titre préventif face à la recrudescence de cyberattaques",
-     "lien": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaques-le-site-des-impots-ferme-jusqu-au-4-janvier-a-titre-preventif_6826975_4408996.html",
-     "resume": "Mercredi, Sébastien Lecornu avait prévenu que les Français devraient « encore accepter ces interruptions temporaires », estimant qu’elles permettaient « d’éviter des dégâts bien plus importants ».",
-     "date": "2026-12-31T12:13:33+01:00",
+     "titre": "Les derniers vœux d’Emmanuel Macron, un président de la République en quête d’avenir",
+     "lien": "https://www.lemonde.fr/politique/article/2026/12/31/les-derniers-v-ux-d-emmanuel-macron-un-president-en-quete-d-avenir_6826853_823448.html",
+     "resume": "Le chef de l’Etat adressera, jeudi 31 décembre, un dernier message à la nation. Un rendez-vous délicat pour un président de la République sortant, qui n’exclut pas de se porter candidat à un troisième mandat dans cinq ans.",
+     "date": "2026-12-31T06:00:18+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/31/709/0/4252/2126/644/322/60/0/2caf4e9_upload-1-mr5y5uzifdma-maxbestof349231.jpg"
+     "image": "https://img.lemde.fr/2026/10/19/386/0/5000/2500/644/322/60/0/862822a_upload-1-2xbupen442dr-2026-10-18-paris-pol-lemonde-17oct-jour-apres-128.JPG"
     },
     {
      "titre": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat »",
@@ -110,12 +110,12 @@
      "image": "https://img.lemde.fr/2026/12/31/666/0/8000/4000/644/322/60/0/8300d4f_upload-1-lruw6ksa3rxb-afp-20261122-d88f6nt-v1-highres-francehealthsocialeducation.jpg"
     },
     {
-     "titre": "Le gui, ce pique-assiette avec lequel on fête le Jour de l’an",
-     "lien": "https://www.lemonde.fr/sciences/article/2026/12/31/le-gui-ce-pique-assiette-avec-lequel-on-fete-le-jour-de-l-an_6826958_1650684.html",
-     "resume": "« La vie cachée des plantes ». Les boules vertes ornées de perles blanches de ce porte-bonheur pompent la sève des arbres qu’elles parasitent, mais produisent leurs propres sucres, qu’elles ne partagent pas. Un mode de vie aussi fascinant qu’amoral.",
-     "date": "2026-12-31T10:00:07+01:00",
+     "titre": "L’avion électrique chinois secoue l’industrie aéronautique mais bute sur les lois de la physique",
+     "lien": "https://www.lemonde.fr/idees/article/2026/12/31/l-avion-electrique-chinois-secoue-l-industrie-aeronautique-mais-bute-sur-les-lois-de-la-physique_6826965_3232.html",
+     "resume": "En novembre, le constructeur d’Etat chinois Comac a fait voler, pour la première fois avec son équipage, un aéronef 100 % électrique pouvant emporter 19 passagers. Un coup de semonce pour les avionneurs occidentaux qui ont en tête le renversement de la…",
+     "date": "2026-12-31T10:30:22+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/28/560/0/6720/3360/644/322/60/0/7eed81a_upload-1-cidbbltigsc8-afp-20190410-dpa-pa-190410-99-771284-dpai-v1-highres-mistletoes.jpg"
+     "image": "https://img.lemde.fr/2026/12/07/494/0/6917/3458/644/322/60/0/777db8d_ftp-1-rqgd8vb230bw-2026-12-07t111752z-570836638-rc2x2pagp15a-rtrmadp-3-china-airshow.JPG"
     }
    ],
    "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
@@ -131,52 +131,52 @@
    },
    "articles": [
     {
+     "titre": "Que vous souhaiter pour 2027 ?",
+     "lien": "https://www.la-croix.com/a-vif/que-vous-souhaiter-pour-2027-20261231",
+     "resume": "Bonheur, joie, félicité… Notre chroniqueuse Carole Martinez explore les nuances de ces notions pour formuler ses vœux pour la nouvelle année qui commence.",
+     "date": "2026-12-31T15:22:36+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/08/21/25162032-carole-martinez-est-autrice-et-chroniqueuse-pour-l.jpg"
+    },
+    {
+     "titre": "Tempête Éric : 56 départements en vigilance orange vendredi",
+     "lien": "https://www.la-croix.com/planete/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-20261231",
+     "resume": "La tempête Éric s’approche des côtes françaises. Météo France a annoncé jeudi 31 janvier une vigilance orange pour 56 départements dès vendredi. La circulation ferroviaire en Île-de-France sera interrompue une partie de la journée.",
+     "date": "2026-12-31T15:00:11+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/31/2625254-passage-de-la-tempete-austen-sur-la-france-en-octo.jpg"
+    },
+    {
      "titre": "Dépistage à la naissance : deux nouvelles maladies rares recherchées à partir de septembre 2027",
      "lien": "https://www.la-croix.com/societe/depistage-a-la-naissance-deux-nouvelles-maladies-rares-recherchees-a-partir-de-septembre-2027-20261231",
      "resume": "À compter du 1er septembre 2027, la France va élargir son dépistage néonatal à deux nouvelles maladies rares, le déficit en biotinidase et la galactosémie, selon un arrêté paru jeudi 31 décembre au Journal officiel.",
-     "date": "2026-12-31T13:17:12+01:00",
+     "date": "2026-12-31T14:50:57+01:00",
      "source": "",
      "image": "https://i.la-croix.com/x/2026/12/31/2625447-le-depistage-neonatal-sera-elargi-en-france-a-deux.jpeg"
     },
     {
-     "titre": "Le site impots.gouv.fr débranché préventivement jusqu’au 4 janvier",
-     "lien": "https://www.la-croix.com/economie/le-site-impotsgouvfr-debranche-preventivement-jusqu-au-4-janvier-20261231",
-     "resume": "Après des cyberattaques visant notamment le site de l’Assemblée nationale, la Direction générale des finances publiques a suspendu jeudi 31 décembre l’accès à impots.gouv.fr jusqu’au 4 janvier. Sébastien Lecornu promet d'« accélérer » la sécurisation des…",
-     "date": "2026-12-31T12:42:01+01:00",
+     "titre": "Guerre en Ukraine : accusations de Moscou ; frappes russes sur Kharkiv pendant la trêve",
+     "lien": "https://www.la-croix.com/international/ukraine-russie-jour-1772-point-conflit-ukrainien-poutine-aujourdhui-20261231",
+     "resume": "La Russie accuse l’Ukraine d’avoir violé la trêve de Nouvel An. Des drones russes ont frappé à deux reprises la ville de Kharkiv. Retrouvez l’actualité de la guerre en Ukraine de ce jeudi 31 décembre.",
+     "date": "2026-12-31T14:43:05+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/31/2625420-la-direction-generale-des-finances-publiques-a-sus.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/31/2625263-parking-d-un-lotissement-du-quartier-de-dniprovsky.jpg"
     },
     {
-     "titre": "Pensions de retraite, prix du gaz et des timbres, calcul du DPE… Ce qui change au 1er janvier 2027",
-     "lien": "https://www.la-croix.com/societe/pensions-de-retraite-prix-du-gaz-et-des-timbres-calcul-du-dpe-ce-qui-change-au-1er-janvier-2027-20261231",
-     "resume": "Du prix du gaz à ceux des timbres en passant par le DPE et les cigarettes, le 1er janvier 2027 s’accompagne d’une série de changements réglementaires et tarifaires qui concernent directement le budget et le logement des Français.",
-     "date": "2026-12-31T12:39:24+01:00",
+     "titre": "Frère Matthew, prieur de la communauté de Taizé : « Ces liens d’amitié sont l’anticipation d’une paix à venir »",
+     "lien": "https://www.la-croix.com/religion/frere-matthew-prieur-de-la-communaute-de-taize-ces-liens-d-amitie-sont-lanticipation-dune-paix-a-venir-20261231",
+     "resume": "À l’occasion de la 49e Rencontre européenne de Taizé réunissant 9 000 jeunes à Lodz du 28 décembre 2026 au 1er janvier 2027, en Pologne, le prieur de la communauté œcuménique, Frère Matthew, livre son regard sur une génération en quête de repères dans une…",
+     "date": "2026-12-31T14:41:57+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/31/2620393-le-calcul-du-diagnostic-de-performance-energetique.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/31/2625465-lors-de-la-priere-du-matin-pendant-la-49e-rencontr.jpg"
     },
     {
-     "titre": "Saint-Sylvestre : 93 000 policiers et gendarmes mobilisés, annonce Laurent Nuñez",
-     "lien": "https://www.la-croix.com/societe/saint-sylvestre-93-000-policiers-et-gendarmes-mobilises-annonce-nunez-20261231",
-     "resume": "Pour le réveillon de la Saint-Sylvestre, jeudi 31 décembre, le ministre de l’intérieur Laurent Nuñez a annoncé un dispositif sécuritaire « très renforcé » : 93 000 policiers et gendarmes mobilisés, surpassant les effectifs de l’an dernier.",
-     "date": "2026-12-31T12:39:02+01:00",
+     "titre": "Cuba : le dissident Manuel Cuesta, arrêté à la suite des frappes américaines, a été libéré",
+     "lien": "https://www.la-croix.com/international/cuba-le-dissident-manuel-cuesta-arrete-a-la-suite-des-frappes-americaines-a-ete-libere-20261231",
+     "resume": "Arrêté à La Havane après les frappes américaines sur Cuba, le dissident Manuel Cuesta Morua a été libéré mercredi, a annoncé jeudi 31 décembre l’organisation qu’il préside.",
+     "date": "2026-12-31T14:40:55+01:00",
      "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/31/2625387-pour-le-reveillon-de-la-saint-sylvestre-jeudi-31-d.jpg"
-    },
-    {
-     "titre": "Cachemire indien : 28 morts et plus de 60 disparus dans une avalanche",
-     "lien": "https://www.la-croix.com/international/cachemire-indien-28-morts-et-plus-de-60-disparus-dans-une-avalanche-20261231",
-     "resume": "Au Cachemire sous administration indienne, les autorités locales ont confirmé jeudi 31 décembre au moins 28 morts et 60 disparus après une avalanche sur un village. Une catastrophe survenue dans le contexte d’une tempête hivernale historique, la plus…",
-     "date": "2026-12-31T12:20:07+01:00",
-     "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/31/2625409-des-hommes-deblayent-la-neige-dans-la-capitale-d-e.jpg"
-    },
-    {
-     "titre": "Derniers vœux présidentiels : en 2016, François Hollande face à une « période où tout peut basculer »",
-     "lien": "https://www.la-croix.com/politique/derniers-voux-presidentiels-en-2016-francois-hollande-face-a-une-periode-ou-tout-peut-basculer-20261231",
-     "resume": "La Croix revient sur les derniers vœux des présidents de la République en fin de mandat, alors qu’Emmanuel Macron prononcera sa dernière allocution du Nouvel An jeudi 31 décembre 2026. Aujourd’hui, le discours de François Hollande, le 31 décembre 2016, un…",
-     "date": "2026-12-31T11:39:27+01:00",
-     "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/31/2624788-le-31-decembre-2016-francois-hollande-prononcait-s.jpg"
+     "image": "https://i.la-croix.com/x/2026/12/31/2625516-arrete-a-la-havane-apres-les-frappes-americaines-s.jpg"
     }
    ],
    "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
@@ -192,50 +192,50 @@
    },
    "articles": [
     {
-     "titre": "Six Bleus sur le toit du monde, l'Afrique du Sud à l'honneur en première ligne : l'équipe type monde de l'année 2026 décryptée par Phil Dowson",
-     "lien": "https://www.lequipe.fr/Rugby/Article/Six-bleus-sur-le-toit-du-monde-l-afrique-du-sud-a-l-honneur-en-premiere-ligne-l-equipe-type-monde-de-l-annee-2026-decryptee-par-phil-dowson/1753788#at_medium=RSS_feeds",
-     "resume": "En 2025, les Sud-Africains dominaient cette équipe type. En 2026, ce n'est plus le cas. Les Français occupent en force cette sélection. Phil Dowson, le manager de Northampton, qui a accepté de commenter les choix de « L'Équipe », regrette juste l'absence de…",
-     "date": "2026-12-31T13:25:00+01:00",
+     "titre": "« Luis Enrique nous demande de presser fort » : Fabian Ruiz se confie sur le style de jeu de l'entraîneur du PSG",
+     "lien": "https://www.lequipe.fr/Football/Actualites/-luis-enrique-nous-demande-de-presser-fort-fabian-ruiz-se-confie-sur-le-style-de-jeu-de-l-entraineur-du-psg/1754019#at_medium=RSS_feeds",
+     "resume": "Dans un entretien accordé à « Marca », le champion du monde et vainqueur de la Ligue des champions Fabian Ruiz est revenu sur son année 2026 pharaonique. L'international espagnol a notamment évoqué la philosophie de jeu de l'entraîneur parisien Luis Enrique…",
+     "date": "2026-12-31T15:09:21+01:00",
      "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/antoine-dupont-malcolm-marx-et-will-jordan-font-tous-partie-du-l-equipe-type-monde-cette-annee-a-mounic-l-equipe/1500000002692940/29:8,1486:979-828-552-75/78f8f.jpg"
+     "image": "https://medias.lequipe.fr/img-photo-jpg/fabian-ruiz-sort-d-une-annee-pleine-a-reau-l-equipe/1500000002693548/0:0,2000:1333-828-552-75/72e75.jpg"
     },
     {
-     "titre": "Les meilleurs antivols vélo électrique",
-     "lien": "https://www.lequipe.fr/Guide-d-achat/Equipement-velo/Actualites/Les-meilleurs-antivols-velo-electrique-pour-proteger-un-vae-en-ville/1753468#at_medium=RSS_feeds",
+     "titre": "Max Dowman signe son premier contrat pro avec Arsenal le jour de ses 17 ans",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Max-dowman-signe-son-premier-contrat-pro-avec-arsenal-le-jour-de-ses-17-ans/1754018#at_medium=RSS_feeds",
+     "resume": "En même temps qu'il a soufflé ses 17 bougies, ce jeudi, la pépite d'Arsenal Max Dowman a signé son premier contrat pro. Auteur de 12 apparitions cette saison toutes compétitions confondues, il est désormais lié avec les Gunners jusqu'en 2029.",
+     "date": "2026-12-31T14:57:56+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/max-dowman-ici-en-ligue-des-champions-contre-lille-3-0-en-octobre-dernier-p-lahalle-l-equipe/1500000002693546/0:0,1999:1332-828-552-75/57b2c.jpg"
+    },
+    {
+     "titre": "L'Asvel engage l'Américain aux 105 matches NBA Patrick Baldwin Jr pour aider son secteur intérieur décimé",
+     "lien": "https://www.lequipe.fr/Basket/Actualites/L-asvel-engage-l-americain-aux-105-matches-nba-patrick-baldwin-jr-pour-aider-son-secteur-interieur-decime/1754016#at_medium=RSS_feeds",
+     "resume": "Au lendemain de sa 11e défaite de suite en Euroligue, l'Asvel a officialisé l'arrivée de Patrick Baldwin Jr (2,08 m, 24 ans) comme pigiste médical d'Yves Pons (cheville). L'intérieur aux 105 matches NBA arrive d'une expérience ratée à l'Étoile Rouge de…",
+     "date": "2026-12-31T14:55:30+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Découvrez les trois épisodes de la série «Luis Enrique : vous ne pouvez pas comprendre !»",
+     "lien": "https://www.lequipe.fr/serie/luis-enrique-vous-ne-pouvez-pas-comprendre/#at_medium=RSS_feeds",
      "resume": "",
-     "date": "2026-12-31T13:00:00+01:00",
+     "date": "2026-12-31T14:30:00+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Lendeborg, Williams et Leons réagissent au trade Green-Davis",
-     "lien": "https://www.lequipe.fr/Basket/Video/Nba-lendeborg-williams-et-leons-reagissent-au-trade-green-davis/20248488#at_medium=RSS_feeds",
+     "titre": "Bruno Genesio, l'entraîneur de l'OM avant d'aller à Brest : « Malgré la décision de la DNCG, on n'a pas la possibilité de faire tout et n'importe quoi »",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Bruno-genesio-l-entraineur-de-l-om-avant-d-aller-a-brest-malgre-la-decision-de-la-dncg-on-n-a-pas-la-possibilite-de-faire-tout-et-n-importe-quoi/1754009#at_medium=RSS_feeds",
+     "resume": "L'entraîneur marseillais Bruno Genesio a fait le point sur l'actualité de son club avant la reprise de la Ligue 1 et le déplacement à Brest, ce samedi (17 heures).",
+     "date": "2026-12-31T14:28:11+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Pochettino espère des renforts cet hiver",
+     "lien": "https://www.lequipe.fr/Football/Video/Premier-league-manchester-united-pochettino-espere-des-renforts-cet-hiver/20248490#at_medium=RSS_feeds",
      "resume": "",
-     "date": "2026-12-31T12:59:00+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
-    },
-    {
-     "titre": "« C'était quand même un sacré pari » : Noah Codjo-Evora, la folle ascension d'Annecy jusqu'au Bayern Munich",
-     "lien": "https://www.lequipe.fr/Football/Article/-c-etait-quand-meme-un-sacre-pari-noah-codjo-evora-la-folle-ascension-d-annecy-jusqu-au-bayern-munich/1753592#at_medium=RSS_feeds",
-     "resume": "Repéré à Annecy en U17 nationaux, le jeune attaquant Noah Codjo-Evora (19 ans) a rejoint l'académie du Bayern Munich, il y a deux ans, avant de disputer ses premiers matches en pro récemment. Une trajectoire rare.",
-     "date": "2026-12-31T12:53:00+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
-    },
-    {
-     "titre": "Mercato : Everton a fait une offre pour Ola Aina",
-     "lien": "https://www.lequipe.fr/Football/Actualites/Mercato-everton-a-fait-une-offre-pour-ola-aina/1753997#at_medium=RSS_feeds",
-     "resume": "L'arrière droit Ola Aina (30 ans) pourrait quitter Nottingham Forest cet hiver pour rejoindre Everton. Une première offre est déjà partie pour l'international nigérian (51 sélections).",
-     "date": "2026-12-31T12:52:23+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/ola-aina-sous-le-maillot-de-nottingham-forest-en-2025-p-lahalle-l-equipe/1500000002693507/1:152,1676:1268-828-552-75/672a7.jpg"
-    },
-    {
-     "titre": "Le gardien de but de Dundee Owen Goodman expulsé après une incompréhension",
-     "lien": "https://www.lequipe.fr/Football/Actualites/Le-gardien-de-but-de-dundee-owen-goodman-expulse-apres-une-incomprehension/1753996#at_medium=RSS_feeds",
-     "resume": "Le portier de Dundee Owen Goodman a été expulsé après avoir ramassé le ballon en dehors de sa surface de réparation. L'international canadien pensait que c'était un coup franc sifflé en faveur de son équipe. Il s'agissait en réalité d'une remise en jeu.",
-     "date": "2026-12-31T12:49:59+01:00",
+     "date": "2026-12-31T14:26:00+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     }
@@ -250,14 +250,14 @@
    "sous_titre": "Les informations les plus importantes, partout dans le monde",
    "items": [
     {
-     "titre": "EN DIRECT, guerre en Ukraine : la Russie accuse Kiev d’avoir violé la trêve du Nouvel An avec plusieurs centaines d’attaques de drones et d’artillerie",
-     "lien": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-avec-plusieurs-centaines-d-attaques-de-drones-et-d-artillerie_6825724_3210.html",
-     "resume": "La trêve du Nouvel An, d’une durée de quarante-huit heures, est entrée en vigueur mercredi soir. Il s’agit du deuxième des trois cessez-le-feu négociés sous l’égide des Etats-Unis pour les fêtes de fin d’année.",
-     "date": "2026-12-31T11:18:40+01:00",
+     "titre": "EN DIRECT, guerre en Ukraine : un enfant mort à Kharkiv après des frappes de drones russes ; la Russie accuse Kiev d’avoir violé la trêve du Nouvel An en menant plusieurs centaines d’attaques",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-un-enfant-mort-a-kharkiv-apres-des-frappes-de-drones-russes-la-russie-accuse-kiev-d-avoir-viole-la-treve-du-nouvel-an-en-menant-plusieurs-centaines-d-attaques_6825724_3210.html",
+     "resume": "La trêve du Nouvel An, d’une durée de quarante-huit heures, est entrée en vigueur mercredi soir. Il s’agit du deuxième des trois cessez-le-feu négociés sous l’égide des Etats-Unis pour les fêtes de fin d’année. Un échange de prisonniers a eu lieu jeudi.",
+     "date": "2026-12-31T15:16:20+01:00",
      "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/31/123/0/2000/1000/644/322/60/0/af3e0c1_ftp-1-ojvb4los4hir-afp-e3pr9ke.jpg",
-     "reprises": 13,
-     "score": 50.96
+     "image": "https://img.lemde.fr/2026/12/31/768/0/4953/2476/644/322/60/0/b3bdddb_ftp-1-ows3msihxawd-afp-e3qa79e.jpg",
+     "reprises": 7,
+     "score": 25.57
     },
     {
      "titre": "En Turquie, la chute d’un autocar de tourisme dans un ravin fait 23 morts et 25 blessés",
@@ -267,17 +267,27 @@
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2026/12/31/135/0/3000/1500/644/322/60/0/7ac678d_ftp-1-qsrow5dksbcx-afp-e3pk4t4.jpg",
      "reprises": 5,
-     "score": 14.0
+     "score": 13.27
     },
     {
-     "titre": "Bases d’espionnage russes et chinoises à Cuba : l’argument peu étayé des frappes américaines",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/31/bases-d-espionnage-russes-et-chinoises-a-cuba-l-argument-peu-etaye-des-frappes-americaines_6826953_3210.html",
-     "resume": "Washington accuse La Havane d’abriter des bases d’espionnage non loin de la Floride. Si un faisceau d’indices suggère le rôle de Pékin dans l’installation de sites d’écoute, rien ne permet de prouver de façon certaine, à ce stade, l’implication directe de la…",
-     "date": "2026-12-31T08:06:07+01:00",
+     "titre": "Cuba : l’opposant Manuel Cuesta Morua, arrêté après les bombardements américains, a été libéré",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/31/cuba-l-opposant-manuel-cuesta-morua-arrete-apres-les-bombardements-americains-a-ete-libere_6826991_3210.html",
+     "resume": "Malgré sa libération, le dissident ne peut toutefois ni quitter son domicile ni recevoir de visites, et n’a pas été informé de la durée de ces restrictions, affirme le Conseil pour la transition démocratique à Cuba, dont il est président.",
+     "date": "2026-12-31T15:14:07+01:00",
      "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/29/129/0/4266/2133/644/322/60/0/cca2cad_ftp-1-p6u2bkdjmbxa-afp-e3lh4ud.jpg",
-     "reprises": 4,
-     "score": 8.93
+     "image": "https://img.lemde.fr/2026/12/30/344/0/5000/2500/644/322/60/0/f3b0428_ftp-1-fxeocwfcztq5-28291aa686a04e63aadfd9c46a66cff7-0-5ff3822b51ff489aafa6c80be50426f5.jpg",
+     "reprises": 5,
+     "score": 13.18
+    },
+    {
+     "titre": "Iran : Donald Trump envisage de nouvelles frappes, selon plusieurs médias",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20261231-iran-donald-trump-envisage-de-nouvelles-frappes-selon-plusieurs-m%C3%A9dias",
+     "resume": "Le chef de la diplomatie iranienne, Abbas Araghchi, a affirmé jeudi que son pays était « prêt » à une reprise de la guerre avec les États-Unis, alors que Donald Trump envisagerait de nouvelles frappes contre l'Iran, selon plusieurs informations de presse.",
+     "date": "2026-12-31T12:46:57+01:00",
+     "source": "france24.com",
+     "image": "https://s.france24.com/media/display/ca7555e2-050c-11f2-9b00-dda51d11c6f2/w:1024/p:16x9/FR-20261231-120314-120623-CS.jpg",
+     "reprises": 5,
+     "score": 10.09
     },
     {
      "titre": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat »",
@@ -287,27 +297,17 @@
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2026/12/28/177/0/5354/2677/644/322/60/0/d7145f9_ftp-1-ygtns4xoaawb-afp-e3jb9m4.jpg",
      "reprises": 4,
-     "score": 8.24
+     "score": 7.58
     },
     {
-     "titre": "Un an après le tragique incendie de Crans-Montana, la station suisse tente de réparer son image : « Nous n’oublions rien, mais nous ne pouvons pas arrêter de vivre »",
-     "lien": "https://www.lemonde.fr/international/article/2026/12/31/un-an-apres-le-tragique-incendie-de-crans-montana-la-station-suisse-tente-de-reparer-son-image-nous-n-oublions-rien-mais-nous-ne-pouvons-pas-arreter-de-vivre_6826782_3210.html",
-     "resume": "La commune du Valais, meurtrie par l’incendie qui a fait 41 morts et plus d’une centaine de blessés au bar Le Constellation, affronte une chute de son activité hôtelière. Les acteurs locaux cherchent le ton juste pour reconstruire la confiance.",
-     "date": "2026-12-31T05:30:07+01:00",
+     "titre": "Cuba, révélateur de la position d’équilibriste du Canada face à Donald Trump",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/31/cuba-revelateur-de-la-position-d-equilibriste-du-canada-face-a-donald-trump_6826980_3210.html",
+     "resume": "Tout en appelant à la désescalade, le premier ministre canadien, Mark Carney, s’est gardé de critiquer frontalement Washington, soucieux de ne pas détériorer davantage ses relations avec son voisin. Cette prudence surprend d’autant plus que le Canada a…",
+     "date": "2026-12-31T14:00:08+01:00",
      "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/29/446/0/5000/2500/644/322/60/0/6527f8e_ftp-1-oaeokulrjoti-afp-e3kh8nq.jpg",
-     "reprises": 4,
-     "score": 6.6
-    },
-    {
-     "titre": "Avalanche dans le Cachemire : au moins 65 personnes sont mortes, selon le ministre des sciences indien",
-     "lien": "https://www.lemonde.fr/planete/article/2026/12/31/avalanche-dans-le-cachemire-au-moins-65-personnes-sont-mortes-selon-le-ministre-des-sciences-indien_6826978_3244.html",
-     "resume": "L’avalanche aurait frappé un village dimanche, mais une coupure des communications a retardé la transmission aux autorités indiennes. Cette région himalayenne est en proie à une intense tempête hivernale, qui avait déjà causé 30 morts.",
-     "date": "2026-12-31T12:46:59+01:00",
-     "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2026/12/31/223/0/3578/1789/644/322/60/0/c2ab86a_ftp-1-cuj5bc1cpoqt-2026-12-31t095947z-1581180658-rc2xipauudlf-rtrmadp-3-asia-weather-india.JPG",
+     "image": "https://img.lemde.fr/2026/12/15/240/0/2239/1119/644/322/60/0/d46e3e8_ftp-1-nv26e0bqyoeu-2026-12-15t201356z-556995020-rc2j8par2uvb-rtrmadp-3-g20-summit.JPG",
      "reprises": 3,
-     "score": 5.5
+     "score": 5.82
     }
    ],
    "a_traduire": []
@@ -318,14 +318,14 @@
    "sous_titre": "Modèles, entreprises, régulation, recherche",
    "items": [
     {
-     "titre": "Grok : SpaceX aurait secrètement utilisé Claude d'Anthropic pour entraîner son intelligence artificielle",
-     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcVBEVG9nNzgtVkdhS2Z0SzBuYjN3ZVBZRmg1dEVzYmplSFBvSy1UZ0hPTWJJalR1Y01kLUxHSEtoLVJ3SG1LeTRaazNKWThEYmp3VWs4RGlnRzlfOUdhSVU1WXhiall6RnhyNVRwR1lIdktLSHQ4RzV2TFBteDdCNThuRmNJVHZNSklyendzOWJKVk91cTUza01paTVoanMzdWw1VmN1bTJWYUFDeDhzbkJmV3Z5ZzBOQmNEVFRnd0ktX21mNUE?oc=5",
+     "titre": "Des \"demi-vérités et de purs mensonges\": après les révélations du New York Times, Elon Musk minimise l'utilisation de l'IA d'Anthropic pour entraîner Grok",
+     "lien": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPZTBOcEpveUFDUTZ4S2lfT3BaOElMUkFld3F3Tl9CYjdMbFhWbTg4MG1veG94RE1jOG80LUViWTVvbWRfOGlSUGIxNVZUaTM1ekpNeEtSbUJSZ3pQeXFIOFR0TS1vT3I0X093N3ZqeUZYcnlnOXdsRXFuTXJYaHY1TDg4RVFYZy1ickpVTUNRc3dGTDdxd0xkOXQ1NEZPSXZSNGxiVE1BdHB3ekFjbE9laW0tRDdoM2w2OS1WSVgzVU9xaTVGYWZGZEw3ZlRkcjJDWmhSNEtYNXAySk83Mmt1Yk9SNzZUWHBGcl9DSzFYbk9jN1RXLXZDd2VHek9ORHFXcjN1TGx1bnAyOFhzbkpZLWFsREY3amZxdVphWVh4cHVlQ0VGbDBPb1pFbWQyTW54TG9XSk5jNXkwMHpLOGhuQU5qckpBbms?oc=5",
      "resume": "Selon le New York Times, des ingénieurs de SpaceX ont utilisé en secret les réponses de Claude, l'IA d'Anthropic, pour entraîner Grok pendant plus d'un an. Elon Musk a violemment attaqué le journal sur X mais ne nie pas que des données issues de Claude ont…",
-     "date": "2026-12-31T11:32:00+01:00",
-     "source": "KultureGeek",
+     "date": "2026-12-31T09:42:00+01:00",
+     "source": "BFM",
      "image": null,
-     "reprises": 16,
-     "score": 41.78
+     "reprises": 13,
+     "score": 33.61
     },
     {
      "titre": "Recherche d’emploi : L’intelligence artificielle en entreprise signe-t-elle la fin des juniors ?",
@@ -335,7 +335,7 @@
      "source": "L'Usine Digitale",
      "image": null,
      "reprises": 5,
-     "score": 9.71
+     "score": 9.01
     },
     {
      "titre": "Anthropic dit avoir déjoué une cyberattaque alors que Google révèle un vol de code d'IA",
@@ -344,40 +344,40 @@
      "date": "2026-12-31T10:00:06+01:00",
      "source": "Euronews.com",
      "image": null,
+     "reprises": 4,
+     "score": 8.94
+    },
+    {
+     "titre": "Chez Meta, le patron de la branche IA qualifie les humains d’«attardés» qui seront remplacés par l’IA",
+     "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOZWZhUEZ2SUJsTkJpZlRWd00wMkRqSDZLVW9BWkJyYmJ2WGFIc2x6UUhmcFJldVBGQWVlY0ZmdXdCVElnTXNIMlJNTmY4QnVka3dGVUYyRk80eXJKUThJZ2JuYmV6ZnUycm9DMzNnYkZXY21MREZNTnJvV1FkV3FqMUFoWDg1M1QyN050dmxLeXFHdjhqMTZ0TXN3bkRQUWFjXzVhN2o2MXU3M19TalFtS25ldm5RcWd3aUg4T1lIUGVmSTZaTWVVQi1tRnFSdEVVVnd5azJRbWowTFdtTVlKZjJlVnFPYl9YM2RLVjdoU08yYzBaT2RJaXVlRDlRVUNVaEhHOTZMTHJyVnlRYzVz?oc=5",
+     "resume": "Alexandr Wang, le directeur de l'IA de Meta, a présenté ses excuses le 29 décembre après la publication par le New York Times d'un enregistrement privé. Devant des patrons de start-up, il y explique que l'intelligence artificielle va tous les remplacer et…",
+     "date": "2026-12-31T12:49:04+01:00",
+     "source": "Libération",
+     "image": null,
      "reprises": 2,
-     "score": 5.16
+     "score": 3.29
     },
     {
-     "titre": "SINGAPOUR : Intelligence artificielle - YYForce structure sa gouvernance avant son offensive mondiale de 2027",
-     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTmFuUmUwSHJ0dHkyM2lzODRlTE1WbXg4bDdVQWQ3S2puTEpLSHY3LWhRaENDZXVoWVlBOXVXdWdjeG5xbTdldEN6OF9YQmMzTzRyUkFHbURqdGcyR2MxMS11ZzNfdUcxWm1lRmt1TF9JTl9hLUNteXJ5Uno2VGswdHZ6MDBReTg5c0Ewdmx6LXI2SnhaMDVjVi1OakhRa1VYUWdjdjZ6cFJ3QWw1ZTZwR215WHFSMVBlREo0TWQ0VmhuNE02VzZkcHdR?oc=5",
+     "titre": "Anthropic devrait clôturer sa première année en nette hausse après une introduction en Bourse record",
+     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ESDRPa1piTjQ5VXVycXB0MnlGdlhIOUQzLTlaenJZTW54UnQwOUdvX0R1RUdxVlcwa0pqLXdxWTE5ZmwzcWVxdEo0cG9lcGllTE85SkRIX0tTX256YU1ybnIxbm9kVTQ2MTdVMHBJTjRsdHZ5QUFV?oc=5",
      "resume": "",
-     "date": "2026-12-31T11:00:00+01:00",
-     "source": "Presse Agence",
+     "date": "2026-12-31T14:35:00+01:00",
+     "source": "TradingView",
      "image": null,
-     "reprises": 3,
-     "score": 4.76
-    },
-    {
-     "titre": "Après le piratage de Gemini, Reuters révèle des tentatives d'intrusion chez Anthropic",
-     "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZThncUNOa0Vjc0U3czVWRG9rTlh2RDNSakNlX0VzNFZnRlp5S3JiNGZoVHZ5bThVcHRIUmtRNXlacU1LWk42bVR3NU5MZUh6Sm1lR2sxQ3c4MHRmQndYVExMTU5YUWFDMlVQWmp3MnU1Z2FaTHVzTmRzRFljOE9oYU1EQnJ4eHBmdjhNalpFY09OaEtZSjNKdXRlUTMtaldGRzZVN1NqWE1aX3FmeXRuMU16ZmktSnVWdGdqZi1qT0Rfd1l4ZThtcUcxY25tVGFKc3VWLTFZd1ZPVzZw?oc=5",
-     "resume": "",
-     "date": "2026-12-31T08:45:00+01:00",
-     "source": "Le Monde Informatique",
-     "image": null,
-     "reprises": 3,
-     "score": 4.75
+     "reprises": 2,
+     "score": 2.88
     }
    ],
    "a_traduire": [
     {
-     "titre": "Amazon’s Anthropic Stake Is Worth About $535 Billion, More Than Its 2027 Capex. Time to Buy Amazon?",
-     "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qdW9CM3VaT0s3dHJ1djhvZFRvNktENi1Gb3prb2RaaHRkS2o3TUNDZF9vNDZpUmZ4UkFPTG5fTnpnZHJTS0dtMDIzVl9GeG5uM1p3UTF4MVp2bm5CaDV4b0dlMmpFY0x0dTBzcDR3NmJjaERjZi1V?oc=5",
+     "titre": "Opinion: Anthropic “Is Going to Be Worth More” Than OpenAI, per Scott Galloway. Microsoft Holds the Weaker Stake",
+     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONUNtbzRfYzhyYk1TcTJUcjRBWGxCQkJqR3p0NXNES0NRbF9UUGlyQUdCbXg4ei1uWk9wSjRGUnZZWWpjaE00dXZPVTU0cW42bHV0REVxb016ZGhNTkZJX2x5Z3FRNmRjZDdMaklidUpuRk1rUXdIb0dHVk94ajdOTWRheUZmaFVvTzh5OEhISDFsOXd3ZlUxRkJMVV9xcHB3UTZKYWNBNEVMd0RzekZZSEJldDkyU2xpLTJRRFlja19FYi1ydGVvLXMxd012eExIdXc?oc=5",
      "resume": "",
-     "date": "2026-12-31T13:39:06+01:00",
+     "date": "2026-12-31T12:48:45+01:00",
      "source": "TIKR.com",
      "image": null,
      "reprises": 1,
-     "score": 1.37
+     "score": 1.33
     },
     {
      "titre": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’",
@@ -387,7 +387,17 @@
      "source": "TradingView",
      "image": null,
      "reprises": 1,
-     "score": 1.33
+     "score": 1.3
+    },
+    {
+     "titre": "Forget SpaceX: Amazon Could Win the Compute Anthropic Planned to Spend $3 Billion a Month On",
+     "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQmlXSURNYjQ1dmdnWFQyUnBTdmQyUjV6bmJpOFA3U0h1cUptOHo3RTZla2dBNWFEdW8tX2g4bVdNanpSaU1qZVpoSkVkSmZYT1NTajZPXzdtRnduMEFSU3NkSDNxTDZQM3FtdW1BWFBjTE5HVHluV29GM3lMM2NHMmtZdGZrcmtmTzJBZ1BXcGVsTkt4Z2NZVzc1LXE3eWFRdHdtMk9ITVpnSTJQeHo1WFFpRkk5eXprTUV2Qw?oc=5",
+     "resume": "",
+     "date": "2026-12-31T14:11:17+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.27
     },
     {
      "titre": "How to get the AI pop-ups in your Google Docs to go away",
@@ -397,7 +407,7 @@
      "source": "techcrunch.com",
      "image": null,
      "reprises": 1,
-     "score": 1.25
+     "score": 1.22
     },
     {
      "titre": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -407,17 +417,7 @@
      "source": "theverge.com",
      "image": null,
      "reprises": 1,
-     "score": 1.23
-    },
-    {
-     "titre": "MIDDAY MOVES | SpaceX Falls 3% After Report It Lost Access to Anthropic AI Models; Okta, United Airlines, Snap Rise",
-     "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZkhTY0ZNeGViV3BnRFlrclNTTXBuSlF3ems5dmJEdWc0Nlpqam5acS1JYTdLQ2RpUmZhZUtiY0lxX1I1VDN3NjdWQzFkY3lXQ1dKdjcxUE1nd3Y1Q2lFaWNFYjJOUU1MTU8wSHRTUlM2SlN3U2pxXzdncmZuNHRvUXZUSnFZSDZ4amxnQlE5WEl5bExxS0R5dGZJRDNQTkxhQ3BLZHAwdk5DV2xyX3BaMmM4cVN0WEdvTkVzWGxtRlZIeUNQTVg4N0hDUzEtazRLRHNSUmVIay1HcFdWVURNcGxxUXV3eHdkcTFGV05QSXNuZEZXdEx2aFQzSy03VjJj?oc=5",
-     "resume": "",
-     "date": "2026-12-30T18:33:51+01:00",
-     "source": "TradingView",
-     "image": null,
-     "reprises": 1,
-     "score": 1.15
+     "score": 1.2
     }
    ]
   },
@@ -427,15 +427,37 @@
    "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
    "items": [
     {
-     "titre": "Budgets de l'Etat et de la Sécu: le Conseil constitutionnel valide l'essentiel des deux textes, la 'taxe lapin' censurée",
-     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGZScEVSN0prUWNIcnRudjRUcjVjcGp3eGgxWXlTbmxvZlhJZWdCdFBZZ0w4M1dwR21VejdYN05qZ2tBdVlWb3VBYUxpNS01TGlYd2Yya0s1WS1GT3lDQUNTazZYQjBQYTNYaTdQMWFLaVlFbTFOZXp5cnJDR0phb0cyRzA5M0FnYUNCTUpxQklrNzJzWmtaQlVzekJmSDh6S2JNdGRaYlExdEpKVXJwRFB3?oc=5",
+     "titre": "La validation par le Conseil constitutionnel de l'élargissement de l'indemnisation des victimes des essais nucléaires français est \"une bonne nouvelle\", salue un député",
+     "lien": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOaE9lQ0tKQkdjX1ZwNjZMX2RGd0dWVTVFd3Nxc29pckRGWDU4VGhSS3diXzBIY0hHQV9UaENhSGNkRHUxVzJjcjZ1QTRLZlRnNXpRZWhtNFRQVGRINnZlZ2V1Z1ZSOGR1Wk40S1Zib1VwdEVHc2VSeEliZlRxdUU3Q3A5RUlmOXFidVlyN2xTODltWl9VajN0LXA0OVFURU1nNi1qZ1hmeTdINm0yZ09kdGR2NW9PY2VkRTdtMFZOQnR6LWVVLXRkajVKUXRCNzVzZVdfaEpLVGRsbFNrLUlmRUxHSTJIOEUtZW13enlFa3hTZXVmeTNZc2xaYnJSaXF4RElHNkY4eG0tOFlvWDRjeElsN2NhVVRKZ2VVem9DQ19YbU1pNkl5Vkc0VHRSMkM4c2RRdmVvX2JuWXhjRTVMbmZJMzhKZW1aTXZLRnJBSkdSOHNQVjQtai1LZnRfYS1kUF9xTURtSkJ4MkpFTFBncg?oc=5",
      "resume": "",
-     "date": "2026-12-30T20:01:12+01:00",
-     "source": "LCP-Assemblée nationale",
+     "date": "2026-12-31T13:44:35+01:00",
+     "source": "franceinfo",
      "image": null,
-     "reprises": 52,
-     "score": 177.47,
+     "reprises": 50,
+     "score": 168.37,
      "libertes": true
+    },
+    {
+     "titre": "Gaël Perdriau, l’ex-maire de Saint-Étienne accusé de chantage à la sextape, remis en liberté",
+     "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObGxUV3JJU1RaM2pmVnlDcHlpZFBIdDN6MHNyZGJFa1pXSFRkNW1SYnJuV0Z4YUhfcmRXd3VFRldDOHo4RzRuZ0RadjA2ZkprQm1HNlU5Mkc4QmNfcDd6eFFjQXFzX0RSd1RodTIxV1QwMi0yY1hubkRGNGpCcG5TNWxGZ0RsTVZ4T2VFeWdNaDRCNVJFLUNWeVlTMXhsNHlkZjhrTS1EUWVDaF95cG5iWDExT1o0dkUxZzZPZGVsZFh3bm4zekVaWjdOSDFGbHhPc3o3RWRwNXJmbi1BdGd0ZlNxQUE?oc=5",
+     "resume": "",
+     "date": "2026-12-30T21:30:08+01:00",
+     "source": "Le HuffPost",
+     "image": null,
+     "reprises": 7,
+     "score": 14.75,
+     "libertes": true
+    },
+    {
+     "titre": "Chasse aux oiseaux dans le Jura : le Conseil d’État interdit le tir de ce canard, la bécassine toujours en sursis",
+     "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLW9Wd0xLMzJ2ZHFXVW9aZUUxdDFrN3QtMUY1cm8xUTFLR3c3dFNtVXZVUkxtVFQzdk9pY2dpX1p2cUZrR0tVUUszNE1DRHp4TFhqd0o5UjVnOHFtaFZITll0T2lPdUF4bWFoZUs4cVI3Yjh1dEQ1WkRCREFLc21nWlpMWGdJQjJfOHE3VUNCajl6NGJacGxCOXV3TXdLVHpIX0xsUlVVUGdSTkZKZDlSeG9yWEg4VVQ4UUxiVWNrbHVQZnhfOXRHdV9TUnZ6SUVSSHZvdHpuRXE2OU1acGNPOQ?oc=5",
+     "resume": "",
+     "date": "2026-12-30T16:57:38+01:00",
+     "source": "Actu.fr",
+     "image": null,
+     "reprises": 3,
+     "score": 6.21,
+     "libertes": false
     },
     {
      "titre": "Conseil d'État : les promus désormais en fonction",
@@ -445,7 +467,7 @@
      "source": "Union Sonapresse",
      "image": null,
      "reprises": 2,
-     "score": 2.03,
+     "score": 1.99,
      "libertes": false
     },
     {
@@ -456,7 +478,7 @@
      "source": "Nice-Matin",
      "image": null,
      "reprises": 2,
-     "score": 1.9,
+     "score": 1.83,
      "libertes": false
     },
     {
@@ -467,29 +489,7 @@
      "source": "Le Matin d'Algérie",
      "image": null,
      "reprises": 1,
-     "score": 1.57,
-     "libertes": true
-    },
-    {
-     "titre": "Gaël Perdriau, l’ex-maire de Saint-Étienne accusé de chantage à la sextape, remis en liberté",
-     "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObGxUV3JJU1RaM2pmVnlDcHlpZFBIdDN6MHNyZGJFa1pXSFRkNW1SYnJuV0Z4YUhfcmRXd3VFRldDOHo4RzRuZ0RadjA2ZkprQm1HNlU5Mkc4QmNfcDd6eFFjQXFzX0RSd1RodTIxV1QwMi0yY1hubkRGNGpCcG5TNWxGZ0RsTVZ4T2VFeWdNaDRCNVJFLUNWeVlTMXhsNHlkZjhrTS1EUWVDaF95cG5iWDExT1o0dkUxZzZPZGVsZFh3bm4zekVaWjdOSDFGbHhPc3o3RWRwNXJmbi1BdGd0ZlNxQUE?oc=5",
-     "resume": "",
-     "date": "2026-12-30T21:30:08+01:00",
-     "source": "Le HuffPost",
-     "image": null,
-     "reprises": 1,
-     "score": 1.46,
-     "libertes": true
-    },
-    {
-     "titre": "Après la validation du Conseil constitutionnel, le budget 2027 promulgué au Journal officiel",
-     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRV9EMTh0XzJOb3FLR215Z2Ytb3FFbjdheWVlSzRjNjdhb3NrbVRPdE5aaU9FVml2dXFvcml6bEJfNDBPRWViODdHbWZ1U0tOeV9xSjBvNkxQU0U3UnlyM2lCVE80Mk05bUNpcFp2Rm4wOEZsR1JsSERFbm9QX1A0bG4tbVlURkNSQjdOWEthbERLcWZFUFdtWVN0cHp1TXBNeDdTQUV0cHQxXzNDb0ZIaW9BRVBvSmp5ekVnUTFOWlZORnd3OWZjUFRrbXVsUHNpckE?oc=5",
-     "resume": "",
-     "date": "2026-12-31T07:40:34+01:00",
-     "source": "Le Figaro",
-     "image": null,
-     "reprises": 1,
-     "score": 1.42,
+     "score": 1.55,
      "libertes": true
     }
    ],
