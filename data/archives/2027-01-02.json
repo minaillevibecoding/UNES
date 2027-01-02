@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "genere": "2027-01-02T12:44+01:00",
+ "genere": "2027-01-02T14:32+01:00",
  "journaux": [
   {
    "id": "figaro",
@@ -12,6 +12,22 @@
     "source": "https://static.milibris.com/thumbnail/issue/450c6981-f5de-43eb-8cb3-92d5f7ec98b0/front/catalog-cover-large.jpeg"
    },
    "articles": [
+    {
+     "titre": "En Israël, Gadi Eisenkot un général aux commandes contre l’Iran",
+     "lien": "https://www.lefigaro.fr/international/en-israel-gadi-eisenkot-un-general-aux-commandes-contre-l-iran-20270102",
+     "resume": "L’État hébreu a attaqué pour la troisième fois le régime des mollahs, sous la direction cette fois-ci du nouveau premier ministre et ex-chef d’état-major de Tsahal, au pouvoir depuis moins d’un mois.",
+     "date": "2027-01-02T12:33:35+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/cbbee67c499e99afc77db9938f67582c6c43cf06226ebba9a650e433d8ec9640.jpg"
+    },
+    {
+     "titre": "EN DIRECT - Guerre au Moyen-Orient : Eisenkot et Trump ont décidé de frapper l’Iran lors d’une rencontre en décembre en Floride",
+     "lien": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
+     "resume": "Les deux dirigeants «se sont mis d’accord sur une opération conjointe lors de leur réunion à Mar-a-Lago», où se trouve la résidence de Donald Trump, a indiqué Daniel Hagari, porte-parole du gouvernement israélien, lors d’une conférence de presse.",
+     "date": "2027-01-02T14:16:15+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2043_crop/2027/01/02/06205c962daebf1c94587a448a0db51488140af96970c264e8ca8a84f76c7ebf.jpg"
+    },
     {
      "titre": "Tentatives d’assassinat de Trump, attentats en Europe… Ce que révèle le renseignement américain pour justifier l’offensive contre l’Iran",
      "lien": "https://www.lefigaro.fr/international/tentatives-d-assassinat-de-trump-attentats-en-europe-ce-que-revelent-les-rapports-americains-pour-justifier-l-offensive-contre-l-iran-20270102",
@@ -43,22 +59,6 @@
      "date": "2027-01-02T08:42:18+01:00",
      "source": "",
      "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2027/01/02/5592ca8741af93079b6f632352fa84a3f3b7106b5fe8f5afdbd983ded31e9ece.JPG"
-    },
-    {
-     "titre": "EN DIRECT - Guerre au Moyen-Orient : Israël dit mener des frappes «de grande ampleur» sur le site d’enrichissement d’uranium de Natanz en Iran",
-     "lien": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
-     "resume": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le Qatar et l’Arabie saoudite.",
-     "date": "2027-01-02T12:38:02+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x1982_crop/2027/01/02/e495a66e8e77dda0e48bcab8557e006330d94fddb9d74e19ecc3832c1e0b0b1f.jpg"
-    },
-    {
-     "titre": "En Israël, Gadi Eisenkot un général aux commandes contre l’Iran",
-     "lien": "https://www.lefigaro.fr/international/en-israel-gadi-eisenkot-un-general-aux-commandes-contre-l-iran-20270102",
-     "resume": "L’État hébreu a attaqué pour la troisième fois le régime des mollahs, sous la direction cette fois-ci du nouveau premier ministre et ex-chef d’état-major de Tsahal, au pouvoir depuis moins d’un mois.",
-     "date": "2027-01-02T12:33:35+01:00",
-     "source": "",
-     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/cbbee67c499e99afc77db9938f67582c6c43cf06226ebba9a650e433d8ec9640.jpg"
     }
    ],
    "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
@@ -70,20 +70,20 @@
    "une": null,
    "articles": [
     {
-     "titre": "EN DIRECT, Iran : Israël mène des bombardements « de grande ampleur » sur le site d’enrichissement d’uranium de Natanz ; trois membres des gardiens de la révolution iraniens ont été tués",
-     "lien": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-israel-confirme-avoir-vise-le-guide-supreme-mojtaba-khamenei-et-cherche-a-savoir-s-il-est-mort-le-conflit-s-etend-dans-toute-la-region-apres-les-bombardements-israelo-americains_6827344_3210.html",
-     "resume": "Les Etats-Unis de Donald Trump et Israël ont lancé, dans la nuit, une série de bombardements contre l’Iran, près d’un an après le début de la guerre au Moyen-Orient. Téhéran a riposté par des tirs de missiles et de drones sur les pays de la région. Suivez…",
-     "date": "2027-01-02T10:20:04+01:00",
+     "titre": "EN DIRECT, Iran : Téhéran recense près de 100 morts après les bombardements américains et israéliens ; incertitude autour du sort du guide suprême iranien Mojtaba Khamenei",
+     "lien": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-teheran-recense-pres-de-100-morts-apres-les-bombardements-americains-et-israeliens-incertitude-autour-du-sort-du-guide-supreme-iranien-mojtaba-khamenei_6827344_3210.html",
+     "resume": "Le ministère de la santé iranien a fait état de 97 morts et 389 blessés dans les bombardements israélo-américains. Le président des Etats-Unis, Donald Trump, doit s’exprimer à 15 heures. Suivez les derniers développements.",
+     "date": "2027-01-02T14:22:08+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2027/01/02/673/0/1053/526/644/322/60/0/272200b_ftp-1-pewv9pgppzkr-2027-01-02t005419z-324194596-rc20kpaffc3z-rtrmadp-3-iran-crisis-usa-israel.JPG"
+     "image": "https://img.lemde.fr/2027/01/02/274/0/4600/2300/644/322/60/0/4f38a69_ftp-1-suphz6s2qh6g-afp-e3tw6wf.jpg"
     },
     {
-     "titre": "EN DIRECT, tempête Eric : 13 départements restent en vigilance orange ; 350 000 foyers encore privés d’électricité",
-     "lien": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-recenses-550-000-foyers-prives-d-electricite-en-france_6827295_3244.html",
-     "resume": "Cinq blessés, routes et courant coupés, trains annulés ou retardés… La France a commencé l’année 2027 chahutée par la tempête Eric.",
-     "date": "2027-01-02T08:12:02+01:00",
+     "titre": "EN DIRECT, tempête Eric : de la Normandie à l’Auvergne, en passant par le Grand-Est, 290 000 foyers toujours privés d’électricité à la mi-journée",
+     "lien": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-de-la-normandie-a-l-auvergne-en-passant-par-le-grand-est-encore-290-000-foyers-prives-d-electricite-a-la-mi-journee_6827295_3244.html",
+     "resume": "Treize départements étaient encore en vigilance orange samedi matin en raison de la tempête qui balaie la France depuis vingt-quatre heures.",
+     "date": "2027-01-02T13:06:33+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2027/01/01/439/0/5264/2632/644/322/60/0/d284a3e_ftp-1-3n5mehmu8y4c-afp-e3t48y7.jpg"
+     "image": "https://img.lemde.fr/2027/01/02/581/0/6000/3000/644/322/60/0/62581b7_ftp-1-xhqokgc3u0of-afp-e3uj6t3.jpg"
     },
     {
      "titre": "Présidentielle : les sondages prennent-ils trop de place dans la campagne ?",
@@ -94,12 +94,12 @@
      "image": "https://img.lemde.fr/2026/12/17/8/0/1920/960/644/322/60/0/ed9f929_upload-1-09h1ujeqou6j-sirius0.jpg"
     },
     {
-     "titre": "A Salindres, l’usine chimique Solvay, fermée en 2025, continue de polluer massivement les eaux aux PFAS",
-     "lien": "https://www.lemonde.fr/planete/article/2027/01/02/a-salindres-l-usine-chimique-solvay-fermee-en-2025-continue-de-polluer-massivement-les-eaux-aux-pfas_6827446_3244.html",
-     "resume": "Le géant de la chimie renâcle, pour des raisons de coût, à appliquer les mesures prescrites par l’Etat visant à mettre fin à ses rejets illégaux sur son site du Gard. Selon les informations du « Monde », des enquêtes ont été ouvertes par la justice.",
-     "date": "2027-01-02T06:00:05+01:00",
+     "titre": "Journalistes matraqués en 2020 : procès requis contre le commissaire S., haut gradé de la Préfecture de police de Paris, pour violences aggravées",
+     "lien": "https://www.lemonde.fr/societe/article/2027/01/02/journalistes-matraques-en-2020-proces-requis-contre-le-commissaire-s-haut-grade-de-la-prefecture-de-police-de-paris-pour-violences-aggravees_6827480_3224.html",
+     "resume": "Le parquet demande un procès contre ce fonctionnaire toujours en poste, acteur-clé des réformes du maintien de l’ordre dans la capitale, accusé de violences contre quatre journalistes en marge d’une manifestation, en novembre 2020.",
+     "date": "2027-01-02T13:37:45+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/12/22/309/0/4500/2250/644/322/60/0/b2232e8_upload-1-ksht3pmhh4oo-afp-20240418-34pp6cb-v1-highres-franceenvironmentindustrypollutionwaterhealth.jpg"
+     "image": "https://img.lemde.fr/2020/11/28/247/299/2307/1153/644/322/60/0/4bc494e_5790991-01-06.jpg"
     },
     {
      "titre": "Le Ghana, un « pays tiers » très arrangeant pour la politique d’expulsion massive de l’administration Trump",
@@ -110,12 +110,12 @@
      "image": "https://img.lemde.fr/2026/12/30/531/0/6378/3189/644/322/60/0/a74a0e6_upload-1-kmtqeg0sdajq-ice-mondeafrique-image3.jpg"
     },
     {
-     "titre": "Nouriel Roubini, économiste : « Que penserait Marx de l’IA ? Deux de ses célèbres idées nous offrent des indices »",
-     "lien": "https://www.lemonde.fr/idees/article/2027/01/02/nouriel-roubini-economiste-que-penserait-marx-de-l-ia-deux-de-ses-celebres-idees-nous-offrent-des-indices_6827454_3232.html",
-     "resume": "Dans une tribune au « Monde », l’Américain connu pour avoir prédit la grande crise de 2008, explique que, pour échapper à la menace d’un effondrement dû à un chômage technologique massif, une distribution à tous les citoyens d’une part de la richesse créée…",
-     "date": "2027-01-02T06:25:09+01:00",
+     "titre": "La Leyre, l’Aquitaine entre terre et mer",
+     "lien": "https://www.lemonde.fr/m-styles/article/2027/01/02/la-leyre-l-aquitaine-entre-terre-et-mer_6827442_4497319.html",
+     "resume": "Chaque mercredi et samedi, jusqu’au 2 janvier, découvrez notre sélection de dix voyages, en France et en Europe. Aujourd’hui, le nᵒ 1 de notre classement. Sous une voûte végétale qui lui vaut le surnom de « petite Amazone », le fleuve de la Leyre parcourt…",
+     "date": "2027-01-02T05:00:05+01:00",
      "source": "",
-     "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/373b59e_upload-1-poskrjrwnpsg-frame-819.jpg"
+     "image": "https://img.lemde.fr/2026/11/24/830/0/8256/4128/644/322/60/0/d852387_upload-1-haojg8v4klpk-hd-descente-fleuve-leyre-49.jpg"
     }
    ],
    "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
@@ -131,20 +131,44 @@
    },
    "articles": [
     {
-     "titre": "DIRECT. Frappes au Moyen-Orient : les États-Unis accusent l’Iran de projets meurtriers, Téhéran dément",
+     "titre": "DIRECT. Frappes au Moyen-Orient : un général des Gardiens de la révolution tué ; Téhéran riposte",
      "lien": "https://www.la-croix.com/international/guerre-au-moyen-orient-nouvelle-attaque-massive-des-etats-unis-et-israel-contre-l-iran-teheran-riposte-20270102",
-     "resume": "Les États-Unis et Israël ont lancé une nouvelle série de bombardements contre l’Iran, accusant le pays de préparer des assassinats de responsables américains et des attaques chimiques. Les Gardiens de la révolution ont rejeté ces accusations. Retrouvez…",
-     "date": "2027-01-02T12:24:24+01:00",
+     "resume": "Les États-Unis et Israël ont lancé une nouvelle série de bombardements contre l’Iran, tuant 97 personnes et en blessant des centaines. Téhéran a riposté en frappant Israël et d’autres pays de la région. Retrouvez l’actualité de la guerre au Moyen-Orient, ce…",
+     "date": "2027-01-02T14:31:28+01:00",
      "source": "",
      "image": "https://i.la-croix.com/x/2027/01/02/2626431-des-immeubles-endommages-a-la-suite-des-frappes-mi.jpg"
     },
     {
+     "titre": "Guerre en Ukraine : fin de la trêve ; Zelensky accuse la Russie de préparer des frappes « massives »",
+     "lien": "https://www.la-croix.com/international/ukraine-russie-jour-1774-point-conflit-ukrainien-poutine-aujourdhui-20270102",
+     "resume": "La Russie prépare de nouvelles frappes « massives » contre l’Ukraine, a prévenu le président ukrainien Volodymyr Zelensky, après l’expiration hier soir de la trêve du Nouvel an de 48 heures. Retrouvez l’actualité de la guerre en Ukraine de ce samedi 2 janvier.",
+     "date": "2027-01-02T14:23:06+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2027/01/02/2626562-une-voiture-civile-endommagee-par-une-frappe-de-dr.jpg"
+    },
+    {
      "titre": "Frappes en Iran : qu’est-ce que la MOAB, « mère de toutes les bombes », utilisée par les États-Unis ?",
      "lien": "https://www.la-croix.com/international/frappes-en-iran-qu-est-ce-que-la-moab-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis-20270102",
-     "resume": "Larguée samedi 2 janvier sur l’île de Farsi dans le golfe Persique, la MOAB (« mère de toutes les bombes ») n’avait été utilisée qu’une seule fois depuis sa création.",
-     "date": "2027-01-02T12:19:06+01:00",
+     "resume": "Larguée samedi 2 janvier sur l’île de Farsi dans le golfe Persique, la bombe conventionnelle américaine GBU-43 n’avait été utilisée qu’une seule fois depuis sa création. Son surnom MOAB (« mère de toutes les bombes ») fait également référence à une figure…",
+     "date": "2027-01-02T14:22:55+01:00",
      "source": "",
      "image": "https://i.la-croix.com/x/2027/01/02/2626461-les-etats-unis-ont-largue-la-bombe-conventionnelle.jpg"
+    },
+    {
+     "titre": "Crans-Montana : un an après le drame, l’Église poursuit sa mission de soutien aux proches",
+     "lien": "https://www.la-croix.com/religion/crans-montana-un-an-apres-le-drame-l-eglise-poursuit-sa-mission-de-soutien-aux-proches-20270102",
+     "resume": "Un an après l’incendie du Constellation, qui a fait 41 morts le 1er janvier 2026, l’Église catholique poursuit son accompagnement des familles endeuillées et des survivants. À la messe en hommage aux victimes, Mgr Jean-Marie Lovey a placé son homélie sous le…",
+     "date": "2027-01-02T13:38:12+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2027/01/02/2626484-les-familles-des-victimes-se-rassemblent-pour-se-r.jpg"
+    },
+    {
+     "titre": "Iran : frappé à sa tête, le régime riposte massivement à travers la région",
+     "lien": "https://www.la-croix.com/international/iran-frappe-a-sa-tete-le-regime-riposte-massivement-a-travers-la-region-20270102",
+     "resume": "La République islamique subit depuis samedi 2 janvier au matin des frappes américano-israéliennes, qui ont visé plusieurs de ses dirigeants, dont le Guide suprême Mojtaba Khamenei. Téhéran, qui espérait voir la pression américaine décroître avec les frappes…",
+     "date": "2027-01-02T13:23:00+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2027/01/02/2626508-l-iran-subit-depuis-samedi-2-janvier-des-frappes-a.jpg"
     },
     {
      "titre": "« Ça aide à freiner mes crises » : des cours de musique pour les patients en psychiatrie",
@@ -153,30 +177,6 @@
      "date": "2027-01-02T11:20:38+01:00",
      "source": "",
      "image": "https://i.la-croix.com/x/2027/01/02/2624695-tous-les-mardis-la-salle-a-manger-de-l-unite-psych.jpg"
-    },
-    {
-     "titre": "Avant la sortie de « Tabloïd », de Danny Boyle, 5 films et séries sur les magnats des médias",
-     "lien": "https://www.la-croix.com/culture/avant-la-sortie-de-tabloid-de-danny-boyle-5-films-et-series-sur-les-magnats-des-medias-20270102",
-     "resume": "En salles le 6 janvier 2027, Tabloïd, de Danny Boyle, retrace le rachat du Sun par Rupert Murdoch et la façon dont il a profondément modifié le visage de la presse outre-manche. À cette occasion, retour sur ces fictions qui mettent en scène des tycoons des…",
-     "date": "2027-01-02T10:37:42+01:00",
-     "source": "",
-     "image": "https://i.la-croix.com/x/2027/01/01/2624889-jack-o-connell-interprete-larry-lamb-le-redacteur-.jpg"
-    },
-    {
-     "titre": "Tempête Éric : fin de la vigilance rouge, 350 000 foyers encore privés d’électricité",
-     "lien": "https://www.la-croix.com/tempete-eric-fin-de-vigilance-rouge-en-gironde-et-dans-les-landes-13-departements-en-orange-20270102",
-     "resume": "Après le passage de la tempête Éric sur la France, la vigilance rouge a été levée samedi 2 janvier matin dans les Landes et en Gironde. Mais 13 départements restent en orange et 350 000 foyers demeurent privés d’électricité.",
-     "date": "2027-01-02T10:05:41+01:00",
-     "source": "",
-     "image": "https://i.la-croix.com/x/2027/01/02/2626370-un-habitant-marche-dans-une-rue-inondee-a-paillet-.jpg"
-    },
-    {
-     "titre": "Cuba, fil rouge entre le Vatican et les États-Unis",
-     "lien": "https://www.la-croix.com/religion/cuba-fil-rouge-entre-le-vatican-et-les-etats-unis-20270101",
-     "resume": "Nicolas Senèze, notre ancien correspondant à Rome, revient sur certaines réactions américaines après l’appel de Léon XIV au « respect de la souveraineté » et à « éviter toute forme de violence » après les frappes américaines sur Cuba. Chaque samedi, La Croix…",
-     "date": "2027-01-02T09:00:12+01:00",
-     "source": "",
-     "image": "https://i.la-croix.com/x/2026/12/04/2605493-nicolas-seneze-journaliste-a-la-croix-et-ancien-co.jpeg"
     }
    ],
    "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
@@ -192,52 +192,52 @@
    },
    "articles": [
     {
-     "titre": "Simeone préfère ne pas se renforcer que mal se renforcer",
-     "lien": "https://www.lequipe.fr/Football/Video/Transferts-atletico-simeone-prefere-ne-pas-se-renforcer-que-mal-se-renforcer/20248538#at_medium=RSS_feeds",
-     "resume": "",
-     "date": "2027-01-02T12:17:00+01:00",
+     "titre": "Doublé français à Kranjska Gora, première victoire pour Diego Orecchioni devant Léo Anguenot",
+     "lien": "https://www.lequipe.fr/Ski/Actualites/Double-francais-a-kranjska-gora-premiere-victoire-pour-diego-orecchioni-devant-leo-anguenot/1754271#at_medium=RSS_feeds",
+     "resume": "Diego Orecchioni s'est offert sa première victoire en Coupe du monde en remportant le géant de Kranjska Gora (Slovénie), ce samedi, devant son compatriote Léo Anguenot. Le leader du classement général Lucas Pinheiro Braathen complète le podium.",
+     "date": "2027-01-02T13:54:41+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Le manager général raconte le départ de Green",
-     "lien": "https://www.lequipe.fr/Basket/Video/Nba-warriors-le-directeur-general-raconte-le-depart-de-green/20248536#at_medium=RSS_feeds",
+     "titre": "Luis Enrique, entraîneur du PSG, sur le mercato : « Nous connaissons clairement les options que nous avons »",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Luis-enrique-entraineur-du-psg-sur-le-mercato/1754270#at_medium=RSS_feeds",
+     "resume": "À la veille du déplacement à Lens (dimanche, 20h45), l'entraîneur du PSG, Luis Enrique, est revenu sur la politique de recrutement pour cet hiver et a assuré que le club de la capitale avait identifié toutes les options.",
+     "date": "2027-01-02T13:43:52+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/luis-enrique-entraineur-du-psg-a-reau-l-equipe/1500000002694143/139:65,1968:1284-828-552-75/89326.jpg"
+    },
+    {
+     "titre": "Du jamais-vu pour un Français : 41 points pour Roman Domon en NCAA",
+     "lien": "https://www.lequipe.fr/Basket/Actualites/Du-jamais-vu-pour-un-francais-41-points-pour-roman-domon-en-ncaa/1754269#at_medium=RSS_feeds",
+     "resume": "Épatant depuis le début de la saison universitaire, Roman Domon a inscrit 41 points lors de la rencontre qui opposait son équipe de Murray State à Drake, ce vendredi. Un total qui constitue un record pour un joueur français sur un match de NCAA.",
+     "date": "2027-01-02T13:38:30+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/roman-domon-ballon-en-main-sous-le-maillot-de-murray-state-en-decembre-dernier-face-aux-golden-lions-en-ncaa-cal-sport-media-alamy-stock-photo-icon-sport/1500000002694138/0:0,2000:1333-828-552-75/6b1c1.jpg"
+    },
+    {
+     "titre": "Attaquant axial à la « Benzema », ailier percutant, voire milieu : à quel poste Quentin Ndjantou, en feu en décembre, peut-il être le plus utile au PSG de 2027 ?",
+     "lien": "https://www.lequipe.fr/Football/Article/Attaquant-axial-a-la-benzema-ailier-percutant-voire-milieu-a-quel-poste-quentin-ndjantou-en-feu-en-decembre-peut-il-etre-le-plus-utile-au-psg-de-2027/1754166#at_medium=RSS_feeds",
+     "resume": "Homme fort de l'attaque parisienne en décembre, le polyvalent talent de 19 ans Quentin Ndjantou a prouvé qu'il pouvait être une solution crédible. Reste à définir à quel poste il serait le plus utile au PSG de 2027, qui commencera l'année par un déplacement…",
+     "date": "2027-01-02T13:37:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/quentin-ndjantou-celebre-le-second-but-du-psg-face-au-mamelodi-sundowns-2-0-le-16-decembre-en-finale-de-la-coupe-intercontinentale-a-reau-l-equipe/1500000002693963/0:0,997:665-828-552-75/026b1.jpg"
+    },
+    {
+     "titre": "Perrot : « Je suis content d’avoir trouvé les ressources »",
+     "lien": "https://www.lequipe.fr/Biathlon/Video/Coupe-du-monde-h-perrot-je-suis-content-d-avoir-trouve-les-ressources/20248544#at_medium=RSS_feeds",
      "resume": "",
-     "date": "2027-01-02T12:09:00+01:00",
+     "date": "2027-01-02T13:36:00+01:00",
      "source": "",
      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     },
     {
-     "titre": "Un titre et un trophée de MVP pour Wembanyama, un panier à trois points pour Gobert... Nos voeux de 2027 pour les Français de NBA",
-     "lien": "https://www.lequipe.fr/Basket/Actualites/Un-titre-et-un-trophee-de-mvp-pour-wembanyama-un-panier-a-trois-points-pour-gobert-nos-voeux-de-2027-pour-les-francais-de-nba/1754259#at_medium=RSS_feeds",
-     "resume": "L'année 2027 en NBA pourrait porter le sceau d'un seul Français : Victor Wembanyama, favori pour le trophée de MVP, pourrait-il de surcroît rafler sa première bague ? Rudy Gobert va-t-il, enfin, marquer à trois points ? La jeune garde française va-t-elle…",
-     "date": "2027-01-02T12:00:00+01:00",
+     "titre": "Wembanyama : « J'apprécie les bonnes questions »",
+     "lien": "https://www.lequipe.fr/Basket/Video/Nba-spurs-wembanyama-j-apprecie-les-bonnes-questions/20248543#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2027-01-02T13:27:00+01:00",
      "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/wembanyama-gobert-raynaud-sarr-et-risacher-parmi-les-francais-de-la-nba-p-thomas-m-j-rebilas-s-marshall-e-szczepanski-t-taormina-presse-sport/1500000002694093/0:0,1499:999-828-552-75/28c5e.jpg"
-    },
-    {
-     "titre": "Florian Sotoca, le phénix de Lens : « Je savais que l'histoire n'était pas finie »",
-     "lien": "https://www.lequipe.fr/Football/Article/De-nouveau-au-premier-plan-florian-sotoca-le-phenix-de-lens-je-savais-que-l-histoire-n-etait-pas-finie/1752807#at_medium=RSS_feeds",
-     "resume": "De nouveau en forme et sur le devant de la scène à 36 ans, l'emblème lensois Florian Sotoca veut aider le Racing à renouer avec son essence.",
-     "date": "2027-01-02T11:59:00+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/florian-sotoca-a-dispute-15-matches-cette-saison-avec-lens-j-b-autissier-l-equipe/1500000002694103/0:0,997:665-828-552-75/6c8d3.jpg"
-    },
-    {
-     "titre": "La Suédoise Linn Svahn remporte la mass start des Rousses comptant pour le Tour de ski",
-     "lien": "https://www.lequipe.fr/Ski-de-fond/Actualites/La-suedoise-linn-svahn-remporte-la-mass-start-des-rousses-comptant-pour-le-tour-de-ski/1754256#at_medium=RSS_feeds",
-     "resume": "Longtemps en embuscade, la Suédoise Linn Svahn a remporté ce samedi, au sprint, la mass start classique des Rousses comptant pour le Tour de ski. Elle a devancé sa compatriote Frida Karlsson et l'Allemande Victoria Carl.",
-     "date": "2027-01-02T11:54:32+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/la-suedoise-linn-svahn-ici-a-trondheim-en-norvege-en-decembre-s-est-imposee-aux-rousses-sur-la-mass-start-a-reau-l-equipe/1500000002694086/0:0,2000:1333-828-552-75/9e639.jpg"
-    },
-    {
-     "titre": "Serge Aurier : « Je n'ai aucun regret dans tout ce que j'ai fait »",
-     "lien": "https://www.lequipe.fr/Football/Actualites/Serge-aurier-je-n-ai-aucun-regret-dans-tout-ce-que-j-ai-fait/1754255#at_medium=RSS_feeds",
-     "resume": "Dans un entretien accordé au « Parisien/Aujourd'hui en France », Serge Aurier, désormais entraîneur adjoint des U15 du RC Lens, revient sur l'épisode Periscope en février 2016, où il avait notamment insulté Laurent Blanc, son entraîneur de l'époque au PSG.",
-     "date": "2027-01-02T11:43:28+01:00",
-     "source": "",
-     "image": "https://medias.lequipe.fr/img-photo-jpg/serge-aurier-lors-de-son-passage-a-tottenham-a-reau-l-equipe/1500000002694082/0:0,2000:1333-828-552-75/cbb2f.jpg"
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
     }
    ],
    "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
@@ -250,34 +250,34 @@
    "sous_titre": "Les informations les plus importantes, partout dans le monde",
    "items": [
     {
-     "titre": "EN DIRECT, Iran : Israël mène des bombardements « de grande ampleur » sur le site d’enrichissement d’uranium de Natanz ; trois membres des gardiens de la révolution iraniens ont été tués",
-     "lien": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-israel-confirme-avoir-vise-le-guide-supreme-mojtaba-khamenei-et-cherche-a-savoir-s-il-est-mort-le-conflit-s-etend-dans-toute-la-region-apres-les-bombardements-israelo-americains_6827344_3210.html",
-     "resume": "Les Etats-Unis de Donald Trump et Israël ont lancé, dans la nuit, une série de bombardements contre l’Iran, près d’un an après le début de la guerre au Moyen-Orient. Téhéran a riposté par des tirs de missiles et de drones sur les pays de la région. Suivez…",
-     "date": "2027-01-02T10:20:04+01:00",
+     "titre": "EN DIRECT, Iran : Téhéran recense près de 100 morts après les bombardements américains et israéliens ; incertitude autour du sort du guide suprême iranien Mojtaba Khamenei",
+     "lien": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-teheran-recense-pres-de-100-morts-apres-les-bombardements-americains-et-israeliens-incertitude-autour-du-sort-du-guide-supreme-iranien-mojtaba-khamenei_6827344_3210.html",
+     "resume": "Le ministère de la santé iranien a fait état de 97 morts et 389 blessés dans les bombardements israélo-américains. Le président des Etats-Unis, Donald Trump, doit s’exprimer à 15 heures. Suivez les derniers développements.",
+     "date": "2027-01-02T14:22:08+01:00",
      "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2027/01/02/673/0/1053/526/644/322/60/0/272200b_ftp-1-pewv9pgppzkr-2027-01-02t005419z-324194596-rc20kpaffc3z-rtrmadp-3-iran-crisis-usa-israel.JPG",
+     "image": "https://img.lemde.fr/2027/01/02/274/0/4600/2300/644/322/60/0/4f38a69_ftp-1-suphz6s2qh6g-afp-e3tw6wf.jpg",
      "reprises": 28,
-     "score": 117.91
+     "score": 160.56
     },
     {
-     "titre": "Frappes israélo-américaines sur l’Iran, l’incertitude règne à Téhéran",
-     "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-frappes-isra%C3%A9lo-am%C3%A9ricaines-sur-l-iran-l-incertitude-r%C3%A8gne-%C3%A0-t%C3%A9h%C3%A9ran",
-     "resume": "Les États-Unis et Israël ont mené une intense offensive contre l’Iran, visant des infrastructures militaires et des figures du régime. Un premier bilan fait état de huit morts, tandis que le sort du guide suprême reste incertain. Si la reprise des hostilités…",
-     "date": "2027-01-02T11:55:31+01:00",
-     "source": "france24.com",
-     "image": "https://s.france24.com/media/display/4df31cbe-0699-11f2-886f-dda51d11c6f2/w:1024/p:16x9/FR-20270102-100058-100500-CS.jpg",
-     "reprises": 2,
-     "score": 12.44
-    },
-    {
-     "titre": "🔴 En direct : 97 morts et 389 blessés en Iran selon le ministère de la Santé",
-     "lien": "https://www.france24.com/fr/moyen-orient/20270102-%F0%9F%94%B4-en-direct-etats-unis-israel-frappent-nouveau-iran-donald-trump-eisenkot-hezbollah",
-     "resume": "Les frappes menées tôt samedi par Israël et les États-Unis sur l'Iran ont fait 97 morts et 389 blessés, selon le ministère iranien de la Santé. Les Gardiens de la révolution iraniens ont démenti fomenter des projets d'assassinat ou de fabrication d'armes…",
-     "date": "2027-01-02T12:37:54+01:00",
-     "source": "france24.com",
-     "image": null,
+     "titre": "Les premières images de l’attaque des Etats-Unis et d’Israël en Iran",
+     "lien": "https://www.lemonde.fr/international/video/2027/01/02/les-premieres-images-de-l-attaque-des-etats-unis-et-d-israel-en-iran_6827481_3210.html",
+     "resume": "Dans la nuit du 1ᵉʳ au 2 janvier, les deux Etats ont mené une nouvelle attaque en Iran, près d’un an après le début de la guerre.",
+     "date": "2027-01-02T13:58:30+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2027/01/02/500/0/6000/3000/644/322/60/0/cb47157_ftp-1-b3uznwjzpqxw-b7d81895d24f4b93b0f09ba6a89dcd85-0-5ae0e5ab8c90450dabd109f4eb7666f0.jpg",
      "reprises": 3,
-     "score": 8.5
+     "score": 10.73
+    },
+    {
+     "titre": "L’Iran riposte aux frappes israélo-américaines, la population prise entre deux feux",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-l-iran-riposte-aux-frappes-isra%C3%A9lo-am%C3%A9ricaines-la-population-prise-entre-deux-feux",
+     "resume": "Alors que les bombardements israélo-américains se poursuivent en Iran, la riposte de Téhéran fait craindre des attaques contre les infrastructures énergétiques du golfe Persique et des perturbations du trafic pétrolier et des exportations de gaz. Comment la…",
+     "date": "2027-01-02T13:49:51+01:00",
+     "source": "france24.com",
+     "image": "https://s.france24.com/media/display/8542f11a-06aa-11f2-8fa4-595a5dbdf734/w:1024/p:16x9/AP27002405492301.jpg",
+     "reprises": 1,
+     "score": 6.43
     },
     {
      "titre": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
@@ -287,27 +287,27 @@
      "source": "lemonde.fr",
      "image": "https://img.lemde.fr/2027/01/01/171/0/6806/3403/644/322/60/0/1ebaa2b_ftp-1-ppsrqxvjnse4-8ab666035703497eb587195ec1c2e973-0-f08141e65d22490baba5de8d63fb0384.jpg",
      "reprises": 3,
-     "score": 5.39
+     "score": 4.71
     },
     {
-     "titre": "Les Etats-Unis et Israël lancent une nouvelle série de bombardements contre l’Iran",
-     "lien": "https://www.lemonde.fr/international/article/2027/01/02/les-etats-unis-et-israel-lancent-une-nouvelle-serie-de-bombardements-contre-l-iran_6827459_3210.html",
-     "resume": "Donald Trump a revendiqué dans un communiqué, vendredi, « une attaque combinant des missiles, des frappes aériennes et des drones, d’une ampleur rarement vue dans l’histoire militaire moderne ». Téhéran a répliqué avec des tirs visant l’Etat hébreu, ainsi…",
-     "date": "2027-01-02T06:54:45+01:00",
-     "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2027/01/02/616/0/7395/3697/644/322/60/0/85593ce_ftp-1-wui0fvwhnwb2-338dc8b589554640a0ac24fdddde652b-1-8892cf7efba448729b3410250717be65.jpg",
+     "titre": "Ce que nous réserve 2027 | Un monde en ébullition",
+     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcUlBY3hyZEdZdjhuT1VDWVVSbUpIS0hGYk5Pa01aVUhnUkJUT2hLMHh5WUtmTGYtREVvMF92SzZKZXlfU1JBQTE0Z1plcFJadUp1T1F3UEZaaVEtLWdITklLSlRoX2s0X3UxUElaZFNscVpLbWtYNXRDR2ZNdFVBNHdtVDBLMHZCZTJwUldNbmZLSVNBM2tFTXk5QUdZLW5SME81SFptQXVSZkhfV0o4VQ?oc=5",
+     "resume": "",
+     "date": "2027-01-02T13:00:00+01:00",
+     "source": "La Presse",
+     "image": null,
      "reprises": 2,
-     "score": 5.38
+     "score": 2.97
     },
     {
-     "titre": "EN DIRECT, guerre en Ukraine : la Russie a enfreint le deuxième cessez-le-feu près de 10 000 fois, selon Kiev",
-     "lien": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-russie-a-enfreint-le-deuxieme-cessez-le-feu-pres-de-10-000-fois-selon-l-kiev_6825724_3210.html",
-     "resume": "Deuxième pause de quarante-huit heures pour les fêtes de fin d’année, ce cessez-le-feu, entré en vigueur mercredi soir, se terminait à 22 h 01 vendredi (heure de Paris). Il doit être suivi d’une troisième trêve, du 6 au 8 janvier, pour le Noël orthodoxe.",
-     "date": "2027-01-02T10:40:05+01:00",
-     "source": "lemonde.fr",
-     "image": "https://img.lemde.fr/2027/01/01/182/0/1280/640/644/322/60/0/db58690_ftp-1-rne0jdc2n33k-afp-e3rx9wg.jpg",
-     "reprises": 3,
-     "score": 5.33
+     "titre": "Iran : Donald Trump justifie la reprise des hostilités et défie les démocrates au Congrès",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-iran-donald-trump-justifie-la-reprise-des-hostilit%C3%A9s-et-d%C3%A9fie-les-d%C3%A9mocrates-au-congr%C3%A8s",
+     "resume": "Donald Trump s’efforce de présenter l’offensive contre l’Iran comme un \"acte de légitime défense\". Dans un réquisitoire contre le régime iranien, le président américain accuse Téhéran de préparer des attentats contre lui-même et des membres du Congrès, ainsi…",
+     "date": "2027-01-02T10:56:24+01:00",
+     "source": "france24.com",
+     "image": "https://s.france24.com/media/display/995c1b06-068f-11f2-bffa-595a5dbdf734/w:1024/p:16x9/FR-20270102-083633-084008-CS.jpg",
+     "reprises": 2,
+     "score": 2.59
     }
    ],
    "a_traduire": []
@@ -324,8 +324,28 @@
      "date": "2027-01-02T11:43:09+01:00",
      "source": "ActuIA",
      "image": null,
-     "reprises": 9,
-     "score": 15.11
+     "reprises": 10,
+     "score": 17.29
+    },
+    {
+     "titre": "Intelligence artificielle : c’est quoi « l’open source » (et « l’open weight », sa variante plus discrète) ?",
+     "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQcmpJbVpjNWI1b1ZTQlk1WEdMeDctYWw1WlF3XzNCMDZtSEFpMUZ1dEx1T2lseUpZbTZZamduWkhyYVNFMV8tMmVMbXJYOVFOSWlSZE44RXJSUEtiN3NXZU9lR19YTmF2V1VCRktZc3JzOS1CbzJpa1JtdjNUYzRtcVpNQVRiLWgzdTlXSncxU0hHYkVHVWtFeVZ4bkFnamVKaDNkaTN4TWdzanVIWjFTNTBpNU4zd1YzZjhFajRxaE9yYW9xbnZxNlZYZ3c1ZlduaS1NVkdDcFZwOEY1bTdYNElJQVpyUy1vZlJYbjhLMmZza053MGRVS3otbWRaWHpVSGZIUXNreGY0RmltbzFwNEVHTG1ULTZldHVR?oc=5",
+     "resume": "",
+     "date": "2027-01-02T12:00:05+01:00",
+     "source": "Ouest-France",
+     "image": null,
+     "reprises": 2,
+     "score": 9.53
+    },
+    {
+     "titre": "«Cyberapocalypse», IA hors de contrôle, OpenAI en Bourse… Les dossiers chauds de la tech à suivre en 2027",
+     "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNb1NfcG1iLXRlX2VlcWJSY01HQkRJdlo3N3ExUEtkeFpZUHhfVGRWWFRlOVAzcmpoY25EaTJ0WFo2eGExeElQTURkbkpPWS1tNUFLLUFqMTZWZGFVOFZrT0NBY3BUZUhvTGdDOTMxclpUbUlwN0FOTEJhWG9xcTVmUVVzRmNjX0JQdGg1M1ZndUNseHZBbXNneFpYNXB3cEhtelQ2SEpEellwcDlCV1hzbnAxZmJZaUVaU1RMbk1yczBMTi10SEdpbWp1VmtLRFZxZGhkRzZkQ05MR3lzSHBjbUFJQkhhQQ?oc=5",
+     "resume": "",
+     "date": "2027-01-02T10:00:06+01:00",
+     "source": "Le Figaro",
+     "image": null,
+     "reprises": 1,
+     "score": 3.27
     },
     {
      "titre": "Que l'IA soit \"orientée vers le bien\": la Chine a présenté un projet de réglementation face aux \"risques extrêmes\" de l'intelligence artificielle",
@@ -334,18 +354,8 @@
      "date": "2027-01-02T11:48:15+01:00",
      "source": "BFM",
      "image": null,
-     "reprises": 3,
-     "score": 5.24
-    },
-    {
-     "titre": "Tous âgés de 70 ans, ils passent une IRM cérébrale : une intelligence artificielle met en lumière des différences liées à leur état de santé",
-     "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYU92RUFfbDFqNDVMYUNPaUcwN3F6MUo4Z2xLV0VMMm9kUmg0QS1USlJiUnJ6cnZKdFRvX2hPTEROam02MmhHX3l4dGNNdGRkdURaSmpveGpvYm41TVo5WlFpU3I5YmIxamlNY3RKQ2NaS0VucDB5MkNhWld1VkZCdE12Tl9KbWFNMi1NTmVCS3BtZzl5VThfQklqYzV2elljc20xcVlfaXBUS3MyRGhJUEpubU04M1loTXpEeHRfTUVtZEtGU3NSeGpWQ1lkeWlKVkxMekFscWoxaWhSX0JtZ016Yl9lLWxIVkpwYVh2S1BrVEdSbU5IbWRYSFhyUEtUVjNtMnRlYjNGREk?oc=5",
-     "resume": "",
-     "date": "2027-01-01T16:08:00+01:00",
-     "source": "Futura, le média qui explore le monde",
-     "image": null,
      "reprises": 2,
-     "score": 4.06
+     "score": 3.2
     },
     {
      "titre": "La cathédrale d'Amiens reconstituée grâce à l'intelligence artificielle : \"c'est un outil formidable pour faire apprendre des choses aux gens\"",
@@ -355,17 +365,7 @@
      "source": "France 3 Régions",
      "image": null,
      "reprises": 2,
-     "score": 3.52
-    },
-    {
-     "titre": "Comment l'Intelligence Artificielle apprend de nos données ?",
-     "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHl2R3FyYWNsdEE0d2Y4cXhtTHFJMHpyNHp0YjZuWTZ6SV9sT0kwa29JVHhjQlJxeUdTbk1YN0RNb3RaXzJRWFY3SlZQVVhCV0pzLUNmb2R3YWtyY2V2enpobHB5N3pZYzU4U1RiYndHbWhFQzA0R1FyenE0dFNGaXBONDlFdGNtcHc2bW5JNnQ1OERPd2lpRXRpazg0VEtDUGVpR3dCMFlibWo5UzRPM0dseWd1WkhuN0VaVw?oc=5",
-     "resume": "",
-     "date": "2027-01-02T06:39:00+01:00",
-     "source": "ici.fr",
-     "image": null,
-     "reprises": 2,
-     "score": 3.48
+     "score": 3.09
     }
    ],
    "a_traduire": [
@@ -377,7 +377,7 @@
      "source": "TradingView",
      "image": null,
      "reprises": 1,
-     "score": 1.32
+     "score": 1.29
     },
     {
      "titre": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
@@ -387,7 +387,7 @@
      "source": "theverge.com",
      "image": null,
      "reprises": 1,
-     "score": 1.29
+     "score": 1.26
     },
     {
      "titre": "Anthropic Is Up 74% Since Its IPO While Amazon Has Barely Moved. Is Amazon’s “15% of Anthropic” Being Ignored?",
@@ -397,7 +397,7 @@
      "source": "TIKR.com",
      "image": null,
      "reprises": 1,
-     "score": 1.08
+     "score": 1.0
     },
     {
      "titre": "“People are Declauding”: TeraWulf Has $19 Billion Riding on Anthropic After Anthropic’s 6% Drop",
@@ -407,7 +407,7 @@
      "source": "TIKR.com",
      "image": null,
      "reprises": 1,
-     "score": 1.03
+     "score": 0.96
     }
    ]
   },
@@ -424,30 +424,19 @@
      "source": "LCP-Assemblée nationale",
      "image": null,
      "reprises": 50,
-     "score": 109.77,
+     "score": 103.08,
      "libertes": true
     },
     {
-     "titre": "Exproprié, indemnité trop faible confirmée en appel : se pourvoir en cassation et faire recalculer la somme, jusqu'à la CEDH",
-     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeDl5MmgzRjNfeXc5NjhtOW5CV1lxazJDLTBydWV4VGxZUzBac2s0d2FSaHg4X3RaS2F6cVkzb3RUbUJoS1dlU0dUbHdZVHVxTGJJWG1qS0h3eFl5S3JaSU9KY2pEU2tDZlJOOUNFb0NrdVB5NlVpUlVod0lhM3FZS2RqZXV1YXNLbm5nNnVISjRiTk1NM0ljWFkydFpLMVpmXzc1b1UxVkJESEhQOVNWOF9PR2Nabmc?oc=5",
+     "titre": "Saisie immobilière confirmée en appel : contester la vente forcée de votre maison en cassation, jusqu'à la CEDH",
+     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUUVOYnQ5Mk9jU0diVHR2eENHQ2owczBKbmtEMUtYX3lZeG5UTTdmZDVsOU1GWW8tVWJTOGNvZEJ1YlRSZXNxNWtTV2Jwc0UyX0daLUx0MEdweU5iVWcwMEVpQ2FyMWVKdmJsM0hJUWw3RUN0eDBwT3FjXzdBWW9xRDlhUWZJRUNzeWRDZGhsX0JySXA2MXV1ampCa0t5dmJLUHFDVlZSSVRqM2RVU29yVDNqbEtDb3M?oc=5",
      "resume": "",
-     "date": "2026-12-31T11:02:00+01:00",
+     "date": "2027-01-01T14:03:00+01:00",
      "source": "Hassan KOHEN",
      "image": null,
      "reprises": 1,
-     "score": 8.09,
+     "score": 10.17,
      "libertes": true
-    },
-    {
-     "titre": "Le Conseil d’État confirme l’annulation des municipales de mars 2026 à Villedieu-les-Poêles : les électeurs retourneront aux urnes",
-     "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxORnZaZ1dadG9obGRmYWpWTU04TU9oVXA5RDFDQThFTlJXUl9UYTdKeDYtTXpIMjF1dVlnY0R0RDlTb1BDRU9HR3dheU00MW9FaXJuamlHNk1qSksyREpXU1pkU3ZyNlhyYk5MNXNpQWJKaUUtTEpOVGIxTHhKckRoeGQtaV84dzFiZmZfamRaVVk0MC0tamNSVGpHcHJqbm1jbVA1SGF5TTN2U0pmUTdZeHQ3N1UwX2NLVk1vWUlKaksyeTdDZW5NXzhRalhma2VvSm9PeVUtMkkxSXF2Vi1ZdjQzUi0zMlpNR0M0VkJEUmZ2RHJVWHdSVXRmV0tNY3I4NmkybjlWeE9EbF85WmNyT1ZCOW1ubmI3Mm1KN3UyOHA0QzZDNmpIVWpVX1d6S1JUWU9ETldUbHE?oc=5",
-     "resume": "",
-     "date": "2026-12-31T18:19:34+01:00",
-     "source": "Ouest-France",
-     "image": null,
-     "reprises": 2,
-     "score": 3.08,
-     "libertes": false
     },
     {
      "titre": "Fenêtre du voisin à moins de 1,90 m : ce rappel de la Cour de cassation qui protège votre propriété malgré votre silence",
@@ -457,7 +446,18 @@
      "source": "Bourse Inside",
      "image": null,
      "reprises": 2,
-     "score": 3.0,
+     "score": 3.09,
+     "libertes": false
+    },
+    {
+     "titre": "Le Conseil d’État confirme l’annulation des municipales de mars 2026 à Villedieu-les-Poêles : les électeurs retourneront aux urnes",
+     "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxORnZaZ1dadG9obGRmYWpWTU04TU9oVXA5RDFDQThFTlJXUl9UYTdKeDYtTXpIMjF1dVlnY0R0RDlTb1BDRU9HR3dheU00MW9FaXJuamlHNk1qSksyREpXU1pkU3ZyNlhyYk5MNXNpQWJKaUUtTEpOVGIxTHhKckRoeGQtaV84dzFiZmZfamRaVVk0MC0tamNSVGpHcHJqbm1jbVA1SGF5TTN2U0pmUTdZeHQ3N1UwX2NLVk1vWUlKaksyeTdDZW5NXzhRalhma2VvSm9PeVUtMkkxSXF2Vi1ZdjQzUi0zMlpNR0M0VkJEUmZ2RHJVWHdSVXRmV0tNY3I4NmkybjlWeE9EbF85WmNyT1ZCOW1ubmI3Mm1KN3UyOHA0QzZDNmpIVWpVX1d6S1JUWU9ETldUbHE?oc=5",
+     "resume": "",
+     "date": "2026-12-31T18:19:34+01:00",
+     "source": "Ouest-France",
+     "image": null,
+     "reprises": 2,
+     "score": 3.01,
      "libertes": false
     },
     {
@@ -468,7 +468,7 @@
      "source": "Le HuffPost",
      "image": null,
      "reprises": 2,
-     "score": 2.75,
+     "score": 2.9,
      "libertes": true
     },
     {
@@ -479,7 +479,7 @@
      "source": "Pasquale Pillitteri",
      "image": null,
      "reprises": 1,
-     "score": 1.57,
+     "score": 1.56,
      "libertes": false
     }
    ],
