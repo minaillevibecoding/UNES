@@ -1,0 +1,489 @@
+{
+ "date": "2027-01-02",
+ "genere": "2027-01-02T12:44+01:00",
+ "journaux": [
+  {
+   "id": "figaro",
+   "nom": "Le Figaro",
+   "couleur": "#163860",
+   "une": {
+    "fichier": "unes/figaro.jpg",
+    "date": "2027-01-02",
+    "source": "https://static.milibris.com/thumbnail/issue/450c6981-f5de-43eb-8cb3-92d5f7ec98b0/front/catalog-cover-large.jpeg"
+   },
+   "articles": [
+    {
+     "titre": "Tentatives d’assassinat de Trump, attentats en Europe… Ce que révèle le renseignement américain pour justifier l’offensive contre l’Iran",
+     "lien": "https://www.lefigaro.fr/international/tentatives-d-assassinat-de-trump-attentats-en-europe-ce-que-revelent-les-rapports-americains-pour-justifier-l-offensive-contre-l-iran-20270102",
+     "resume": "DÉCRYPTAGE - Pour le président américain, ces rapports déclassifiés sur l’«appareil terroriste» et les «complots meurtriers» de Téhéran doivent prouver que les nouveaux bombardements massifs de vendredi soir étaient un «devoir absolu».",
+     "date": "2027-01-02T12:42:16+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/2850x1604_crop/2027/01/02/5dc8d6b800618df5ae6050e076008ca7ef43aef5b73969ead9943eb3af589c07.jpg"
+    },
+    {
+     "titre": "David Khalfa : «Après les nouvelles frappes en Iran, il y a un risque réel d’escalade horizontale et d’extension géographique du conflit»",
+     "lien": "https://www.lefigaro.fr/international/david-khalfa-apres-les-nouvelles-frappes-en-iran-il-y-a-un-risque-reel-d-escalade-horizontale-et-d-extension-geographique-du-conflit-20270102",
+     "resume": "ENTRETIEN - Le chercheur analyse les conséquences de cette nouvelle campagne militaire «intensive, massive et multidimensionnelle» lancée par les États-Unis et Israël.",
+     "date": "2027-01-02T03:42:56+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2027/01/02/4aec6467595eb8e71f086b2376d80afff25aba76e054a174e78044a923f4f0fd.jpg"
+    },
+    {
+     "titre": "Guerre au Moyen-Orient : Air France suspend ses vols vers plusieurs pays",
+     "lien": "https://www.lefigaro.fr/societes/guerre-au-moyen-orient-air-france-suspend-ses-vols-vers-plusieurs-pays-20270102",
+     "resume": "Dubaï, Tel-Aviv, Beyrouth, Riyad… Les nouvelles frappes américano-israéliennes sur l’Iran provoquent des perturbations du trafic aérien, plusieurs compagnies ayant annulé leurs vols dans la région samedi.",
+     "date": "2027-01-02T11:34:02+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2027/01/02/0ab0a6b1b43e960aa73c5b23c7ebf383aea38cb15df06ba3ab21ecf10e4f8d6f.JPG"
+    },
+    {
+     "titre": "Qui était Saïd Jalili, ancien négociateur du nucléaire iranien, tué dans les frappes américano-israéliennes ?",
+     "lien": "https://www.lefigaro.fr/international/qui-etait-said-jalili-ancien-negociateur-du-nucleaire-iranien-tue-dans-les-frappes-americano-israeliennes-20270102",
+     "resume": "Figure de l’aile ultraconservatrice du régime iranien, cet homme de 61 ans représentait le guide suprême Mojtaba Khamenei au sein de la plus haute instance sécuritaire du pays.",
+     "date": "2027-01-02T08:42:18+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2027/01/02/5592ca8741af93079b6f632352fa84a3f3b7106b5fe8f5afdbd983ded31e9ece.JPG"
+    },
+    {
+     "titre": "EN DIRECT - Guerre au Moyen-Orient : Israël dit mener des frappes «de grande ampleur» sur le site d’enrichissement d’uranium de Natanz en Iran",
+     "lien": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
+     "resume": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le Qatar et l’Arabie saoudite.",
+     "date": "2027-01-02T12:38:02+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x1982_crop/2027/01/02/e495a66e8e77dda0e48bcab8557e006330d94fddb9d74e19ecc3832c1e0b0b1f.jpg"
+    },
+    {
+     "titre": "En Israël, Gadi Eisenkot un général aux commandes contre l’Iran",
+     "lien": "https://www.lefigaro.fr/international/en-israel-gadi-eisenkot-un-general-aux-commandes-contre-l-iran-20270102",
+     "resume": "L’État hébreu a attaqué pour la troisième fois le régime des mollahs, sous la direction cette fois-ci du nouveau premier ministre et ex-chef d’état-major de Tsahal, au pouvoir depuis moins d’un mois.",
+     "date": "2027-01-02T12:33:35+01:00",
+     "source": "",
+     "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2027/01/02/cbbee67c499e99afc77db9938f67582c6c43cf06226ebba9a650e433d8ec9640.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+  },
+  {
+   "id": "monde",
+   "nom": "Le Monde",
+   "couleur": "#111111",
+   "une": null,
+   "articles": [
+    {
+     "titre": "EN DIRECT, Iran : Israël mène des bombardements « de grande ampleur » sur le site d’enrichissement d’uranium de Natanz ; trois membres des gardiens de la révolution iraniens ont été tués",
+     "lien": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-israel-confirme-avoir-vise-le-guide-supreme-mojtaba-khamenei-et-cherche-a-savoir-s-il-est-mort-le-conflit-s-etend-dans-toute-la-region-apres-les-bombardements-israelo-americains_6827344_3210.html",
+     "resume": "Les Etats-Unis de Donald Trump et Israël ont lancé, dans la nuit, une série de bombardements contre l’Iran, près d’un an après le début de la guerre au Moyen-Orient. Téhéran a riposté par des tirs de missiles et de drones sur les pays de la région. Suivez…",
+     "date": "2027-01-02T10:20:04+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2027/01/02/673/0/1053/526/644/322/60/0/272200b_ftp-1-pewv9pgppzkr-2027-01-02t005419z-324194596-rc20kpaffc3z-rtrmadp-3-iran-crisis-usa-israel.JPG"
+    },
+    {
+     "titre": "EN DIRECT, tempête Eric : 13 départements restent en vigilance orange ; 350 000 foyers encore privés d’électricité",
+     "lien": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-recenses-550-000-foyers-prives-d-electricite-en-france_6827295_3244.html",
+     "resume": "Cinq blessés, routes et courant coupés, trains annulés ou retardés… La France a commencé l’année 2027 chahutée par la tempête Eric.",
+     "date": "2027-01-02T08:12:02+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2027/01/01/439/0/5264/2632/644/322/60/0/d284a3e_ftp-1-3n5mehmu8y4c-afp-e3t48y7.jpg"
+    },
+    {
+     "titre": "Présidentielle : les sondages prennent-ils trop de place dans la campagne ?",
+     "lien": "https://www.lemonde.fr/videos/video/2027/01/02/presidentielle-les-sondages-prennent-ils-trop-de-place-dans-la-campagne_6827464_1669088.html",
+     "resume": "Et si les sondages biaisaient une élection ? A quatre mois de l’élection présidentielle, les intentions de vote scandent chaque jour la campagne politique et médiatique. Dans ce cinquième épisode du podcast vidéo « L’Heure de la présidentielle », Julie…",
+     "date": "2027-01-02T08:00:15+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/17/8/0/1920/960/644/322/60/0/ed9f929_upload-1-09h1ujeqou6j-sirius0.jpg"
+    },
+    {
+     "titre": "A Salindres, l’usine chimique Solvay, fermée en 2025, continue de polluer massivement les eaux aux PFAS",
+     "lien": "https://www.lemonde.fr/planete/article/2027/01/02/a-salindres-l-usine-chimique-solvay-fermee-en-2025-continue-de-polluer-massivement-les-eaux-aux-pfas_6827446_3244.html",
+     "resume": "Le géant de la chimie renâcle, pour des raisons de coût, à appliquer les mesures prescrites par l’Etat visant à mettre fin à ses rejets illégaux sur son site du Gard. Selon les informations du « Monde », des enquêtes ont été ouvertes par la justice.",
+     "date": "2027-01-02T06:00:05+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/22/309/0/4500/2250/644/322/60/0/b2232e8_upload-1-ksht3pmhh4oo-afp-20240418-34pp6cb-v1-highres-franceenvironmentindustrypollutionwaterhealth.jpg"
+    },
+    {
+     "titre": "Le Ghana, un « pays tiers » très arrangeant pour la politique d’expulsion massive de l’administration Trump",
+     "lien": "https://www.lemonde.fr/international/article/2027/01/02/le-ghana-un-pays-tiers-tres-arrangeant-pour-la-politique-d-expulsion-massive-de-l-administration-trump_6827448_3210.html",
+     "resume": "« Afrique, les expulsés de Trump » (3/4). Depuis la mi-2026, une fois par mois en moyenne, un vol atterrit à l’aéroport international d’Accra, avec à son bord des ressortissants étrangers envoyés par Washington. Malgré la mobilisation de la société civile…",
+     "date": "2027-01-02T06:00:14+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/12/30/531/0/6378/3189/644/322/60/0/a74a0e6_upload-1-kmtqeg0sdajq-ice-mondeafrique-image3.jpg"
+    },
+    {
+     "titre": "Nouriel Roubini, économiste : « Que penserait Marx de l’IA ? Deux de ses célèbres idées nous offrent des indices »",
+     "lien": "https://www.lemonde.fr/idees/article/2027/01/02/nouriel-roubini-economiste-que-penserait-marx-de-l-ia-deux-de-ses-celebres-idees-nous-offrent-des-indices_6827454_3232.html",
+     "resume": "Dans une tribune au « Monde », l’Américain connu pour avoir prédit la grande crise de 2008, explique que, pour échapper à la menace d’un effondrement dû à un chômage technologique massif, une distribution à tous les citoyens d’une part de la richesse créée…",
+     "date": "2027-01-02T06:25:09+01:00",
+     "source": "",
+     "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/373b59e_upload-1-poskrjrwnpsg-frame-819.jpg"
+    }
+   ],
+   "flux_utilise": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+   "id": "croix",
+   "nom": "La Croix",
+   "couleur": "#c8102e",
+   "une": {
+    "fichier": "unes/croix.jpg",
+    "date": "2027-01-02",
+    "source": "https://img.kiosko.net/2027/01/02/fr/lacroix.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "DIRECT. Frappes au Moyen-Orient : les États-Unis accusent l’Iran de projets meurtriers, Téhéran dément",
+     "lien": "https://www.la-croix.com/international/guerre-au-moyen-orient-nouvelle-attaque-massive-des-etats-unis-et-israel-contre-l-iran-teheran-riposte-20270102",
+     "resume": "Les États-Unis et Israël ont lancé une nouvelle série de bombardements contre l’Iran, accusant le pays de préparer des assassinats de responsables américains et des attaques chimiques. Les Gardiens de la révolution ont rejeté ces accusations. Retrouvez…",
+     "date": "2027-01-02T12:24:24+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2027/01/02/2626431-des-immeubles-endommages-a-la-suite-des-frappes-mi.jpg"
+    },
+    {
+     "titre": "Frappes en Iran : qu’est-ce que la MOAB, « mère de toutes les bombes », utilisée par les États-Unis ?",
+     "lien": "https://www.la-croix.com/international/frappes-en-iran-qu-est-ce-que-la-moab-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis-20270102",
+     "resume": "Larguée samedi 2 janvier sur l’île de Farsi dans le golfe Persique, la MOAB (« mère de toutes les bombes ») n’avait été utilisée qu’une seule fois depuis sa création.",
+     "date": "2027-01-02T12:19:06+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2027/01/02/2626461-les-etats-unis-ont-largue-la-bombe-conventionnelle.jpg"
+    },
+    {
+     "titre": "« Ça aide à freiner mes crises » : des cours de musique pour les patients en psychiatrie",
+     "lien": "https://www.la-croix.com/sante/ca-aide-a-freiner-mes-crises-des-cours-de-musique-pour-les-patients-en-psychiatrie-20270102",
+     "resume": "Depuis trois mois, l’hôpital de Clermont-Ferrand prescrit à ses patients des concerts sur ordonnance, grâce à un partenariat avec l’Orchestre national Auvergne-Rhône-Alpes. Une étape de plus pour les deux institutions qui intègrent déjà la musique au…",
+     "date": "2027-01-02T11:20:38+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2027/01/02/2624695-tous-les-mardis-la-salle-a-manger-de-l-unite-psych.jpg"
+    },
+    {
+     "titre": "Avant la sortie de « Tabloïd », de Danny Boyle, 5 films et séries sur les magnats des médias",
+     "lien": "https://www.la-croix.com/culture/avant-la-sortie-de-tabloid-de-danny-boyle-5-films-et-series-sur-les-magnats-des-medias-20270102",
+     "resume": "En salles le 6 janvier 2027, Tabloïd, de Danny Boyle, retrace le rachat du Sun par Rupert Murdoch et la façon dont il a profondément modifié le visage de la presse outre-manche. À cette occasion, retour sur ces fictions qui mettent en scène des tycoons des…",
+     "date": "2027-01-02T10:37:42+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2027/01/01/2624889-jack-o-connell-interprete-larry-lamb-le-redacteur-.jpg"
+    },
+    {
+     "titre": "Tempête Éric : fin de la vigilance rouge, 350 000 foyers encore privés d’électricité",
+     "lien": "https://www.la-croix.com/tempete-eric-fin-de-vigilance-rouge-en-gironde-et-dans-les-landes-13-departements-en-orange-20270102",
+     "resume": "Après le passage de la tempête Éric sur la France, la vigilance rouge a été levée samedi 2 janvier matin dans les Landes et en Gironde. Mais 13 départements restent en orange et 350 000 foyers demeurent privés d’électricité.",
+     "date": "2027-01-02T10:05:41+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2027/01/02/2626370-un-habitant-marche-dans-une-rue-inondee-a-paillet-.jpg"
+    },
+    {
+     "titre": "Cuba, fil rouge entre le Vatican et les États-Unis",
+     "lien": "https://www.la-croix.com/religion/cuba-fil-rouge-entre-le-vatican-et-les-etats-unis-20270101",
+     "resume": "Nicolas Senèze, notre ancien correspondant à Rome, revient sur certaines réactions américaines après l’appel de Léon XIV au « respect de la souveraineté » et à « éviter toute forme de violence » après les frappes américaines sur Cuba. Chaque samedi, La Croix…",
+     "date": "2027-01-02T09:00:12+01:00",
+     "source": "",
+     "image": "https://i.la-croix.com/x/2026/12/04/2605493-nicolas-seneze-journaliste-a-la-croix-et-ancien-co.jpeg"
+    }
+   ],
+   "flux_utilise": "https://www.la-croix.com/feeds/rss/site.xml"
+  },
+  {
+   "id": "equipe",
+   "nom": "L'Équipe",
+   "couleur": "#e2001a",
+   "une": {
+    "fichier": "unes/equipe.jpg",
+    "date": "2027-01-02",
+    "source": "https://img.kiosko.net/2027/01/02/fr/l_equip.750.jpg"
+   },
+   "articles": [
+    {
+     "titre": "Simeone préfère ne pas se renforcer que mal se renforcer",
+     "lien": "https://www.lequipe.fr/Football/Video/Transferts-atletico-simeone-prefere-ne-pas-se-renforcer-que-mal-se-renforcer/20248538#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2027-01-02T12:17:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Le manager général raconte le départ de Green",
+     "lien": "https://www.lequipe.fr/Basket/Video/Nba-warriors-le-directeur-general-raconte-le-depart-de-green/20248536#at_medium=RSS_feeds",
+     "resume": "",
+     "date": "2027-01-02T12:09:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png"
+    },
+    {
+     "titre": "Un titre et un trophée de MVP pour Wembanyama, un panier à trois points pour Gobert... Nos voeux de 2027 pour les Français de NBA",
+     "lien": "https://www.lequipe.fr/Basket/Actualites/Un-titre-et-un-trophee-de-mvp-pour-wembanyama-un-panier-a-trois-points-pour-gobert-nos-voeux-de-2027-pour-les-francais-de-nba/1754259#at_medium=RSS_feeds",
+     "resume": "L'année 2027 en NBA pourrait porter le sceau d'un seul Français : Victor Wembanyama, favori pour le trophée de MVP, pourrait-il de surcroît rafler sa première bague ? Rudy Gobert va-t-il, enfin, marquer à trois points ? La jeune garde française va-t-elle…",
+     "date": "2027-01-02T12:00:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/wembanyama-gobert-raynaud-sarr-et-risacher-parmi-les-francais-de-la-nba-p-thomas-m-j-rebilas-s-marshall-e-szczepanski-t-taormina-presse-sport/1500000002694093/0:0,1499:999-828-552-75/28c5e.jpg"
+    },
+    {
+     "titre": "Florian Sotoca, le phénix de Lens : « Je savais que l'histoire n'était pas finie »",
+     "lien": "https://www.lequipe.fr/Football/Article/De-nouveau-au-premier-plan-florian-sotoca-le-phenix-de-lens-je-savais-que-l-histoire-n-etait-pas-finie/1752807#at_medium=RSS_feeds",
+     "resume": "De nouveau en forme et sur le devant de la scène à 36 ans, l'emblème lensois Florian Sotoca veut aider le Racing à renouer avec son essence.",
+     "date": "2027-01-02T11:59:00+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/florian-sotoca-a-dispute-15-matches-cette-saison-avec-lens-j-b-autissier-l-equipe/1500000002694103/0:0,997:665-828-552-75/6c8d3.jpg"
+    },
+    {
+     "titre": "La Suédoise Linn Svahn remporte la mass start des Rousses comptant pour le Tour de ski",
+     "lien": "https://www.lequipe.fr/Ski-de-fond/Actualites/La-suedoise-linn-svahn-remporte-la-mass-start-des-rousses-comptant-pour-le-tour-de-ski/1754256#at_medium=RSS_feeds",
+     "resume": "Longtemps en embuscade, la Suédoise Linn Svahn a remporté ce samedi, au sprint, la mass start classique des Rousses comptant pour le Tour de ski. Elle a devancé sa compatriote Frida Karlsson et l'Allemande Victoria Carl.",
+     "date": "2027-01-02T11:54:32+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/la-suedoise-linn-svahn-ici-a-trondheim-en-norvege-en-decembre-s-est-imposee-aux-rousses-sur-la-mass-start-a-reau-l-equipe/1500000002694086/0:0,2000:1333-828-552-75/9e639.jpg"
+    },
+    {
+     "titre": "Serge Aurier : « Je n'ai aucun regret dans tout ce que j'ai fait »",
+     "lien": "https://www.lequipe.fr/Football/Actualites/Serge-aurier-je-n-ai-aucun-regret-dans-tout-ce-que-j-ai-fait/1754255#at_medium=RSS_feeds",
+     "resume": "Dans un entretien accordé au « Parisien/Aujourd'hui en France », Serge Aurier, désormais entraîneur adjoint des U15 du RC Lens, revient sur l'épisode Periscope en février 2016, où il avait notamment insulté Laurent Blanc, son entraîneur de l'époque au PSG.",
+     "date": "2027-01-02T11:43:28+01:00",
+     "source": "",
+     "image": "https://medias.lequipe.fr/img-photo-jpg/serge-aurier-lors-de-son-passage-a-tottenham-a-reau-l-equipe/1500000002694082/0:0,2000:1333-828-552-75/cbb2f.jpg"
+    }
+   ],
+   "flux_utilise": "https://dwh.lequipe.fr/api/edito/rss?path=/"
+  }
+ ],
+ "sections": [
+  {
+   "id": "monde",
+   "titre": "Actualité principale",
+   "sous_titre": "Les informations les plus importantes, partout dans le monde",
+   "items": [
+    {
+     "titre": "EN DIRECT, Iran : Israël mène des bombardements « de grande ampleur » sur le site d’enrichissement d’uranium de Natanz ; trois membres des gardiens de la révolution iraniens ont été tués",
+     "lien": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-israel-confirme-avoir-vise-le-guide-supreme-mojtaba-khamenei-et-cherche-a-savoir-s-il-est-mort-le-conflit-s-etend-dans-toute-la-region-apres-les-bombardements-israelo-americains_6827344_3210.html",
+     "resume": "Les Etats-Unis de Donald Trump et Israël ont lancé, dans la nuit, une série de bombardements contre l’Iran, près d’un an après le début de la guerre au Moyen-Orient. Téhéran a riposté par des tirs de missiles et de drones sur les pays de la région. Suivez…",
+     "date": "2027-01-02T10:20:04+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2027/01/02/673/0/1053/526/644/322/60/0/272200b_ftp-1-pewv9pgppzkr-2027-01-02t005419z-324194596-rc20kpaffc3z-rtrmadp-3-iran-crisis-usa-israel.JPG",
+     "reprises": 28,
+     "score": 117.91
+    },
+    {
+     "titre": "Frappes israélo-américaines sur l’Iran, l’incertitude règne à Téhéran",
+     "lien": "https://www.france24.com/fr/vid%C3%A9o/20270102-frappes-isra%C3%A9lo-am%C3%A9ricaines-sur-l-iran-l-incertitude-r%C3%A8gne-%C3%A0-t%C3%A9h%C3%A9ran",
+     "resume": "Les États-Unis et Israël ont mené une intense offensive contre l’Iran, visant des infrastructures militaires et des figures du régime. Un premier bilan fait état de huit morts, tandis que le sort du guide suprême reste incertain. Si la reprise des hostilités…",
+     "date": "2027-01-02T11:55:31+01:00",
+     "source": "france24.com",
+     "image": "https://s.france24.com/media/display/4df31cbe-0699-11f2-886f-dda51d11c6f2/w:1024/p:16x9/FR-20270102-100058-100500-CS.jpg",
+     "reprises": 2,
+     "score": 12.44
+    },
+    {
+     "titre": "🔴 En direct : 97 morts et 389 blessés en Iran selon le ministère de la Santé",
+     "lien": "https://www.france24.com/fr/moyen-orient/20270102-%F0%9F%94%B4-en-direct-etats-unis-israel-frappent-nouveau-iran-donald-trump-eisenkot-hezbollah",
+     "resume": "Les frappes menées tôt samedi par Israël et les États-Unis sur l'Iran ont fait 97 morts et 389 blessés, selon le ministère iranien de la Santé. Les Gardiens de la révolution iraniens ont démenti fomenter des projets d'assassinat ou de fabrication d'armes…",
+     "date": "2027-01-02T12:37:54+01:00",
+     "source": "france24.com",
+     "image": null,
+     "reprises": 3,
+     "score": 8.5
+    },
+    {
+     "titre": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+     "lien": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html",
+     "resume": "Plusieurs médias américains ont rapporté mercredi que le président américain, Donald Trump, envisagerait de lancer une nouvelle série de frappes sur l’Iran.",
+     "date": "2027-01-01T21:33:00+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2027/01/01/171/0/6806/3403/644/322/60/0/1ebaa2b_ftp-1-ppsrqxvjnse4-8ab666035703497eb587195ec1c2e973-0-f08141e65d22490baba5de8d63fb0384.jpg",
+     "reprises": 3,
+     "score": 5.39
+    },
+    {
+     "titre": "Les Etats-Unis et Israël lancent une nouvelle série de bombardements contre l’Iran",
+     "lien": "https://www.lemonde.fr/international/article/2027/01/02/les-etats-unis-et-israel-lancent-une-nouvelle-serie-de-bombardements-contre-l-iran_6827459_3210.html",
+     "resume": "Donald Trump a revendiqué dans un communiqué, vendredi, « une attaque combinant des missiles, des frappes aériennes et des drones, d’une ampleur rarement vue dans l’histoire militaire moderne ». Téhéran a répliqué avec des tirs visant l’Etat hébreu, ainsi…",
+     "date": "2027-01-02T06:54:45+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2027/01/02/616/0/7395/3697/644/322/60/0/85593ce_ftp-1-wui0fvwhnwb2-338dc8b589554640a0ac24fdddde652b-1-8892cf7efba448729b3410250717be65.jpg",
+     "reprises": 2,
+     "score": 5.38
+    },
+    {
+     "titre": "EN DIRECT, guerre en Ukraine : la Russie a enfreint le deuxième cessez-le-feu près de 10 000 fois, selon Kiev",
+     "lien": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-la-russie-a-enfreint-le-deuxieme-cessez-le-feu-pres-de-10-000-fois-selon-l-kiev_6825724_3210.html",
+     "resume": "Deuxième pause de quarante-huit heures pour les fêtes de fin d’année, ce cessez-le-feu, entré en vigueur mercredi soir, se terminait à 22 h 01 vendredi (heure de Paris). Il doit être suivi d’une troisième trêve, du 6 au 8 janvier, pour le Noël orthodoxe.",
+     "date": "2027-01-02T10:40:05+01:00",
+     "source": "lemonde.fr",
+     "image": "https://img.lemde.fr/2027/01/01/182/0/1280/640/644/322/60/0/db58690_ftp-1-rne0jdc2n33k-afp-e3rx9wg.jpg",
+     "reprises": 3,
+     "score": 5.33
+    }
+   ],
+   "a_traduire": []
+  },
+  {
+   "id": "ia",
+   "titre": "Intelligence artificielle",
+   "sous_titre": "Modèles, entreprises, régulation, recherche",
+   "items": [
+    {
+     "titre": "Claude a transmis pendant deux ans et demi des titres de conversations à un prestataire antifraude",
+     "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYlRkMzBCUlpsMi1YYk9pRW9fQU8xQTNTTzh5Z2ZSMkhoTmljVkQ5VjBvbFJvOWlZMnlWS200RTRuQUpDcW9Gb2Z6cFIwaG1WQWFqQkpBNUZUWjdvOVNhTWFzWEdHQVZkM0ZaOHRpa0hkX0xHRll2SEV5Vm9EajBuR0RKRThuUFUwMjlBWUZRMjAtSjF3Rm9TVVhEaXJiV3lSdUJHV25Yek9tTFlXTzV4VUVubEUyVWw3SkFwWFkyXzA2NVhiY3F3RG5oY2g?oc=5",
+     "resume": "",
+     "date": "2027-01-02T11:43:09+01:00",
+     "source": "ActuIA",
+     "image": null,
+     "reprises": 9,
+     "score": 15.11
+    },
+    {
+     "titre": "Que l'IA soit \"orientée vers le bien\": la Chine a présenté un projet de réglementation face aux \"risques extrêmes\" de l'intelligence artificielle",
+     "lien": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQZm5UdW1DUlIwV09oWFdWaktvY2VHeDVvM1VUdVZGMGdtXzZfVDF3Y1Z0QnpONl9iN053RnFuYUVDSzhSOFhBN0JRNFduQ2JnNWRoOFRHN3BSQzBUcGtRdkFkX0hTdHg0SnpOSnlWTER5VXF6a05Nb0RFZjVlbnRmSExPdTRjcTBHa0RqOEZMeGNCbldsbFhPUlFxeUVHM0x3akt2alUwOFZWWGdNSjhLb2JEWXNWQV9Pc282MUZMRS1CRDFrRmNEb1h4Ymp2THFqd0lEWnB3dVp0dlZVTURaYnhWVldya3pGR29qbjM5VGhHT2dJcjdsOXFINmx2dUFYZW05MmtXb3FiUWhRZXNsMUhJbWdsYnNxN1ZobHFnUElyY1hPc2d0QVhQSUQ5ZVk?oc=5",
+     "resume": "",
+     "date": "2027-01-02T11:48:15+01:00",
+     "source": "BFM",
+     "image": null,
+     "reprises": 3,
+     "score": 5.24
+    },
+    {
+     "titre": "Tous âgés de 70 ans, ils passent une IRM cérébrale : une intelligence artificielle met en lumière des différences liées à leur état de santé",
+     "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYU92RUFfbDFqNDVMYUNPaUcwN3F6MUo4Z2xLV0VMMm9kUmg0QS1USlJiUnJ6cnZKdFRvX2hPTEROam02MmhHX3l4dGNNdGRkdURaSmpveGpvYm41TVo5WlFpU3I5YmIxamlNY3RKQ2NaS0VucDB5MkNhWld1VkZCdE12Tl9KbWFNMi1NTmVCS3BtZzl5VThfQklqYzV2elljc20xcVlfaXBUS3MyRGhJUEpubU04M1loTXpEeHRfTUVtZEtGU3NSeGpWQ1lkeWlKVkxMekFscWoxaWhSX0JtZ016Yl9lLWxIVkpwYVh2S1BrVEdSbU5IbWRYSFhyUEtUVjNtMnRlYjNGREk?oc=5",
+     "resume": "",
+     "date": "2027-01-01T16:08:00+01:00",
+     "source": "Futura, le média qui explore le monde",
+     "image": null,
+     "reprises": 2,
+     "score": 4.06
+    },
+    {
+     "titre": "La cathédrale d'Amiens reconstituée grâce à l'intelligence artificielle : \"c'est un outil formidable pour faire apprendre des choses aux gens\"",
+     "lien": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOcDZIUUMtcFFvTUNWaTd3eGJnRm9sTFN3R0pOUFhDUmZiSEN3aFp4clZXTTJKcTQzZXlLY2J2ZjNlZkF0TlZDZV9PTk9OZGNTU19yOTZOQmVXUkFJa3ROcy1OMEYtb3ZVQVdpSEhuR0plazBJZGV3YXJiQ3F6ZU5FVEk5YldrTXhVYWJsWWN6QmFqVlVsRzdGaDJxcm56cnQtWVdiRUFkeFh4dHRoMUg5bWR5eUJUSVNwdkhLOWFlRGQwelBwb2VyajBhYm1vWF83RlBjNTVGOUxBNlQ2WUNvVzBrbXRObUp5RGpvOVE0ZjVXSnpCVGNfQlJUcnRGUk5IMlB2dmx6TDVoNWthbnRaUUJWUmZiWjBRVFQ5U3k2bERSc0c0Vmt6bURPNWozbXZZTUZLUWNfWHRQc0VxdnlV?oc=5",
+     "resume": "",
+     "date": "2027-01-02T09:00:02+01:00",
+     "source": "France 3 Régions",
+     "image": null,
+     "reprises": 2,
+     "score": 3.52
+    },
+    {
+     "titre": "Comment l'Intelligence Artificielle apprend de nos données ?",
+     "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMHl2R3FyYWNsdEE0d2Y4cXhtTHFJMHpyNHp0YjZuWTZ6SV9sT0kwa29JVHhjQlJxeUdTbk1YN0RNb3RaXzJRWFY3SlZQVVhCV0pzLUNmb2R3YWtyY2V2enpobHB5N3pZYzU4U1RiYndHbWhFQzA0R1FyenE0dFNGaXBONDlFdGNtcHc2bW5JNnQ1OERPd2lpRXRpazg0VEtDUGVpR3dCMFlibWo5UzRPM0dseWd1WkhuN0VaVw?oc=5",
+     "resume": "",
+     "date": "2027-01-02T06:39:00+01:00",
+     "source": "ici.fr",
+     "image": null,
+     "reprises": 2,
+     "score": 3.48
+    }
+   ],
+   "a_traduire": [
+    {
+     "titre": "EXCLUSIVE: OpenAI IPO in Late 2027? Top Analyst Sees $900 Billion Valuation for ChatGPT-Maker, Says Oracle, AMD Could Be Big Winners",
+     "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQanFtR3ZYTzBGXzhObUpqd2IyNGIzVGJucENhMEpCLW1fdHRRSkoyODlxdmdmcXdWOXJ6UWpFM05NaHY5R0YyY0ZBME9Yd2JObk5ybTdKTk5EWXctZDgxbFY1Z2ZkZE9ZWWFQV0FyQ2tBNGhlODJydzBWdlRXc0pkcUJiXzNxNTNncllfdVFfTXQ5N0hZMkJraVg5ajZhSXlRYU5DeEFDdkZyZThvNTVibmpxcHBlSGJ1bDNNTDFFVG9TUWFMRDZPa0JKMzl5S3NlS2hQdUFFeVdXMHZwZ3FYNFhGODZyamNGNkVtS0gzaFZnVkdfQjBhX1dyckstV3g5WE1UOVZQZWpseXB3Tk1qNjdfQQ?oc=5",
+     "resume": "",
+     "date": "2027-01-01T19:45:07+01:00",
+     "source": "TradingView",
+     "image": null,
+     "reprises": 1,
+     "score": 1.32
+    },
+    {
+     "titre": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+     "lien": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "resume": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have…",
+     "date": "2027-01-01T17:56:47+01:00",
+     "source": "theverge.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.29
+    },
+    {
+     "titre": "Anthropic Is Up 74% Since Its IPO While Amazon Has Barely Moved. Is Amazon’s “15% of Anthropic” Being Ignored?",
+     "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdXFkV3VESllTWVBmUWJUVGltWWNIUGpNM3VxSUtxM2xvUjlQVlhvYzhYZ2FGM1psQ2MxZzNoQm1JcndBMHM3c0daeVloOGpzaFc1dlhEYWFCcjdtRzZoUmQyTFhyNGNmME9aWTdYNXl5bUthdm9yNlVhSHpTSDFxdFUzRmZmSlQ1VVlNSWI3YUN6TG1zVzh5alFWT0pOMGhKYW1YOHpIVlJRMEVoMG50dmhyY3ZoeUgwa0E3aUhGUHNObU82S0FTWU1ZYTQ?oc=5",
+     "resume": "",
+     "date": "2027-01-02T04:11:15+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.08
+    },
+    {
+     "titre": "“People are Declauding”: TeraWulf Has $19 Billion Riding on Anthropic After Anthropic’s 6% Drop",
+     "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZUxOeXRuMF91dVFpQ3Rndm9WTm5meGVMRnRRSTZmWEZyUDV2dmh2NlF2ZVlvRC1iQUZiU0JLZ3pybm9ad1VISVBhY0F4Qk8wQzdtVkdJdlFSUGR6NWQxRG5MS2pBTDFzTFhWbDNRcDd2U2tFVGFBcWVpNTRaZlRpVDVvWGVrdjZfX3NMYjFjQjFTOHR4VjJpQkgtSDhKOHpjZnJVdFdFYzMwS2w2NU5DNDdDdm9MOF92clE?oc=5",
+     "resume": "",
+     "date": "2027-01-02T04:16:12+01:00",
+     "source": "TIKR.com",
+     "image": null,
+     "reprises": 1,
+     "score": 1.03
+    }
+   ]
+  },
+  {
+   "id": "droit",
+   "titre": "Actualité juridique",
+   "sous_titre": "Libertés fondamentales, grandes juridictions, culture juridique pour le CRFPA",
+   "items": [
+    {
+     "titre": "Budgets de l'Etat et de la Sécu: le Conseil constitutionnel valide l'essentiel des deux textes, la 'taxe lapin' censurée",
+     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGZScEVSN0prUWNIcnRudjRUcjVjcGp3eGgxWXlTbmxvZlhJZWdCdFBZZ0w4M1dwR21VejdYN05qZ2tBdVlWb3VBYUxpNS01TGlYd2Yya0s1WS1GT3lDQUNTazZYQjBQYTNYaTdQMWFLaVlFbTFOZXp5cnJDR0phb0cyRzA5M0FnYUNCTUpxQklrNzJzWmtaQlVzekJmSDh6S2JNdGRaYlExdEpKVXJwRFB3?oc=5",
+     "resume": "",
+     "date": "2026-12-30T20:01:12+01:00",
+     "source": "LCP-Assemblée nationale",
+     "image": null,
+     "reprises": 50,
+     "score": 109.77,
+     "libertes": true
+    },
+    {
+     "titre": "Exproprié, indemnité trop faible confirmée en appel : se pourvoir en cassation et faire recalculer la somme, jusqu'à la CEDH",
+     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeDl5MmgzRjNfeXc5NjhtOW5CV1lxazJDLTBydWV4VGxZUzBac2s0d2FSaHg4X3RaS2F6cVkzb3RUbUJoS1dlU0dUbHdZVHVxTGJJWG1qS0h3eFl5S3JaSU9KY2pEU2tDZlJOOUNFb0NrdVB5NlVpUlVod0lhM3FZS2RqZXV1YXNLbm5nNnVISjRiTk1NM0ljWFkydFpLMVpmXzc1b1UxVkJESEhQOVNWOF9PR2Nabmc?oc=5",
+     "resume": "",
+     "date": "2026-12-31T11:02:00+01:00",
+     "source": "Hassan KOHEN",
+     "image": null,
+     "reprises": 1,
+     "score": 8.09,
+     "libertes": true
+    },
+    {
+     "titre": "Le Conseil d’État confirme l’annulation des municipales de mars 2026 à Villedieu-les-Poêles : les électeurs retourneront aux urnes",
+     "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxORnZaZ1dadG9obGRmYWpWTU04TU9oVXA5RDFDQThFTlJXUl9UYTdKeDYtTXpIMjF1dVlnY0R0RDlTb1BDRU9HR3dheU00MW9FaXJuamlHNk1qSksyREpXU1pkU3ZyNlhyYk5MNXNpQWJKaUUtTEpOVGIxTHhKckRoeGQtaV84dzFiZmZfamRaVVk0MC0tamNSVGpHcHJqbm1jbVA1SGF5TTN2U0pmUTdZeHQ3N1UwX2NLVk1vWUlKaksyeTdDZW5NXzhRalhma2VvSm9PeVUtMkkxSXF2Vi1ZdjQzUi0zMlpNR0M0VkJEUmZ2RHJVWHdSVXRmV0tNY3I4NmkybjlWeE9EbF85WmNyT1ZCOW1ubmI3Mm1KN3UyOHA0QzZDNmpIVWpVX1d6S1JUWU9ETldUbHE?oc=5",
+     "resume": "",
+     "date": "2026-12-31T18:19:34+01:00",
+     "source": "Ouest-France",
+     "image": null,
+     "reprises": 2,
+     "score": 3.08,
+     "libertes": false
+    },
+    {
+     "titre": "Fenêtre du voisin à moins de 1,90 m : ce rappel de la Cour de cassation qui protège votre propriété malgré votre silence",
+     "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdHhBdm1DQkhHeXZaeHR4VFFaaVRnX1JnN0dvVTMyZ3YwVWE2REJfQnZhMzVsX09ZdXRXLWlUU2V5cGhZTWp0bmZGSlplaFQ1UHpjNmh2LW9qM3J6SEIzNmlQZ09UNGN4alJBQ2pzN3BGMzVkaHZSQktLTEVxdlBRQ0phTWZjOHp4U1piemJPa19DY0lvT1BBZ21aUXUySWlHTGFET2tvUXNMeGJtSmg5bl9EV05kblRjWUF1UXN5bmxLOUlqWk9VaDZSLVJzTG5hZ1BXRFRpRUtlai1MTnNTZHBuc2JWUQ?oc=5",
+     "resume": "",
+     "date": "2026-12-31T21:06:40+01:00",
+     "source": "Bourse Inside",
+     "image": null,
+     "reprises": 2,
+     "score": 3.0,
+     "libertes": false
+    },
+    {
+     "titre": "Gaël Perdriau, l’ex-maire de Saint-Étienne accusé de chantage à la sextape, remis en liberté",
+     "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObGxUV3JJU1RaM2pmVnlDcHlpZFBIdDN6MHNyZGJFa1pXSFRkNW1SYnJuV0Z4YUhfcmRXd3VFRldDOHo4RzRuZ0RadjA2ZkprQm1HNlU5Mkc4QmNfcDd6eFFjQXFzX0RSd1RodTIxV1QwMi0yY1hubkRGNGpCcG5TNWxGZ0RsTVZ4T2VFeWdNaDRCNVJFLUNWeVlTMXhsNHlkZjhrTS1EUWVDaF95cG5iWDExT1o0dkUxZzZPZGVsZFh3bm4zekVaWjdOSDFGbHhPc3o3RWRwNXJmbi1BdGd0ZlNxQUE?oc=5",
+     "resume": "",
+     "date": "2026-12-30T21:30:08+01:00",
+     "source": "Le HuffPost",
+     "image": null,
+     "reprises": 2,
+     "score": 2.75,
+     "libertes": true
+    },
+    {
+     "titre": "Garagiste et pièce défectueuse, il est responsable de plein droit même sans faute, ce que dit la Cour de cassation",
+     "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWG43VlY4UXJFZnJoNnRIODdCVkZEalRSOEt0X2hCUGFJWnVvOWt6Z2hNTk9tNlIzZkJZdmZXVEszVmNLS2dsWFFUektOd0tiLV9ac2lvSksxUGw1TUlBN3RGSXdyc0tFUENwZkpCMVNxdmM0Y3RjZ1EtbU5NSHNldWpRZjJmZDJnNURNeWllQkdoNElHalFzcUVsNXktQXdxd3EtelUwM2llYm54Q2hjdzZsWUdRcXc?oc=5",
+     "resume": "",
+     "date": "2027-01-02T09:10:27+01:00",
+     "source": "Pasquale Pillitteri",
+     "image": null,
+     "reprises": 1,
+     "score": 1.57,
+     "libertes": false
+    }
+   ],
+   "a_traduire": []
+  }
+ ]
+}
